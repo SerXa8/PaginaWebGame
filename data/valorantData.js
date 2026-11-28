@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-11-28T12:33:23.297Z",
+  "updatedAt": "2026-11-28T20:40:45.174Z",
   "players": [
     {
       "name": "SerXa08",
@@ -521,30 +521,58 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 4,
-      "elo": 5,
+      "elo": 20,
       "tierName": "Gold",
       "rankTier": "1",
-      "absoluteRR": 905,
-      "win": 2,
-      "loss": 6,
+      "absoluteRR": 920,
+      "win": 3,
+      "loss": 7,
       "draws": 0,
-      "wr": "25%",
-      "gain": -14,
+      "wr": "30%",
+      "gain": 20,
       "lossLp": null,
-      "kd": "0.75",
-      "spark": "M0.0,12.3 L10.7,7.7 L21.4,2.0 L32.1,6.5 L42.9,12.9 L53.6,17.7 L64.3,23.8 L75.0,28.0",
+      "kd": "0.77",
+      "spark": "M0.0,11.7 L8.3,7.4 L16.7,2.0 L25.0,6.3 L33.3,12.3 L41.7,16.9 L50.0,22.6 L58.3,26.6 L66.7,28.0 L75.0,22.3",
       "performanceMetrics": {
-        "kd": 0.75,
-        "headshotPct": "22.8%",
-        "acs": 182,
-        "adr": 118.5,
-        "firstBloods": 16,
-        "sampleSize": 8,
-        "wins": 2,
-        "losses": 6,
+        "kd": 0.77,
+        "headshotPct": "23.1%",
+        "acs": 177,
+        "adr": 115.7,
+        "firstBloods": 19,
+        "sampleSize": 10,
+        "wins": 3,
+        "losses": 7,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Sage",
+          "map": "Corrode",
+          "kills": 15,
+          "deaths": 15,
+          "assists": 5,
+          "acs": 156,
+          "hsPct": "30.3%",
+          "adr": 95.5,
+          "firstBloods": 3,
+          "gameDurationMinutes": 37
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Vyse",
+          "map": "Sunset",
+          "kills": 9,
+          "deaths": 13,
+          "assists": 4,
+          "acs": 154,
+          "hsPct": "19.4%",
+          "adr": 114.1,
+          "firstBloods": 0,
+          "gameDurationMinutes": 28
+        },
         {
           "win": false,
           "draw": false,
@@ -672,10 +700,10 @@ const gameData = {
           "winrate": "50%"
         },
         {
-          "agentName": "Veto",
+          "agentName": "Sage",
           "games": 1,
-          "kd": "0.67",
-          "winrate": "0%"
+          "kd": "1.00",
+          "winrate": "100%"
         }
       ]
     },

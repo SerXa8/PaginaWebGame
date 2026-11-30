@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-11-29T18:24:08.837Z",
+  "updatedAt": "2026-11-30T00:34:40.416Z",
   "players": [
     {
       "name": "SerXa08",
@@ -729,30 +729,72 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 5,
-      "elo": 91,
-      "tierName": "Silver",
-      "rankTier": "3",
-      "absoluteRR": 891,
+      "elo": 0,
+      "tierName": "Gold",
+      "rankTier": "1",
+      "absoluteRR": 900,
       "win": 6,
-      "loss": 4,
-      "draws": 0,
-      "wr": "60%",
-      "gain": 13,
+      "loss": 3,
+      "draws": 1,
+      "wr": "67%",
+      "gain": -28,
       "lossLp": null,
-      "kd": "0.92",
-      "spark": "M0.0,6.1 L8.3,14.6 L16.7,20.7 L25.0,28.0 L33.3,21.1 L41.7,13.0 L50.0,6.1 L58.3,12.6 L66.7,7.3 L75.0,2.0",
+      "kd": "0.81",
+      "spark": "M0.0,28.0 L8.3,22.7 L16.7,16.4 L25.0,11.1 L33.3,16.1 L41.7,12.0 L50.0,8.0 L58.3,8.0 L66.7,2.0 L75.0,5.1",
       "performanceMetrics": {
-        "kd": 0.92,
-        "headshotPct": "12.1%",
-        "acs": 215,
-        "adr": 138.8,
-        "firstBloods": 19,
+        "kd": 0.81,
+        "headshotPct": "9.5%",
+        "acs": 202,
+        "adr": 131.7,
+        "firstBloods": 20,
         "sampleSize": 10,
         "wins": 6,
-        "losses": 4,
-        "draws": 0
+        "losses": 3,
+        "draws": 1
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Abyss",
+          "kills": 4,
+          "deaths": 14,
+          "assists": 1,
+          "acs": 82,
+          "hsPct": "18.2%",
+          "adr": 47.4,
+          "firstBloods": 0,
+          "gameDurationMinutes": 25
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Bind",
+          "kills": 11,
+          "deaths": 15,
+          "assists": 6,
+          "acs": 175,
+          "hsPct": "8.3%",
+          "adr": 129.1,
+          "firstBloods": 2,
+          "gameDurationMinutes": 32
+        },
+        {
+          "win": false,
+          "draw": true,
+          "agentName": "Hush",
+          "map": "Sunset",
+          "kills": 15,
+          "deaths": 24,
+          "assists": 10,
+          "acs": 192,
+          "hsPct": "6.1%",
+          "adr": 124.6,
+          "firstBloods": 4,
+          "gameDurationMinutes": 47
+        },
         {
           "win": true,
           "draw": false,
@@ -850,62 +892,20 @@ const gameData = {
           "adr": 138.1,
           "firstBloods": 3,
           "gameDurationMinutes": 33
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Clove",
-          "map": "Abyss",
-          "kills": 24,
-          "deaths": 17,
-          "assists": 5,
-          "acs": 259,
-          "hsPct": "23.8%",
-          "adr": 171.5,
-          "firstBloods": 2,
-          "gameDurationMinutes": 38
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Bind",
-          "kills": 10,
-          "deaths": 15,
-          "assists": 4,
-          "acs": 148,
-          "hsPct": "9.1%",
-          "adr": 94.9,
-          "firstBloods": 2,
-          "gameDurationMinutes": 34
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Haven",
-          "kills": 16,
-          "deaths": 22,
-          "assists": 3,
-          "acs": 204,
-          "hsPct": "17.2%",
-          "adr": 121.6,
-          "firstBloods": 1,
-          "gameDurationMinutes": 38
         }
       ],
       "topAgents": [
         {
-          "agentName": "Clove",
+          "agentName": "Hush",
           "games": 5,
-          "kd": "1.06",
-          "winrate": "80%"
+          "kd": "0.68",
+          "winrate": "40%"
         },
         {
-          "agentName": "Hush",
+          "agentName": "Clove",
           "games": 4,
-          "kd": "0.78",
-          "winrate": "50%"
+          "kd": "0.97",
+          "winrate": "100%"
         },
         {
           "agentName": "Skye",

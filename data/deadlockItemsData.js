@@ -1,7 +1,7 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-23T16:34:01.061Z
+// Generado automáticamente por updateDeadlock.js el 2026-11-30T17:29:35.073Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 const deadlockItemsData = {
-  "updatedAt": "2026-11-23T16:34:01.061Z",
+  "updatedAt": "2026-11-30T17:29:35.073Z",
   "source": "https://deadlock-api.com",
   "itemCount": 156,
   "items": [
@@ -1418,7 +1418,7 @@ const deadlockItemsData = {
         },
         {
           "label": "Duración de la desventaja",
-          "value": "8  s"
+          "value": "7  s"
         },
         {
           "label": "Curación recibida",
@@ -2250,7 +2250,7 @@ const deadlockItemsData = {
         },
         {
           "label": "Tiempo de recarga",
-          "value": "45  s"
+          "value": "52  s"
         },
         {
           "label": "Velocidad de movimiento",
@@ -2658,7 +2658,7 @@ const deadlockItemsData = {
         },
         {
           "label": "Tiempo de recarga",
-          "value": "90  s"
+          "value": "105  s"
         },
         {
           "label": "Reducción del daño",
@@ -4446,7 +4446,7 @@ const deadlockItemsData = {
         },
         {
           "label": "Alcance efectivo del arma",
-          "value": "20%"
+          "value": "18%"
         },
         {
           "label": "Ampliación de la mira",
@@ -4650,7 +4650,7 @@ const deadlockItemsData = {
         },
         {
           "label": "Daño eléctrico",
-          "value": "+43"
+          "value": "+37"
         },
         {
           "label": "Probabilidad de activación",

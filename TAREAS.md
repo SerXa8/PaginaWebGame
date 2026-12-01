@@ -1,0 +1,450 @@
+# TAREAS · Diciembre 2026
+
+Detalle de los 31 días de `PLAN-DICIEMBRE.md`. Cada día tiene cuatro campos:
+
+- **Entregable** — qué existe al terminar. Es lo único que se mide.
+- **Verificación** — cómo se comprueba, sin interpretación. Si no pasa, no está hecho.
+- **Mínimo si no llego** — la versión de 15 minutos que evita romper la racha.
+- **Notas** — una línea al terminar, con la fecha. Es el registro del mes.
+
+Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea.
+
+---
+
+## Día 0 · lun 30 nov — Preparar el terreno (20 min)
+
+**Entregable:** git disponible, repo con un commit, copia de seguridad.
+**Verificación:** `git --version` responde, `git status` no dice "not a repository", `npx http-server` sirve la web en el 8080.
+**Mínimo si no llego:** instalar git y nada más.
+
+1. `git` no está en el PATH de esta máquina. Instálalo (Git for Windows) o confirma con qué lo gestionas (GitHub Desktop, VS Code). Los días 15, 16, 17 y 23 dependen de esto.
+2. Comprueba `node --version`: los scripts de `data/` y `audit.js` lo necesitan.
+3. Commit inicial con todo lo actual y un zip del repo en una carpeta fuera del proyecto.
+4. Abre la web con `npx http-server -p 8080`, nunca con `file://` (las rutas y los `fetch` se comportan distinto).
+
+**Notas:**
+
+---
+
+## Semana 1 · Puede estar online sin hacer daño
+
+## Día 1 · mar 1 — Script de auditoría
+
+**Entregable:** `audit.js` en la raíz que, para cada `.html`, imprime una tabla con: enlaces locales rotos y `title` / `description` / número de `h1`.
+**Verificación:** ejecutarlo dos veces da la misma salida, sin excepciones, con 11 filas.
+**Mínimo si no llego:** solo el chequeo de enlaces.
+**Depende de:** Día 0.
+
+1. Pídeselo a `qwen-coder-8k` con la plantilla 2 de `docs/como-trabajo.md`: primero el diagnóstico, sin tocar nada.
+2. Importante: en Windows `fs.existsSync` no distingue mayúsculas. El script tiene que listar el directorio y comparar la cadena exacta, o no detectará los fallos que sí verá Linux.
+3. Debe ignorar URLs externas (`http`, `//`, `mailto`) y quedarse con rutas relativas, incluidas las de `Valorant/` y las que llevan espacios o `.JPG`.
+4. Guárdalo en la raíz: se reutiliza el día 5 (en la URL real) y el día 22.
+
+**Notas:**
+
+---
+
+## Día 2 · mié 2 — Enlaces y `noindex`
+
+**Entregable:** `audit.js` sale a 0 rotos y las 6 páginas no publicables llevan `<meta name="robots" content="noindex">`.
+**Verificación:** ver el `<head>` en el navegador (no en el editor) y buscar `noindex`; el script, ejecutado dos veces, sigue a 0.
+**Mínimo si no llego:** el `noindex` en las 6.
+**Depende de:** Día 1.
+
+1. Arregla lo que saque el script. Los sospechosos habituales: `Valorant/ValorantLineups/`, extensiones en mayúscula y espacios en el nombre.
+2. Páginas a las que se les pone `noindex` en v1: `cs2.html`, `deadlock.html`, `deadlockHero.html`, `equiposLol.html`, `equiposValorant.html`, `valorantLineups.html`. Son 6 líneas a mano: no hace falta script.
+3. En cada una, deja un comentario encima explicando la condición para quitarlo. Ejemplo: `<!-- noindex v1: quitar cuando existan páginas estáticas por héroe -->`.
+4. `deadlockHero.html` es el caso especial: un solo HTML sirve ~47 héroes por `?hero=`. Quitarlo del índice es la decisión correcta para v1; generar 47 páginas estáticas está en `BACKLOG.md`.
+5. Comprueba que el banner de demo de `cs2` y `deadlock` sigue saliendo (depende de `demo: true` en `data/`).
+
+**Notas:**
+
+---
+
+## Día 3 · jue 3 — Aviso legal y privacidad
+
+**Entregable:** `aviso-legal.html` y `privacidad.html` con el diseño del hub.
+**Verificación:** puedes explicar en voz alta cada dato que declaras tratar. Si no, sobra.
+**Mínimo si no llego:** solo `privacidad.html`.
+**Depende de:** —
+
+1. `aviso-legal.html`: titular (tu nombre o alias), email de contacto y una frase clara de que **no hay afiliación** con Riot Games, Valve ni Twitch.
+2. `privacidad.html`: qué se trata de verdad hoy — logs del hosting (GitHub Pages, que registra IPs), embeds de Twitch y nada más. No declares analítica: todavía no existe.
+3. Base legal de cada tratamiento y cómo ejercer los derechos (email). No inventes NIF, dirección ni empresa.
+4. Si usas un generador o plantilla, léela entera y quita cualquier promesa que no puedas cumplir (plazos de respuesta, cookies que no usas, cesiones a terceros que no existen).
+5. DeepSeek solo si te atascas con la redacción. **Nunca publiques texto legal generado por un 14B sin leerlo**: afirmará cosas falsas sobre tus datos.
+
+**Notas:**
+
+---
+
+## Día 4 · vie 4 — Cookies y enlaces legales
+
+**Entregable:** `cookies.html` + los 3 enlaces legales en el footer de las 11 páginas.
+**Verificación:** el script de inserción ejecutado dos veces no duplica nada; las 11 tienen los 3 enlaces.
+**Mínimo si no llego:** enlazar solo desde las 5 publicables.
+**Depende de:** Día 3.
+
+1. `cookies.html` v1 habla solo de lo que hay: almacenamiento y cookies de terceros de los embeds de Twitch (y de la propia página de Twitch si se abre). Sin banner mientras no haya cookies propias: se explica, no se pide permiso.
+2. El día 19 se reescribe el apartado de analítica cuando elijas proveedor. Deja el hueco marcado.
+3. Pide al coder un script idempotente que meta los 3 `<a>` en el `<footer>` de cada HTML, con el mismo estilo que los enlaces existentes.
+4. Revisa a ojo un footer móvil: 3 enlaces más no deben romper la línea.
+
+**Notas:**
+
+---
+
+## Día 5 · sáb 5 — Activar GitHub Pages
+
+**Entregable:** `https://serxa8.github.io/PaginaWebGame/` sirviendo las 11 páginas por HTTPS.
+**Verificación:** incógnito, caché limpia, 11 URLs con 200 y consola limpia en las 5.
+**Mínimo si no llego:** que la home cargue en la URL real.
+**Depende de:** Días 2 y 4.
+
+1. Settings → Pages → Deploy from branch `main` / `/ (root)`. Espera el deploy (1–2 min) y mira la pestaña Actions si algo falla.
+2. Recorre las 11. Aquí es donde aparecen los fallos de mayúsculas: GitHub corre en Linux y es sensible a mayúsculas.
+3. Vuelve a pasar `audit.js` contra la URL real, no contra el disco.
+4. Comprueba que `data/*.js` y `data/live.json` cargan y que el estado "sin directos" se ve bien.
+5. **A partir de aquí la web es pública.** No pasa nada: las 6 están con `noindex` y ya hay capa legal.
+
+**Notas:**
+
+---
+
+## Día 6 · dom 6 — Identidad y assets
+
+**Entregable:** `assets/favicon.ico`, `favicon-32.png`, `apple-touch-icon.png` (180×180), `icon-512.png` y `assets/og-default.jpg` (1200×630, <300 KB), insertados en las 11.
+**Verificación:** Ctrl+F5 en 2 navegadores y `opengraph.xyz` previsualiza la imagen con título.
+**Mínimo si no llego:** favicon + imagen OG, sin insertar en todas.
+**Depende de:** Día 5.
+
+1. El favicon se cachea y engaña: prueba siempre en incógnito o con Ctrl+F5.
+2. La imagen OG debe leerse a tamaño de tarjeta: logo, nombre del sitio y nada más. Sin texto pequeño.
+3. Pide al coder el script que inserta los `<link>` de iconos y `theme-color` en las 11, idempotente.
+4. Si el logo no existe todavía, usa un monograma de 2 letras. No bloquees el día por esto.
+
+**Notas:**
+
+---
+
+## Semana 2 · Que Google lo entienda
+
+## Día 8 · mar 8 — SEO on-page de las 5
+
+**Entregable:** las 5 publicables con `title` ≤60, `description` 140–155, canonical absoluto y un solo `h1`.
+**Verificación:** script que liste `title`/`description`/`h1` de las 5 y detecte duplicados y longitudes fuera de rango.
+**Mínimo si no llego:** `title` y `description`.
+**Depende de:** Día 5 (la URL real ya existe).
+
+1. Canonical: `https://serxa8.github.io/PaginaWebGame/<pagina>.html`. Para la home, `https://serxa8.github.io/PaginaWebGame/` — sin `index.html`, o tendrás dos URLs para la misma página.
+2. `index.html`, `deadlockMeta.html` y `deadlockHeroes.html` ya tienen `h1`. `lol.html` y `valorant.html` no: añádelo sin cambiar el diseño (la etiqueta, no el estilo visual).
+3. `title` único por página, con la keyword al principio. `description` escrita para que alguien haga clic, no para rellenar.
+4. `deadlockHeroes` y `deadlockMeta` ya tienen `description`: revísala, no la reescribas por reescribir.
+
+**Notas:**
+
+---
+
+## Día 9 · mié 9 — Open Graph y Twitter Cards
+
+**Entregable:** `og:title`, `og:description`, `og:image`, `og:url`, `og:type`, `og:site_name` y `twitter:card=summary_large_image` en las 5.
+**Verificación:** al menos 3 páginas probadas en `opengraph.xyz`, no solo en el editor.
+**Mínimo si no llego:** `og:title`, `og:description` y `og:image` en las 5.
+**Depende de:** Días 6 y 8.
+
+1. Reutiliza el `title` y la `description` del día 8: no inventes textos nuevos.
+2. `og:image` absoluta (`https://serxa8.github.io/...`), nunca relativa: las tarjetas sociales no resuelven rutas locales.
+3. Aquí la prueba real es pegar el enlace en un DM propio. Si sale pelado, falta `og:image` o la ruta no es absoluta.
+
+**Notas:**
+
+---
+
+## Día 10 · jue 10 — 404 y sitemap
+
+**Entregable:** `404.html` con el diseño del hub y `sitemap.xml` con las 6 URLs publicables.
+**Verificación:** una URL inventada devuelve el 404 personalizado **con status 404** (míralo en Network) y el XML valida.
+**Mínimo si no llego:** el `sitemap.xml`.
+**Depende de:** Días 8 y 9 (las URLs canónicas ya están decididas).
+
+1. El sitemap lleva solo la home y las 5 publicables. Las `noindex` no se incluyen: mandar una URL `noindex` es contradecirte.
+2. `404.html` en la raíz, con enlaces a inicio y a los 3 juegos reales. GitHub Pages lo sirve solo si está en la raíz del sitio.
+3. **No pierdas tiempo con `robots.txt`:** en Pages de proyecto solo se lee en `https://serxa8.github.io/robots.txt`, no en `/PaginaWebGame/`. Usa `meta robots` + sitemap y ya está.
+4. Valida el XML antes de subirlo. Un `<loc>` con espacio o sin `https` rompe el envío del día 11.
+
+**Notas:**
+
+---
+
+## Día 11 · vie 11 — Search Console
+
+**Entregable:** propiedad de tipo **prefijo de URL** `https://serxa8.github.io/PaginaWebGame/` verificada y sitemap enviado.
+**Verificación:** captura de "Sitemap: Correcto" y de la inspección de una URL.
+**Mínimo si no llego:** propiedad verificada.
+**Depende de:** Días 5 y 10.
+
+1. Tipo **prefijo de URL**, no "dominio": no tienes DNS propio, la verificación por dominio fallaría.
+2. Verifica por etiqueta meta (un `<meta name="google-site-verification">` en `index.html`) o por archivo HTML en la raíz. El archivo es más rápido de revertir.
+3. Envía el `sitemap.xml` y espera a que diga "Correcto". Tarda de minutos a un día.
+4. Pide indexación de las 6 URLs una a una. No hagas 6 peticiones seguidas si la consola empieza a rechazar: 2 o 3 y el resto mañana.
+5. Bing Webmaster Tools solo si te sobra tiempo. No es bloqueante.
+
+**Notas:**
+
+---
+
+## Día 12 · sáb 12 — Contenido y ortografía
+
+**Entregable:** 0 `TODO`/`lorem`/`prueba`/`xxx`, nombres y cifras que cuadran con `data/`, fecha de última actualización visible donde toca.
+**Verificación:** `grep` de esos términos a 0; cada cifra del texto tiene su línea en `data/`.
+**Mínimo si no llego:** los títulos y los H1.
+**Depende de:** Día 8.
+
+1. Pasa `qwen-chat-8k` por los textos, pero **tú verificas nombres de jugadores, equipos y cifras**: el local se los inventa con total tranquilidad.
+2. Fecha de actualización visible en `deadlockMeta` y `deadlockHeroes`, que comen de snapshots. Si el dato es de la semana pasada, que se sepa.
+3. Revisa los enlaces externos (OP.GG, Tracker, Twitch, deadlock-api) uno a uno: los que devuelvan 404 se quitan o se corrigen.
+4. En las 6 `noindex` no gastes tiempo: se revisan cuando vuelvan al índice.
+
+**Notas:**
+
+---
+
+## Día 13 · dom 13 — QA responsive real
+
+**Entregable:** capturas a 375, 768, 1024 y 1440 px de las 5, sin scroll horizontal de página.
+**Verificación:** DevTools con el aviso de scroll horizontal activado: si la página se mueve, no está hecho.
+**Mínimo si no llego:** `index` y `lol` a 375 px.
+**Depende de:** Día 5.
+
+1. Tablas: el scroll va dentro de la tabla, nunca de la página, y la primera columna queda sticky (`docs/architecture.md`, §7 punto 5).
+2. Modales y reproductor de Twitch: que se cierren y no tapen contenido en móvil.
+3. Botones por debajo de 44 px y textos cortados son los dos fallos más fáciles de ver a ojo.
+4. Abre al menos una página en un móvil real. DevTools miente con el `hover` y con el ancho real de pantalla.
+
+**Notas:**
+
+---
+
+## Semana 3 · Rendimiento y accesibilidad
+
+## Día 15 · mar 15 — Tailwind 1/3: compilar
+
+**Entregable:** `tailwindcss@3` como devDependency, `input.css` con las 3 directivas y `assets/app.css` generado. Capturas "antes" de `index`, `lol` y `valorant`.
+**Verificación:** `app.css` contiene clases que solo aparecen en JS (busca 2 o 3 a mano) y pesa menos de 50 KB.
+**Mínimo si no llego:** que compile una vez.
+**Depende de:** Día 5. **Rama `preview`.**
+
+1. Comando: `npx tailwindcss@3 -i input.css -o assets/app.css --content "./*.html" --content "./data/*.js" --minify`
+2. El segundo `--content` es obligatorio: `data/deadlockUI.js` genera 27 `class="` desde JavaScript. Sin eso, Tailwind las purga y las páginas se rompen.
+3. Fija la versión 3 explícitamente. La 4 cambia el CLI y el comando de arriba deja de valer.
+4. **Hoy no se toca ninguna página.** Solo se genera el CSS y se compara con las capturas.
+5. Antes de empezar, guarda las capturas de Lighthouse móvil. Sin "antes" no hay "después" que valga.
+
+**Notas:**
+
+---
+
+## Día 16 · mié 16 — Tailwind 2/3: migrar dos
+
+**Entregable:** `index.html` y `lol.html` con `<link rel="stylesheet" href="assets/app.css">` en lugar del CDN. Lighthouse antes/después anotado.
+**Verificación:** consola sin el aviso de `cdn.tailwindcss.com` y comparación a ojo con la captura del día 15.
+**Mínimo si no llego:** solo `index.html`.
+**Depende de:** Día 15.
+
+1. Se quita `<script src="https://cdn.tailwindcss.com"></script>` y se pone el `<link>`. Nada más.
+2. Si algo se ve distinto, no sigas migrando: busca la clase que falta en `app.css`. Si no está, o el `--content` no la ve, o se construye por concatenación (`'bg-' + color`) y necesita `safelist`.
+3. Anota el número de Lighthouse, no "va más rápido". Un dato o no es nada.
+
+**Notas:**
+
+---
+
+## Día 17 · jue 17 — Tailwind 3/3: las tres restantes
+
+**Entregable:** `valorant`, `deadlockMeta` y `deadlockHeroes` migradas + `lucide` fijado a una versión exacta en las 11.
+**Verificación:** las 5 sin CDN de Tailwind, todos los iconos siguen apareciendo y `app.css` no ha crecido de golpe.
+**Mínimo si no llego:** `valorant` y `deadlockMeta`.
+**Depende de:** Día 16.
+
+1. `unpkg.com/lucide@latest` → versión exacta (`lucide@0.4xx`) o, mejor, el `<script>` de `lucide` con `createIcons` en un archivo local. `@latest` se rompe solo algún día.
+2. **Regla de escape:** si a las 20:00 una página no queda idéntica, `git revert` del día, se queda el CDN y Tailwind pasa al backlog. No se parchea a ciegas.
+3. Si sobra tiempo: `width`/`height` en las tarjetas con imagen de Riot y Steam. Es lo que provoca el salto de layout (CLS) al cargar.
+
+**Notas:**
+
+---
+
+## Día 18 · vie 18 — Accesibilidad mínima
+
+**Entregable:** contraste 4,5:1 en texto, `:focus-visible` visible, `alt` en imágenes y `th scope="col"` en las tablas de las 5.
+**Verificación:** recorrer el ranking completo solo con Tab y Enter; axe DevTools en `index` sin críticos.
+**Mínimo si no llego:** foco visible y `alt`.
+**Depende de:** Día 17.
+
+1. No persigas el AA completo: eso está en `BACKLOG.md`. Aquí solo lo que impide usar la web.
+2. El foco por defecto desaparece con `focus:outline-none`; comprueba que ningún CSS lo esté matando.
+3. Alternativa rápida al axe: navegar con el teclado de principio a fin. Si te pierdes, un usuario de teclado también.
+
+**Notas:**
+
+---
+
+## Día 19 · sáb 19 — Analítica sin cookies
+
+**Entregable:** analítica instalada en las 11 + `cookies.html` corregido con el proveedor real.
+**Verificación:** abrir en incógnito desde otro dispositivo y ver la visita aparecer en el panel.
+**Mínimo si no llego:** el snippet en las 5 y la nota en cookies.
+**Depende de:** Día 4 (el hueco dejado en `cookies.html`).
+
+1. GoatCounter es 1 línea, sin cookies y sin banner. Cloudflare Web Analytics también vale si ya usas Cloudflare. Elige uno y no lo cambies.
+2. Instálalo con script en las 11, no a mano.
+3. Reescribe el apartado de analítica de `cookies.html`: si no usa cookies, dilo; si usa almacenamiento, dilo también.
+4. Define las 3 métricas del mes: visitas, páginas top y clics salientes. El día 31 se miran esas, no "sensaciones".
+
+**Notas:**
+
+---
+
+## Semana 4 · Lanzar y responder
+
+## Día 22 · mar 22 — Repaso general
+
+**Entregable:** lista P0/P1/P2 del recorrido completo y todos los P0 arreglados.
+**Verificación:** 0 P0 abiertos y cada uno con su reproducción escrita (página + paso + error).
+**Mínimo si no llego:** el recorrido, aunque no arregles nada.
+**Depende de:** Días 5–19.
+
+1. Incógnito, DevTools abierto, consola y red. Las 5 páginas y una pasada rápida por las 6 `noindex` (que no estén rotas, aunque no estén en Google).
+2. Busca secretos antes de anunciar: `RIOT_API_KEY`, tokens de Twitch, `client_secret` en HTML, JS y workflows. Un `grep` y ya.
+3. Repite `audit.js` contra la URL pública.
+
+**Notas:**
+
+---
+
+## Día 23 · mié 23 — Rollback, monitor y README
+
+**Entregable:** tag `v1.0`, procedimiento de rollback escrito en `docs/despliegue.md` y probado, monitor cada 5 min y README con URL, deploy y rollback.
+**Verificación:** rompes algo a propósito y vuelves a verde en menos de 15 minutos, cronómetro en mano.
+**Mínimo si no llego:** el tag y el README con la URL.
+**Depende de:** Día 0 (git).
+
+1. Rollback en Pages: `git revert <commit>` y push; el redeploy tarda ~1 minuto. Escríbelo con el comando exacto, no con "revertir el cambio".
+2. UptimeRobot o Healthchecks.io sobre la home, alerta por email. Prueba la alerta: un monitor que nunca ha avisado no es un monitor.
+3. El README debe permitir a otra persona publicar sin preguntarte nada. Si no, no está acabado.
+
+**Notas:**
+
+---
+
+## Día 24 · jue 24 — Prueba de humo
+
+**Entregable:** tabla de los 12 puntos con ✅/❌ y decisión **go / no-go** escrita.
+**Verificación:** sin "creo que sí". Cada punto lo has visto tú.
+**Mínimo si no llego:** los 6 primeros puntos.
+**Depende de:** Días 22 y 23.
+
+1. Las 5 responden 200 por HTTPS.
+2. Consola limpia en las 5.
+3. Las 6 restantes llevan `noindex` (compruébalo en el `<head>` servido).
+4. Buscador y filtros de rol funcionan.
+5. El modal de jugador abre, cierra y muestra datos.
+6. El cambio de stream en el reproductor funciona.
+7. Tablas legibles en móvil: scroll interno y primera columna sticky.
+8. Enlaces externos (OP.GG, Tracker, Twitch) vivos.
+9. La 404 personalizada responde con status 404.
+10. `sitemap.xml` válido y aceptado en Search Console.
+11. La analítica registra tu visita.
+12. Legal enlazado desde las 11.
+
+Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea el anuncio. El resto puede salir con P2 documentados.
+
+**Notas:**
+
+---
+
+## Día 26 · sáb 26 — Lanzamiento
+
+**Entregable:** anuncio publicado en 2 sitios con reglas de autopromoción + enlace enviado a los participantes.
+**Verificación:** pegar el enlace en un DM propio y ver la tarjeta correcta antes de publicar.
+**Mínimo si no llego:** 1 mensaje en 1 sitio.
+**Depende de:** Día 24 (go).
+
+1. Tres mensajes: corto (una frase + enlace), medio (qué es y para quién) y con dato (el hallazgo del meta o el ranking de la semana).
+2. X y Discord son los dos sitios naturales. En comunidades, lee las reglas de autopromoción antes: un baneo el día 26 no se arregla.
+3. Comprueba la preview OG en las dos plataformas, no en el editor.
+4. Anota la hora del anuncio: el día 31 la necesitas para leer las métricas.
+
+**Notas:**
+
+---
+
+## Día 27 · dom 27 — Feedback
+
+**Entregable:** plantilla de reporte + feedback clasificado P0/P1/P2.
+**Verificación:** cada reporte tiene pasos reproducibles; si no, se los pides a la persona.
+**Mínimo si no llego:** la plantilla publicada.
+**Depende de:** Día 26.
+
+1. Plantilla: dispositivo, navegador, página, pasos, captura.
+2. Solo se arregla lo bloqueante durante la ventana de 24 h. Todo lo demás espera al 28.
+3. Clasifica en P0 (no se puede usar), P1 (molesta), P2 (detalle). Si dudas, es P1.
+
+**Notas:**
+
+---
+
+## Día 28 · lun 28 — Arreglar P0 y P1
+
+**Entregable:** 0 P0 y 0 P1 abiertos del feedback.
+**Verificación:** cada arreglo probado en el dispositivo donde se reportó, no solo en tu portátil.
+**Mínimo si no llego:** los P0.
+**Depende de:** Día 27.
+
+1. Un bug que no cede en 30 minutos se aparca y se anota. No hay nada peor que romper lo que funcionaba el día 28.
+2. Si un arreglo toca el CSS compilado, vuelve a compilar (`npx tailwindcss@3 ...`) y mira la consola.
+
+**Notas:**
+
+---
+
+## Día 29 · mar 29 — Cierre técnico
+
+**Entregable:** P1 restantes cerrados + revisión de analítica y Search Console.
+**Verificación:** 0 P1 abiertos; captura de las 3 métricas y de la cobertura en Search Console.
+**Mínimo si no llego:** mirar las métricas y anotarlas.
+**Depende de:** Día 28.
+
+1. Search Console: cuántas URLs están indexadas de las 6. Si son 2, es normal; se pide indexación otra vez y se apunta.
+2. Analítica: visitas, páginas top y clics salientes. Apunta los números tal cual, sin interpretarlos todavía.
+
+**Notas:**
+
+---
+
+## Día 31 · jue 31 — Cierre y enero
+
+**Entregable:** retrospectiva escrita, `BACKLOG.md` priorizado y README actualizado.
+**Verificación:** el README permite a otra persona publicar sin preguntarte nada.
+**Mínimo si no llego:** priorizar el backlog.
+**Depende de:** todo el mes.
+
+1. Retrospectiva en tres líneas: qué costó más, qué sobró, qué faltó. Sin adjetivos.
+2. `BACKLOG.md`: mueve a "enero" lo que vayas a hacer de verdad y deja el resto donde está. Un backlog donde todo es urgente no es un backlog.
+3. Actualiza el README con la URL, el deploy y el rollback.
+4. Cierra este archivo. Si en enero sigue abierto, es que el plan era del documento y no de la web.
+
+**Notas:**
+
+---
+
+## Riesgos del mes
+
+| Riesgo | Probabilidad | Mitigación |
+|---|---|---|
+| Rutas con mayúsculas que fallan en Linux | Alta | Días 1, 5 y 22 con `audit.js` |
+| Tailwind purga clases generadas por JS | Alta | Día 15, `--content "./data/*.js"`; escape el día 17 |
+| Texto legal que declara datos que no tratas | Media | Día 3, lectura entera; DeepSeek solo como apoyo |
+| Pegar secretos en la nube | Baja | Regla fija: nunca `.env`, tokens ni `live.json` en un chat |
+| Perder un día y abandonar | **Alta** | Los 6 colchones y el *Mínimo* de cada día |
+| Anunciar con un P0 abierto | Media | Día 24 es un go/no-go, no un trámite |

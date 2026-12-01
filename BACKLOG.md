@@ -1,0 +1,51 @@
+# BACKLOG
+
+Todo lo que se quedó fuera de la v1 de diciembre. **En diciembre no se toca**: se prioriza el día 31 y no antes.
+
+Cada entrada tiene su **condición de vuelta**. Si no se cumple, no se hace, por mucho que apetezca.
+
+---
+
+## Enero · lo primero que se retoma
+
+| Qué | Por qué se recortó | Vuelve cuando |
+|---|---|---|
+| **Páginas estáticas por héroe** (`deadlockHero`: ~47 HTML generados desde `data/deadlockHeroDetails/`) | Un solo HTML sirviendo todo por `?hero=` es el mayor agujero SEO del sitio, pero es un cambio de arquitectura, no una tarde | Primera semana de enero. Es lo que permite quitar el `noindex` a `deadlockHero.html` |
+| **JSON-LD**: `WebSite` + `Organization` en el hub, `ItemList` en rankings, `VideoGame` en fichas | No bloquea indexar y el validador se lleva tiempo | Cuando las 5 publicables no cambien de estructura |
+| **`sobre.html` + metodología** en lenguaje de visitante (winrate ajustado, muestra, semana parcial) | Se recortó por tiempo, no por valor: es de las páginas que más confianza dan | Enero, con `docs/architecture.md` §5 delante |
+| **Workflow de calidad** (`.github/workflows/quality.yml`): `node --check`, JSON válido, escaneo de secretos | 90 min por sí solo y ya hay `audit.js` manual | Enero, reutilizando `audit.js` en vez de escribirlo otra vez |
+| **Accesibilidad AA completa** con axe y recorrido de teclado de todas las tablas | El día 18 solo cubre lo que impide usar la web | Enero, midiendo antes para no arreglar lo que ya está bien |
+| **OG por juego** (5 imágenes en vez de una genérica) | La genérica funciona y no se nota | Cuando haya contenido de lanzamiento que compartir |
+| **Resiliencia de dependencias**: bloquear CDNs en DevTools, `referrerpolicy`, placeholders si fallan | Requiere una hora tranquila y no hay visitas que perder todavía | Enero, antes de la primera campaña de difusión |
+
+## Cuando haya tráfico
+
+| Qué | Por qué se recortó | Vuelve cuando |
+|---|---|---|
+| **Dominio propio** + migrar canonical, sitemap y Search Console | Cuesta dinero y obliga a rehacer URLs; diciembre ya tiene bastante | Con 100 visitas/semana sostenidas |
+| **AdSense** (`ads.txt` ya existe con un ID real) | Sin tráfico recurrente no hay ingresos y sí obligaciones de cookies y consentimiento | 3 meses de tráfico estable y política de privacidad revisada |
+| **Activar `cs2` y `deadlock`** (`demo: false`) | No hay datos reales todavía y publicar un ranking inventado es peor que no tenerlo | Cuando exista un snapshot real con muestra suficiente |
+| **Analítica con eventos**: "Ver Ranking", cambio de stream, filtros | Con visitas y páginas top basta para diciembre | Cuando las 3 métricas del mes se queden cortas |
+| **Perfiles sociales con calendario** (X, Discord, TikTok/YouTube) | El día 26 solo se necesitan 2 mensajes, no una estrategia | Cuando haya algo nuevo que contar cada semana |
+
+## Algún día
+
+| Qué | Por qué se recortó | Vuelve cuando |
+|---|---|---|
+| **Cabecera y footer compartidos** (hoy duplicados a mano en 11 archivos) | Tocar 11 archivos para ahorrar 11 ediciones futuras no compensa en diciembre | La próxima vez que haya que añadir un enlace al footer |
+| **`width`/`height` en las imágenes de Riot y Steam** | Se mitiga en parte el día 17 si sobra tiempo | Cuando se mida el CLS y salga alto |
+| **Preconnect** a `assets-bucket.deadlock-api.com`, `contentstack.io` y Twitch | Gana poco frente a Tailwind compilado | Después del día 17, midiendo |
+| **Página de estado / monitor propio** | UptimeRobot hace lo mismo gratis en 5 minutos | Si el monitor externo se queda corto |
+| **404 con búsqueda** y enlaces a las páginas más visitadas | La 404 del día 10 ya orienta | Cuando la analítica diga qué se busca |
+| **Consentimiento para embeds de Twitch** (carga diferida hasta aceptar) | Hoy no hay cookies propias y el embed no se carga hasta pulsar | Si se añade AdSense o cualquier cookie propia |
+
+---
+
+## Decisiones cerradas · no volver a discutirlas
+
+- **Sin framework y sin backend.** HTML estático, `data/*.js` y GitHub Actions. Funciona y es gratis.
+- **Sin dominio propio en diciembre.** Se acepta la URL larga de Pages.
+- **Sin AdSense en diciembre.** Se prepara en enero, cuando haya tráfico.
+- **Sin banner de cookies mientras no haya cookies propias.** Se explica en `cookies.html` y se calla.
+- **`robots.txt` no se usa** en Pages de proyecto: solo se lee en la raíz del dominio. `meta robots` + sitemap.
+- **Las 6 páginas `noindex` siguen online.** No se ocultan ni se borran: se les quita el `noindex` cuando cumplan su condición.

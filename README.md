@@ -19,6 +19,8 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 * **🔍 Filtros & Buscador:** Búsqueda en tiempo real por nombre/tag y filtrado por roles (Top, Jg, Mid, Adc, Supp / Duelista, Iniciador, etc.).
 * **👤 Modal con Telemetría Avanzada:** Análisis de rendimiento por jugador con métricas avanzadas (CSD@10, ACS, Headshot %, Visión, fortalezas/debilidades y partidas recientes).
 * **🧙 Compendio de Deadlock:** 44 héroes con habilidades, estadísticas, objetos recomendados y builds; tierlist híbrida (editorial + winrate/pickrate reales), base de datos de 156 objetos y guías en español.
+* **📈 Panel de meta de Deadlock:** winrate ajustado, pick rate, ban rate, presencia, evolución semanal, cuadrante presencia/winrate, subidas y bajadas y tabla ordenable con datos reales de deadlock-api.com.
+* **🃏 Fichas de héroe:** página propia por héroe con histórico de hasta 13 semanas, counters y sinergias de mismo carril, órdenes de habilidades, items populares reales y lectura editorial separada de los datos.
 * **🔄 Automatización Backend con GitHub Actions:** Tareas programadas para refrescar `data/live.json` (cada 15 min) y los snapshots de datos de LoL, Valorant y Deadlock.
 
 ---
@@ -30,7 +32,9 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 ├── lol.html                # Dashboard de League of Legends
 ├── valorant.html           # Dashboard de Valorant
 ├── cs2.html                # Dashboard de Counter-Strike 2 (demo/próximamente)
-├── deadlock.html           # Ranking demo de Deadlock + directos
+├── deadlock.html           # Ranking demo de Deadlock + directos + radar del meta
+├── deadlockMeta.html       # Panel de meta con datos reales (7/30/90 días)
+├── deadlockHero.html       # Ficha individual de héroe (?hero=slug)
 ├── deadlockHeroes.html     # Héroes, tierlist, objetos y guías de Deadlock
 ├── equiposLol.html         # Equipos / Clash y jugadores LFT de LoL
 ├── equiposValorant.html    # Equipos / Premier y jugadores LFT de Valorant
@@ -48,6 +52,10 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 │   ├── deadlock.js         # Carga de directos y estado live de Deadlock
 │   ├── deadlockHeroesData.js  # Snapshot de héroes, habilidades y stats (generado)
 │   ├── deadlockItemsData.js   # Snapshot de objetos de tienda (generado)
+│   ├── deadlockMetaData.js    # Snapshot del meta: periodos, bans, counters y tendencias (generado)
+│   ├── deadlockHeroDetails/   # 44 fichas de héroe cargadas bajo demanda (generado)
+│   ├── deadlockUI.js          # Helpers compartidos: formato, gráficos SVG, subnav
+│   ├── deadlockUI.css         # Componentes compartidos del Deadlock Lab
 │   ├── deadlockGuidesData.js  # Tierlist, builds, consejos y guías (editorial)
 │   ├── lolEquiposData.js   # Equipos y LFT de LoL
 │   ├── valorantEquiposData.js # Equipos y LFT de Valorant
@@ -55,7 +63,8 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 ├── Valorant/
 │   └── ValorantLineups/    # JSON de lineups por mapa/agente
 ├── docs/
-│   └── design-system.md    # Tokens, componentes y mapa de páginas
+│   ├── architecture.md    # Normas de estructura y capa compartida
+│   └── design-system.md   # Tokens, componentes y mapa de páginas
 └── .github/
     └── workflows/          # GitHub Actions para actualización automatizada
 ```
@@ -74,7 +83,11 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
   El script descarga héroes, objetos y estadísticas en inglés y en español, y escribe:
   * `data/deadlockHeroesData.js`: 44 héroes jugables con habilidades, stats base, ítems populares, winrate y pickrate.
   * `data/deadlockItemsData.js`: 156 objetos de tienda (tiers 1–4) con estadísticas y descripciones en español.
-* **Contenido editorial:** `data/deadlockGuidesData.js` contiene la tierlist, las 44 fichas de héroe (resumen, build por fases, orden de habilidades, consejos, counters y sinergias) y 6 guías generales. Se edita a mano.
+  * `data/deadlockMetaData.js`: panel de meta con periodos de 7/30/90 días, hasta 13 semanas de histórico, bans, counters, sinergias, confianza y highlights.
+  * `data/deadlockHeroDetails/<slug>.js`: una ficha por héroe con todo lo anterior, orden de habilidades y datos de itemización. La página de héroe la carga solo cuando se abre.
+* **Páginas nuevas:** `deadlockMeta.html` es el panel de meta; `deadlockHero.html?hero=<slug>` es la ficha individual. Ambas comparten `data/deadlockUI.css` y `data/deadlockUI.js` (formato, gráficos SVG, subnavegación y ordenación).
+* **Metodología:** partidas totales = suma de apariciones de héroes / 12. Winrate ajustado con prior del 50 % y 50 partidas. Confianza: menos de 50 partidas es indicio, 50–200 muestra media y más de 200 muestra sólida. La semana en curso se marca como parcial y no cuenta para subidas/bajadas.
+* **Contenido editorial:** `data/deadlockGuidesData.js` contiene la tierlist, las 44 fichas de héroe (resumen, build por fases, orden de habilidades, consejos, counters y sinergias) y 6 guías generales. Se edita a mano y se distingue visualmente de los datos de la API.
 * **Automatización:** `.github/workflows/update-deadlock.yml` ejecuta el script cada lunes y hace commit de los snapshots.
 * **Ranking:** `data/deadlockData.js` usa 6 jugadores de ejemplo (`demo: true`) para no atribuir estadísticas falsas a personas reales. El banner de demo se oculta automáticamente cuando `demo` pasa a `false`.
 * **Directos:** `data/deadlock.js` filtra `data/live.json` por `game_id` de Twitch `2132205352` o por `game_name === 'deadlock'`.

@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoloQ Challenge - Ficha de héroe de Deadlock</title>
+  <meta name="description" content="Ficha completa de héroe de Deadlock: winrate, presencia, evolución semanal, counters, sinergias, orden de habilidades, build e items reales.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="data/deadlockUI.css">
+  <style>
+    :root {
+      --accent: #d4a24c;
+      --accent-strong: #f0c674;
+      --accent-soft: rgba(212, 162, 76, 0.12);
+      --accent-border: rgba(212, 162, 76, 0.38);
+      --violet: #8b5cf6;
+    }
+    body { background-color: #0b0d12; color: #e2e8f0; font-family: 'Inter', system-ui, sans-serif; }
+    .bg-card { background-color: #121620; }
+    .bg-card-hover:hover { background-color: #1a202c; }
+    .border-custom { border-color: #1e2638; }
+    .text-accent { color: var(--accent); }
+    .bg-accent { background-color: var(--accent); }
+    .bg-accent-soft { background-color: var(--accent-soft); }
+    .border-accent { border-color: var(--accent-border); }
+    .custom-scrollbar::-webkit-scrollbar { height: 4px; width: 6px; }
+    .custom-scrollbar::-webkit-scrollbar-track { background: #0b0d12; }
+    .custom-scrollbar::-webkit-scrollbar-thumb { background: #1e2638; border-radius: 4px; }
+    .dl-slot-1 { background: rgba(249, 115, 22, 0.12); border-color: rgba(249, 115, 22, 0.35); color: #fb923c; }
+    .dl-slot-2 { background: rgba(59, 130, 246, 0.12); border-color: rgba(59, 130, 246, 0.35); color: #60a5fa; }
+    .dl-slot-3 { background: rgba(139, 92, 246, 0.12); border-color: rgba(139, 92, 246, 0.35); color: #a78bfa; }
+    .dl-slot-4 { background: rgba(212, 162, 76, 0.12); border-color: rgba(212, 162, 76, 0.38); color: #f0c674; }
+    .dl-route-chip { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.2rem 0.4rem; border: 1px solid #1e2638; border-radius: 0.45rem; background: #0b0d12; }
+    .dl-route-chip img { width: 1rem; height: 1rem; object-fit: cover; border-radius: 0.2rem; }
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-12">
+
+  <header class="border-b border-custom bg-[#080a0e] sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 xl:gap-6 min-w-0">
+        <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition shrink-0">
+          <div class="w-8 h-8 rounded-lg bg-accent-soft border border-accent flex items-center justify-center font-black text-accent">SQ</div>
+          <span class="hidden sm:inline font-extrabold text-xl tracking-wider text-white uppercase">SoloQ<span class="text-accent">Challenge</span></span>
+        </a>
+
+        <nav class="flex gap-1 bg-slate-900/80 p-1 rounded-lg border border-custom overflow-x-auto custom-scrollbar max-w-[62vw] lg:max-w-none" aria-label="Juegos">
+          <a href="lol.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
+            <i data-lucide="swords" class="w-4 h-4"></i><span class="hidden xl:inline">League of Legends</span>
+          </a>
+          <a href="valorant.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
+            <i data-lucide="crosshair" class="w-4 h-4"></i><span class="hidden xl:inline">Valorant</span>
+          </a>
+          <a href="cs2.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
+            <i data-lucide="target" class="w-4 h-4"></i><span class="hidden xl:inline">CS2</span>
+          </a>
+          <a href="deadlock.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 bg-accent-soft text-accent border border-accent whitespace-nowrap" aria-current="page">
+            <i data-lucide="flame" class="w-4 h-4"></i><span class="hidden xl:inline">Deadlock</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="deadlockHeroes.html" class="flex items-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-slate-200 px-3 py-1.5 rounded-lg border border-accent font-bold text-xs transition">
+          <i data-lucide="book-open" class="w-3.5 h-3.5 text-accent"></i>
+          <span class="hidden md:inline">COMPENDIO</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div id="dl-lab-nav"></div>
+
+  <main class="max-w-7xl mx-auto px-4 mt-6 space-y-6">
+
+    <div id="hero-loading" class="space-y-4" aria-live="polite">
+      <div class="dl-skeleton h-52"></div>
+      <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3">
+        <div class="dl-skeleton h-24"></div><div class="dl-skeleton h-24"></div><div class="dl-skeleton h-24"></div>
+        <div class="dl-skeleton h-24"></div><div class="dl-skeleton h-24"></div><div class="dl-skeleton h-24"></div>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4"><div class="dl-skeleton h-64"></div><div class="dl-skeleton h-64"></div></div>
+    </div>
+
+    <div id="hero-error" class="hidden dl-empty">
+      <i data-lucide="user-x" class="w-12 h-12"></i>
+      <h1 class="text-xl font-black text-white">No encontramos ese héroe</h1>
+      <p class="text-xs text-slate-400 mt-1 max-w-md mx-auto">La ficha solicitada no existe o el snapshot todavía no incluye ese héroe. Vuelve al compendio y elige uno de los 44 disponibles.</p>
+      <div class="flex flex-wrap justify-center gap-2 mt-4">
+        <a href="deadlockHeroes.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-accent text-[#161006] text-xs font-black">Abrir compendio <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></a>
+        <a href="deadlockMeta.html" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-900 border border-custom text-slate-200 text-xs font-black">Ver panel de meta</a>
+      </div>
+    </div>
+
+    <div id="hero-content" class="hidden space-y-6">
+      <section id="hero-cover"></section>
+      <section class="space-y-3" aria-label="Estadísticas del héroe">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <span class="dl-kicker">Rendimiento</span>
+            <h2 class="text-xl md:text-2xl font-black text-white uppercase tracking-tight mt-1">Números del periodo</h2>
+          </div>
+          <div class="dl-period-tabs" id="hero-period-tabs" role="group" aria-label="Periodo de análisis">
+            <button type="button" data-period="d7">7 días</button>
+            <button type="button" data-period="d30" class="active">30 días</button>
+            <button type="button" data-period="d90">90 días</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3" id="hero-kpis"></div>
+      </section>
+
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-4" aria-label="Evolución y movimiento">
+        <div class="lg:col-span-2 bg-card border border-custom rounded-2xl p-4 md:p-5" id="hero-charts"></div>
+        <div class="bg-card border border-custom rounded-2xl p-4 md:p-5" id="hero-movement"></div>
+      </section>
+
+      <section class="bg-card border border-custom rounded-2xl p-4 md:p-5" aria-labelledby="hero-builds-title">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-3">
+          <div>
+            <span class="dl-kicker">Itemización</span>
+            <h2 id="hero-builds-title" class="text-xl font-black text-white uppercase tracking-tight mt-1">Builds</h2>
+            <p class="text-xs text-slate-400 mt-1">Primero los datos reales; después, la lectura editorial cuando existe.</p>
+          </div>
+          <button type="button" id="copy-build" class="hidden items-center gap-1.5 text-[10px] font-black px-3 py-1.5 rounded-lg bg-slate-900 border border-custom hover:border-accent hover:text-accent text-slate-300 transition">
+            <i data-lucide="copy" class="w-3 h-3"></i> COPIAR BUILD
+          </button>
+        </div>
+        <div id="hero-builds" class="mt-4 space-y-4"></div>
+      </section>
+
+      <section class="grid grid-cols-1 xl:grid-cols-2 gap-4" aria-label="Orden de habilidades y enfrentamientos">
+        <div class="bg-card border border-custom rounded-2xl p-4 md:p-5" id="hero-orders"></div>
+        <div class="bg-card border border-custom rounded-2xl p-4 md:p-5" id="hero-matchups"></div>
+      </section>
+
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-4" aria-label="Kit y estadísticas base">
+        <div class="lg:col-span-2 bg-card border border-custom rounded-2xl p-4 md:p-5" id="hero-kit"></div>
+        <div class="bg-card border border-custom rounded-2xl p-4 md:p-5" id="hero-base"></div>
+      </section>
+
+      <section class="bg-card border border-custom rounded-2xl p-4 md:p-5" id="hero-editorial"></section>
+
+      <section class="bg-slate-950/60 border border-custom rounded-2xl p-4 md:p-5" id="hero-footnote"></section>
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2">
+        <a href="deadlockHeroes.html" class="inline-flex items-center gap-1.5 text-xs font-black text-slate-400 hover:text-white transition">
+          <i data-lucide="arrow-left" class="w-4 h-4"></i> Volver al compendio
+        </a>
+        <a href="deadlockMeta.html" class="inline-flex items-center gap-1.5 text-xs font-black text-accent hover:text-white transition">
+          Ver el meta completo <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="border-t border-custom py-6 text-center text-xs text-slate-500 mt-10">
+    <p>SoloQ Challenge · Deadlock &copy; 2026 — Proyecto de entretenimiento no oficial. Deadlock es una marca de Valve.</p>
+    <p class="mt-1 text-[10px] text-slate-600">Estadísticas generadas desde deadlock-api.com. Las notas editoriales están separadas de los datos.</p>
+  </footer>
+
+  <div id="copy-toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-accent text-[#161006] px-4 py-2 rounded-xl text-xs font-black shadow-xl z-[60] hidden">
+    Build copiada al portapapeles
+  </div>
+
+  <script src="data/deadlockUI.js"></script>
+  <script src="data/deadlockItemsData.js"></script>
+  <script src="data/deadlockGuidesData.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      const params = new URLSearchParams(window.location.search);
+      const rawSlug = params.get('hero') || '';
+      const slug = rawSlug.trim().toLowerCase();
+      const state = { period: 'd30' };
+
+      const items = (typeof deadlockItemsData !== 'undefined' && deadlockItemsData.items) ? deadlockItemsData.items : [];
+      const itemByName = new Map(items.map(function (item) { return [item.name, item]; }));
+      const guides = typeof deadlockGuidesData !== 'undefined' ? deadlockGuidesData : null;
+      const heroNotes = (guides && guides.heroNotes) || {};
+
+      const SLOT_LABEL = { weapon: 'Arma', vitality: 'Vitalidad', spirit: 'Espíritu' };
+      const COMPLEXITY_LABEL = { 1: 'Baja', 2: 'Media', 3: 'Alta', 4: 'Muy alta' };
+
+      function showError() {
+        document.getElementById('hero-loading').classList.add('hidden');
+        document.getElementById('hero-error').classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function findItem(label) {
+        if (!label) return null;
+        if (itemByName.has(label)) return itemByName.get(label);
+        let best = null;
+        items.forEach(function (item) {
+          if (label.indexOf(item.name) === 0 && (!best || item.name.length > best.name.length)) best = item;
+        });
+        return best;
+      }
+
+      function avg(values) {
+        const valid = values.filter(function (value) { return typeof value === 'number' && Number.isFinite(value); });
+        if (!valid.length) return null;
+        return valid.reduce(function (sum, value) { return sum + value; }, 0) / valid.length;
+      }
+
+      function wrClass(value) {
+        if (value === null || value === undefined) return 'text-slate-400';
+        if (value >= 52) return 'text-green-400';
+        if (value < 49) return 'text-red-400';
+        return 'text-slate-200';
+      }
+
+      function deltaClass(value) {
+        return 'dl-delta ' + DL.deltaClass(value);
+      }
+
+      function statBox(label, value, hint, tone) {
+        return '<div class="bg-slate-950/70 border border-custom rounded-xl px-3 py-3">'
+          + '<div class="text-[9px] font-black text-slate-500 uppercase tracking-widest">' + DL.esc(label) + '</div>'
+          + '<div class="text-xl font-black mt-1 dl-tabular ' + (tone || 'text-white') + '">' + value + '</div>'
+          + (hint ? '<div class="text-[10px] text-slate-500 mt-0.5 leading-snug">' + hint + '</div>' : '')
+          + '</div>';
+      }
+
+      function chip(item) {
+        return '<span class="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg bg-slate-950 border border-custom text-[10px] font-bold text-slate-200" title="' + DL.esc(item.name) + ' · ' + DL.esc(item.cost ? item.cost.toLocaleString('es-ES') + ' almas' : '') + '">'
+          + (item.image ? '<img src="' + DL.esc(item.image) + '" alt="" class="w-4 h-4 object-contain" loading="lazy">' : '')
+          + '<span>' + DL.esc(item.name) + '</span></span>';
+      }
+
+      function itemChip(label) {
+        const item = findItem(label);
+        if (!item) return '<span class="inline-flex items-center gap-1.5 px-2 py-1 rounded-lg bg-slate-950 border border-custom text-[10px] font-bold text-slate-300">' + DL.esc(label) + '</span>';
+        return chip(item);
+      }
+
+      function renderCover(detail, note) {
+        const tags = (detail.tags || []).slice(0, 5);
+        const tier = detail.tier;
+        document.getElementById('hero-cover').innerHTML = '<article class="dl-cover dl-hero-cover relative">'
+          + (detail.background ? '<div class="dl-cover-bg" style="background-image:url(\'' + DL.esc(detail.background) + '\')"></div>' : '')
+          + '<div class="dl-cover-shade"></div>'
+          + '<div class="relative p-5 md:p-7 min-h-[15rem] flex flex-col justify-between gap-6">'
+          + '<div class="flex flex-wrap items-center justify-between gap-2">'
+          + '<span class="dl-kicker">Ficha de héroe</span>'
+          + '<div class="flex flex-wrap items-center gap-2">'
+          + '<a href="deadlockMeta.html" class="dl-sticker hover:border-accent hover:text-white transition"><i data-lucide="activity" class="w-3 h-3"></i> Panel de meta</a>'
+          + '<a href="deadlockHeroes.html" class="dl-sticker hover:border-accent hover:text-white transition"><i data-lucide="layout-grid" class="w-3 h-3"></i> Compendio</a>'
+          + '</div></div>'
+          + '<div class="flex flex-col sm:flex-row sm:items-end gap-5">'
+          + '<div class="dl-cover-photo"><img src="' + DL.esc(detail.smallImage || detail.image) + '" alt="' + DL.esc(detail.name) + '"></div>'
+          + '<div class="min-w-0 flex-1">'
+          + '<div class="flex flex-wrap items-center gap-2">'
+          + DL.tierBadge(tier)
+          + '<span class="text-[10px] font-black text-slate-300 uppercase tracking-widest">' + DL.esc(detail.roleLabel || detail.typeLabel || 'Héroe') + '</span>'
+          + '<span class="text-[10px] font-bold text-slate-500">Complejidad ' + DL.esc(COMPLEXITY_LABEL[detail.complexity] || '—') + '</span>'
+          + '</div>'
+          + '<h1 class="text-3xl md:text-5xl font-black text-white uppercase tracking-tight leading-none mt-2">' + DL.esc(detail.name) + '</h1>'
+          + '<p class="text-xs md:text-sm text-slate-300 mt-2 max-w-2xl leading-relaxed">' + DL.esc(note.summary || detail.playstyle || 'Estadísticas reales, counters y itemización del héroe en el parche actual.') + '</p>'
+          + (tags.length ? '<div class="flex flex-wrap gap-1.5 mt-3">' + tags.map(function (tag) { return '<span class="text-[9px] px-1.5 py-0.5 rounded bg-slate-900/80 text-slate-400 border border-custom">' + DL.esc(tag) + '</span>'; }).join('') + '</div>' : '')
+          + '</div></div>'
+          + '</div></article>';
+      }
+
+      function renderKpis(detail) {
+        const stats = detail.stats && detail.stats[state.period];
+        const host = document.getElementById('hero-kpis');
+        if (!stats) {
+          host.innerHTML = '<p class="text-xs text-slate-500 col-span-full">Sin datos para este periodo.</p>';
+          return;
+        }
+        const matchesHint = DL.periodLabel(state.period) + ' · ' + DL.formatK(stats.matches) + ' partidas';
+        host.innerHTML = [
+          statBox('Pick rate', DL.fmtPct(stats.pickRate), matchesHint, 'text-slate-100'),
+          statBox('Ban rate', DL.fmtPct(stats.banRate), DL.formatK(stats.bans) + ' bans', 'text-slate-100'),
+          statBox('Presencia', DL.fmtPct(stats.presence), 'Pick + ban', 'text-[#f0c674]'),
+          statBox('Winrate aj.', DL.fmtPct(stats.adjWr), stats.wr !== null ? DL.fmtPct(stats.wr) + ' sin ajustar' : '—', wrClass(stats.adjWr)),
+          statBox('Partidas', DL.formatK(stats.matches), DL.formatK(stats.decided) + ' decididas', 'text-slate-100'),
+          statBox('Muestra', '<span class="inline-flex px-1.5 py-0.5 rounded border text-[10px] font-black ' + DL.confidenceClass(stats.confidence) + '">' + DL.confidenceLabel(stats.confidence) + '</span>', stats.confidence === 'alta' ? '> 200 partidas' : stats.confidence === 'media' ? '50–200 partidas' : '< 50 partidas', 'text-slate-100')
+        ].join('');
+      }
+
+      function renderCharts(detail) {
+        const weekly = detail.weekly || [];
+        const host = document.getElementById('hero-charts');
+        if (weekly.length < 2) {
+          host.innerHTML = '<span class="dl-kicker">Evolución</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Sin histórico suficiente</h2><p class="text-xs text-slate-400 mt-2">Todavía no hay suficientes semanas completas para dibujar una tendencia.</p>';
+          return;
+        }
+
+        const labels = weekly.map(function (week) { return DL.fmtWeek(week.week); });
+        const partialFrom = weekly.findIndex(function (week) { return week.partial; });
+        const completed = weekly.filter(function (week) { return !week.partial; });
+        const presenceValues = weekly.map(function (week) { return week.presence; });
+        const wrValues = weekly.map(function (week) { return week.adjWr; });
+        const presenceMax = Math.max.apply(null, presenceValues.filter(function (value) { return typeof value === 'number'; }).concat([10]));
+        const wrValid = wrValues.filter(function (value) { return typeof value === 'number'; });
+        const wrMin = Math.min.apply(null, wrValid.concat([50]));
+        const wrMax = Math.max.apply(null, wrValid.concat([50]));
+
+        const presenceChart = DL.lineChart({
+          series: [{
+            label: 'Presencia',
+            color: 'var(--accent, #d4a24c)',
+            points: weekly.map(function (week) { return { y: week.presence, label: DL.fmtWeek(week.week) + ': ' + DL.fmtPct(week.presence) }; }),
+            dashedFrom: partialFrom >= 0 ? partialFrom : undefined
+          }],
+          labels: labels,
+          yMin: 0,
+          yMax: Math.ceil(presenceMax / 10) * 10,
+          baseline: avg(completed.map(function (week) { return week.presence; })) === null ? undefined : avg(completed.map(function (week) { return week.presence; })),
+          ariaLabel: 'Evolución semanal de la presencia',
+          width: 720,
+          height: 240
+        });
+
+        const wrChart = DL.lineChart({
+          series: [{
+            label: 'Winrate ajustado',
+            color: '#22c55e',
+            points: weekly.map(function (week) { return { y: week.adjWr, label: DL.fmtWeek(week.week) + ': ' + DL.fmtPct(week.adjWr) }; }),
+            dashedFrom: partialFrom >= 0 ? partialFrom : undefined
+          }],
+          labels: labels,
+          yMin: Math.min(45, Math.floor(wrMin) - 2),
+          yMax: Math.max(55, Math.ceil(wrMax) + 2),
+          baseline: 50,
+          ariaLabel: 'Evolución semanal del winrate ajustado',
+          width: 720,
+          height: 240
+        });
+
+        host.innerHTML = '<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">'
+          + '<div><span class="dl-kicker">Evolución</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Tendencia semanal</h2></div>'
+          + '<div class="dl-legend"><span><i style="background:#d4a24c"></i>Presencia</span><span><i style="background:#22c55e"></i>WR ajustado</span><span><i style="background:#64748b"></i>Tramo discontinuo: semana en curso</span></div>'
+          + '</div>'
+          + '<div class="mt-4 space-y-5">'
+          + '<div><div class="flex items-center justify-between text-[10px] font-black uppercase tracking-widest text-slate-500 mb-1"><span>Presencia</span><span>Línea de puntos: media de semanas completas</span></div>' + presenceChart + '</div>'
+          + '<div><div class="flex items-center justify-between text-[10px] font-black uppercase tracking-widest text-slate-500 mb-1"><span>Winrate ajustado</span><span>Línea de puntos: 50 %</span></div>' + wrChart + '</div>'
+          + '</div>';
+      }
+
+      function renderMovement(detail) {
+        const movement = detail.movement || {};
+        const previousWeeks = movement.previousWeeks || 0;
+        const comparison = previousWeeks >= 2
+          ? 'la media de las ' + previousWeeks + ' semanas anteriores'
+          : 'la media de las semanas anteriores disponibles';
+        const host = document.getElementById('hero-movement');
+        host.innerHTML = '<span class="dl-kicker">Movimiento</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Última semana</h2>'
+          + '<div class="mt-4 space-y-4">'
+          + '<div><div class="text-[10px] font-black text-slate-500 uppercase tracking-widest">Δ presencia</div><div class="text-2xl font-black ' + (movement.presenceDelta >= 0 ? 'text-green-400' : 'text-red-400') + ' dl-tabular">' + DL.fmtSigned(movement.presenceDelta, 1, ' pts') + '</div>'
+          + '<div class="text-[11px] text-slate-400">' + DL.fmtPct(movement.previousPresence) + ' → ' + DL.fmtPct(movement.presence) + '</div></div>'
+          + '<div class="grid grid-cols-2 gap-3">'
+          + '<div class="bg-slate-950/60 border border-custom rounded-lg p-2.5"><div class="text-[9px] font-black text-slate-500 uppercase">WR ajustado</div><div class="text-sm font-black ' + wrClass(movement.wr) + '">' + DL.fmtPct(movement.wr) + '</div></div>'
+          + '<div class="bg-slate-950/60 border border-custom rounded-lg p-2.5"><div class="text-[9px] font-black text-slate-500 uppercase">Partidas</div><div class="text-sm font-black text-slate-200">' + DL.formatK(movement.matches) + '</div></div>'
+          + '</div>'
+          + '<div class="bg-slate-950/60 border border-custom rounded-lg p-2.5"><div class="text-[9px] font-black text-slate-500 uppercase">Δ winrate</div><div class="text-sm font-black ' + (movement.wrDelta === null || movement.wrDelta === undefined ? 'text-slate-400' : movement.wrDelta >= 0 ? 'text-green-400' : 'text-red-400') + '">' + DL.fmtSigned(movement.wrDelta, 1, ' pts') + '</div></div>'
+          + '</div>'
+          + '<p class="text-[10px] text-slate-500 leading-relaxed mt-4">La última semana completa se compara con ' + comparison + '. La semana en curso no entra en el cálculo.</p>';
+      }
+
+      function renderBuilds(detail, note) {
+        const host = document.getElementById('hero-builds');
+        const phases = [
+          ['early', 'Early game'],
+          ['mid', 'Mid game'],
+          ['late', 'Late game']
+        ];
+
+        const popular = phases.map(function (phase) {
+          const list = (detail.popularItems && detail.popularItems[phase[0]]) || [];
+          if (!list.length) return '';
+          return '<div class="bg-slate-950/60 border border-custom rounded-xl p-3">'
+            + '<div class="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-2">' + phase[1] + '</div>'
+            + '<div class="space-y-1.5">' + list.slice(0, 4).map(function (item) {
+              return '<div class="flex items-center gap-2 text-[11px]">'
+                + '<div class="w-7 h-7 rounded bg-slate-900 border border-custom overflow-hidden shrink-0"><img src="' + DL.esc(item.image) + '" alt="" class="w-full h-full object-contain p-0.5" loading="lazy"></div>'
+                + '<span class="text-slate-200 font-bold truncate flex-1">' + DL.esc(item.name) + '</span>'
+                + '<span class="text-slate-500 font-bold shrink-0">' + DL.fmtPct(item.pickPct) + '</span>'
+                + '<span class="text-[10px] font-bold shrink-0 ' + wrClass(item.winratePct) + '">' + DL.fmtPct(item.winratePct) + '</span>'
+                + '</div>';
+            }).join('') + '</div></div>';
+        }).join('');
+
+        const popularBlock = '<div><div class="flex items-center justify-between gap-2"><h3 class="text-xs font-black text-accent uppercase tracking-wider">Items más comprados</h3><span class="text-[10px] text-slate-500">pick % · winrate %</span></div>'
+          + '<div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-2">' + popular + '</div></div>';
+
+        let editorialBlock = '';
+        if (note.build) {
+          const phaseChip = function (label, list) {
+            if (!list || !list.length) return '';
+            return '<div><div class="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-1.5">' + label + '</div><div class="flex flex-wrap gap-1.5">' + list.map(itemChip).join('') + '</div></div>';
+          };
+          editorialBlock = '<div class="bg-slate-950/40 border border-custom rounded-xl p-3 md:p-4">'
+            + '<div class="flex items-center justify-between gap-2 flex-wrap"><h3 class="text-xs font-black text-accent uppercase tracking-wider">Build editorial</h3><span class="dl-sticker">Curada, no estadística</span></div>'
+            + '<div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-3">'
+            + phaseChip('Early', note.build.early)
+            + phaseChip('Mid', note.build.mid)
+            + phaseChip('Late', note.build.late)
+            + phaseChip('Situacional', note.build.situational)
+            + '</div>'
+            + (note.skillOrder ? '<p class="text-[11px] text-slate-400 mt-3"><span class="text-accent font-black">Orden de habilidades:</span> ' + DL.esc(note.skillOrder) + '</p>' : '')
+            + '</div>';
+        }
+
+        host.innerHTML = popularBlock + editorialBlock;
+      }
+
+      function routeCard(title, subtitle, route) {
+        if (!route) return '';
+        const confidence = route.confidence || (route.matches >= 200 ? 'alta' : route.matches >= 50 ? 'media' : 'baja');
+        const wrValue = route.adjWr !== undefined && route.adjWr !== null ? route.adjWr : route.wr;
+        return '<div class="bg-slate-950/60 border border-custom rounded-xl p-3">'
+          + '<div class="flex items-start justify-between gap-2">'
+          + '<div><div class="text-[10px] font-black text-slate-500 uppercase tracking-widest">' + title + '</div><div class="text-[10px] text-slate-500 mt-0.5">' + subtitle + '</div></div>'
+          + '<div class="text-right shrink-0"><div class="text-sm font-black ' + wrClass(wrValue) + '">' + DL.fmtPct(wrValue) + '</div><div class="text-[9px] text-slate-500">' + DL.formatK(route.matches) + ' partidas</div></div>'
+          + '</div>'
+          + '<div class="flex flex-wrap gap-1.5 mt-3">' + (route.sequence || []).map(function (step) {
+            return '<span class="dl-route-chip dl-slot-' + (step.slot || 0) + '" title="' + DL.esc(step.name) + ' · nivel ' + step.level + '">'
+              + '<span class="text-[8px] font-black opacity-70">' + step.level + '</span>'
+              + (step.image ? '<img src="' + DL.esc(step.image) + '" alt="" loading="lazy">' : '')
+              + '<span class="text-[9px] font-bold text-slate-300">' + DL.esc(step.name) + '</span></span>';
+          }).join('') + '</div>'
+          + '<div class="mt-2 flex items-center justify-between text-[9px]"><span class="text-slate-500">' + DL.confidenceLabel(confidence) + '</span><span class="text-slate-600">Niveles 1–' + (route.sequence ? route.sequence.length : 0) + '</span></div>'
+          + '</div>';
+      }
+
+      function renderOrders(detail) {
+        const host = document.getElementById('hero-orders');
+        const orders = detail.abilityOrder || {};
+        const popular = (orders.popular || []).slice(0, 2);
+        const best = (orders.best || []).slice(0, 1);
+        host.innerHTML = '<span class="dl-kicker">Prioridad</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Orden de habilidades</h2>'
+          + '<p class="text-xs text-slate-400 mt-1">Rutas reales de subida de habilidades. Solo se destaca la mejor si supera 100 partidas.</p>'
+          + '<div class="space-y-3 mt-3">'
+          + (popular.length ? popular.map(function (route, index) { return routeCard(index === 0 ? 'Ruta más jugada' : 'Segunda ruta', 'Orden por popularidad', route); }).join('') : '<div class="dl-empty"><p class="text-xs text-slate-400">Sin rutas con muestra suficiente.</p></div>')
+          + (best.length ? routeCard('Mejor winrate ajustado', 'Muestra ≥ 100 partidas', best[0]) : '')
+          + '</div>';
+      }
+
+      function matchupRow(row) {
+        return '<a href="' + DL.heroHref(row.slug) + '" class="flex items-center gap-2 py-1.5 px-1 rounded-lg hover:bg-slate-800/40 transition group">'
+          + '<div class="w-7 h-7 rounded bg-slate-900 border border-custom overflow-hidden shrink-0"><img src="' + DL.esc(row.image) + '" alt="" class="w-full h-full object-cover" loading="lazy"></div>'
+          + '<span class="text-[11px] font-bold text-slate-300 group-hover:text-accent transition truncate flex-1">' + DL.esc(row.name) + '</span>'
+          + '<span class="text-[10px] font-black text-slate-400">' + DL.fmtPct(row.wr) + '</span>'
+          + '<span class="text-[10px] font-black ' + (row.delta >= 0 ? 'text-green-400' : 'text-red-400') + '">' + DL.fmtSigned(row.delta, 1, '') + '</span>'
+          + '<span class="text-[9px] text-slate-600 w-8 text-right">' + DL.formatK(row.matches) + '</span>'
+          + '</a>';
+      }
+
+      function matchupColumn(title, icon, rows, empty, tone) {
+        return '<div class="bg-slate-950/50 border border-custom rounded-xl p-3">'
+          + '<h3 class="text-[10px] font-black uppercase tracking-widest flex items-center gap-1.5 mb-1 ' + tone + '"><i data-lucide="' + icon + '" class="w-3.5 h-3.5"></i>' + title + '</h3>'
+          + (rows.length ? rows.map(matchupRow).join('') : '<p class="text-[10px] text-slate-500 py-2">' + empty + '</p>')
+          + '</div>';
+      }
+
+      function renderMatchups(detail) {
+        const host = document.getElementById('hero-matchups');
+        const counters = detail.counters || {};
+        const synergyRows = (detail.synergies || []).slice(0, 6);
+
+        const synergyList = synergyRows.length ? synergyRows.map(function (row) {
+          return '<a href="' + DL.heroHref(row.slug) + '" class="flex items-center gap-2 py-1.5 px-1 rounded-lg hover:bg-slate-800/40 transition group">'
+            + '<div class="w-7 h-7 rounded bg-slate-900 border border-custom overflow-hidden shrink-0"><img src="' + DL.esc(row.image) + '" alt="" class="w-full h-full object-cover" loading="lazy"></div>'
+            + '<span class="text-[11px] font-bold text-slate-300 group-hover:text-accent transition truncate flex-1">' + DL.esc(row.name) + '</span>'
+            + '<span class="text-[10px] font-black text-slate-400">' + DL.fmtPct(row.wr) + '</span>'
+            + '<span class="text-[10px] font-black ' + (row.delta >= 0 ? 'text-green-400' : 'text-red-400') + '">' + DL.fmtSigned(row.delta, 1, '') + '</span>'
+            + '<span class="text-[9px] text-slate-600 w-8 text-right">' + DL.formatK(row.matches) + '</span>'
+            + '</a>';
+        }).join('') : '<p class="text-[10px] text-slate-500 py-2">Sin dúos con muestra suficiente.</p>';
+
+        host.innerHTML = '<div class="flex items-center justify-between gap-2"><div><span class="dl-kicker">Enfrentamientos</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Counters y sinergias</h2></div><span class="dl-sticker">Mismo carril · 90 d</span></div>'
+          + '<p class="text-xs text-slate-400 mt-1">WR del héroe frente al rival, y WR del dúo frente a la media esperada. Solo muestras de 100+ partidas.</p>'
+          + '<div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">'
+          + matchupColumn('Le gana a', 'swords', counters.strong || [], 'Sin counters claros.', 'text-green-400')
+          + matchupColumn('Sufre contra', 'shield-alert', counters.weak || [], 'Sin debilidades claras.', 'text-red-400')
+          + '</div>'
+          + '<div class="bg-slate-950/50 border border-custom rounded-xl p-3 mt-3"><h3 class="text-[10px] font-black uppercase tracking-widest text-[#f0c674] flex items-center gap-1.5 mb-1"><i data-lucide="link" class="w-3.5 h-3.5"></i>Mejores dúos</h3>'
+          + synergyList
+          + '<p class="text-[9px] text-slate-600 mt-1">Δ = WR del dúo − media de winrate de ambos héroes.</p></div>';
+      }
+
+      function renderKit(detail) {
+        const host = document.getElementById('hero-kit');
+        host.innerHTML = '<span class="dl-kicker">Kit</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Habilidades</h2>'
+          + '<div class="grid grid-cols-1 md:grid-cols-2 gap-3 mt-3">'
+          + (detail.abilities || []).map(function (ability) {
+            return '<details class="bg-slate-950/60 border border-custom rounded-xl p-3 group">'
+              + '<summary class="cursor-pointer list-none flex items-start gap-2.5">'
+              + '<div class="w-10 h-10 rounded-lg bg-slate-900 border border-custom overflow-hidden shrink-0 flex items-center justify-center text-[10px] font-black text-accent">' + (ability.image ? '<img src="' + DL.esc(ability.image) + '" alt="" class="w-full h-full object-cover" loading="lazy">' : ability.slot) + '</div>'
+              + '<div class="min-w-0 flex-1"><div class="text-[11px] font-black text-white flex items-center gap-1.5"><span class="text-[9px] text-slate-500">' + ability.slot + '</span>' + DL.esc(ability.name) + '</div>'
+              + '<div class="text-[9px] text-slate-500 font-bold">' + (ability.cooldown ? ability.cooldown + ' s CD' : 'Pasiva / innata') + '</div></div>'
+              + '<i data-lucide="chevron-down" class="w-3.5 h-3.5 text-slate-600 shrink-0 group-open:rotate-180 transition"></i>'
+              + '</summary>'
+              + '<p class="text-[10px] text-slate-400 leading-relaxed mt-2">' + DL.esc(ability.description || 'Descripción no disponible.') + '</p>'
+              + (ability.upgrades && ability.upgrades.length ? '<div class="mt-2 pt-2 border-t border-custom space-y-1">' + ability.upgrades.map(function (upgrade) {
+                return '<div class="text-[9px] text-slate-500"><span class="text-accent font-black">T' + upgrade.tier + '</span> ' + DL.esc(upgrade.text) + '</div>';
+              }).join('') + '</div>' : '')
+              + '</details>';
+          }).join('')
+          + '</div>';
+      }
+
+      function renderBase(detail) {
+        const host = document.getElementById('hero-base');
+        const note = heroNotes[detail.name] || {};
+        host.innerHTML = '<span class="dl-kicker">Base</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Estadísticas</h2>'
+          + '<div class="space-y-1.5 mt-3">'
+          + (detail.baseStats || []).map(function (stat) {
+            return '<div class="flex items-center justify-between gap-2 text-[11px]"><span class="text-slate-400">' + DL.esc(stat.label) + '</span><span class="font-black text-slate-200">' + DL.esc(stat.value) + '</span></div>';
+          }).join('')
+          + '</div>'
+          + '<div class="mt-3 pt-3 border-t border-custom space-y-1.5 text-[11px]">'
+          + '<div class="flex items-center justify-between"><span class="text-slate-400">Tipo</span><span class="font-black text-slate-200">' + DL.esc(detail.typeLabel || '—') + '</span></div>'
+          + '<div class="flex items-center justify-between"><span class="text-slate-400">Rol</span><span class="font-black text-slate-200">' + DL.esc(detail.roleLabel || '—') + '</span></div>'
+          + '<div class="flex items-center justify-between"><span class="text-slate-400">Complejidad</span><span class="font-black text-slate-200">' + DL.esc(COMPLEXITY_LABEL[detail.complexity] || '—') + '</span></div>'
+          + '<div class="flex items-center justify-between"><span class="text-slate-400">Arma</span><span class="font-black text-slate-200">' + DL.esc(detail.gunTag || '—') + '</span></div>'
+          + '</div>'
+          + (note.roleLabel ? '<p class="text-[10px] text-slate-500 mt-3">Rol editorial: <span class="text-slate-300 font-bold">' + DL.esc(note.roleLabel) + '</span></p>' : '');
+      }
+
+      function renderEditorial(detail) {
+        const note = heroNotes[detail.name] || {};
+        const host = document.getElementById('hero-editorial');
+        const hasNote = note.summary || (note.tips && note.tips.length) || (note.counters && note.counters.length) || (note.synergies && note.synergies.length);
+        if (!hasNote) {
+          host.innerHTML = '<span class="dl-kicker">Editorial</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Lectura editorial</h2><p class="text-xs text-slate-400 mt-2">Todavía no hay notas editoriales para este héroe. Los datos de arriba siguen siendo reales.</p>';
+          return;
+        }
+        host.innerHTML = '<div class="flex flex-col md:flex-row md:items-start justify-between gap-3">'
+          + '<div><span class="dl-kicker">Editorial</span><h2 class="text-xl font-black text-white uppercase tracking-tight mt-1">Lectura editorial</h2><p class="text-xs text-slate-400 mt-1">Contexto de SoloQ Challenge, separado de las estadísticas.</p></div>'
+          + '<span class="dl-sticker">No es dato de la API</span>'
+          + '</div>'
+          + (note.summary ? '<p class="text-sm text-slate-300 leading-relaxed mt-3">' + DL.esc(note.summary) + '</p>' : '')
+          + (note.playstyle ? '<p class="text-[11px] text-slate-500 leading-relaxed mt-2">' + DL.esc(note.playstyle) + '</p>' : '')
+          + '<div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-4">'
+          + ((note.tips && note.tips.length) ? '<div class="bg-slate-950/60 border border-custom rounded-xl p-3 md:col-span-2"><h3 class="text-[10px] font-black text-accent uppercase tracking-widest mb-2">Consejos</h3><ul class="space-y-1.5">' + note.tips.map(function (tip) {
+            return '<li class="text-[11px] text-slate-300 leading-relaxed flex gap-1.5"><span class="text-accent">•</span><span>' + DL.esc(tip) + '</span></li>';
+          }).join('') + '</ul></div>' : '')
+          + '<div class="space-y-3">'
+          + ((note.counters && note.counters.length) ? '<div class="bg-slate-950/60 border border-custom rounded-xl p-3"><h3 class="text-[10px] font-black text-red-300 uppercase tracking-widest mb-2">Cuidado con</h3><div class="flex flex-wrap gap-1">' + note.counters.map(function (name) {
+            return '<span class="text-[9px] px-1.5 py-0.5 rounded bg-red-500/10 text-red-300 border border-red-500/20">' + DL.esc(name) + '</span>';
+          }).join('') + '</div></div>' : '')
+          + ((note.synergies && note.synergies.length) ? '<div class="bg-slate-950/60 border border-custom rounded-xl p-3"><h3 class="text-[10px] font-black text-green-300 uppercase tracking-widest mb-2">Combina con</h3><div class="flex flex-wrap gap-1">' + note.synergies.map(function (name) {
+            return '<span class="text-[9px] px-1.5 py-0.5 rounded bg-green-500/10 text-green-300 border border-green-500/20">' + DL.esc(name) + '</span>';
+          }).join('') + '</div></div>' : '')
+          + '</div></div>';
+      }
+
+      function renderFootnote(detail) {
+        document.getElementById('hero-footnote').innerHTML = '<div class="flex flex-col md:flex-row md:items-center justify-between gap-2">'
+          + '<span class="dl-kicker">Fuente y límites</span>'
+          + '<span class="text-[10px] text-slate-500">Actualizado: ' + DL.fmtDate(detail.updatedAt) + '</span>'
+          + '</div>'
+          + '<p class="text-[11px] text-slate-400 leading-relaxed mt-2">'
+          + 'Datos de <a href="' + DL.esc(detail.source || 'https://deadlock-api.com') + '" target="_blank" rel="noopener" class="text-accent hover:underline">deadlock-api.com</a> (proyecto no oficial). '
+          + 'El winrate ajustado usa un prior del 50 % con 50 partidas. Counters y sinergias se calculan con partidas del mismo carril en los últimos 90 días y un mínimo de 100 partidas. '
+          + 'La semana en curso se marca como parcial y no cuenta para las subidas y bajadas. No se muestran datos pro ni MMR reales.'
+          + '</p>';
+      }
+
+      function renderAll(detail) {
+        const note = heroNotes[detail.name] || {};
+        document.title = detail.name + ' · Deadlock · SoloQ Challenge';
+        renderCover(detail, note);
+        renderKpis(detail);
+        renderCharts(detail);
+        renderMovement(detail);
+        renderBuilds(detail, note);
+        renderOrders(detail);
+        renderMatchups(detail);
+        renderKit(detail);
+        renderBase(detail);
+        renderEditorial(detail);
+        renderFootnote(detail);
+
+        const copyBtn = document.getElementById('copy-build');
+        if (note.build) {
+          copyBtn.classList.remove('hidden');
+          copyBtn.classList.add('inline-flex');
+          copyBtn.addEventListener('click', function () { copyBuild(detail, note); });
+        }
+
+        DL.bindPeriodTabs(document.getElementById('hero-period-tabs'), function (period) {
+          state.period = period;
+          renderKpis(detail);
+          if (window.lucide) lucide.createIcons();
+        }, state.period);
+
+        document.getElementById('hero-loading').classList.add('hidden');
+        document.getElementById('hero-content').classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function copyBuild(detail, note) {
+        if (!note.build) return;
+        const text = [
+          'Build de ' + detail.name + ' · SoloQChallenge Deadlock',
+          'Early: ' + (note.build.early || []).join(', '),
+          'Mid: ' + (note.build.mid || []).join(', '),
+          'Late: ' + (note.build.late || []).join(', '),
+          'Situacional: ' + (note.build.situational || []).join(', '),
+          'Orden de habilidades: ' + (note.skillOrder || '—')
+        ].join('\n');
+        const done = function () {
+          const toast = document.getElementById('copy-toast');
+          toast.classList.remove('hidden');
+          window.setTimeout(function () { toast.classList.add('hidden'); }, 2200);
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(done);
+        } else {
+          const area = document.createElement('textarea');
+          area.value = text;
+          area.style.position = 'fixed';
+          area.style.opacity = '0';
+          document.body.appendChild(area);
+          area.select();
+          try { document.execCommand('copy'); } catch (error) { /* noop */ }
+          document.body.removeChild(area);
+          done();
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', function () {
+        DL.renderSubnav('compendium');
+        if (!slug || !/^[a-z0-9-]+$/.test(slug)) {
+          showError();
+          return;
+        }
+
+        DL.loadScriptOnce('data/deadlockHeroDetails/' + slug + '.js')
+          .then(function () {
+            const detail = window.DL_HERO_DETAIL;
+            if (!detail || detail.slug !== slug) {
+              showError();
+              return;
+            }
+            renderAll(detail);
+          })
+          .catch(function () {
+            showError();
+          });
+      });
+    })();
+  </script>
+
+</body>
+</html>

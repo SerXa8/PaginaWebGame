@@ -7,6 +7,7 @@
   <title>SoloQ Challenge - Deadlock (Demo)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="data/deadlockUI.css">
   <style>
     :root {
       --accent: #d4a24c;
@@ -72,6 +73,8 @@
     </div>
   </header>
 
+  <div id="dl-lab-nav"></div>
+
   <div class="max-w-7xl mx-auto px-4 mt-6 space-y-8">
 
     <!-- Aviso de demo: los datos de Deadlock todavía no son reales -->
@@ -127,6 +130,23 @@
         </div>
       </div>
 
+    </section>
+
+    <!-- Radar del meta: datos reales, independientes del ranking demo -->
+    <section id="meta-radar-section" class="hidden" aria-labelledby="meta-radar-title">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 mb-3">
+        <div>
+          <span class="dl-kicker">Deadlock Lab · Datos reales</span>
+          <h2 id="meta-radar-title" class="text-2xl md:text-3xl font-black uppercase tracking-tight text-white mt-1">
+            Radar del <span class="text-accent">meta</span>
+          </h2>
+          <p class="text-xs text-slate-400">Qué héroes se juegan, se banean y se ganan esta semana.</p>
+        </div>
+        <a href="deadlockMeta.html" class="text-xs font-bold text-accent hover:text-white transition flex items-center gap-1.5">
+          <i data-lucide="activity" class="w-3.5 h-3.5"></i> Abrir panel de meta completo
+        </a>
+      </div>
+      <div id="meta-radar" class="grid grid-cols-1 lg:grid-cols-12 gap-3"></div>
     </section>
 
     <!-- Sección Ranking -->
@@ -213,6 +233,7 @@
   <script src="data/deadlockHeroesData.js"></script>
   <script src="data/deadlockData.js"></script>
   <script src="data/deadlock.js"></script>
+  <script src="data/deadlockUI.js"></script>
 
   <script>
     let currentEloFilter = 'all';
@@ -239,6 +260,70 @@
     function getHero(name) {
       if (typeof deadlockHeroesData === 'undefined') return null;
       return deadlockHeroesData.heroes.find((hero) => hero.name === name) || null;
+    }
+
+    function renderMetaRadar() {
+      if (typeof deadlockMetaData === 'undefined' || !deadlockMetaData.highlights || !window.DL) return;
+      const section = document.getElementById('meta-radar-section');
+      const host = document.getElementById('meta-radar');
+      const highlights = deadlockMetaData.highlights;
+      const week = highlights.heroOfWeek;
+      if (!section || !host || !week) return;
+
+      const miniCard = (label, hero, value, hint) => {
+        if (!hero) return '';
+        return `
+          <a href="${DL.heroHref(hero.slug)}" class="bg-card border border-custom hover:border-accent rounded-xl p-3 transition group flex flex-col justify-between">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[9px] font-black uppercase tracking-widest text-slate-500">${DL.esc(label)}</span>
+              <div class="w-7 h-7 rounded-lg overflow-hidden bg-slate-900 border border-custom shrink-0">
+                <img src="${DL.esc(hero.smallImage || hero.image)}" alt="" class="w-full h-full object-cover" loading="lazy">
+              </div>
+            </div>
+            <div class="mt-2">
+              <div class="text-xs font-black text-white group-hover:text-accent transition truncate">${DL.esc(hero.name)}</div>
+              <div class="text-base font-black text-[#f0c674] dl-tabular">${value}</div>
+              <div class="text-[9px] text-slate-500">${hint}</div>
+            </div>
+          </a>`;
+      };
+
+      host.innerHTML = `
+        <article class="lg:col-span-5 dl-cover dl-hero-cover">
+          ${week.image ? `<div class="dl-cover-bg" style="background-image:url('${DL.esc(week.image)}')"></div>` : ''}
+          <div class="dl-cover-shade"></div>
+          <div class="relative p-5 flex flex-col justify-between h-full min-h-[12rem]">
+            <div class="flex items-center justify-between gap-2">
+              <span class="dl-kicker">Héroe de la semana</span>
+              <span class="dl-sticker">Datos reales</span>
+            </div>
+            <div class="flex items-end gap-4 mt-5">
+              <a href="${DL.heroHref(week.slug)}" class="dl-cover-photo block"><img src="${DL.esc(week.smallImage || week.image)}" alt="${DL.esc(week.name)}" loading="lazy"></a>
+              <div class="min-w-0">
+                <div class="flex items-center gap-2 flex-wrap">${DL.tierBadge(week.tier)}<span class="text-[10px] font-bold text-slate-400 uppercase">Presencia ${DL.fmtPct(week.presence)}</span></div>
+                <h3 class="text-2xl font-black text-white uppercase tracking-tight leading-none mt-1"><a href="${DL.heroHref(week.slug)}" class="hover:text-accent transition">${DL.esc(week.name)}</a></h3>
+                <p class="text-[11px] text-slate-300 mt-1">${DL.fmtSigned(week.presenceDelta, 1, ' pts')} de presencia · ${DL.fmtPct(week.wr)} WR aj.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+        <div class="lg:col-span-7 grid grid-cols-2 md:grid-cols-3 gap-3">
+          ${miniCard('Top pick', highlights.topPick, DL.fmtPct(highlights.topPick && highlights.topPick.value), 'Pick rate · 7 días')}
+          ${miniCard('Top ban', highlights.topBan, DL.fmtPct(highlights.topBan && highlights.topBan.value), 'Ban rate · 7 días')}
+          ${miniCard('Mejor WR', highlights.topWr, DL.fmtPct(highlights.topWr && highlights.topWr.value), 'Ajustado · 30 días')}
+          ${miniCard('Mayor subida', highlights.topRiser, DL.fmtSigned(highlights.topRiser && highlights.topRiser.value, 1, ' pts'), 'Presencia vs semanas previas')}
+          ${miniCard('Mayor caída', highlights.topFaller, DL.fmtSigned(highlights.topFaller && highlights.topFaller.value, 1, ' pts'), 'Presencia vs semanas previas')}
+          <a href="deadlockMeta.html" class="bg-accent-soft border border-accent rounded-xl p-3 flex flex-col justify-between hover:bg-accent hover:text-[#161006] transition group">
+            <span class="text-[9px] font-black uppercase tracking-widest text-accent group-hover:text-[#161006]">Explorar</span>
+            <div class="mt-2">
+              <div class="text-sm font-black text-white group-hover:text-[#161006]">Panel de meta</div>
+              <p class="text-[10px] text-slate-400 group-hover:text-[#161006]/80 leading-snug mt-0.5">Cuadrante, tabla ordenable y metodología.</p>
+            </div>
+          </a>
+        </div>`;
+
+      section.classList.remove('hidden');
+      if (window.lucide) lucide.createIcons();
     }
 
     function renderTable(players) {
@@ -454,6 +539,11 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
+      if (window.DL) {
+        DL.renderSubnav('ranking');
+        // El radar no bloquea el ranking: se carga después y, si falla, queda oculto.
+        DL.loadScriptOnce('data/deadlockMetaData.js').then(renderMetaRadar).catch(() => {});
+      }
       if (typeof gameData !== 'undefined') {
         renderUI(gameData);
       }

@@ -8,7 +8,9 @@ Este documento define la identidad visual, los tokens y los componentes reales d
 | League of Legends | `lol.html` | Ranking + modal de jugador |
 | Valorant | `valorant.html` | Ranking + modal de jugador |
 | CS2 | `cs2.html` | Ranking demo + filtros de plataforma |
-| Deadlock | `deadlock.html` | Ranking demo + directos |
+| Deadlock | `deadlock.html` | Ranking demo + directos + radar del meta |
+| Deadlock Meta | `deadlockMeta.html` | Panel de meta con datos reales |
+| Deadlock Héroe | `deadlockHero.html` | Ficha individual (`?hero=slug`) |
 | Deadlock Compendium | `deadlockHeroes.html` | Héroes, tierlist, objetos y guías |
 | Equipos LoL | `equiposLol.html` | Equipos/Clash + LFT |
 | Equipos Valorant | `equiposValorant.html` | Equipos/Premier + LFT |
@@ -100,6 +102,13 @@ Este documento define la identidad visual, los tokens y los componentes reales d
 - Mismo header y nav.
 - En las vistas de equipos, sub-pestañas para alternar entre ranking y equipos.
 - En lineups, el header incluye el botón `VER RANKING`.
+
+### 4.4 Deadlock Lab
+
+- Las cuatro vistas de Deadlock (`deadlock.html`, `deadlockMeta.html`, `deadlockHero.html` y `deadlockHeroes.html`) comparten una subnavegación sticky bajo el header: `Ranking` · `Meta` · `Compendio`.
+- El contenedor es `#dl-lab-nav`; lo pinta `DL.renderSubnav(active)` desde `data/deadlockUI.js`.
+- La página activa usa `aria-current="page"` y el acento oro. Si una página nueva aún no existe, no se enlaza para evitar enlaces muertos.
+- La subnav se oculta parcialmente en móvil con scroll horizontal y sin scrollbar visible.
 
 ---
 
@@ -277,17 +286,19 @@ Columnas reales (9):
 
 ---
 
-## 9. Deadlock (`deadlock.html` y `deadlockHeroes.html`)
+## 9. Deadlock (`deadlock.html`, `deadlockMeta.html`, `deadlockHero.html` y `deadlockHeroes.html`)
 
 ### 9.1 Ranking (`deadlock.html`)
 
 1. Header + nav con acento oro y badge `DEMO`.
-2. Banner `#demo-banner` de modo demo; se oculta solo si `gameData.demo === false`.
-3. Widgets de stream en 3 paneles.
-4. Podio Top 3.
-5. Barra de herramientas.
-6. Tabla de ranking (9 columnas).
-7. Enlace destacado `GUÍA DE HÉROES` → `deadlockHeroes.html`.
+2. Subnavegación del Deadlock Lab: `Ranking` · `Meta` · `Compendio`.
+3. Banner `#demo-banner` de modo demo; se oculta solo si `gameData.demo === false`.
+4. Widgets de stream en 3 paneles.
+5. Radar del meta (`#meta-radar-section`) con héroe de la semana, top pick, top ban, mejor WR, mayor subida y mayor caída. Es datos reales y enlaza a `deadlockMeta.html`.
+6. Podio Top 3.
+7. Barra de herramientas.
+8. Tabla de ranking (9 columnas).
+9. Enlace destacado `GUÍA DE HÉROES` → `deadlockHeroes.html`.
 
 - **Datos:** `data/deadlockData.js` define 6 jugadores de ejemplo (`demo: true`) con nombres inventados para no atribuir estadísticas falsas.
 - **Live:** `data/deadlock.js` filtra `data/live.json` por `game_id === '2132205352'` o `game_name === 'deadlock'`, sincroniza `isLive`/`viewers` y pinta el reproductor.
@@ -306,18 +317,61 @@ Cuatro pestañas en una sola página:
 | Objetos | Grid de 156 objetos tiers 1–4 con filtros por texto, categoría (Arma/Vitalidad/Espíritu) y tier. |
 | Guías | 6 guías generales en cards con modal de lectura. |
 
-- **Modal de héroe:** fondo, retrato, tier, rol, resumen, estadísticas base, habilidades con cooldown y mejoras T1–T3, build por fases (early/mid/late/situacional), orden de habilidades, ítems populares reales, consejos, counters y sinergias. Incluye botón `COPIAR BUILD`.
+- **Modal de héroe:** fondo, retrato, tier, rol, resumen, estadísticas base, habilidades con cooldown y mejoras T1–T3, build por fases (early/mid/late/situacional), orden de habilidades, ítems populares reales, consejos, counters y sinergias. Incluye botón `COPIAR BUILD` y enlace `ABRIR FICHA COMPLETA` a `deadlockHero.html?hero=<slug>`.
 - **Modal de objeto:** descripción oficial en español, estadísticas y héroes que lo usan (según ítems populares o builds editoriales).
 - **Modales:** se abren con `flex`, se cierran con botón, clic en el fondo o `Escape`, y liberan `overflow-hidden` del `body` solo cuando no queda ningún modal abierto.
-- **Datos:** `deadlockHeroesData.js` y `deadlockItemsData.js` los genera `updateDeadlock.js`; `deadlockGuidesData.js` es editorial.
+- **Datos:** `deadlockHeroesData.js`, `deadlockItemsData.js`, `deadlockMetaData.js` y `data/deadlockHeroDetails/` los genera `updateDeadlock.js`; `deadlockGuidesData.js` es editorial.
 - **Nombres:** héroes, objetos y habilidades en inglés (estándar de comunidad); descripciones y UI en español.
+- **Navegación:** la card del héroe mantiene la vista rápida en modal y añade un enlace directo a la ficha completa.
 
-### 9.3 Generación de datos de Deadlock
+### 9.3 Panel de meta (`deadlockMeta.html`)
+
+1. Header + subnavegación del Deadlock Lab (`Meta` activo).
+2. Cabecera editorial: kicker `Deadlock Lab · Panel de meta`, snapshot y aviso de que las estadísticas son reales aunque el ranking siga en demo.
+3. Selector de periodo `7 / 30 / 90 días`.
+4. Héroe de la semana + cuatro KPIs (partidas, héroes con muestra, presencia media y pick más alto).
+5. Titulares: top pick, top ban, mejor WR ajustado, mayor subida y mayor caída.
+6. Cuadrante `presencia vs winrate ajustado`, con retratos, líneas de mediana y 50 % de WR. Solo héroes con 500+ partidas.
+7. `Suben y bajan`: última semana completa frente a la media de hasta cuatro semanas anteriores, con sparkline y delta.
+8. Tabla ordenable por héroe, rol, tier, presencia, pick, ban, WR ajustado, delta, partidas y muestra. Incluye buscador. Por defecto se ordena por tier (S → D) y, dentro de cada tier, por presencia descendente.
+9. Metodología, cobertura y glosario.
+10. Estado vacío si falta `deadlockMetaData.js`, sin romper el resto de la web.
+
+- **Diseño:** usa `dl-kicker`, `dl-sticker`, `dl-cover`, `dl-delta`, `dl-mini-bar`, `dl-period-tabs`, `dl-table` y `dl-sortable`.
+- **Confianza:** cada fila muestra `Indicio`, `Muestra media` o `Sólida` según las partidas decididas.
+- **Honestidad:** la semana en curso se pinta discontinua y no entra en subidas/bajadas.
+
+### 9.4 Ficha de héroe (`deadlockHero.html`)
+
+- Ruta: `deadlockHero.html?hero=<slug>` (por ejemplo `?hero=lady-geist`). El slug se valida contra `^[a-z0-9-]+$`.
+- Carga bajo demanda `data/deadlockHeroDetails/<slug>.js`; no se descargan las 44 fichas al abrir la página.
+- **Estado 404:** si el slug no existe o el script falla, se muestra un estado vacío con enlaces al compendio y al panel de meta.
+- **Cabecera:** fondo del héroe, retrato, tier, rol, complejidad, tags, resumen editorial y accesos a meta/compendio.
+- **Periodo:** `7 / 30 / 90 días` para pick, ban, presencia, WR ajustado, partidas y confianza.
+- **Evolución:** dos gráficos SVG de hasta 13 semanas (presencia y WR ajustado). Los héroes nuevos muestran solo las semanas disponibles. El tramo de la semana en curso es discontinuo.
+- **Movimiento:** delta de presencia y WR frente a hasta cuatro semanas anteriores; los héroes nuevos usan las semanas disponibles y la UI muestra cuántas son.
+- **Builds:** items populares reales por fase (pick % y WR) y, si existe, build editorial con imágenes, orden de habilidades y botón de copia.
+- **Órdenes de habilidades:** rutas más jugadas y mejor WR ajustado. La mejor ruta exige 100+ partidas.
+- **Counters y sinergias:** mismo carril, últimos 90 días, mínimo 100 partidas. Se muestra WR, delta y muestra.
+- **Kit:** habilidades con descripción y mejoras T1–T3 en `<details>`, estadísticas base y datos del héroe.
+- **Editorial:** resumen, consejos, counters y sinergias curados, etiquetados como `No es dato de la API`.
+- **Pie:** fuente, fecha de actualización, metodología y límites.
+
+Diseño compartido con el panel de meta mediante `data/deadlockUI.css` y `data/deadlockUI.js` (`DL.sparkline`, `DL.lineChart`, `DL.scatter`, `DL.fmt*`, `DL.heroHref`, `DL.bindPeriodTabs`).
+
+### 9.5 Generación de datos de Deadlock
 
 - Script: `node updateDeadlock.js`.
-- Fuente: `https://api.deadlock-api.com` (`/v1/assets/heroes`, `/v1/assets/items`, `/v1/analytics/hero-stats`) con `?language=english` y `?language=spanish`.
+- Fuente: `https://api.deadlock-api.com` (`/v1/assets/heroes`, `/v1/assets/items`, `/v1/analytics/hero-stats`, `/v1/analytics/hero-ban-stats`, `/v1/analytics/hero-counter-stats`, `/v1/analytics/hero-synergy-stats`, `/v1/analytics/ability-order-stats`) con `?language=english` y `?language=spanish`.
 - Solo se incluyen héroes `player_selectable && !disabled && development_state === 'release'` (44) y objetos `type === 'upgrade' && shopable && item_tier` 1–4 (156). Los tier 5 (coste 9999) se excluyen.
 - La web nunca consulta la API al visitarse: solo lee los snapshots.
+- Salidas: `data/deadlockHeroesData.js`, `data/deadlockItemsData.js`, `data/deadlockMetaData.js` y `data/deadlockHeroDetails/<slug>.js`.
+- **Partidas totales:** suma de apariciones de héroes / 12 (cada partida tiene 12 héroes). En buckets semanales, `matches_per_bucket` es el total de apariciones del bucket.
+- **Winrate ajustado:** `(wins + 25) / (decididas + 50)`.
+- **Confianza:** `<50` indicio, `50–200` muestra media, `>200` sólida.
+- **Movimiento:** última semana completa frente a la media de hasta cuatro semanas anteriores (`movement.previousWeeks` indica cuántas se usaron); la semana en curso (`partial`) se excluye.
+- **Validación:** el script aborta si genera menos de 40 héroes o si el número de fichas no coincide con el resumen.
+- **Automatización:** `.github/workflows/update-deadlock.yml` ejecuta el script cada lunes y hace commit de los cuatro conjuntos de datos.
 
 ---
 
@@ -394,7 +448,7 @@ Las vistas de juego comparten un bloque de 3 paneles:
 - **`gameData` de Valorant:** las métricas salen de las últimas 10 partidas competitivas. Si un jugador no tiene partidas recientes, la UI muestra `—`; si la API de MMR falla, se conservan los datos anteriores en lugar de escribir `Sin datos`.
 - **Rate limit de HenrikDev:** 30 peticiones/minuto. `updateValorant.js` espacia las llamadas 3 s y espera 60 s ante un `429`.
 - **CS2 (demo):** los 3 jugadores de `data/cs2Data.js` son datos de ejemplo y el flag `demo: true` mantiene la vista marcada como demo/próximamente (banner, badge `DEMO` en título y nav, `noindex`). No hay integración automática de ranking como en LoL/Valorant.
-- **Deadlock (demo):** `data/deadlockData.js` usa 6 jugadores inventados para no atribuir MMR ni winrates falsos a personas reales. El MMR real requiere Steam IDs y queda pendiente para una segunda fase. Los datos de héroes/objetos sí son reales y se actualizan con `updateDeadlock.js`.
+- **Deadlock (demo):** `data/deadlockData.js` usa 6 jugadores inventados para no atribuir MMR ni winrates falsos a personas reales. El MMR real requiere Steam IDs y queda pendiente para una segunda fase. Los datos de héroes, objetos, meta y fichas sí son reales y se actualizan con `updateDeadlock.js`; el panel de meta y las fichas no dependen del ranking demo.
 - **Directos de Deadlock:** `check_twitch.yml` solo consulta los logins configurados. Si ninguno está emitiendo bajo la categoría Deadlock, el panel aparece vacío; hay que añadir streamers de Deadlock a la lista `STREAMERS`.
 - **Equipos LoL:** ahora mismo no hay equipos ni jugadores LFT; deben añadirse en `data/lolEquiposData.js`.
 - **Lineups:** se hacen muchas peticiones (mapas × agentes); los 404 se toleran. Ahora mismo solo existe `Valorant/ValorantLineups/Mapas/Ascent/ascentSova.json`; las imágenes referenciadas pueden no existir y se sustituyen por un SVG local de respaldo.
@@ -420,7 +474,9 @@ index.html                  Hub de selección
 lol.html                    Ranking LoL + modal
 valorant.html               Ranking Valorant + modal
 cs2.html                    Ranking CS2 (demo/próximamente)
-deadlock.html               Ranking Deadlock (demo) + directos
+deadlock.html               Ranking Deadlock (demo) + directos + radar del meta
+deadlockMeta.html           Panel de meta de Deadlock (datos reales)
+deadlockHero.html           Ficha individual de héroe (?hero=slug)
 deadlockHeroes.html         Héroes, tierlist, objetos y guías Deadlock
 equiposLol.html             Equipos/Clash + LFT LoL
 equiposValorant.html        Equipos/Premier + LFT Valorant
@@ -435,6 +491,10 @@ data/deadlockData.js        Datos de ejemplo del ranking Deadlock
 data/deadlock.js            Carga de streams Deadlock
 data/deadlockHeroesData.js  Snapshot de héroes (generado)
 data/deadlockItemsData.js   Snapshot de objetos (generado)
+data/deadlockMetaData.js    Snapshot del meta (generado)
+data/deadlockHeroDetails/   Fichas de héroe bajo demanda (generado)
+data/deadlockUI.js          Helpers compartidos del Deadlock Lab
+data/deadlockUI.css         Componentes compartidos del Deadlock Lab
 data/deadlockGuidesData.js  Tierlist, builds y guías (editorial)
 data/twitch.js              Utilidades de Twitch
 data/lolEquiposData.js      Equipos/LFT LoL

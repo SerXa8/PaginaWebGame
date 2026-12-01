@@ -7,6 +7,7 @@
   <meta name="description" content="Base de datos de héroes de Deadlock: builds, objetos recomendados, tierlist y guías en español.">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="data/deadlockUI.css">
   <style>
     :root {
       --accent: #d4a24c;
@@ -74,6 +75,8 @@
       </div>
     </div>
   </header>
+
+  <div id="dl-lab-nav"></div>
 
   <main class="max-w-7xl mx-auto px-4 mt-6 space-y-6">
 
@@ -308,6 +311,7 @@
   <script src="data/deadlockHeroesData.js"></script>
   <script src="data/deadlockItemsData.js"></script>
   <script src="data/deadlockGuidesData.js"></script>
+  <script src="data/deadlockUI.js"></script>
 
   <script>
     const heroes = deadlockHeroesData.heroes;
@@ -437,11 +441,14 @@
 
               <p class="text-[11px] text-slate-400 mt-2 line-clamp-2 leading-relaxed">${esc(note.summary || hero.role || hero.playstyle || '')}</p>
 
-              <div class="mt-3 pt-3 border-t border-custom/60 flex items-center justify-between">
+              <div class="mt-3 pt-3 border-t border-custom/60 flex items-center justify-between gap-2">
                 <span class="text-[10px] font-bold text-slate-500">Pickrate ${hero.pickrate !== null ? hero.pickrate + '%' : '—'}</span>
-                <span class="text-[10px] font-black text-accent group-hover:text-white transition flex items-center gap-1">
-                  Ver ficha <i data-lucide="arrow-right" class="w-3 h-3"></i>
-                </span>
+                <div class="flex items-center gap-2">
+                  <span class="text-[10px] font-bold text-slate-500 group-hover:text-slate-300 transition">Vista rápida</span>
+                  <a href="${DL.heroHref(hero.slug)}" data-hero-link class="text-[10px] font-black text-accent hover:text-white transition flex items-center gap-1">
+                    Ficha completa <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                  </a>
+                </div>
               </div>
             </div>
           </article>
@@ -605,6 +612,12 @@
       ` : '';
 
       content.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Vista rápida</p>
+          <a href="${DL.heroHref(hero.slug)}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent-soft border border-accent text-accent hover:bg-accent hover:text-[#161006] text-[10px] font-black uppercase tracking-wide transition">
+            <i data-lucide="arrow-up-right" class="w-3 h-3"></i> Abrir ficha completa
+          </a>
+        </div>
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
           <div class="lg:col-span-2 space-y-5">
             <div>
@@ -901,6 +914,7 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
+      DL.renderSubnav('compendium');
       document.getElementById('hero-total').textContent = heroes.length;
       document.getElementById('item-total').textContent = items.length;
       document.getElementById('guide-total').textContent = guidesData.guides.length;
@@ -924,6 +938,7 @@
 
       const heroesGrid = document.getElementById('heroes-grid');
       heroesGrid.addEventListener('click', (event) => {
+        if (event.target.closest('a')) return;
         const card = event.target.closest('[data-hero]');
         if (card) openHero(card.getAttribute('data-hero'));
       });

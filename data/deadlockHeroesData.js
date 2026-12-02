@@ -30,7 +30,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "800"
+          "value": "760"
         },
         {
           "label": "Velocidad",
@@ -132,18 +132,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 68.4,
-            "winratePct": 52.5
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 60.4,
-            "winratePct": 52.1
+            "pickPct": 71.7,
+            "winratePct": 52
           },
           {
             "id": 1437614329,
@@ -152,8 +142,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 57.2,
-            "winratePct": 53
+            "pickPct": 67.9,
+            "winratePct": 52.3
+          },
+          {
+            "id": 3862866912,
+            "name": "Restorative Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 54.5,
+            "winratePct": 52
           },
           {
             "id": 26002154,
@@ -162,18 +162,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.6,
-            "winratePct": 56.7
+            "pickPct": 37.4,
+            "winratePct": 55.3
           },
           {
-            "id": 1009965641,
-            "name": "Monster Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/monster_rounds.webp",
-            "slot": "weapon",
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 26.9,
-            "winratePct": 51.8
+            "pickPct": 27.1,
+            "winratePct": 50.6
           },
           {
             "id": 465043967,
@@ -182,8 +182,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 26.3,
-            "winratePct": 53
+            "pickPct": 22.4,
+            "winratePct": 52.3
           }
         ],
         "mid": [
@@ -194,8 +194,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 55.8,
-            "winratePct": 51.1
+            "pickPct": 49.6,
+            "winratePct": 50.1
           },
           {
             "id": 2971868509,
@@ -204,8 +204,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 38.1,
-            "winratePct": 53.5
+            "pickPct": 48.8,
+            "winratePct": 52.7
           },
           {
             "id": 98582110,
@@ -214,8 +214,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 29,
-            "winratePct": 51.7
+            "pickPct": 44.5,
+            "winratePct": 51.2
           },
           {
             "id": 1252627263,
@@ -224,8 +224,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 28.3,
-            "winratePct": 55.5
+            "pickPct": 36.9,
+            "winratePct": 54.3
           },
           {
             "id": 2481177645,
@@ -234,18 +234,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 28.2,
-            "winratePct": 57.1
+            "pickPct": 35.3,
+            "winratePct": 55.8
           },
           {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+            "id": 3270001687,
+            "name": "Warp Stone",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/warp_stone.webp",
             "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 25.4,
-            "winratePct": 53.6
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 23.9,
+            "winratePct": 53.4
           }
         ],
         "late": [
@@ -256,28 +256,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 52.5,
-            "winratePct": 56.4
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 48,
-            "winratePct": 54.5
-          },
-          {
-            "id": 1371725689,
-            "name": "Phantom Strike",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/phantom_strike.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 32.6,
-            "winratePct": 58.9
+            "pickPct": 56.7,
+            "winratePct": 54.2
           },
           {
             "id": 2163598980,
@@ -286,34 +266,60 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
+            "pickPct": 32.8,
+            "winratePct": 51.7
+          },
+          {
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 32.2,
+            "winratePct": 54.9
+          },
+          {
+            "id": 1371725689,
+            "name": "Phantom Strike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/phantom_strike.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 32.2,
+            "winratePct": 57.4
+          },
+          {
+            "id": 1414319208,
+            "name": "Berserker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
             "pickPct": 31.6,
-            "winratePct": 52.2
+            "winratePct": 54.2
           },
           {
-            "id": 2095565695,
-            "name": "Point Blank",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp",
-            "slot": "weapon",
+            "id": 1252627263,
+            "name": "Lifestrike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
+            "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 31.4,
-            "winratePct": 52.6
-          },
-          {
-            "id": 2481177645,
-            "name": "Hunter's Aura",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 25.1,
-            "winratePct": 51.8
+            "pickPct": 26.2,
+            "winratePct": 51.2
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 52,
       "pickrate": 31.4,
       "matches": 3569449
+=======
+      "winrate": 51.9,
+      "pickrate": 2.9,
+      "matches": 2447964
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 77,
@@ -340,7 +346,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "770"
+          "value": "730"
         },
         {
           "label": "Velocidad",
@@ -388,17 +394,17 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-          "cooldown": 12
+          "cooldown": 11
         },
         {
           "slot": 2,
           "name": "Riposte",
           "className": "ability_fencer_riposte",
-          "description": "Prepare to deflect the next incoming attack. On a successful deflection, briefly become invulnerable and target an enemy hero to dash towards them, immobilizing and disarming them, preventing them from parrying, and reducing their Melee Resist. Press Habilidad 2 to select a target. Does not trigger against trooper or neutral damage.",
+          "description": "Prepare to deflect all incoming ability and melee damage. On a successful deflection, briefly become invulnerable and gain the ability to dash to an enemy hero whose attack you deflected. Hitting them deals daño espiritual, knocks them back, applies ralentización and prevents stamina usage. While deflecting, bullets are reflected back at the attacker. Press Habilidad 2 to counter attack. Reflected bullets do not trigger the counter attack.",
           "upgrades": [
             {
               "tier": 2,
-              "text": "-25 % de resistencia cuerpo a cuerpo y +0.7 s de inmovilización"
+              "text": "+100 Damage +1.25s Debuff Duration"
             },
             {
               "tier": 3,
@@ -406,7 +412,7 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-          "cooldown": 22
+          "cooldown": 20
         },
         {
           "slot": 3,
@@ -428,7 +434,7 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-          "cooldown": 26
+          "cooldown": 30
         },
         {
           "slot": 4,
@@ -449,8 +455,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 78.8,
-            "winratePct": 50.9
+            "pickPct": 61.2,
+            "winratePct": 49.2
+          },
+          {
+            "id": 1437614329,
+            "name": "Melee Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 48.1,
+            "winratePct": 50.7
+          },
+          {
+            "id": 465043967,
+            "name": "Spirit Strike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 44,
+            "winratePct": 50.7
           },
           {
             "id": 754480263,
@@ -459,8 +485,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 60,
-            "winratePct": 51.3
+            "pickPct": 41.8,
+            "winratePct": 49.6
           },
           {
             "id": 968099481,
@@ -469,50 +495,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 58.4,
-            "winratePct": 49.9
+            "pickPct": 41.6,
+            "winratePct": 49
           },
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
+            "id": 1342610602,
+            "name": "Close Quarters",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp",
+            "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 49.1,
-            "winratePct": 49.7
-          },
-          {
-            "id": 1439347412,
-            "name": "Mystic Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 37.2,
-            "winratePct": 51.3
-          },
-          {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 35.5,
-            "winratePct": 51.3
+            "pickPct": 32.9,
+            "winratePct": 50.7
           }
         ],
         "mid": [
           {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
+            "id": 3190916303,
+            "name": "Spirit Snatch",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 48.5,
+            "winratePct": 51.3
+          },
+          {
+            "id": 1252627263,
+            "name": "Lifestrike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
             "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 36.4,
+            "winratePct": 51.9
+          },
+          {
+            "id": 26002154,
+            "name": "Melee Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 47.5,
-            "winratePct": 51.7
+            "pickPct": 35.6,
+            "winratePct": 49.2
           },
           {
             "id": 2566692615,
@@ -521,8 +547,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 35.5,
-            "winratePct": 49.3
+            "pickPct": 32.1,
+            "winratePct": 50.9
           },
           {
             "id": 7409189,
@@ -531,28 +557,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 32.6,
-            "winratePct": 49
-          },
-          {
-            "id": 4139877411,
-            "name": "Extra Stamina",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 29.6,
-            "winratePct": 50.7
-          },
-          {
-            "id": 2947183272,
-            "name": "Radiant Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 27.5,
-            "winratePct": 51
+            "pickPct": 27.7,
+            "winratePct": 48.1
           },
           {
             "id": 380806748,
@@ -561,8 +567,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 24.5,
-            "winratePct": 51.5
+            "pickPct": 26.5,
+            "winratePct": 49.5
           }
         ],
         "late": [
@@ -573,8 +579,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 54.8,
-            "winratePct": 51.5
+            "pickPct": 44.4,
+            "winratePct": 51.6
           },
           {
             "id": 3261353684,
@@ -583,8 +589,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 50.7,
-            "winratePct": 51.8
+            "pickPct": 42.1,
+            "winratePct": 50.6
           },
           {
             "id": 2121044373,
@@ -593,8 +599,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 49.1,
-            "winratePct": 50.5
+            "pickPct": 41,
+            "winratePct": 49.4
           },
           {
             "id": 1193964439,
@@ -603,34 +609,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 44.6,
-            "winratePct": 51.7
+            "pickPct": 38,
+            "winratePct": 50.1
           },
           {
-            "id": 343572757,
-            "name": "Spirit Burn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "id": 800008313,
+            "name": "Crushing Fists",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 26.9,
+            "winratePct": 53.4
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 35.1,
-            "winratePct": 58
-          },
-          {
-            "id": 334300056,
-            "name": "Stamina Mastery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 29.6,
-            "winratePct": 50.3
+            "pickPct": 26.5,
+            "winratePct": 51.3
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 50,
       "pickrate": 28.3,
       "matches": 3218645
+=======
+      "winrate": 49.5,
+      "pickrate": 2.4,
+      "matches": 2048229
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 88,
@@ -657,11 +669,11 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
-          "value": "6.5"
+          "value": "6.4"
         },
         {
           "label": "Sprint",
@@ -693,7 +705,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 2,
-              "text": "-12 s de tiempo de recarga y +8 s de duración de la desventaja"
+              "text": "-12 s de tiempo de recarga y +6 s de duración de la desventaja"
             },
             {
               "tier": 3,
@@ -701,7 +713,7 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/baba/threadsap.webp",
-          "cooldown": 28
+          "cooldown": 26
         },
         {
           "slot": 2,
@@ -723,7 +735,7 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/baba/strafing_run.webp",
-          "cooldown": 32
+          "cooldown": 30
         },
         {
           "slot": 3,
@@ -747,7 +759,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 1,
-              "text": "+4 m de alcance de lanzamiento y +32 % de ralentización máxima"
+              "text": "+5 m de alcance de lanzamiento y +32 % de ralentización máxima"
             },
             {
               "tier": 3,
@@ -767,18 +779,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 83.3,
-            "winratePct": 57.1
-          },
-          {
-            "id": 968099481,
-            "name": "Extra Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 40.5,
-            "winratePct": 52.9
+            "pickPct": 80.9,
+            "winratePct": 56.8
           },
           {
             "id": 1439347412,
@@ -787,8 +789,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 33.3,
-            "winratePct": 71.4
+            "pickPct": 68.3,
+            "winratePct": 56.2
+          },
+          {
+            "id": 465043967,
+            "name": "Spirit Strike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 61.1,
+            "winratePct": 58.2
           },
           {
             "id": 2829638276,
@@ -797,8 +809,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 28.6,
-            "winratePct": 41.7
+            "pickPct": 31.4,
+            "winratePct": 53.2
           },
           {
             "id": 754480263,
@@ -807,113 +819,83 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 28.6,
-            "winratePct": 50
+            "pickPct": 15,
+            "winratePct": 56.8
           },
           {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
+            "id": 1672893796,
+            "name": "Grit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+            "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 26.2,
-            "winratePct": 81.8
+            "pickPct": 12.5,
+            "winratePct": 55.9
           }
         ],
         "mid": [
           {
-            "id": 3970837787,
-            "name": "Enchanter's Emblem",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
+            "id": 395944548,
+            "name": "Torment Pulse",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 49.3,
+            "winratePct": 59.4
+          },
+          {
+            "id": 3190916303,
+            "name": "Spirit Snatch",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 44.5,
+            "winratePct": 60.7
+          },
+          {
+            "id": 1644605047,
+            "name": "Reactive Barrier",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/reactive_barrier.webp",
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 42.9,
-            "winratePct": 50
+            "pickPct": 39.9,
+            "winratePct": 58.7
           },
           {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 38.5,
+            "winratePct": 59.2
+          },
+          {
+            "id": 2947183272,
+            "name": "Radiant Regeneration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 37.6,
+            "winratePct": 54.5
+          },
+          {
+            "id": 2951612397,
+            "name": "Duration Extender",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 42.9,
-            "winratePct": 66.7
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 40.5,
-            "winratePct": 52.9
-          },
-          {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 31,
-            "winratePct": 76.9
-          },
-          {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 26.2,
-            "winratePct": 63.6
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 26.2,
-            "winratePct": 72.7
+            "pickPct": 35.2,
+            "winratePct": 62.1
           }
         ],
         "late": [
-          {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 54.8,
-            "winratePct": 65.2
-          },
-          {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 40.5,
-            "winratePct": 52.9
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 35.7,
-            "winratePct": 53.3
-          },
           {
             "id": 3261353684,
             "name": "Superior Cooldown",
@@ -921,8 +903,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 33.3,
-            "winratePct": 50
+            "pickPct": 51.9,
+            "winratePct": 57.9
+          },
+          {
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 51.2,
+            "winratePct": 59.3
           },
           {
             "id": 2717651715,
@@ -931,8 +923,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 31,
-            "winratePct": 61.5
+            "pickPct": 50.7,
+            "winratePct": 58
           },
           {
             "id": 915014646,
@@ -941,14 +933,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 23.8,
-            "winratePct": 70
+            "pickPct": 39.3,
+            "winratePct": 58.8
+          },
+          {
+            "id": 3005970438,
+            "name": "Escalating Exposure",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 37.5,
+            "winratePct": 62.8
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 32.1,
+            "winratePct": 60.3
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 54,
       "pickrate": 15.2,
       "matches": 1716174
+=======
+      "winrate": 55.2,
+      "pickrate": 1,
+      "matches": 884765
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 15,
@@ -975,7 +993,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "880"
+          "value": "830"
         },
         {
           "label": "Velocidad",
@@ -1073,18 +1091,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 68,
-            "winratePct": 48.2
-          },
-          {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 49.3,
-            "winratePct": 48.4
+            "pickPct": 66.6,
+            "winratePct": 48.7
           },
           {
             "id": 465043967,
@@ -1093,28 +1101,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 47.4,
-            "winratePct": 48.4
+            "pickPct": 54.5,
+            "winratePct": 48.6
           },
           {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 44.3,
-            "winratePct": 49.7
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "id": 3399065363,
+            "name": "Sprint Boots",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 41.2,
-            "winratePct": 48
+            "pickPct": 45.4,
+            "winratePct": 49
           },
           {
             "id": 968099481,
@@ -1123,11 +1121,41 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 28,
-            "winratePct": 48
+            "pickPct": 38.3,
+            "winratePct": 48.5
+          },
+          {
+            "id": 3074274290,
+            "name": "Trophy Collector",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 35.5,
+            "winratePct": 50
+          },
+          {
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 34.3,
+            "winratePct": 48.5
           }
         ],
         "mid": [
+          {
+            "id": 3190916303,
+            "name": "Spirit Snatch",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 41.4,
+            "winratePct": 50.3
+          },
           {
             "id": 2447176615,
             "name": "Enduring Speed",
@@ -1135,8 +1163,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 40.2,
-            "winratePct": 48.6
+            "pickPct": 39.1,
+            "winratePct": 49.8
           },
           {
             "id": 7409189,
@@ -1145,28 +1173,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 32.2,
-            "winratePct": 47.6
-          },
-          {
-            "id": 865958998,
-            "name": "Veil Walker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/veil_walker.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 28,
-            "winratePct": 49
-          },
-          {
-            "id": 3190916303,
-            "name": "Spirit Snatch",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 27.7,
-            "winratePct": 51.1
+            "pickPct": 37,
+            "winratePct": 48.2
           },
           {
             "id": 2121044373,
@@ -1175,8 +1183,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 19.5,
-            "winratePct": 49.2
+            "pickPct": 30.3,
+            "winratePct": 50.2
           },
           {
             "id": 380806748,
@@ -1185,8 +1193,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 19.1,
-            "winratePct": 48.7
+            "pickPct": 23.6,
+            "winratePct": 48.3
+          },
+          {
+            "id": 865958998,
+            "name": "Veil Walker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/veil_walker.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 20,
+            "winratePct": 50.1
           }
         ],
         "late": [
@@ -1197,8 +1215,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 40.9,
-            "winratePct": 51.4
+            "pickPct": 43.8,
+            "winratePct": 50.6
           },
           {
             "id": 2121044373,
@@ -1207,8 +1225,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 32,
-            "winratePct": 47.4
+            "pickPct": 29,
+            "winratePct": 46.9
           },
           {
             "id": 3577481646,
@@ -1217,28 +1235,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 31.5,
-            "winratePct": 56.5
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 25.1,
-            "winratePct": 49.2
-          },
-          {
-            "id": 630839635,
-            "name": "Echo Shard",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/echo_shard.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 24.8,
-            "winratePct": 49.8
+            "pickPct": 27.1,
+            "winratePct": 56.2
           },
           {
             "id": 915014646,
@@ -1247,14 +1245,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 23.8,
-            "winratePct": 52.5
+            "pickPct": 26.9,
+            "winratePct": 50.7
+          },
+          {
+            "id": 2163598980,
+            "name": "Spirit Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_resilience.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 25.2,
+            "winratePct": 47.7
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 24.6,
+            "winratePct": 49
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 48,
       "pickrate": 39.8,
       "matches": 4532847
+=======
+      "winrate": 48.4,
+      "pickrate": 3.4,
+      "matches": 2894090
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 72,
@@ -1281,7 +1305,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "820"
+          "value": "775"
         },
         {
           "label": "Velocidad",
@@ -1395,8 +1419,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 77.8,
-            "winratePct": 49.1
+            "pickPct": 84,
+            "winratePct": 49.6
           },
           {
             "id": 1342610602,
@@ -1405,8 +1429,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 77.6,
-            "winratePct": 49
+            "pickPct": 77.5,
+            "winratePct": 49.5
           },
           {
             "id": 1009965641,
@@ -1415,18 +1439,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 50.7,
-            "winratePct": 48.9
-          },
-          {
-            "id": 1672893796,
-            "name": "Grit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 39.2,
-            "winratePct": 49.2
+            "pickPct": 48.7,
+            "winratePct": 49.1
           },
           {
             "id": 98582110,
@@ -1435,40 +1449,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 32.3,
-            "winratePct": 51.9
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 23,
-            "winratePct": 47.4
-          }
-        ],
-        "mid": [
-          {
-            "id": 3190916303,
-            "name": "Spirit Snatch",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 53.1,
-            "winratePct": 52.6
-          },
-          {
-            "id": 1252627263,
-            "name": "Lifestrike",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 44.1,
-            "winratePct": 50.1
+            "pickPct": 30.8,
+            "winratePct": 51.6
           },
           {
             "id": 465043967,
@@ -1477,28 +1459,70 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 42,
-            "winratePct": 49.9
+            "pickPct": 18.4,
+            "winratePct": 49.2
           },
           {
-            "id": 2971868509,
-            "name": "Bullet Resist Shredder",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/bullet_resist_shredder.webp",
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 17.6,
+            "winratePct": 47.4
+          }
+        ],
+        "mid": [
+          {
+            "id": 1252627263,
+            "name": "Lifestrike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 65.5,
+            "winratePct": 50.5
+          },
+          {
+            "id": 3190916303,
+            "name": "Spirit Snatch",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
             "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 45,
+            "winratePct": 52.6
+          },
+          {
+            "id": 26002154,
+            "name": "Melee Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 37.1,
-            "winratePct": 50.6
+            "pickPct": 36.7,
+            "winratePct": 50.2
           },
           {
-            "id": 112198670,
-            "name": "Spirit Shielding",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_shielding.webp",
+            "id": 1235347618,
+            "name": "Battle Vest",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 29.7,
-            "winratePct": 50.1
+            "pickPct": 35.4,
+            "winratePct": 49.4
+          },
+          {
+            "id": 465043967,
+            "name": "Spirit Strike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 32.2,
+            "winratePct": 49.9
           },
           {
             "id": 709540378,
@@ -1507,8 +1531,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 29.1,
-            "winratePct": 48.7
+            "pickPct": 30.9,
+            "winratePct": 48.8
           }
         ],
         "late": [
@@ -1519,8 +1543,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 51.1,
-            "winratePct": 54.7
+            "pickPct": 56.4,
+            "winratePct": 52.9
           },
           {
             "id": 787198704,
@@ -1529,8 +1553,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 43.4,
-            "winratePct": 50.1
+            "pickPct": 45.7,
+            "winratePct": 50.3
           },
           {
             "id": 2163598980,
@@ -1539,8 +1563,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 35.5,
-            "winratePct": 49.5
+            "pickPct": 36.8,
+            "winratePct": 49.7
           },
           {
             "id": 2095565695,
@@ -1549,18 +1573,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 29.2,
-            "winratePct": 48.2
+            "pickPct": 27.2,
+            "winratePct": 48.8
           },
           {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
+            "id": 1414319208,
+            "name": "Berserker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp",
+            "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 28.9,
-            "winratePct": 52.6
+            "pickPct": 25.7,
+            "winratePct": 52.4
           },
           {
             "id": 3190916303,
@@ -1569,14 +1593,20 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 27.7,
-            "winratePct": 45.6
+            "pickPct": 25,
+            "winratePct": 47.2
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 48,
       "pickrate": 34,
       "matches": 3867468
+=======
+      "winrate": 48.9,
+      "pickrate": 3.2,
+      "matches": 2719426
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 16,
@@ -1603,7 +1633,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -1657,7 +1687,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+90 de daño y 50 % de restauración del tiempo de recarga al alcanzar a un héroe"
+              "text": "+100 de daño y 60 % de restauración del tiempo de recarga al alcanzar a un héroe"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nano/nano_dash.webp",
@@ -1709,18 +1739,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 92.7,
-            "winratePct": 51.7
-          },
-          {
-            "id": 98582110,
-            "name": "Stalker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/backstabber.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 77.6,
-            "winratePct": 52.4
+            "pickPct": 87.8,
+            "winratePct": 47.5
           },
           {
             "id": 465043967,
@@ -1729,8 +1749,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 75.6,
-            "winratePct": 52
+            "pickPct": 74.9,
+            "winratePct": 47.6
+          },
+          {
+            "id": 98582110,
+            "name": "Stalker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/backstabber.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 68.2,
+            "winratePct": 48.4
           },
           {
             "id": 3399065363,
@@ -1739,18 +1769,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 45.4,
-            "winratePct": 52.8
-          },
-          {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 29.3,
-            "winratePct": 54.8
+            "pickPct": 35,
+            "winratePct": 48.1
           },
           {
             "id": 1976391348,
@@ -1759,8 +1779,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 16.6,
-            "winratePct": 56
+            "pickPct": 19.5,
+            "winratePct": 50.8
+          },
+          {
+            "id": 3074274290,
+            "name": "Trophy Collector",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 15.3,
+            "winratePct": 50.6
           }
         ],
         "mid": [
@@ -1771,8 +1801,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 78.8,
-            "winratePct": 52.2
+            "pickPct": 71.1,
+            "winratePct": 48.1
           },
           {
             "id": 1976391348,
@@ -1781,18 +1811,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 67.8,
-            "winratePct": 51
-          },
-          {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 35.7,
-            "winratePct": 50.3
+            "pickPct": 55.9,
+            "winratePct": 46.9
           },
           {
             "id": 2481177645,
@@ -1801,18 +1821,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 29.3,
-            "winratePct": 55.5
-          },
-          {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 29.1,
-            "winratePct": 49.7
+            "pickPct": 33.5,
+            "winratePct": 50.1
           },
           {
             "id": 2447176615,
@@ -1821,21 +1831,31 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 24.2,
-            "winratePct": 52
+            "pickPct": 32.8,
+            "winratePct": 48.1
+          },
+          {
+            "id": 3399065363,
+            "name": "Sprint Boots",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 31.7,
+            "winratePct": 46
+          },
+          {
+            "id": 3074274290,
+            "name": "Trophy Collector",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 26.1,
+            "winratePct": 47.4
           }
         ],
         "late": [
-          {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 55.8,
-            "winratePct": 55.8
-          },
           {
             "id": 3812615317,
             "name": "Arctic Blast",
@@ -1843,18 +1863,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 55.7,
-            "winratePct": 50.9
+            "pickPct": 50.2,
+            "winratePct": 48.4
           },
           {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
             "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 41.1,
-            "winratePct": 52.5
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 49.9,
+            "winratePct": 51.5
           },
           {
             "id": 3261353684,
@@ -1863,8 +1883,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 39.7,
-            "winratePct": 56
+            "pickPct": 37.4,
+            "winratePct": 51.2
+          },
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 33.8,
+            "winratePct": 48.1
           },
           {
             "id": 2081037738,
@@ -1873,24 +1903,30 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 36.2,
-            "winratePct": 53.2
+            "pickPct": 29.4,
+            "winratePct": 48.9
           },
           {
-            "id": 395944548,
-            "name": "Torment Pulse",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
             "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 31.5,
-            "winratePct": 53.1
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 28.7,
+            "winratePct": 53.7
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 49,
       "pickrate": 17.9,
       "matches": 2038107
+=======
+      "winrate": 48.3,
+      "pickrate": 1.4,
+      "matches": 1171707
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 81,
@@ -1917,7 +1953,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "690"
+          "value": "655"
         },
         {
           "label": "Velocidad",
@@ -2027,8 +2063,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 80.9,
-            "winratePct": 49.7
+            "pickPct": 74.1,
+            "winratePct": 48
           },
           {
             "id": 2829638276,
@@ -2037,28 +2073,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 66.3,
-            "winratePct": 49.9
-          },
-          {
-            "id": 1439347412,
-            "name": "Mystic Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 58.5,
-            "winratePct": 50.6
-          },
-          {
-            "id": 2064029594,
-            "name": "Opening Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 31.7,
-            "winratePct": 48.3
+            "pickPct": 63.2,
+            "winratePct": 48
           },
           {
             "id": 754480263,
@@ -2067,8 +2083,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30.4,
-            "winratePct": 51.2
+            "pickPct": 48.3,
+            "winratePct": 48.5
+          },
+          {
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 32.8,
+            "winratePct": 48.2
           },
           {
             "id": 1998374645,
@@ -2077,31 +2103,21 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 13.4,
-            "winratePct": 50.9
+            "pickPct": 31.6,
+            "winratePct": 49.4
+          },
+          {
+            "id": 1439347412,
+            "name": "Mystic Regeneration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 21,
+            "winratePct": 46.1
           }
         ],
         "mid": [
-          {
-            "id": 2947183272,
-            "name": "Radiant Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 62.2,
-            "winratePct": 49.5
-          },
-          {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 50.6,
-            "winratePct": 50.8
-          },
           {
             "id": 395944548,
             "name": "Torment Pulse",
@@ -2109,41 +2125,19 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 43.9,
-            "winratePct": 53.3
+            "pickPct": 50.4,
+            "winratePct": 49.9
           },
           {
-            "id": 2059712766,
-            "name": "Restorative Locket",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/restorative_locket.webp",
+            "id": 2603935618,
+            "name": "Healbane",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 38,
-            "winratePct": 51.6
+            "pickPct": 44.6,
+            "winratePct": 49.1
           },
-          {
-            "id": 1925087134,
-            "name": "Suppressor",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/suppressor.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 32.2,
-            "winratePct": 50.6
-          },
-          {
-            "id": 4139877411,
-            "name": "Extra Stamina",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 26.3,
-            "winratePct": 50
-          }
-        ],
-        "late": [
           {
             "id": 1193964439,
             "name": "Greater Expansion",
@@ -2151,48 +2145,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 48.5,
-            "winratePct": 49.6
-          },
-          {
-            "id": 3005970438,
-            "name": "Escalating Exposure",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 44.5,
-            "winratePct": 53.9
-          },
-          {
-            "id": 3028234315,
-            "name": "Witchmail",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/witchmail.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 32.9,
-            "winratePct": 54.9
-          },
-          {
-            "id": 2226497419,
-            "name": "Spiritual Overflow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 29.4,
-            "winratePct": 53.6
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 29.3,
-            "winratePct": 50.8
+            "pickPct": 37,
+            "winratePct": 50.7
           },
           {
             "id": 876563814,
@@ -2201,14 +2155,102 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.9,
-            "winratePct": 50
+            "pickPct": 33.6,
+            "winratePct": 48.6
+          },
+          {
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 28.6,
+            "winratePct": 48.5
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 24.9,
+            "winratePct": 46.6
+          }
+        ],
+        "late": [
+          {
+            "id": 3005970438,
+            "name": "Escalating Exposure",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 41.6,
+            "winratePct": 51.5
+          },
+          {
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 40.1,
+            "winratePct": 46.6
+          },
+          {
+            "id": 3028234315,
+            "name": "Witchmail",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/witchmail.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 30.7,
+            "winratePct": 51.4
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 30.6,
+            "winratePct": 47.8
+          },
+          {
+            "id": 2226497419,
+            "name": "Spiritual Overflow",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 29.6,
+            "winratePct": 50.5
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 29.3,
+            "winratePct": 51.2
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 49,
       "pickrate": 33.3,
       "matches": 3792346
+=======
+      "winrate": 47.6,
+      "pickrate": 2.6,
+      "matches": 2200252
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 78,
@@ -2235,7 +2277,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -2283,7 +2325,7 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/deadpack/deadpack_salvo.webp",
-          "cooldown": 25
+          "cooldown": 26
         },
         {
           "slot": 2,
@@ -2349,48 +2391,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 86.4,
-            "winratePct": 34.2
-          },
-          {
-            "id": 2064029594,
-            "name": "Opening Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 54.5,
-            "winratePct": 41.7
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 40.9,
-            "winratePct": 38.9
-          },
-          {
-            "id": 1976391348,
-            "name": "Cold Front",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/cold_front.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 34.1,
-            "winratePct": 20
-          },
-          {
-            "id": 3331811235,
-            "name": "Long Range",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 31.8,
-            "winratePct": 35.7
+            "pickPct": 83.8,
+            "winratePct": 53.9
           },
           {
             "id": 968099481,
@@ -2399,8 +2401,48 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 20.5,
-            "winratePct": 11.1
+            "pickPct": 54.9,
+            "winratePct": 53.5
+          },
+          {
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 48.7,
+            "winratePct": 55.1
+          },
+          {
+            "id": 1998374645,
+            "name": "Mystic Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 41.4,
+            "winratePct": 53.7
+          },
+          {
+            "id": 1672893796,
+            "name": "Grit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 40.9,
+            "winratePct": 54.4
+          },
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 28.8,
+            "winratePct": 54.8
           }
         ],
         "mid": [
@@ -2411,100 +2453,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 72.7,
-            "winratePct": 37.5
-          },
-          {
-            "id": 1998374645,
-            "name": "Mystic Burst",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 59.1,
-            "winratePct": 38.5
-          },
-          {
-            "id": 2152872419,
-            "name": "Sharpshooter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 59.1,
-            "winratePct": 26.9
-          },
-          {
-            "id": 968099481,
-            "name": "Extra Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 56.8,
-            "winratePct": 44
-          },
-          {
-            "id": 690458959,
-            "name": "Express Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 47.7,
-            "winratePct": 38.1
-          },
-          {
-            "id": 3331811235,
-            "name": "Long Range",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 45.5,
-            "winratePct": 40
-          }
-        ],
-        "late": [
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 50,
-            "winratePct": 31.8
-          },
-          {
-            "id": 690458959,
-            "name": "Express Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 43.2,
-            "winratePct": 36.8
-          },
-          {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 43.2,
-            "winratePct": 42.1
-          },
-          {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 36.4,
-            "winratePct": 56.3
+            "pickPct": 54.7,
+            "winratePct": 53.7
           },
           {
             "id": 2121044373,
@@ -2513,24 +2463,122 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 34.1,
-            "winratePct": 20
+            "pickPct": 52.9,
+            "winratePct": 55.5
           },
           {
-            "id": 876563814,
-            "name": "Spirit Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "id": 1644605047,
+            "name": "Reactive Barrier",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/reactive_barrier.webp",
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 31.8,
-            "winratePct": 35.7
+            "pickPct": 41.2,
+            "winratePct": 54.8
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 38.1,
+            "winratePct": 53.6
+          },
+          {
+            "id": 380806748,
+            "name": "Compress Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 32,
+            "winratePct": 54
+          },
+          {
+            "id": 1998374645,
+            "name": "Mystic Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 28.1,
+            "winratePct": 54.3
+          }
+        ],
+        "late": [
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 60.2,
+            "winratePct": 55.1
+          },
+          {
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 48.3,
+            "winratePct": 53.1
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 47.6,
+            "winratePct": 53.8
+          },
+          {
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 37.3,
+            "winratePct": 57.9
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 36.5,
+            "winratePct": 53.6
+          },
+          {
+            "id": 951866250,
+            "name": "Indomitable",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/indomitable.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 32.2,
+            "winratePct": 54.8
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 51,
       "pickrate": 26.2,
       "matches": 2963899
+=======
+      "winrate": 53.7,
+      "pickrate": 2,
+      "matches": 1740663
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 64,
@@ -2557,7 +2605,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "755"
+          "value": "715"
         },
         {
           "label": "Velocidad",
@@ -2667,8 +2715,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 60.2,
-            "winratePct": 50.8
+            "pickPct": 67.8,
+            "winratePct": 50.1
           },
           {
             "id": 98582110,
@@ -2677,28 +2725,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 59.7,
-            "winratePct": 52.9
-          },
-          {
-            "id": 1998374645,
-            "name": "Mystic Burst",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 39.5,
-            "winratePct": 51.1
-          },
-          {
-            "id": 1342610602,
-            "name": "Close Quarters",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 39.4,
-            "winratePct": 52.8
+            "pickPct": 61.3,
+            "winratePct": 51
           },
           {
             "id": 465043967,
@@ -2707,18 +2735,38 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 35.2,
-            "winratePct": 51.9
+            "pickPct": 46.8,
+            "winratePct": 50.6
           },
           {
-            "id": 668299740,
-            "name": "Rapid Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+            "id": 1342610602,
+            "name": "Close Quarters",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp",
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 19.7,
-            "winratePct": 52.9
+            "pickPct": 38.5,
+            "winratePct": 50.5
+          },
+          {
+            "id": 1998374645,
+            "name": "Mystic Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 36.2,
+            "winratePct": 49.7
+          },
+          {
+            "id": 3399065363,
+            "name": "Sprint Boots",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 19.2,
+            "winratePct": 51.7
           }
         ],
         "mid": [
@@ -2729,28 +2777,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 44.3,
-            "winratePct": 51.7
+            "pickPct": 50.8,
+            "winratePct": 51
           },
           {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 28.7,
-            "winratePct": 51.5
-          },
-          {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
+            "id": 26002154,
+            "name": "Melee Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 26.6,
-            "winratePct": 51.9
+            "pickPct": 33.4,
+            "winratePct": 51.4
           },
           {
             "id": 3585132399,
@@ -2759,8 +2797,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 26.5,
-            "winratePct": 55.3
+            "pickPct": 29.5,
+            "winratePct": 52.6
+          },
+          {
+            "id": 3399065363,
+            "name": "Sprint Boots",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 27.9,
+            "winratePct": 49.5
           },
           {
             "id": 3633614685,
@@ -2769,31 +2817,21 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 25.2,
-            "winratePct": 53.1
+            "pickPct": 26.3,
+            "winratePct": 50.3
           },
           {
-            "id": 3977876567,
-            "name": "Kinetic Dash",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/kinetic_dash.webp",
-            "slot": "weapon",
+            "id": 2447176615,
+            "name": "Enduring Speed",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
+            "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 24.8,
-            "winratePct": 51.1
+            "pickPct": 23.9,
+            "winratePct": 50.6
           }
         ],
         "late": [
-          {
-            "id": 2739107182,
-            "name": "Burst Fire",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 34.5,
-            "winratePct": 52.6
-          },
           {
             "id": 2481177645,
             "name": "Hunter's Aura",
@@ -2801,8 +2839,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 32.1,
-            "winratePct": 51.7
+            "pickPct": 36.7,
+            "winratePct": 50.4
           },
           {
             "id": 2121044373,
@@ -2811,8 +2849,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 29.7,
-            "winratePct": 49.7
+            "pickPct": 30.8,
+            "winratePct": 48.9
           },
           {
             "id": 2717651715,
@@ -2821,34 +2859,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 23,
-            "winratePct": 54
+            "pickPct": 24.6,
+            "winratePct": 53.5
           },
           {
-            "id": 1113837674,
-            "name": "Silencer",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/silencer.webp",
+            "id": 800008313,
+            "name": "Crushing Fists",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp",
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 19.5,
-            "winratePct": 60.5
+            "pickPct": 23.7,
+            "winratePct": 54.5
           },
           {
-            "id": 2095565695,
-            "name": "Point Blank",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp",
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 23.5,
+            "winratePct": 56.6
+          },
+          {
+            "id": 2739107182,
+            "name": "Burst Fire",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp",
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 18.2,
-            "winratePct": 50.6
+            "pickPct": 23.2,
+            "winratePct": 50.5
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 50,
       "pickrate": 40.9,
       "matches": 4653931
+=======
+      "winrate": 50.4,
+      "pickrate": 3.6,
+      "matches": 3057076
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 11,
@@ -2875,7 +2929,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "880"
+          "value": "830"
         },
         {
           "label": "Velocidad",
@@ -2980,18 +3034,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 72.3,
-            "winratePct": 52.3
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 49.4,
-            "winratePct": 52
+            "pickPct": 65.2,
+            "winratePct": 51.6
           },
           {
             "id": 2010028405,
@@ -3000,8 +3044,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 43.3,
-            "winratePct": 52
+            "pickPct": 38.1,
+            "winratePct": 51.6
           },
           {
             "id": 754480263,
@@ -3010,8 +3054,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30.9,
-            "winratePct": 52.2
+            "pickPct": 36.2,
+            "winratePct": 51.8
           },
           {
             "id": 3399065363,
@@ -3020,8 +3064,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 25.1,
-            "winratePct": 53.8
+            "pickPct": 32.4,
+            "winratePct": 51.7
+          },
+          {
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 29.2,
+            "winratePct": 50.6
           },
           {
             "id": 1998374645,
@@ -3030,8 +3084,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 22.3,
-            "winratePct": 52.6
+            "pickPct": 29.2,
+            "winratePct": 51.3
           }
         ],
         "mid": [
@@ -3042,18 +3096,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 50.6,
-            "winratePct": 52.9
-          },
-          {
-            "id": 754480263,
-            "name": "Mystic Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 42.5,
-            "winratePct": 52.3
+            "pickPct": 46.8,
+            "winratePct": 52.5
           },
           {
             "id": 380806748,
@@ -3062,28 +3106,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 38.3,
-            "winratePct": 52.4
+            "pickPct": 39.7,
+            "winratePct": 50.8
           },
           {
-            "id": 1763073141,
-            "name": "Recharging Rush",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 36.3,
-            "winratePct": 52.6
-          },
-          {
-            "id": 4053935515,
-            "name": "Headhunter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 26.4,
-            "winratePct": 52
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 37,
+            "winratePct": 51
           },
           {
             "id": 2951612397,
@@ -3092,8 +3126,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
+            "pickPct": 30,
+            "winratePct": 51.7
+          },
+          {
+            "id": 1763073141,
+            "name": "Recharging Rush",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
             "pickPct": 26.3,
-            "winratePct": 53.7
+            "winratePct": 52.3
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 24.1,
+            "winratePct": 52.2
           }
         ],
         "late": [
@@ -3104,18 +3158,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 54.2,
-            "winratePct": 52.2
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
             "pickPct": 50.5,
-            "winratePct": 52.6
+            "winratePct": 50.9
           },
           {
             "id": 915014646,
@@ -3124,18 +3168,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 44.1,
-            "winratePct": 53.8
+            "pickPct": 47.9,
+            "winratePct": 52
           },
           {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 41.6,
-            "winratePct": 53.1
+            "pickPct": 46.5,
+            "winratePct": 51
           },
           {
             "id": 677738769,
@@ -3144,24 +3188,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 41.5,
-            "winratePct": 55.3
+            "pickPct": 46.2,
+            "winratePct": 53.4
           },
           {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 24.1,
-            "winratePct": 50.3
+            "pickPct": 44.7,
+            "winratePct": 51.6
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 22.5,
+            "winratePct": 53
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 52,
       "pickrate": 24.4,
       "matches": 2773716
+=======
+      "winrate": 51.5,
+      "pickrate": 2.1,
+      "matches": 1784456
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 76,
@@ -3188,11 +3248,11 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
-          "value": "6.7"
+          "value": "6.5"
         },
         {
           "label": "Sprint",
@@ -3302,18 +3362,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 74.5,
-            "winratePct": 57.9
-          },
-          {
-            "id": 4139877411,
-            "name": "Extra Stamina",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 49.9,
-            "winratePct": 58.6
+            "pickPct": 81.2,
+            "winratePct": 58.2
           },
           {
             "id": 968099481,
@@ -3322,18 +3372,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 47.2,
-            "winratePct": 58.4
+            "pickPct": 61.4,
+            "winratePct": 58.2
           },
           {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 29.4,
-            "winratePct": 59.7
+            "id": 1672893796,
+            "name": "Grit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 40.8,
+            "winratePct": 59.6
+          },
+          {
+            "id": 4139877411,
+            "name": "Extra Stamina",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 39,
+            "winratePct": 58
           },
           {
             "id": 395867183,
@@ -3342,40 +3402,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.8,
-            "winratePct": 60.3
-          },
-          {
-            "id": 1150006784,
-            "name": "Arcane Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arcane_surge.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 25.4,
-            "winratePct": 60.3
-          }
-        ],
-        "mid": [
-          {
-            "id": 2951612397,
-            "name": "Duration Extender",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 37.3,
-            "winratePct": 59.2
-          },
-          {
-            "id": 876563814,
-            "name": "Spirit Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 29.3,
-            "winratePct": 58.3
+            "pickPct": 23.7,
+            "winratePct": 60
           },
           {
             "id": 7409189,
@@ -3384,80 +3412,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.5,
-            "winratePct": 57.2
+            "pickPct": 20.1,
+            "winratePct": 58.2
+          }
+        ],
+        "mid": [
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 42.8,
+            "winratePct": 58.9
           },
           {
-            "id": 2108215830,
-            "name": "Heroic Aura",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/heroic_aura.webp",
+            "id": 4139877411,
+            "name": "Extra Stamina",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 37.9,
+            "winratePct": 58.5
+          },
+          {
+            "id": 334300056,
+            "name": "Stamina Mastery",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 35.9,
+            "winratePct": 60.9
+          },
+          {
+            "id": 811521119,
+            "name": "Tesla Bullets",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/tesla_bullets.webp",
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 25.4,
-            "winratePct": 62
-          },
-          {
-            "id": 3970837787,
-            "name": "Enchanter's Emblem",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 24.1,
-            "winratePct": 59.1
-          },
-          {
-            "id": 380806748,
-            "name": "Compress Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 23.7,
+            "pickPct": 34.1,
             "winratePct": 59.2
-          }
-        ],
-        "late": [
-          {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 44.7,
-            "winratePct": 59.7
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 29.2,
-            "winratePct": 57.5
-          },
-          {
-            "id": 630839635,
-            "name": "Echo Shard",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/echo_shard.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 27.5,
-            "winratePct": 60.3
-          },
-          {
-            "id": 915014646,
-            "name": "Transcendent Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 27.5,
-            "winratePct": 58.7
           },
           {
             "id": 3696726732,
@@ -3466,24 +3464,92 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 26.2,
-            "winratePct": 55.9
+            "pickPct": 31,
+            "winratePct": 61.7
           },
           {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "id": 395867183,
+            "name": "Mystic Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/mystic_shot.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 29.6,
+            "winratePct": 58.4
+          }
+        ],
+        "late": [
+          {
+            "id": 3005970438,
+            "name": "Escalating Exposure",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
             "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 42.4,
+            "winratePct": 60.8
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 41.7,
+            "winratePct": 58.9
+          },
+          {
+            "id": 3696726732,
+            "name": "Toxic Bullets",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/toxic_bullets.webp",
+            "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 24.6,
-            "winratePct": 58.2
+            "pickPct": 33.7,
+            "winratePct": 56.4
+          },
+          {
+            "id": 2226497419,
+            "name": "Spiritual Overflow",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 31.3,
+            "winratePct": 61.1
+          },
+          {
+            "id": 876563814,
+            "name": "Spirit Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 29,
+            "winratePct": 59.3
+          },
+          {
+            "id": 334300056,
+            "name": "Stamina Mastery",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 27.7,
+            "winratePct": 55.9
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 57,
       "pickrate": 43.4,
       "matches": 4930941
+=======
+      "winrate": 57.2,
+      "pickrate": 3.6,
+      "matches": 3051779
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 17,
@@ -3510,7 +3576,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -3616,8 +3682,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 73.4,
-            "winratePct": 48.6
+            "pickPct": 80.6,
+            "winratePct": 48.8
           },
           {
             "id": 3776945997,
@@ -3626,28 +3692,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 66.8,
-            "winratePct": 48.5
-          },
-          {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 54.4,
-            "winratePct": 48.8
-          },
-          {
-            "id": 2064029594,
-            "name": "Opening Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 41.7,
-            "winratePct": 49.3
+            "pickPct": 79.7,
+            "winratePct": 48.7
           },
           {
             "id": 968099481,
@@ -3656,8 +3702,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 38.8,
-            "winratePct": 48.8
+            "pickPct": 50.2,
+            "winratePct": 49.2
+          },
+          {
+            "id": 3077079169,
+            "name": "High-Velocity Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 34.6,
+            "winratePct": 48.9
           },
           {
             "id": 7409189,
@@ -3666,8 +3722,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 19.7,
-            "winratePct": 49.1
+            "pickPct": 32.6,
+            "winratePct": 49.7
+          },
+          {
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 22.3,
+            "winratePct": 49.4
           }
         ],
         "mid": [
@@ -3678,28 +3744,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 58.8,
-            "winratePct": 48.1
-          },
-          {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 54,
+            "pickPct": 49.4,
             "winratePct": 48.4
-          },
-          {
-            "id": 3970837787,
-            "name": "Enchanter's Emblem",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 48.5,
-            "winratePct": 48.9
           },
           {
             "id": 2121044373,
@@ -3708,8 +3754,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 45.7,
-            "winratePct": 50.5
+            "pickPct": 48.5,
+            "winratePct": 50
           },
           {
             "id": 787198704,
@@ -3718,8 +3764,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 37.5,
-            "winratePct": 50.2
+            "pickPct": 47.4,
+            "winratePct": 49.9
+          },
+          {
+            "id": 3970837787,
+            "name": "Enchanter's Emblem",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 47.3,
+            "winratePct": 49.1
+          },
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 43.2,
+            "winratePct": 48.4
           },
           {
             "id": 4139877411,
@@ -3728,7 +3794,7 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 32.9,
+            "pickPct": 41.6,
             "winratePct": 49.2
           }
         ],
@@ -3740,8 +3806,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 64,
-            "winratePct": 50.3
+            "pickPct": 66.2,
+            "winratePct": 50
           },
           {
             "id": 343572757,
@@ -3750,8 +3816,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 49.2,
-            "winratePct": 54.8
+            "pickPct": 50.9,
+            "winratePct": 54
           },
           {
             "id": 3261353684,
@@ -3760,8 +3826,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 45.2,
-            "winratePct": 48.4
+            "pickPct": 48.5,
+            "winratePct": 49.2
           },
           {
             "id": 3577481646,
@@ -3770,8 +3836,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 45,
-            "winratePct": 55.4
+            "pickPct": 43.6,
+            "winratePct": 55.2
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 36.3,
+            "winratePct": 50.5
           },
           {
             "id": 787198704,
@@ -3780,24 +3856,20 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 42.2,
-            "winratePct": 47.2
-          },
-          {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 36.5,
-            "winratePct": 46
+            "pickPct": 36.1,
+            "winratePct": 47.6
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 48,
       "pickrate": 17.7,
       "matches": 2016039
+=======
+      "winrate": 48.1,
+      "pickrate": 1.6,
+      "matches": 1404804
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 13,
@@ -3824,7 +3896,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -3942,8 +4014,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 71.9,
-            "winratePct": 54.1
+            "pickPct": 77.4,
+            "winratePct": 54.4
           },
           {
             "id": 968099481,
@@ -3952,8 +4024,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 62.2,
-            "winratePct": 54.5
+            "pickPct": 62.1,
+            "winratePct": 54.7
           },
           {
             "id": 4104549924,
@@ -3962,7 +4034,17 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 61.6,
+            "pickPct": 59.2,
+            "winratePct": 55.1
+          },
+          {
+            "id": 3633614685,
+            "name": "Extra Health",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 37.5,
             "winratePct": 55.2
           },
           {
@@ -3972,8 +4054,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 36.6,
-            "winratePct": 56.5
+            "pickPct": 36.1,
+            "winratePct": 56.2
           },
           {
             "id": 1548066885,
@@ -3982,31 +4064,11 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 23.7,
-            "winratePct": 53.8
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 23.7,
-            "winratePct": 52.6
+            "pickPct": 26.1,
+            "winratePct": 54.7
           }
         ],
         "mid": [
-          {
-            "id": 499683006,
-            "name": "Bullet Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 48.2,
-            "winratePct": 54.5
-          },
           {
             "id": 1292979587,
             "name": "Surge of Power",
@@ -4014,8 +4076,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 45.4,
-            "winratePct": 56.1
+            "pickPct": 48.2,
+            "winratePct": 56
+          },
+          {
+            "id": 499683006,
+            "name": "Bullet Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 47.6,
+            "winratePct": 54.8
           },
           {
             "id": 2739107182,
@@ -4024,8 +4096,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 35.1,
-            "winratePct": 58.9
+            "pickPct": 39.3,
+            "winratePct": 58.1
+          },
+          {
+            "id": 3585132399,
+            "name": "Fortitude",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 36.3,
+            "winratePct": 56.5
           },
           {
             "id": 2971868509,
@@ -4034,28 +4116,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 31,
-            "winratePct": 56.9
+            "pickPct": 34.5,
+            "winratePct": 57.3
           },
           {
-            "id": 381961617,
-            "name": "Active Reload",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/active_reload.webp",
+            "id": 4104549924,
+            "name": "Swift Striker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 30.1,
-            "winratePct": 51
-          },
-          {
-            "id": 2356412290,
-            "name": "Titanic Magazine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 26.1,
-            "winratePct": 54.4
+            "pickPct": 27.2,
+            "winratePct": 53.2
           }
         ],
         "late": [
@@ -4066,48 +4138,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 46.4,
-            "winratePct": 57
-          },
-          {
-            "id": 1113837674,
-            "name": "Silencer",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/silencer.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 40.3,
-            "winratePct": 62.8
-          },
-          {
-            "id": 2739107182,
-            "name": "Burst Fire",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 40,
-            "winratePct": 52.1
-          },
-          {
-            "id": 1055679805,
-            "name": "Vampiric Burst",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 27.1,
-            "winratePct": 57.7
-          },
-          {
-            "id": 1282141666,
-            "name": "Siphon Bullets",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 24.6,
-            "winratePct": 62
+            "pickPct": 44.1,
+            "winratePct": 58
           },
           {
             "id": 710436191,
@@ -4116,14 +4148,60 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 22.2,
-            "winratePct": 56.4
+            "pickPct": 37.8,
+            "winratePct": 56.1
+          },
+          {
+            "id": 2739107182,
+            "name": "Burst Fire",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/burst_fire.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 35.2,
+            "winratePct": 52.7
+          },
+          {
+            "id": 1113837674,
+            "name": "Silencer",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/silencer.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 34.6,
+            "winratePct": 62.6
+          },
+          {
+            "id": 1055679805,
+            "name": "Vampiric Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 31.1,
+            "winratePct": 57.2
+          },
+          {
+            "id": 1396247347,
+            "name": "Lucky Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/lucky_shot.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 25,
+            "winratePct": 62.3
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 53,
       "pickrate": 45,
       "matches": 5121038
+=======
+      "winrate": 54,
+      "pickrate": 3.7,
+      "matches": 3139808
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 14,
@@ -4150,7 +4228,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -4255,8 +4333,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 84.5,
-            "winratePct": 47
+            "pickPct": 78.1,
+            "winratePct": 49.2
           },
           {
             "id": 2010028405,
@@ -4265,8 +4343,28 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 59.4,
-            "winratePct": 47
+            "pickPct": 56.2,
+            "winratePct": 48.7
+          },
+          {
+            "id": 1235347618,
+            "name": "Battle Vest",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 23.6,
+            "winratePct": 51.4
+          },
+          {
+            "id": 3862866912,
+            "name": "Restorative Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 22.4,
+            "winratePct": 49.2
           },
           {
             "id": 968099481,
@@ -4275,38 +4373,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 45.4,
-            "winratePct": 46.4
+            "pickPct": 21.3,
+            "winratePct": 47.7
           },
           {
-            "id": 3633614685,
-            "name": "Extra Health",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
-            "slot": "vitality",
+            "id": 3077079169,
+            "name": "High-Velocity Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+            "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 25.7,
-            "winratePct": 48
-          },
-          {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 25.3,
-            "winratePct": 46.8
-          },
-          {
-            "id": 4139877411,
-            "name": "Extra Stamina",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 13.8,
-            "winratePct": 45.9
+            "pickPct": 17.2,
+            "winratePct": 49.6
           }
         ],
         "mid": [
@@ -4317,8 +4395,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 53.3,
-            "winratePct": 46.6
+            "pickPct": 66.9,
+            "winratePct": 49.1
           },
           {
             "id": 1763073141,
@@ -4327,38 +4405,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 40.2,
-            "winratePct": 47.1
+            "pickPct": 46.7,
+            "winratePct": 49.4
           },
           {
-            "id": 4139877411,
-            "name": "Extra Stamina",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 39.1,
-            "winratePct": 47.8
-          },
-          {
-            "id": 4053935515,
-            "name": "Headhunter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
+            "id": 2152872419,
+            "name": "Sharpshooter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp",
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 35.7,
-            "winratePct": 46.8
-          },
-          {
-            "id": 334300056,
-            "name": "Stamina Mastery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 29.1,
-            "winratePct": 50.4
+            "pickPct": 37.6,
+            "winratePct": 51.7
           },
           {
             "id": 4104549924,
@@ -4367,8 +4425,28 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 27,
-            "winratePct": 47.5
+            "pickPct": 37,
+            "winratePct": 51.4
+          },
+          {
+            "id": 2971868509,
+            "name": "Bullet Resist Shredder",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/bullet_resist_shredder.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 35.7,
+            "winratePct": 50.4
+          },
+          {
+            "id": 4053935515,
+            "name": "Headhunter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 32.7,
+            "winratePct": 49
           }
         ],
         "late": [
@@ -4379,64 +4457,70 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 48.7,
-            "winratePct": 46.6
+            "pickPct": 36,
+            "winratePct": 48.8
           },
           {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
+            "id": 1396247347,
+            "name": "Lucky Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/lucky_shot.webp",
+            "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 37.1,
-            "winratePct": 49.6
+            "pickPct": 29.5,
+            "winratePct": 55.1
           },
           {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
+            "id": 365620721,
+            "name": "Glass Cannon",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/glass_cannon.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 26.9,
+            "winratePct": 54.3
+          },
+          {
+            "id": 2356412290,
+            "name": "Titanic Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 26.3,
+            "winratePct": 48.7
+          },
+          {
+            "id": 3884003354,
+            "name": "Crippling Headshot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crippling_headshot.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 24.7,
+            "winratePct": 53.2
+          },
+          {
+            "id": 2152872419,
+            "name": "Sharpshooter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/sharp_shooter.webp",
+            "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 37.1,
+            "pickPct": 22,
             "winratePct": 46.7
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 31.5,
-            "winratePct": 48.6
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 30.4,
-            "winratePct": 48.4
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 27.5,
-            "winratePct": 47.7
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 47,
       "pickrate": 20.7,
       "matches": 2356161
+=======
+      "winrate": 48.4,
+      "pickrate": 1.9,
+      "matches": 1645264
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 1,
@@ -4463,7 +4547,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "830"
+          "value": "785"
         },
         {
           "label": "Velocidad",
@@ -4573,18 +4657,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 68.3,
-            "winratePct": 50.5
-          },
-          {
-            "id": 668299740,
-            "name": "Rapid Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 66.8,
-            "winratePct": 49.9
+            "pickPct": 68.1,
+            "winratePct": 49.1
           },
           {
             "id": 7409189,
@@ -4593,8 +4667,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 62.3,
-            "winratePct": 50.8
+            "pickPct": 62.8,
+            "winratePct": 49.7
           },
           {
             "id": 1548066885,
@@ -4603,8 +4677,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 60.3,
-            "winratePct": 50.5
+            "pickPct": 58.2,
+            "winratePct": 48.8
+          },
+          {
+            "id": 668299740,
+            "name": "Rapid Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 57,
+            "winratePct": 49.1
           },
           {
             "id": 4104549924,
@@ -4613,8 +4697,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 31.7,
-            "winratePct": 51
+            "pickPct": 25.9,
+            "winratePct": 50.3
           },
           {
             "id": 2356412290,
@@ -4623,8 +4707,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 22.9,
-            "winratePct": 51.4
+            "pickPct": 23.6,
+            "winratePct": 49.8
           }
         ],
         "mid": [
@@ -4635,8 +4719,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 63.7,
-            "winratePct": 50.8
+            "pickPct": 59.8,
+            "winratePct": 49.6
           },
           {
             "id": 2951612397,
@@ -4645,8 +4729,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 53.3,
-            "winratePct": 50.5
+            "pickPct": 52,
+            "winratePct": 49.3
           },
           {
             "id": 2081037738,
@@ -4655,8 +4739,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 49.3,
-            "winratePct": 51.5
+            "pickPct": 48.1,
+            "winratePct": 50.1
           },
           {
             "id": 2356412290,
@@ -4665,18 +4749,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 47.4,
-            "winratePct": 49.7
-          },
-          {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 38.9,
-            "winratePct": 50.8
+            "pickPct": 42.9,
+            "winratePct": 48.7
           },
           {
             "id": 3696726732,
@@ -4685,8 +4759,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 31.9,
-            "winratePct": 53.2
+            "pickPct": 40.8,
+            "winratePct": 50.7
+          },
+          {
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 32.6,
+            "winratePct": 51.7
           }
         ],
         "late": [
@@ -4697,28 +4781,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 61,
-            "winratePct": 53.7
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 49.3,
-            "winratePct": 50.4
-          },
-          {
-            "id": 2226497419,
-            "name": "Spiritual Overflow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 47,
-            "winratePct": 53.4
+            "pickPct": 54.3,
+            "winratePct": 51.6
           },
           {
             "id": 2519598785,
@@ -4727,8 +4791,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 46.9,
-            "winratePct": 54.3
+            "pickPct": 48.7,
+            "winratePct": 52.2
+          },
+          {
+            "id": 2226497419,
+            "name": "Spiritual Overflow",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 44.7,
+            "winratePct": 51.6
+          },
+          {
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 41.3,
+            "winratePct": 48.5
           },
           {
             "id": 2480592370,
@@ -4737,8 +4821,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 42.2,
-            "winratePct": 54.2
+            "pickPct": 32.6,
+            "winratePct": 53.1
           },
           {
             "id": 3696726732,
@@ -4747,14 +4831,20 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 36.3,
-            "winratePct": 48.1
+            "pickPct": 29.9,
+            "winratePct": 46.8
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 49,
       "pickrate": 38.9,
       "matches": 4431723
+=======
+      "winrate": 48.8,
+      "pickrate": 3,
+      "matches": 2583048
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 20,
@@ -4781,7 +4871,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "755"
+          "value": "715"
         },
         {
           "label": "Velocidad",
@@ -4853,7 +4943,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 3,
-              "text": "+0.75 s de duración del aturdimiento y escalado espiritual de daño aumentado"
+              "text": "-25s Cooldown and increased Damage spirit scaling"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
@@ -4867,11 +4957,11 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 1,
-              "text": "Al dejar de volar, 300 de barrera para Hiedra y el aliado que aumenta con el poder espiritual"
+              "text": "+32% Slow for 3s on enemies hit"
             },
             {
               "tier": 2,
-              "text": "+32 % de ralentización durante 3 s en los enemigos alcanzados"
+              "text": "On Fly End : 300 Barrier to Hiedra and ally that scales with Spirit"
             },
             {
               "tier": 3,
@@ -4891,8 +4981,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 63.1,
-            "winratePct": 52.3
+            "pickPct": 67.8,
+            "winratePct": 51.9
           },
           {
             "id": 2356412290,
@@ -4901,38 +4991,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 55.4,
-            "winratePct": 52.6
-          },
-          {
-            "id": 3776945997,
-            "name": "Extra Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 33.1,
-            "winratePct": 52.3
-          },
-          {
-            "id": 754480263,
-            "name": "Mystic Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 20.5,
-            "winratePct": 53
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 20.1,
-            "winratePct": 52.7
+            "pickPct": 55.5,
+            "winratePct": 52.2
           },
           {
             "id": 1009965641,
@@ -4941,8 +5001,38 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 18.7,
-            "winratePct": 52.2
+            "pickPct": 26.3,
+            "winratePct": 51.2
+          },
+          {
+            "id": 3776945997,
+            "name": "Extra Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 23.1,
+            "winratePct": 52.4
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 19.4,
+            "winratePct": 52.4
+          },
+          {
+            "id": 811521119,
+            "name": "Tesla Bullets",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/tesla_bullets.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 16,
+            "winratePct": 56.7
           }
         ],
         "mid": [
@@ -4953,38 +5043,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 50.2,
-            "winratePct": 52
-          },
-          {
-            "id": 754480263,
-            "name": "Mystic Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 29.4,
-            "winratePct": 54
-          },
-          {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 26,
-            "winratePct": 54.6
-          },
-          {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 26,
-            "winratePct": 53.2
+            "pickPct": 49.5,
+            "winratePct": 51.2
           },
           {
             "id": 710436191,
@@ -4993,18 +5053,48 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 22.7,
-            "winratePct": 55.4
+            "pickPct": 32.2,
+            "winratePct": 54.1
           },
           {
-            "id": 1102081447,
-            "name": "Mystic Slow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp",
-            "slot": "spirit",
+            "id": 381961617,
+            "name": "Active Reload",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/active_reload.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 21.9,
-            "winratePct": 54.1
+            "pickPct": 30.8,
+            "winratePct": 52.7
+          },
+          {
+            "id": 2566692615,
+            "name": "Healing Booster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 28.5,
+            "winratePct": 53.2
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 23,
+            "winratePct": 52.5
+          },
+          {
+            "id": 2603935618,
+            "name": "Healbane",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 22,
+            "winratePct": 53.4
           }
         ],
         "late": [
@@ -5015,18 +5105,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 45.3,
-            "winratePct": 54.2
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 30.7,
-            "winratePct": 52.6
+            "pickPct": 33.2,
+            "winratePct": 52.8
           },
           {
             "id": 1427630806,
@@ -5035,18 +5115,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 28.1,
-            "winratePct": 56.1
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 27.6,
-            "winratePct": 56.3
+            "pickPct": 32.2,
+            "winratePct": 55.2
           },
           {
             "id": 710436191,
@@ -5055,24 +5125,50 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 27,
-            "winratePct": 51.7
+            "pickPct": 23.4,
+            "winratePct": 50.3
           },
           {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "id": 3005970438,
+            "name": "Escalating Exposure",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 22.3,
+            "winratePct": 56.2
+          },
+          {
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 24.7,
-            "winratePct": 55.2
+            "pickPct": 21.8,
+            "winratePct": 54.2
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 21.5,
+            "winratePct": 55.5
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 53,
       "pickrate": 22.8,
       "matches": 2597508
+=======
+      "winrate": 52.1,
+      "pickrate": 1.9,
+      "matches": 1578896
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 12,
@@ -5099,11 +5195,11 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "880"
+          "value": "830"
         },
         {
           "label": "Velocidad",
-          "value": "6.7"
+          "value": "6.5"
         },
         {
           "label": "Sprint",
@@ -5161,7 +5257,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+35 % de Espíritu y +20 de Espíritu para Kelvin al estar en la Senda Helada"
+              "text": "+30 % de Espíritu y +20 de Espíritu para Kelvin al estar en la Senda Helada"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
@@ -5187,7 +5283,7 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
-          "cooldown": 28
+          "cooldown": 29
         },
         {
           "slot": 4,
@@ -5211,14 +5307,24 @@ const deadlockHeroesData = {
       "popularItems": {
         "early": [
           {
+            "id": 968099481,
+            "name": "Extra Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 71.8,
+            "winratePct": 56.7
+          },
+          {
             "id": 3776945997,
             "name": "Extra Charge",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 66,
-            "winratePct": 54.9
+            "pickPct": 69.6,
+            "winratePct": 56.8
           },
           {
             "id": 2829638276,
@@ -5227,100 +5333,28 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 57.6,
-            "winratePct": 54.7
+            "pickPct": 36,
+            "winratePct": 54.8
           },
           {
-            "id": 968099481,
-            "name": "Extra Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "id": 3399065363,
+            "name": "Sprint Boots",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 31.9,
+            "winratePct": 58
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 49.1,
-            "winratePct": 55.3
-          },
-          {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 28,
-            "winratePct": 52.1
-          },
-          {
-            "id": 2064029594,
-            "name": "Opening Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 23.8,
-            "winratePct": 51.8
-          },
-          {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 20.1,
-            "winratePct": 55.4
-          }
-        ],
-        "mid": [
-          {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 50.2,
-            "winratePct": 54.4
-          },
-          {
-            "id": 2081037738,
-            "name": "Mystic Vulnerability",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 39.8,
-            "winratePct": 57.3
-          },
-          {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 35.3,
-            "winratePct": 54.4
-          },
-          {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 35.2,
-            "winratePct": 56.3
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 34.9,
-            "winratePct": 57.1
+            "pickPct": 23,
+            "winratePct": 56.8
           },
           {
             "id": 3074274290,
@@ -5329,8 +5363,70 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 30.4,
-            "winratePct": 54.4
+            "pickPct": 22.6,
+            "winratePct": 59.7
+          }
+        ],
+        "mid": [
+          {
+            "id": 2603935618,
+            "name": "Healbane",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 46.9,
+            "winratePct": 58.3
+          },
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 46.6,
+            "winratePct": 56.9
+          },
+          {
+            "id": 2081037738,
+            "name": "Mystic Vulnerability",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 43.7,
+            "winratePct": 59.1
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 37.8,
+            "winratePct": 56.9
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 34.6,
+            "winratePct": 58.6
+          },
+          {
+            "id": 2951612397,
+            "name": "Duration Extender",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 31.1,
+            "winratePct": 57.6
           }
         ],
         "late": [
@@ -5341,8 +5437,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 60.7,
-            "winratePct": 58.4
+            "pickPct": 59.2,
+            "winratePct": 59.4
           },
           {
             "id": 3005970438,
@@ -5351,18 +5447,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 53.2,
-            "winratePct": 57.7
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 45.3,
-            "winratePct": 57.9
+            "pickPct": 55.2,
+            "winratePct": 59.5
           },
           {
             "id": 1193964439,
@@ -5371,8 +5457,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 45.2,
-            "winratePct": 57.5
+            "pickPct": 51.7,
+            "winratePct": 58.3
           },
           {
             "id": 2717651715,
@@ -5381,8 +5467,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 40.5,
-            "winratePct": 59.1
+            "pickPct": 47.1,
+            "winratePct": 58.6
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 45.5,
+            "winratePct": 58.5
           },
           {
             "id": 343572757,
@@ -5391,14 +5487,20 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 36.3,
-            "winratePct": 62.9
+            "pickPct": 39.4,
+            "winratePct": 62.7
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 55,
       "pickrate": 15.4,
       "matches": 1759703
+=======
+      "winrate": 55.6,
+      "pickrate": 1.4,
+      "matches": 1204193
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 4,
@@ -5425,7 +5527,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "880"
+          "value": "830"
         },
         {
           "label": "Velocidad",
@@ -5461,7 +5563,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 2,
-              "text": "+2 m de radio y +50.0 de daño"
+              "text": "+2 m de radio y +45.0 de daño"
             },
             {
               "tier": 3,
@@ -5525,34 +5627,14 @@ const deadlockHeroesData = {
       "popularItems": {
         "early": [
           {
-            "id": 1439347412,
-            "name": "Mystic Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 76.6,
-            "winratePct": 54.6
-          },
-          {
             "id": 1998374645,
             "name": "Mystic Burst",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 74.8,
-            "winratePct": 55.1
-          },
-          {
-            "id": 968099481,
-            "name": "Extra Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 49.2,
-            "winratePct": 56.4
+            "pickPct": 84.1,
+            "winratePct": 57.4
           },
           {
             "id": 754480263,
@@ -5561,8 +5643,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 48.9,
-            "winratePct": 56.8
+            "pickPct": 74.3,
+            "winratePct": 58.1
           },
           {
             "id": 2829638276,
@@ -5571,31 +5653,41 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 45.9,
-            "winratePct": 52.3
+            "pickPct": 51.4,
+            "winratePct": 57.9
           },
           {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
-            "slot": "vitality",
+            "id": 968099481,
+            "name": "Extra Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 26.6,
-            "winratePct": 56.6
+            "pickPct": 44.1,
+            "winratePct": 56.5
+          },
+          {
+            "id": 1439347412,
+            "name": "Mystic Regeneration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 34.7,
+            "winratePct": 53.8
+          },
+          {
+            "id": 1009965641,
+            "name": "Monster Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/monster_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 28.1,
+            "winratePct": 58.8
           }
         ],
         "mid": [
-          {
-            "id": 2947183272,
-            "name": "Radiant Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 69.6,
-            "winratePct": 54.6
-          },
           {
             "id": 876563814,
             "name": "Spirit Lifesteal",
@@ -5603,28 +5695,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 49,
-            "winratePct": 55.9
-          },
-          {
-            "id": 2447176615,
-            "name": "Enduring Speed",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 40.5,
-            "winratePct": 57.2
-          },
-          {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 39.5,
-            "winratePct": 57.9
+            "pickPct": 68.8,
+            "winratePct": 57.6
           },
           {
             "id": 380806748,
@@ -5633,18 +5705,48 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 38.1,
-            "winratePct": 57.6
+            "pickPct": 53.7,
+            "winratePct": 58.4
           },
           {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 53.4,
+            "winratePct": 59.3
+          },
+          {
+            "id": 2081037738,
+            "name": "Mystic Vulnerability",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 48.2,
+            "winratePct": 58.8
+          },
+          {
+            "id": 2603935618,
+            "name": "Healbane",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 31,
-            "winratePct": 52.5
+            "pickPct": 37.2,
+            "winratePct": 59.8
+          },
+          {
+            "id": 3970837787,
+            "name": "Enchanter's Emblem",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 35.1,
+            "winratePct": 60.4
           }
         ],
         "late": [
@@ -5655,8 +5757,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 43.3,
-            "winratePct": 58.7
+            "pickPct": 52.9,
+            "winratePct": 58.6
           },
           {
             "id": 1193964439,
@@ -5665,38 +5767,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 37.6,
-            "winratePct": 56.5
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 34.6,
-            "winratePct": 55
-          },
-          {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 33.9,
-            "winratePct": 58.2
-          },
-          {
-            "id": 865846625,
-            "name": "Leech",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 31.7,
-            "winratePct": 55
+            "pickPct": 50.5,
+            "winratePct": 57.4
           },
           {
             "id": 343572757,
@@ -5705,14 +5777,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 31.4,
-            "winratePct": 60.9
+            "pickPct": 48.4,
+            "winratePct": 61.4
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 41.9,
+            "winratePct": 59.1
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 41.2,
+            "winratePct": 56.2
+          },
+          {
+            "id": 3577481646,
+            "name": "Mystic Reverb",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reverb.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 41,
+            "winratePct": 59.1
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 53,
       "pickrate": 27.3,
       "matches": 3105166
+=======
+      "winrate": 55.2,
+      "pickrate": 2.9,
+      "matches": 2513187
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 31,
@@ -5739,7 +5847,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -5849,18 +5957,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 88,
-            "winratePct": 51
-          },
-          {
-            "id": 2010028405,
-            "name": "Headshot Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 69.8,
-            "winratePct": 50.5
+            "pickPct": 86.3,
+            "winratePct": 51.5
           },
           {
             "id": 968099481,
@@ -5869,8 +5967,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 69.5,
-            "winratePct": 50.9
+            "pickPct": 73.2,
+            "winratePct": 51.2
+          },
+          {
+            "id": 2010028405,
+            "name": "Headshot Booster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 56.5,
+            "winratePct": 51.2
           },
           {
             "id": 3776945997,
@@ -5879,8 +5987,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 44.8,
-            "winratePct": 52
+            "pickPct": 52.1,
+            "winratePct": 52.4
           },
           {
             "id": 84321454,
@@ -5889,8 +5997,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 41.4,
-            "winratePct": 52
+            "pickPct": 37.8,
+            "winratePct": 53.3
           },
           {
             "id": 7409189,
@@ -5899,21 +6007,11 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 22.9,
-            "winratePct": 51.7
+            "pickPct": 32,
+            "winratePct": 52.4
           }
         ],
         "mid": [
-          {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 53.1,
-            "winratePct": 50.4
-          },
           {
             "id": 4139877411,
             "name": "Extra Stamina",
@@ -5921,100 +6019,38 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 49.8,
-            "winratePct": 51.2
-          },
-          {
-            "id": 4053935515,
-            "name": "Headhunter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 47.5,
-            "winratePct": 52.1
-          },
-          {
-            "id": 3776945997,
-            "name": "Extra Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 44.7,
-            "winratePct": 50.1
-          },
-          {
-            "id": 395867183,
-            "name": "Mystic Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/mystic_shot.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 43.1,
-            "winratePct": 51.9
-          },
-          {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 42,
-            "winratePct": 53.2
-          }
-        ],
-        "late": [
-          {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 58.5,
+            "pickPct": 54.6,
             "winratePct": 51.7
           },
           {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 57.1,
-            "winratePct": 53
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 49.8,
-            "winratePct": 52
-          },
-          {
             "id": 2121044373,
             "name": "Tankbuster",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 47.5,
-            "winratePct": 49.6
+            "pickPct": 54.6,
+            "winratePct": 53
           },
           {
-            "id": 343572757,
-            "name": "Spirit Burn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
             "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 46,
-            "winratePct": 57.9
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 51.8,
+            "winratePct": 51.9
+          },
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 51.7,
+            "winratePct": 50.8
           },
           {
             "id": 334300056,
@@ -6023,14 +6059,92 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 35.6,
-            "winratePct": 50.5
+            "pickPct": 46.1,
+            "winratePct": 53.6
+          },
+          {
+            "id": 3776945997,
+            "name": "Extra Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 37,
+            "winratePct": 50.2
+          }
+        ],
+        "late": [
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 60.1,
+            "winratePct": 52.8
+          },
+          {
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 53.9,
+            "winratePct": 51
+          },
+          {
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 44.9,
+            "winratePct": 57.3
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 44.7,
+            "winratePct": 51.6
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 37.4,
+            "winratePct": 52.6
+          },
+          {
+            "id": 3577481646,
+            "name": "Mystic Reverb",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reverb.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 35.8,
+            "winratePct": 58.8
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 51,
       "pickrate": 34.6,
       "matches": 3941790
+=======
+      "winrate": 51.4,
+      "pickrate": 2.7,
+      "matches": 2340410
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 8,
@@ -6057,7 +6171,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -6179,8 +6293,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 56.4,
-            "winratePct": 50
+            "pickPct": 69.7,
+            "winratePct": 51.3
           },
           {
             "id": 1009965641,
@@ -6189,18 +6303,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 43,
-            "winratePct": 49
-          },
-          {
-            "id": 2407033488,
-            "name": "Intensifying Magazine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/intensifying_magazine.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 38.5,
-            "winratePct": 50.3
+            "pickPct": 44.7,
+            "winratePct": 50.2
           },
           {
             "id": 754480263,
@@ -6209,8 +6313,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 21.4,
-            "winratePct": 50.7
+            "pickPct": 30.1,
+            "winratePct": 51.2
+          },
+          {
+            "id": 2407033488,
+            "name": "Intensifying Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/intensifying_magazine.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 27.1,
+            "winratePct": 51.5
+          },
+          {
+            "id": 968099481,
+            "name": "Extra Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 23.7,
+            "winratePct": 50.9
           },
           {
             "id": 4139877411,
@@ -6219,18 +6343,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 17.3,
-            "winratePct": 49.8
-          },
-          {
-            "id": 1548066885,
-            "name": "Extended Magazine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 16.6,
-            "winratePct": 46.5
+            "pickPct": 22.3,
+            "winratePct": 52.6
           }
         ],
         "mid": [
@@ -6241,8 +6355,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 36.6,
-            "winratePct": 52.3
+            "pickPct": 46.2,
+            "winratePct": 53.1
           },
           {
             "id": 380806748,
@@ -6251,18 +6365,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 31.3,
-            "winratePct": 50
-          },
-          {
-            "id": 1102081447,
-            "name": "Mystic Slow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 30.6,
-            "winratePct": 51
+            "pickPct": 39.4,
+            "winratePct": 51.8
           },
           {
             "id": 754480263,
@@ -6271,28 +6375,38 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 29.1,
-            "winratePct": 50.3
+            "pickPct": 30.4,
+            "winratePct": 51.8
           },
           {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-            "slot": "vitality",
+            "id": 1102081447,
+            "name": "Mystic Slow",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp",
+            "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 26.7,
-            "winratePct": 52.7
+            "pickPct": 29.5,
+            "winratePct": 53.2
           },
           {
-            "id": 2108215830,
-            "name": "Heroic Aura",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/heroic_aura.webp",
-            "slot": "weapon",
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 28.1,
+            "winratePct": 50.2
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 26.6,
-            "winratePct": 53.6
+            "pickPct": 27.7,
+            "winratePct": 51.5
           }
         ],
         "late": [
@@ -6303,8 +6417,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 46.2,
-            "winratePct": 53.2
+            "pickPct": 48.7,
+            "winratePct": 54
           },
           {
             "id": 3261353684,
@@ -6313,18 +6427,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 39.5,
-            "winratePct": 50.5
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 36.5,
-            "winratePct": 49.4
+            "pickPct": 37.2,
+            "winratePct": 51.5
           },
           {
             "id": 1193964439,
@@ -6333,8 +6437,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 31.8,
-            "winratePct": 51.8
+            "pickPct": 37.1,
+            "winratePct": 52
           },
           {
             "id": 2519598785,
@@ -6343,8 +6447,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 27.3,
-            "winratePct": 54.2
+            "pickPct": 36.2,
+            "winratePct": 53.2
           },
           {
             "id": 915014646,
@@ -6353,14 +6457,30 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 26,
-            "winratePct": 50.6
+            "pickPct": 36.1,
+            "winratePct": 51.3
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 31,
+            "winratePct": 50.8
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 49,
       "pickrate": 14.3,
       "matches": 1629143
+=======
+      "winrate": 50.6,
+      "pickrate": 1.3,
+      "matches": 1088960
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 63,
@@ -6387,7 +6507,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "660"
+          "value": "630"
         },
         {
           "label": "Velocidad",
@@ -6411,7 +6531,7 @@ const deadlockHeroesData = {
         },
         {
           "label": "Regen. salud",
-          "value": "2"
+          "value": "1.5"
         }
       ],
       "abilities": [
@@ -6445,7 +6565,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+1 relanzamiento y +4 m de alcance"
+              "text": "+1 relanzamiento y +3 m de alcance"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/vampirebat/vampirebat_sanguine_retreat.webp",
@@ -6463,7 +6583,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 2,
-              "text": "+3.0 de daño espiritual por bala y +45.0 de daño adicional"
+              "text": "+3.0 Spirit Damage per Bullet & +45.0 Bonus Damage with increased Spirit scaling"
             },
             {
               "tier": 3,
@@ -6497,8 +6617,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 90.8,
-            "winratePct": 45.3
+            "pickPct": 87.6,
+            "winratePct": 45.1
           },
           {
             "id": 1998374645,
@@ -6507,8 +6627,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 86.7,
-            "winratePct": 45.5
+            "pickPct": 82.4,
+            "winratePct": 45.3
           },
           {
             "id": 84321454,
@@ -6517,7 +6637,7 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 58.7,
+            "pickPct": 48.9,
             "winratePct": 47
           },
           {
@@ -6527,18 +6647,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 35.8,
-            "winratePct": 46.2
-          },
-          {
-            "id": 4139877411,
-            "name": "Extra Stamina",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 25.9,
-            "winratePct": 45.3
+            "pickPct": 43.8,
+            "winratePct": 46.4
           },
           {
             "id": 754480263,
@@ -6547,11 +6657,9 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 22.7,
-            "winratePct": 47.4
-          }
-        ],
-        "mid": [
+            "pickPct": 41.2,
+            "winratePct": 46.6
+          },
           {
             "id": 4139877411,
             "name": "Extra Stamina",
@@ -6559,8 +6667,20 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 60.2,
-            "winratePct": 45.4
+            "pickPct": 25,
+            "winratePct": 46.2
+          }
+        ],
+        "mid": [
+          {
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 60.6,
+            "winratePct": 46.4
           },
           {
             "id": 334300056,
@@ -6569,8 +6689,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 55.5,
-            "winratePct": 47.3
+            "pickPct": 59.6,
+            "winratePct": 46.5
+          },
+          {
+            "id": 4139877411,
+            "name": "Extra Stamina",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 58.8,
+            "winratePct": 44.7
           },
           {
             "id": 7409189,
@@ -6579,38 +6709,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 51.3,
-            "winratePct": 44.9
+            "pickPct": 43.8,
+            "winratePct": 43.9
           },
           {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "id": 1144549437,
+            "name": "Spirit Shredder",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spirit_shredder_bullets.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 33.5,
+            "winratePct": 45.6
+          },
+          {
+            "id": 84321454,
+            "name": "Quicksilver Reload",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp",
             "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 50.1,
-            "winratePct": 47.4
-          },
-          {
-            "id": 754480263,
-            "name": "Mystic Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 38.4,
-            "winratePct": 45
-          },
-          {
-            "id": 3731635960,
-            "name": "Dispel Magic",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/debuff_remover.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 36.6,
-            "winratePct": 47.7
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 32,
+            "winratePct": 42.8
           }
         ],
         "late": [
@@ -6621,8 +6741,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 66.7,
-            "winratePct": 46.3
+            "pickPct": 61,
+            "winratePct": 46.4
           },
           {
             "id": 343572757,
@@ -6631,8 +6751,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 58.7,
-            "winratePct": 51.1
+            "pickPct": 53,
+            "winratePct": 50.1
           },
           {
             "id": 3261353684,
@@ -6641,28 +6761,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 46.4,
-            "winratePct": 47.8
-          },
-          {
-            "id": 4075861416,
-            "name": "Spirit Rend",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spellslinger_headshots.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 40.8,
-            "winratePct": 47.2
-          },
-          {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 36.9,
-            "winratePct": 43.1
+            "pickPct": 47.3,
+            "winratePct": 46
           },
           {
             "id": 1193964439,
@@ -6671,14 +6771,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 33.3,
-            "winratePct": 47.6
+            "pickPct": 43.5,
+            "winratePct": 46.6
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 36.9,
+            "winratePct": 48.4
+          },
+          {
+            "id": 4075861416,
+            "name": "Spirit Rend",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spellslinger_headshots.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 34.3,
+            "winratePct": 46
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 45,
       "pickrate": 39.8,
       "matches": 4526851
+=======
+      "winrate": 44.8,
+      "pickrate": 3.1,
+      "matches": 2668692
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 52,
@@ -6705,7 +6831,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -6799,7 +6925,7 @@ const deadlockHeroesData = {
           "slot": 4,
           "name": "Traveler",
           "className": "mirage_teleport",
-          "description": "Elige una ubicación del minimapa como objetivo para teletransportarte a ese punto tras un breve retraso. Si recibes daño o quedas aturdido/⁠⁠a, inmovilizado/⁠⁠a, dormido/a⁠⁠ o con el movimiento silenciado durante la espera, el teletransporte se interrumpe. Tras teletransportarte, obtienes una barrera.",
+          "description": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted. After teleporting, gain a Barrier. to target your base's healing area.",
           "upgrades": [
             {
               "tier": 1,
@@ -6823,8 +6949,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 80.1,
-            "winratePct": 45.4
+            "pickPct": 77.3,
+            "winratePct": 43.3
           },
           {
             "id": 1009965641,
@@ -6833,18 +6959,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 36.1,
-            "winratePct": 44.9
-          },
-          {
-            "id": 1925087134,
-            "name": "Suppressor",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/suppressor.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 27.7,
-            "winratePct": 46
+            "pickPct": 34.3,
+            "winratePct": 42.9
           },
           {
             "id": 968099481,
@@ -6853,8 +6969,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 25.1,
-            "winratePct": 43.5
+            "pickPct": 31,
+            "winratePct": 41.8
+          },
+          {
+            "id": 1925087134,
+            "name": "Suppressor",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/suppressor.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 22.4,
+            "winratePct": 44.7
+          },
+          {
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 15.6,
+            "winratePct": 44.1
           },
           {
             "id": 2603935618,
@@ -6863,18 +6999,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 23.2,
-            "winratePct": 48.1
-          },
-          {
-            "id": 2010028405,
-            "name": "Headshot Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 23,
-            "winratePct": 45.3
+            "pickPct": 15.2,
+            "winratePct": 45.6
           }
         ],
         "mid": [
@@ -6885,28 +7011,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 60.8,
-            "winratePct": 46.2
-          },
-          {
-            "id": 380806748,
-            "name": "Compress Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 52.6,
-            "winratePct": 44.7
-          },
-          {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 43.6,
-            "winratePct": 45
+            "pickPct": 58.3,
+            "winratePct": 43.7
           },
           {
             "id": 2356412290,
@@ -6915,8 +7021,28 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 39.7,
-            "winratePct": 46.4
+            "pickPct": 42.3,
+            "winratePct": 44.2
+          },
+          {
+            "id": 2603935618,
+            "name": "Healbane",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 41.9,
+            "winratePct": 43.3
+          },
+          {
+            "id": 380806748,
+            "name": "Compress Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 41,
+            "winratePct": 42.7
           },
           {
             "id": 3696726732,
@@ -6925,18 +7051,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 28.6,
-            "winratePct": 48.6
+            "pickPct": 37,
+            "winratePct": 45.5
           },
           {
-            "id": 1763073141,
-            "name": "Recharging Rush",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp",
+            "id": 1548066885,
+            "name": "Extended Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
             "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 23.4,
-            "winratePct": 46.9
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 20.2,
+            "winratePct": 44.4
           }
         ],
         "late": [
@@ -6947,8 +7073,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 64.3,
-            "winratePct": 48.4
+            "pickPct": 58.8,
+            "winratePct": 46
           },
           {
             "id": 2480592370,
@@ -6957,18 +7083,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 60,
-            "winratePct": 46.7
-          },
-          {
-            "id": 3696726732,
-            "name": "Toxic Bullets",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/toxic_bullets.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 48.2,
-            "winratePct": 45
+            "pickPct": 57.7,
+            "winratePct": 45.1
           },
           {
             "id": 3261353684,
@@ -6977,18 +7093,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 46.3,
-            "winratePct": 46.9
+            "pickPct": 47.7,
+            "winratePct": 44.3
           },
           {
-            "id": 2226497419,
-            "name": "Spiritual Overflow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
+            "id": 3696726732,
+            "name": "Toxic Bullets",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/toxic_bullets.webp",
             "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 37.5,
+            "winratePct": 42.2
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 33.7,
-            "winratePct": 53.1
+            "pickPct": 31.1,
+            "winratePct": 47
           },
           {
             "id": 2519598785,
@@ -6997,14 +7123,20 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 27.1,
-            "winratePct": 51.9
+            "pickPct": 28.3,
+            "winratePct": 48
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 44,
       "pickrate": 13,
       "matches": 1484400
+=======
+      "winrate": 43.3,
+      "pickrate": 1,
+      "matches": 885841
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 18,
@@ -7031,7 +7163,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "930"
+          "value": "880"
         },
         {
           "label": "Velocidad",
@@ -7153,18 +7285,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 89.5,
-            "winratePct": 54.5
-          },
-          {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 52.1,
-            "winratePct": 55.6
+            "pickPct": 81.9,
+            "winratePct": 48.6
           },
           {
             "id": 84321454,
@@ -7173,18 +7295,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 51.7,
-            "winratePct": 54.8
+            "pickPct": 54.6,
+            "winratePct": 49.6
           },
           {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+            "id": 3399065363,
+            "name": "Sprint Boots",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
             "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 47.5,
-            "winratePct": 57
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 36.4,
+            "winratePct": 49.5
           },
           {
             "id": 754480263,
@@ -7193,8 +7315,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 32.2,
-            "winratePct": 55.4
+            "pickPct": 30.9,
+            "winratePct": 49.5
+          },
+          {
+            "id": 3074274290,
+            "name": "Trophy Collector",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 26.6,
+            "winratePct": 50.8
           },
           {
             "id": 968099481,
@@ -7203,8 +7335,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 22.1,
-            "winratePct": 54.5
+            "pickPct": 19.2,
+            "winratePct": 48.4
           }
         ],
         "mid": [
@@ -7215,18 +7347,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 70,
-            "winratePct": 56.4
-          },
-          {
-            "id": 1976391348,
-            "name": "Cold Front",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/cold_front.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 49.8,
-            "winratePct": 53.6
+            "pickPct": 63.8,
+            "winratePct": 50.2
           },
           {
             "id": 2603935618,
@@ -7235,18 +7357,28 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 43.1,
-            "winratePct": 56.4
+            "pickPct": 42.8,
+            "winratePct": 50
           },
           {
-            "id": 968099481,
-            "name": "Extra Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "id": 1976391348,
+            "name": "Cold Front",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/cold_front.webp",
             "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 37.8,
-            "winratePct": 55.6
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 41.1,
+            "winratePct": 48.4
+          },
+          {
+            "id": 380806748,
+            "name": "Compress Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 39.4,
+            "winratePct": 50.1
           },
           {
             "id": 3074274290,
@@ -7255,18 +7387,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 32.5,
-            "winratePct": 52.2
+            "pickPct": 34.8,
+            "winratePct": 48.6
           },
           {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 29.6,
-            "winratePct": 56.3
+            "id": 3270001687,
+            "name": "Warp Stone",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/warp_stone.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 23.5,
+            "winratePct": 51.5
           }
         ],
         "late": [
@@ -7277,18 +7409,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 50.7,
-            "winratePct": 55.4
-          },
-          {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 49.7,
-            "winratePct": 53.6
+            "pickPct": 49.2,
+            "winratePct": 48.4
           },
           {
             "id": 915014646,
@@ -7297,8 +7419,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 43.3,
-            "winratePct": 57.9
+            "pickPct": 47.6,
+            "winratePct": 51.9
           },
           {
             "id": 2717651715,
@@ -7307,18 +7429,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 42.6,
-            "winratePct": 55.4
+            "pickPct": 41.7,
+            "winratePct": 49.5
           },
           {
-            "id": 3005970438,
-            "name": "Escalating Exposure",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
             "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 38,
-            "winratePct": 61.9
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 38.5,
+            "winratePct": 49.3
           },
           {
             "id": 3812615317,
@@ -7327,14 +7449,30 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 34.5,
-            "winratePct": 58.8
+            "pickPct": 31.9,
+            "winratePct": 53.7
+          },
+          {
+            "id": 2163598980,
+            "name": "Spirit Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_resilience.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 29.6,
+            "winratePct": 48.4
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 50,
       "pickrate": 21.3,
       "matches": 2432774
+=======
+      "winrate": 47.7,
+      "pickrate": 1.3,
+      "matches": 1115135
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 87,
@@ -7361,7 +7499,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -7477,54 +7615,24 @@ const deadlockHeroesData = {
       "popularItems": {
         "early": [
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 80,
-            "winratePct": 30.6
-          },
-          {
-            "id": 668299740,
-            "name": "Rapid Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+            "id": 1548066885,
+            "name": "Extended Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 40,
-            "winratePct": 33.3
+            "pickPct": 60.7,
+            "winratePct": 51.4
           },
           {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 35.6,
-            "winratePct": 37.5
-          },
-          {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 33.3,
-            "winratePct": 33.3
-          },
-          {
-            "id": 4104549924,
-            "name": "Swift Striker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+            "id": 2356412290,
+            "name": "Titanic Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.9,
-            "winratePct": 38.5
+            "pickPct": 52.3,
+            "winratePct": 52
           },
           {
             "id": 4139877411,
@@ -7533,8 +7641,38 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 28.9,
-            "winratePct": 23.1
+            "pickPct": 31,
+            "winratePct": 54.1
+          },
+          {
+            "id": 968099481,
+            "name": "Extra Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 29.4,
+            "winratePct": 51.9
+          },
+          {
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 28.1,
+            "winratePct": 50.7
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 21.3,
+            "winratePct": 53.2
           }
         ],
         "mid": [
@@ -7545,38 +7683,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 40,
-            "winratePct": 27.8
-          },
-          {
-            "id": 3970837787,
-            "name": "Enchanter's Emblem",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 28.9,
-            "winratePct": 15.4
-          },
-          {
-            "id": 2356412290,
-            "name": "Titanic Magazine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 28.9,
-            "winratePct": 53.8
-          },
-          {
-            "id": 2447176615,
-            "name": "Enduring Speed",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 26.7,
-            "winratePct": 8.3
+            "pickPct": 54.2,
+            "winratePct": 51.3
           },
           {
             "id": 1150006784,
@@ -7585,30 +7693,60 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 24.4,
-            "winratePct": 27.3
+            "pickPct": 34.7,
+            "winratePct": 52.2
           },
           {
-            "id": 4104549924,
-            "name": "Swift Striker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 31.9,
+            "winratePct": 51.5
+          },
+          {
+            "id": 2356412290,
+            "name": "Titanic Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 24.4,
-            "winratePct": 45.5
+            "pickPct": 27.2,
+            "winratePct": 50.9
+          },
+          {
+            "id": 84321454,
+            "name": "Quicksilver Reload",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 26.6,
+            "winratePct": 51.3
+          },
+          {
+            "id": 968099481,
+            "name": "Extra Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 25.1,
+            "winratePct": 51.6
           }
         ],
         "late": [
           {
-            "id": 2480592370,
-            "name": "Ricochet",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/ricochet.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 48.9,
-            "winratePct": 45.5
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 44,
+            "winratePct": 52.3
           },
           {
             "id": 1427630806,
@@ -7617,28 +7755,28 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 46.7,
-            "winratePct": 28.6
+            "pickPct": 43.4,
+            "winratePct": 52.2
           },
           {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
             "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 35.6,
-            "winratePct": 31.3
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 35.2,
+            "winratePct": 53.6
           },
           {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 28.9,
-            "winratePct": 38.5
+            "id": 2480592370,
+            "name": "Ricochet",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/ricochet.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 32,
+            "winratePct": 54.4
           },
           {
             "id": 3261353684,
@@ -7647,24 +7785,30 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 26.7,
-            "winratePct": 16.7
+            "pickPct": 30,
+            "winratePct": 51.1
           },
           {
-            "id": 2951612397,
-            "name": "Duration Extender",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
             "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 17.8,
-            "winratePct": 37.5
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 25.8,
+            "winratePct": 51.1
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 51,
       "pickrate": 20.8,
       "matches": 2354191
+=======
+      "winrate": 50.8,
+      "pickrate": 2.1,
+      "matches": 1795340
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 67,
@@ -7691,7 +7835,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "680"
+          "value": "650"
         },
         {
           "label": "Velocidad",
@@ -7805,8 +7949,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 65.2,
-            "winratePct": 56.6
+            "pickPct": 63.8,
+            "winratePct": 56.8
           },
           {
             "id": 3776945997,
@@ -7815,8 +7959,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 42.2,
-            "winratePct": 58.1
+            "pickPct": 44.2,
+            "winratePct": 58.3
           },
           {
             "id": 1672893796,
@@ -7825,8 +7969,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 40.1,
-            "winratePct": 57
+            "pickPct": 42.8,
+            "winratePct": 57.1
           },
           {
             "id": 2064029594,
@@ -7835,8 +7979,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 39.3,
-            "winratePct": 56.8
+            "pickPct": 41.9,
+            "winratePct": 57.2
           },
           {
             "id": 857669956,
@@ -7845,8 +7989,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 32,
-            "winratePct": 57.8
+            "pickPct": 34.9,
+            "winratePct": 57.6
           },
           {
             "id": 968099481,
@@ -7855,8 +7999,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30.3,
-            "winratePct": 57.3
+            "pickPct": 29.9,
+            "winratePct": 58
           }
         ],
         "mid": [
@@ -7867,8 +8011,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 47.9,
-            "winratePct": 57.3
+            "pickPct": 49.9,
+            "winratePct": 56.9
           },
           {
             "id": 380806748,
@@ -7877,18 +8021,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 39.5,
-            "winratePct": 58.1
-          },
-          {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 35.2,
-            "winratePct": 55.9
+            "pickPct": 41.7,
+            "winratePct": 57.9
           },
           {
             "id": 7409189,
@@ -7897,60 +8031,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 31.6,
-            "winratePct": 57.9
-          },
-          {
-            "id": 3776945997,
-            "name": "Extra Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 29.7,
-            "winratePct": 56.2
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 25.9,
-            "winratePct": 59.6
-          }
-        ],
-        "late": [
-          {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 51.2,
-            "winratePct": 57.1
-          },
-          {
-            "id": 915014646,
-            "name": "Transcendent Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 48.4,
-            "winratePct": 58
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 43.6,
-            "winratePct": 58
+            "pickPct": 39,
+            "winratePct": 57.6
           },
           {
             "id": 3261353684,
@@ -7959,8 +8041,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 40.7,
-            "winratePct": 56.7
+            "pickPct": 30.5,
+            "winratePct": 59
+          },
+          {
+            "id": 2951612397,
+            "name": "Duration Extender",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 30,
+            "winratePct": 58.5
+          },
+          {
+            "id": 3776945997,
+            "name": "Extra Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 29.5,
+            "winratePct": 56.1
+          }
+        ],
+        "late": [
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 51.5,
+            "winratePct": 57.5
+          },
+          {
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 48,
+            "winratePct": 56.5
           },
           {
             "id": 2519598785,
@@ -7969,24 +8093,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 39.5,
-            "winratePct": 58.8
+            "pickPct": 44.7,
+            "winratePct": 58.4
           },
           {
-            "id": 1662311306,
-            "name": "Divine Barrier",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/divine_barrier.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 37.5,
-            "winratePct": 58.1
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 42.4,
+            "winratePct": 57.1
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 36.5,
+            "winratePct": 56.3
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 35.4,
+            "winratePct": 55.7
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 56,
       "pickrate": 31.7,
       "matches": 3612916
+=======
+      "winrate": 56.4,
+      "pickrate": 2.5,
+      "matches": 2104017
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 10,
@@ -8013,7 +8163,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -8093,7 +8243,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+2 s de retención de la carga y +55 % de aumento de daño"
+              "text": "+2 s de retención de la carga y +40 % de aumento de daño"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
@@ -8125,24 +8275,14 @@ const deadlockHeroesData = {
       "popularItems": {
         "early": [
           {
-            "id": 2010028405,
-            "name": "Headshot Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 48.1,
-            "winratePct": 45.6
-          },
-          {
             "id": 3077079169,
             "name": "High-Velocity Rounds",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 47.3,
-            "winratePct": 46.2
+            "pickPct": 67.8,
+            "winratePct": 47.6
           },
           {
             "id": 3862866912,
@@ -8151,28 +8291,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 37.9,
-            "winratePct": 45.4
-          },
-          {
-            "id": 395867183,
-            "name": "Mystic Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/mystic_shot.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 33.3,
-            "winratePct": 47
-          },
-          {
-            "id": 1998374645,
-            "name": "Mystic Burst",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 31.8,
-            "winratePct": 46.8
+            "pickPct": 53.7,
+            "winratePct": 47.3
           },
           {
             "id": 3331811235,
@@ -8181,8 +8301,38 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 20.8,
-            "winratePct": 47.6
+            "pickPct": 34.7,
+            "winratePct": 48.6
+          },
+          {
+            "id": 2010028405,
+            "name": "Headshot Booster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headshot_booster.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 32.5,
+            "winratePct": 46.9
+          },
+          {
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 30.9,
+            "winratePct": 47.9
+          },
+          {
+            "id": 1998374645,
+            "name": "Mystic Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 30.1,
+            "winratePct": 47.5
           }
         ],
         "mid": [
@@ -8193,8 +8343,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 51.5,
-            "winratePct": 46.5
+            "pickPct": 62.6,
+            "winratePct": 47.1
           },
           {
             "id": 2121044373,
@@ -8203,38 +8353,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 37.7,
-            "winratePct": 48
+            "pickPct": 43.7,
+            "winratePct": 48.8
           },
           {
-            "id": 4053935515,
-            "name": "Headhunter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/headhunter.webp",
+            "id": 690458959,
+            "name": "Express Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 33.8,
-            "winratePct": 45.5
+            "pickPct": 41.1,
+            "winratePct": 49.7
           },
           {
-            "id": 3331811235,
-            "name": "Long Range",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 30.2,
-            "winratePct": 45.4
-          },
-          {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+            "id": 1235347618,
+            "name": "Battle Vest",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 30.2,
-            "winratePct": 46.8
+            "pickPct": 37.3,
+            "winratePct": 47.6
           },
           {
             "id": 380806748,
@@ -8243,8 +8383,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 29.2,
-            "winratePct": 48.4
+            "pickPct": 31.6,
+            "winratePct": 48.8
+          },
+          {
+            "id": 3331811235,
+            "name": "Long Range",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 31.2,
+            "winratePct": 46.1
           }
         ],
         "late": [
@@ -8255,8 +8405,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 50.7,
-            "winratePct": 52.4
+            "pickPct": 59.2,
+            "winratePct": 51.7
           },
           {
             "id": 3261353684,
@@ -8265,38 +8415,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 43.9,
-            "winratePct": 48.4
+            "pickPct": 48.9,
+            "winratePct": 48.3
           },
           {
-            "id": 380806748,
-            "name": "Compress Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 38.7,
-            "winratePct": 46.6
-          },
-          {
-            "id": 334300056,
-            "name": "Stamina Mastery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 38.6,
-            "winratePct": 48.2
-          },
-          {
-            "id": 690458959,
-            "name": "Express Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
+            "id": 2678489038,
+            "name": "Hollow Point",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hollow_point.webp",
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 38,
-            "winratePct": 44.7
+            "pickPct": 46.5,
+            "winratePct": 47.6
           },
           {
             "id": 343572757,
@@ -8305,14 +8435,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 36.7,
-            "winratePct": 55.3
+            "pickPct": 42.2,
+            "winratePct": 54
+          },
+          {
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 37.1,
+            "winratePct": 46.5
+          },
+          {
+            "id": 690458959,
+            "name": "Express Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 34.3,
+            "winratePct": 45.9
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 46,
       "pickrate": 29,
       "matches": 3304478
+=======
+      "winrate": 47,
+      "pickrate": 2.7,
+      "matches": 2285474
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 50,
@@ -8339,7 +8495,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -8441,8 +8597,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 87.6,
-            "winratePct": 46
+            "pickPct": 83.3,
+            "winratePct": 44.4
           },
           {
             "id": 1009965641,
@@ -8451,8 +8607,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 69.2,
-            "winratePct": 45.7
+            "pickPct": 50.2,
+            "winratePct": 43.7
           },
           {
             "id": 2829638276,
@@ -8461,8 +8617,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 51,
-            "winratePct": 45.9
+            "pickPct": 38.4,
+            "winratePct": 43.7
+          },
+          {
+            "id": 3862866912,
+            "name": "Restorative Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 35.4,
+            "winratePct": 44.3
           },
           {
             "id": 1976391348,
@@ -8471,8 +8637,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 34.1,
-            "winratePct": 46.8
+            "pickPct": 29.1,
+            "winratePct": 45.7
           },
           {
             "id": 968099481,
@@ -8481,41 +8647,11 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 18.7,
-            "winratePct": 47.1
-          },
-          {
-            "id": 668299740,
-            "name": "Rapid Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 13.3,
-            "winratePct": 44.9
+            "pickPct": 22.4,
+            "winratePct": 46.6
           }
         ],
         "mid": [
-          {
-            "id": 709540378,
-            "name": "Cultist Sacrifice",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 62,
-            "winratePct": 45.4
-          },
-          {
-            "id": 4104549924,
-            "name": "Swift Striker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 57.6,
-            "winratePct": 45.2
-          },
           {
             "id": 2121044373,
             "name": "Tankbuster",
@@ -8523,18 +8659,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 48.7,
-            "winratePct": 47.8
-          },
-          {
-            "id": 754480263,
-            "name": "Mystic Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 48.1,
-            "winratePct": 46.5
+            "pickPct": 53.1,
+            "winratePct": 45.5
           },
           {
             "id": 380806748,
@@ -8543,60 +8669,38 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 47.2,
-            "winratePct": 46.9
+            "pickPct": 50.5,
+            "winratePct": 45.2
           },
           {
-            "id": 668299740,
-            "name": "Rapid Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+            "id": 709540378,
+            "name": "Cultist Sacrifice",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
             "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 50.2,
+            "winratePct": 43.2
+          },
+          {
+            "id": 4104549924,
+            "name": "Swift Striker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 45.9,
+            "winratePct": 43.1
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 31.2,
-            "winratePct": 45.5
-          }
-        ],
-        "late": [
-          {
-            "id": 343572757,
-            "name": "Spirit Burn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 65.4,
-            "winratePct": 50.1
-          },
-          {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 62.6,
-            "winratePct": 48.2
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 58.2,
-            "winratePct": 48.1
-          },
-          {
-            "id": 915014646,
-            "name": "Transcendent Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 50,
-            "winratePct": 50.1
+            "pickPct": 42.9,
+            "winratePct": 44.7
           },
           {
             "id": 3261353684,
@@ -8605,24 +8709,82 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 48.3,
-            "winratePct": 45.7
-          },
+            "pickPct": 32.6,
+            "winratePct": 47.3
+          }
+        ],
+        "late": [
           {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 38.9,
-            "winratePct": 44.3
+            "pickPct": 59.5,
+            "winratePct": 46.3
+          },
+          {
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 57.8,
+            "winratePct": 48.5
+          },
+          {
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 54.2,
+            "winratePct": 45.7
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 51.2,
+            "winratePct": 47.6
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 47,
+            "winratePct": 43.5
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 33.1,
+            "winratePct": 50.6
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 45,
       "pickrate": 20,
       "matches": 2281164
+=======
+      "winrate": 44.3,
+      "pickrate": 1.6,
+      "matches": 1382943
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 84,
@@ -8649,7 +8811,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "800"
+          "value": "760"
         },
         {
           "label": "Velocidad",
@@ -8717,7 +8879,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 2,
-              "text": "-8 s de tiempo de recarga y +15 % de probabilidad de desviar balas"
+              "text": "-8 s de tiempo de recarga y +20 % de probabilidad de desviar balas"
             },
             {
               "tier": 3,
@@ -8759,18 +8921,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 75.6,
-            "winratePct": 61.5
-          },
-          {
-            "id": 2064029594,
-            "name": "Opening Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 63.3,
-            "winratePct": 62.1
+            "pickPct": 68.5,
+            "winratePct": 54.9
           },
           {
             "id": 3633614685,
@@ -8779,8 +8931,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 42.1,
-            "winratePct": 61.7
+            "pickPct": 59,
+            "winratePct": 55.1
           },
           {
             "id": 1009965641,
@@ -8789,60 +8941,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 40,
-            "winratePct": 61.6
+            "pickPct": 48.1,
+            "winratePct": 54.9
           },
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 34.7,
-            "winratePct": 61.3
-          },
-          {
-            "id": 1548066885,
-            "name": "Extended Magazine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
             "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 28.4,
-            "winratePct": 61.2
-          }
-        ],
-        "mid": [
-          {
-            "id": 2447176615,
-            "name": "Enduring Speed",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
-            "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 60.3,
-            "winratePct": 62
-          },
-          {
-            "id": 3585132399,
-            "name": "Fortitude",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 52.1,
-            "winratePct": 63
-          },
-          {
-            "id": 709540378,
-            "name": "Cultist Sacrifice",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 37.6,
-            "winratePct": 61.7
+            "pickPct": 47.9,
+            "winratePct": 55.3
           },
           {
             "id": 3399065363,
@@ -8851,8 +8961,70 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 35.3,
-            "winratePct": 61.3
+            "pickPct": 26.6,
+            "winratePct": 55
+          },
+          {
+            "id": 1548066885,
+            "name": "Extended Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 22.9,
+            "winratePct": 54.7
+          }
+        ],
+        "mid": [
+          {
+            "id": 3585132399,
+            "name": "Fortitude",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 64.5,
+            "winratePct": 55.6
+          },
+          {
+            "id": 2447176615,
+            "name": "Enduring Speed",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 49.2,
+            "winratePct": 55.2
+          },
+          {
+            "id": 709540378,
+            "name": "Cultist Sacrifice",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 28.4,
+            "winratePct": 54.6
+          },
+          {
+            "id": 3294954488,
+            "name": "Ballistic Enchantment",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 28.3,
+            "winratePct": 58.4
+          },
+          {
+            "id": 4104549924,
+            "name": "Swift Striker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 26.7,
+            "winratePct": 54.1
           },
           {
             "id": 3403085434,
@@ -8861,18 +9033,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 33.7,
-            "winratePct": 62.2
-          },
-          {
-            "id": 3633614685,
-            "name": "Extra Health",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 31.2,
-            "winratePct": 61.3
+            "pickPct": 24.9,
+            "winratePct": 56.2
           }
         ],
         "late": [
@@ -8883,8 +9045,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 38.7,
-            "winratePct": 60.5
+            "pickPct": 44.6,
+            "winratePct": 53.7
           },
           {
             "id": 1250307611,
@@ -8893,18 +9055,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 32.8,
-            "winratePct": 59.3
-          },
-          {
-            "id": 1282141666,
-            "name": "Siphon Bullets",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 32,
-            "winratePct": 64
+            "pickPct": 36.1,
+            "winratePct": 54.7
           },
           {
             "id": 2163598980,
@@ -8913,18 +9065,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 31.7,
-            "winratePct": 58.4
+            "pickPct": 33.3,
+            "winratePct": 53
           },
           {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 29.5,
-            "winratePct": 61.4
+            "id": 1282141666,
+            "name": "Siphon Bullets",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 33,
+            "winratePct": 57.7
           },
           {
             "id": 3294954488,
@@ -8933,14 +9085,30 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 24.5,
-            "winratePct": 59.1
+            "pickPct": 31.2,
+            "winratePct": 53
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 29.3,
+            "winratePct": 54.3
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 56,
       "pickrate": 44.1,
       "matches": 4994793
+=======
+      "winrate": 54.6,
+      "pickrate": 3.4,
+      "matches": 2898153
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 79,
@@ -8967,7 +9135,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "680"
+          "value": "650"
         },
         {
           "label": "Velocidad",
@@ -9085,8 +9253,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 67.6,
-            "winratePct": 48.2
+            "pickPct": 66,
+            "winratePct": 46
           },
           {
             "id": 968099481,
@@ -9095,28 +9263,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 40.4,
-            "winratePct": 48.6
-          },
-          {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 28,
-            "winratePct": 46
-          },
-          {
-            "id": 1998374645,
-            "name": "Mystic Burst",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 25.5,
-            "winratePct": 49.3
+            "pickPct": 44.8,
+            "winratePct": 46.6
           },
           {
             "id": 1672893796,
@@ -9125,70 +9273,28 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 23.1,
-            "winratePct": 48
+            "pickPct": 38.7,
+            "winratePct": 45.8
           },
           {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
-            "slot": "vitality",
+            "id": 1998374645,
+            "name": "Mystic Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+            "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 21.6,
-            "winratePct": 48.5
-          }
-        ],
-        "mid": [
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 36.2,
-            "winratePct": 50.2
+            "pickPct": 25.6,
+            "winratePct": 47.1
           },
           {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 35.9,
-            "winratePct": 48.2
-          },
-          {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 34.8,
-            "winratePct": 47.3
-          },
-          {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 29.9,
-            "winratePct": 47.6
-          },
-          {
-            "id": 380806748,
-            "name": "Compress Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 27.9,
-            "winratePct": 48.6
+            "id": 3077079169,
+            "name": "High-Velocity Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 25.4,
+            "winratePct": 44.4
           },
           {
             "id": 754480263,
@@ -9197,8 +9303,70 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 24.5,
-            "winratePct": 48.8
+            "pickPct": 23,
+            "winratePct": 48
+          }
+        ],
+        "mid": [
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 44.1,
+            "winratePct": 45.7
+          },
+          {
+            "id": 2566692615,
+            "name": "Healing Booster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 42,
+            "winratePct": 45.6
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 37.6,
+            "winratePct": 47.6
+          },
+          {
+            "id": 857669956,
+            "name": "Guardian Ward",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/guardian_ward.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 34.6,
+            "winratePct": 45.5
+          },
+          {
+            "id": 380806748,
+            "name": "Compress Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 31.2,
+            "winratePct": 46.3
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 26.2,
+            "winratePct": 45.4
           }
         ],
         "late": [
@@ -9209,8 +9377,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 39.7,
-            "winratePct": 52.1
+            "pickPct": 40.2,
+            "winratePct": 50.2
           },
           {
             "id": 3261353684,
@@ -9219,28 +9387,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 37.6,
-            "winratePct": 48.1
-          },
-          {
-            "id": 1427630806,
-            "name": "Healing Tempo",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_tempo.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 36,
-            "winratePct": 52.4
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 33,
-            "winratePct": 49.3
+            "pickPct": 36.4,
+            "winratePct": 46.2
           },
           {
             "id": 915014646,
@@ -9249,8 +9397,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 31.6,
-            "winratePct": 50.6
+            "pickPct": 36.2,
+            "winratePct": 48.6
+          },
+          {
+            "id": 1427630806,
+            "name": "Healing Tempo",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_tempo.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 36.1,
+            "winratePct": 50.9
           },
           {
             "id": 1193964439,
@@ -9259,14 +9417,30 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 30.5,
-            "winratePct": 49.3
+            "pickPct": 31.5,
+            "winratePct": 46.3
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 25.5,
+            "winratePct": 44.8
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 46,
       "pickrate": 34.5,
       "matches": 3930775
+=======
+      "winrate": 45.5,
+      "pickrate": 2.6,
+      "matches": 2227760
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 2,
@@ -9293,7 +9467,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -9407,8 +9581,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 64.3,
-            "winratePct": 55.3
+            "pickPct": 69.2,
+            "winratePct": 55.6
           },
           {
             "id": 968099481,
@@ -9417,18 +9591,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 43.8,
-            "winratePct": 55.5
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 33,
-            "winratePct": 56.1
+            "pickPct": 43.2,
+            "winratePct": 56
           },
           {
             "id": 3776945997,
@@ -9437,8 +9601,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 29.2,
-            "winratePct": 55.7
+            "pickPct": 34,
+            "winratePct": 56.8
+          },
+          {
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 30.3,
+            "winratePct": 55.9
           },
           {
             "id": 754480263,
@@ -9447,17 +9621,17 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 21.2,
-            "winratePct": 57.4
+            "pickPct": 26.4,
+            "winratePct": 57.6
           },
           {
-            "id": 1150006784,
-            "name": "Arcane Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arcane_surge.webp",
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 19.3,
+            "pickPct": 14.6,
             "winratePct": 57.4
           }
         ],
@@ -9469,8 +9643,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 53,
-            "winratePct": 57.5
+            "pickPct": 56.8,
+            "winratePct": 57.4
+          },
+          {
+            "id": 876563814,
+            "name": "Spirit Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 43.7,
+            "winratePct": 57.2
+          },
+          {
+            "id": 709540378,
+            "name": "Cultist Sacrifice",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 41.5,
+            "winratePct": 55.2
           },
           {
             "id": 2603935618,
@@ -9479,7 +9673,7 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 48.6,
+            "pickPct": 41.3,
             "winratePct": 57
           },
           {
@@ -9489,18 +9683,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 41.9,
-            "winratePct": 57.3
-          },
-          {
-            "id": 876563814,
-            "name": "Spirit Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 39.9,
-            "winratePct": 57.1
+            "pickPct": 38.9,
+            "winratePct": 57.7
           },
           {
             "id": 7409189,
@@ -9509,18 +9693,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 37.3,
-            "winratePct": 55.8
-          },
-          {
-            "id": 709540378,
-            "name": "Cultist Sacrifice",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 33.9,
-            "winratePct": 55.3
+            "pickPct": 32.2,
+            "winratePct": 55.9
           }
         ],
         "late": [
@@ -9531,8 +9705,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 64.8,
-            "winratePct": 57.3
+            "pickPct": 59.2,
+            "winratePct": 56.8
           },
           {
             "id": 2519598785,
@@ -9541,8 +9715,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 44.4,
-            "winratePct": 58.5
+            "pickPct": 45.9,
+            "winratePct": 58.3
           },
           {
             "id": 2717651715,
@@ -9551,18 +9725,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 44.1,
-            "winratePct": 55.9
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 33.4,
-            "winratePct": 56.5
+            "pickPct": 40.9,
+            "winratePct": 56
           },
           {
             "id": 1193964439,
@@ -9575,20 +9739,36 @@ const deadlockHeroesData = {
             "winratePct": 56.4
           },
           {
-            "id": 3357231760,
-            "name": "Unstoppable",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/unstoppable.webp",
-            "slot": "vitality",
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 30.4,
+            "winratePct": 56.6
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 30.6,
-            "winratePct": 58.3
+            "pickPct": 27.9,
+            "winratePct": 57.5
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 55,
       "pickrate": 34.7,
       "matches": 3953734
+=======
+      "winrate": 55.5,
+      "pickrate": 2.9,
+      "matches": 2488177
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 19,
@@ -9615,7 +9795,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "830"
+          "value": "785"
         },
         {
           "label": "Velocidad",
@@ -9669,11 +9849,11 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 2,
-              "text": "-4 % de resistencia espiritual y +2 m de alcance del impulso"
+              "text": "+50 Impact Damage +2m Dash Range"
             },
             {
               "tier": 3,
-              "text": "+50 de daño por impacto y -2 s de tiempo de recarga por héroe alcanzado"
+              "text": "-4% Spirit Resist -2s Cooldown per Hero hit."
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/shiv/shiv_flash.webp",
@@ -9704,7 +9884,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+10 % de umbral de vida de los enemigos"
+              "text": "+8 % de umbral de vida de los enemigos"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/shiv/shiv_killing_blow.webp",
@@ -9714,34 +9894,14 @@ const deadlockHeroesData = {
       "popularItems": {
         "early": [
           {
-            "id": 1439347412,
-            "name": "Mystic Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 62.6,
-            "winratePct": 46
-          },
-          {
             "id": 3862866912,
             "name": "Restorative Shot",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 60.4,
-            "winratePct": 43.8
-          },
-          {
-            "id": 1342610602,
-            "name": "Close Quarters",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 53.2,
-            "winratePct": 43.5
+            "pickPct": 67,
+            "winratePct": 44.9
           },
           {
             "id": 3776945997,
@@ -9750,70 +9910,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 32.5,
-            "winratePct": 46.8
+            "pickPct": 50.4,
+            "winratePct": 45.4
           },
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
+            "id": 1342610602,
+            "name": "Close Quarters",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/close_quarters.webp",
+            "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30.2,
-            "winratePct": 46.4
-          },
-          {
-            "id": 1235347618,
-            "name": "Battle Vest",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 23.1,
-            "winratePct": 45.3
-          }
-        ],
-        "mid": [
-          {
-            "id": 2947183272,
-            "name": "Radiant Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 79.5,
-            "winratePct": 44.8
-          },
-          {
-            "id": 2481177645,
-            "name": "Hunter's Aura",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 42.3,
-            "winratePct": 44.9
-          },
-          {
-            "id": 2603935618,
-            "name": "Healbane",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 34.9,
-            "winratePct": 46.9
-          },
-          {
-            "id": 1235347618,
-            "name": "Battle Vest",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 27.4,
-            "winratePct": 42.4
+            "pickPct": 42.4,
+            "winratePct": 44.4
           },
           {
             "id": 1439347412,
@@ -9822,61 +9930,93 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 27.3,
-            "winratePct": 42.7
+            "pickPct": 37.6,
+            "winratePct": 45.1
           },
           {
-            "id": 2971868509,
-            "name": "Bullet Resist Shredder",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/bullet_resist_shredder.webp",
+            "id": 1235347618,
+            "name": "Battle Vest",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 25.8,
+            "winratePct": 45.9
+          },
+          {
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 18.1,
+            "winratePct": 44.6
+          }
+        ],
+        "mid": [
+          {
+            "id": 2603935618,
+            "name": "Healbane",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 56.9,
+            "winratePct": 45.6
+          },
+          {
+            "id": 3144988365,
+            "name": "Decay",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/decay.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 31.8,
+            "winratePct": 45.9
+          },
+          {
+            "id": 2947183272,
+            "name": "Radiant Regeneration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 28.9,
+            "winratePct": 45
+          },
+          {
+            "id": 2081037738,
+            "name": "Mystic Vulnerability",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_vulnerability.webp",
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 26.8,
-            "winratePct": 43.2
+            "pickPct": 26.9,
+            "winratePct": 46.7
+          },
+          {
+            "id": 2481177645,
+            "name": "Hunter's Aura",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 23.7,
+            "winratePct": 46.7
+          },
+          {
+            "id": 395944548,
+            "name": "Torment Pulse",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 23.2,
+            "winratePct": 49.3
           }
         ],
         "late": [
-          {
-            "id": 3812615317,
-            "name": "Arctic Blast",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/arctic_blast.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 30.5,
-            "winratePct": 47.5
-          },
-          {
-            "id": 690458959,
-            "name": "Express Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/express_shot.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 29.9,
-            "winratePct": 41.5
-          },
-          {
-            "id": 1414319208,
-            "name": "Berserker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 29.1,
-            "winratePct": 46.4
-          },
-          {
-            "id": 1396247347,
-            "name": "Lucky Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/lucky_shot.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 26.1,
-            "winratePct": 50.8
-          },
           {
             "id": 3005970438,
             "name": "Escalating Exposure",
@@ -9884,8 +10024,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 23.9,
-            "winratePct": 51.4
+            "pickPct": 35,
+            "winratePct": 49.7
           },
           {
             "id": 2163598980,
@@ -9894,14 +10034,60 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 22.9,
-            "winratePct": 44.1
+            "pickPct": 34.9,
+            "winratePct": 45.5
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 31.3,
+            "winratePct": 47.3
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 25.9,
+            "winratePct": 49.9
+          },
+          {
+            "id": 395944548,
+            "name": "Torment Pulse",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 25.8,
+            "winratePct": 45.7
+          },
+          {
+            "id": 1414319208,
+            "name": "Berserker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 24.7,
+            "winratePct": 45.6
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 45,
       "pickrate": 28,
       "matches": 3187345
+=======
+      "winrate": 45.2,
+      "pickrate": 2.6,
+      "matches": 2226015
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 80,
@@ -9928,7 +10114,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "830"
+          "value": "785"
         },
         {
           "label": "Velocidad",
@@ -10034,8 +10220,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 81.5,
-            "winratePct": 47.6
+            "pickPct": 75.2,
+            "winratePct": 46.3
           },
           {
             "id": 3862866912,
@@ -10044,8 +10230,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 67.1,
-            "winratePct": 47.8
+            "pickPct": 70.1,
+            "winratePct": 46.6
           },
           {
             "id": 1342610602,
@@ -10054,8 +10240,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 58.9,
-            "winratePct": 48.1
+            "pickPct": 65.2,
+            "winratePct": 46.6
           },
           {
             "id": 98582110,
@@ -10064,18 +10250,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 49.9,
-            "winratePct": 49.4
+            "pickPct": 49.3,
+            "winratePct": 48.4
           },
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
+            "id": 4139877411,
+            "name": "Extra Stamina",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 31.8,
-            "winratePct": 48.1
+            "pickPct": 14.2,
+            "winratePct": 44
           },
           {
             "id": 1672893796,
@@ -10084,20 +10270,20 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 13.4,
-            "winratePct": 47.8
+            "pickPct": 11.8,
+            "winratePct": 46.8
           }
         ],
         "mid": [
           {
-            "id": 393974127,
-            "name": "Slowing Bullets",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/slowing_bullets.webp",
+            "id": 2095565695,
+            "name": "Point Blank",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp",
             "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 49.1,
-            "winratePct": 48
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 44.8,
+            "winratePct": 47.9
           },
           {
             "id": 1252627263,
@@ -10106,8 +10292,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 47.5,
-            "winratePct": 48.5
+            "pickPct": 41.6,
+            "winratePct": 47.3
           },
           {
             "id": 2481177645,
@@ -10116,8 +10302,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 41.8,
-            "winratePct": 51.6
+            "pickPct": 37.2,
+            "winratePct": 49.9
+          },
+          {
+            "id": 393974127,
+            "name": "Slowing Bullets",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/slowing_bullets.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 34.1,
+            "winratePct": 46.4
           },
           {
             "id": 3791587546,
@@ -10126,28 +10322,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 37.4,
-            "winratePct": 50.2
+            "pickPct": 27.2,
+            "winratePct": 48
           },
           {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
+            "id": 98582110,
+            "name": "Stalker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/backstabber.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28,
-            "winratePct": 48.5
-          },
-          {
-            "id": 1813726886,
-            "name": "Slowing Hex",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/slowing_hex.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 27.7,
-            "winratePct": 48.8
+            "pickPct": 23.3,
+            "winratePct": 43.6
           }
         ],
         "late": [
@@ -10158,8 +10344,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 46.8,
-            "winratePct": 50.5
+            "pickPct": 51.4,
+            "winratePct": 47.4
           },
           {
             "id": 2163598980,
@@ -10168,18 +10354,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 35.3,
-            "winratePct": 48.1
+            "pickPct": 31.5,
+            "winratePct": 46.9
           },
           {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
+            "id": 2095565695,
+            "name": "Point Blank",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/point_blank.webp",
+            "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 32.6,
-            "winratePct": 50.7
+            "pickPct": 26.3,
+            "winratePct": 44.5
           },
           {
             "id": 339443430,
@@ -10188,8 +10374,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 26.2,
-            "winratePct": 56.6
+            "pickPct": 26,
+            "winratePct": 55.4
+          },
+          {
+            "id": 2481177645,
+            "name": "Hunter's Aura",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 24.4,
+            "winratePct": 44.7
           },
           {
             "id": 3357231760,
@@ -10198,24 +10394,20 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 23.3,
-            "winratePct": 51.8
-          },
-          {
-            "id": 3791587546,
-            "name": "Weighted Shots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weighted_shots.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 22.7,
-            "winratePct": 46
+            "pickPct": 22.4,
+            "winratePct": 51.4
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 46,
       "pickrate": 30.2,
       "matches": 3437467
+=======
+      "winrate": 46.4,
+      "pickrate": 2.6,
+      "matches": 2238496
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 60,
@@ -10242,7 +10434,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -10352,8 +10544,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 68.1,
-            "winratePct": 43
+            "pickPct": 77.4,
+            "winratePct": 45.3
           },
           {
             "id": 968099481,
@@ -10362,28 +10554,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 62.1,
-            "winratePct": 42.9
-          },
-          {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 50.4,
-            "winratePct": 42.4
-          },
-          {
-            "id": 2064029594,
-            "name": "Opening Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 49.4,
-            "winratePct": 42.6
+            "pickPct": 70.5,
+            "winratePct": 45.2
           },
           {
             "id": 7409189,
@@ -10392,8 +10564,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 30.4,
-            "winratePct": 44.3
+            "pickPct": 44.4,
+            "winratePct": 45.8
+          },
+          {
+            "id": 3077079169,
+            "name": "High-Velocity Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 27.3,
+            "winratePct": 44.6
           },
           {
             "id": 1009965641,
@@ -10402,8 +10584,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 20.3,
-            "winratePct": 42.4
+            "pickPct": 23.3,
+            "winratePct": 43.8
+          },
+          {
+            "id": 2064029594,
+            "name": "Opening Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 23.2,
+            "winratePct": 44.9
           }
         ],
         "mid": [
@@ -10414,8 +10606,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 56.5,
-            "winratePct": 42.6
+            "pickPct": 61.9,
+            "winratePct": 45
           },
           {
             "id": 754480263,
@@ -10424,8 +10616,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 50.3,
-            "winratePct": 43.5
+            "pickPct": 47.7,
+            "winratePct": 45
+          },
+          {
+            "id": 3970837787,
+            "name": "Enchanter's Emblem",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 40.5,
+            "winratePct": 46.1
           },
           {
             "id": 7409189,
@@ -10434,38 +10636,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 40,
-            "winratePct": 41.7
+            "pickPct": 36.6,
+            "winratePct": 44.4
           },
           {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 32.1,
-            "winratePct": 43.5
-          },
-          {
-            "id": 865958998,
-            "name": "Veil Walker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/veil_walker.webp",
-            "slot": "vitality",
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 29.6,
-            "winratePct": 44.3
+            "pickPct": 25.9,
+            "winratePct": 46.4
           },
           {
-            "id": 2951612397,
-            "name": "Duration Extender",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
             "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 28.8,
-            "winratePct": 44.5
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 23.3,
+            "winratePct": 49.7
           }
         ],
         "late": [
@@ -10476,27 +10668,7 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 57,
-            "winratePct": 43.6
-          },
-          {
-            "id": 2717651715,
-            "name": "Superior Duration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 53.4,
-            "winratePct": 44.7
-          },
-          {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 50.4,
+            "pickPct": 48.8,
             "winratePct": 45.8
           },
           {
@@ -10506,8 +10678,38 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 43.2,
-            "winratePct": 45.9
+            "pickPct": 47.9,
+            "winratePct": 46.3
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 47.8,
+            "winratePct": 46
+          },
+          {
+            "id": 2717651715,
+            "name": "Superior Duration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 47.5,
+            "winratePct": 46.7
+          },
+          {
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 36.5,
+            "winratePct": 52.8
           },
           {
             "id": 915014646,
@@ -10516,24 +10718,20 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 28.7,
-            "winratePct": 49.6
-          },
-          {
-            "id": 2951612397,
-            "name": "Duration Extender",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/duration_extender.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 27.6,
-            "winratePct": 42.8
+            "pickPct": 32.8,
+            "winratePct": 48.7
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 45,
       "pickrate": 12.6,
       "matches": 1431317
+=======
+      "winrate": 45.1,
+      "pickrate": 1,
+      "matches": 828809
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 85,
@@ -10560,7 +10758,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -10644,7 +10842,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+1 rebotes contra paredes, -10 s de tiempo de recarga y +0.5 s de inmovilización"
+              "text": "+1 Wall Reflects -10s Cooldown +0.5s Immobilize Duration"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
@@ -10678,8 +10876,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 53.2,
-            "winratePct": 60
+            "pickPct": 75.5,
+            "winratePct": 48.1
           },
           {
             "id": 754480263,
@@ -10688,8 +10886,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 53.2,
-            "winratePct": 56
+            "pickPct": 49.4,
+            "winratePct": 49.4
           },
           {
             "id": 1998374645,
@@ -10698,70 +10896,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 44.7,
-            "winratePct": 71.4
-          },
-          {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 40.4,
-            "winratePct": 57.9
-          },
-          {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 38.3,
-            "winratePct": 66.7
-          },
-          {
-            "id": 2064029594,
-            "name": "Opening Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 38.3,
-            "winratePct": 50
-          }
-        ],
-        "mid": [
-          {
-            "id": 1193964439,
-            "name": "Greater Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 59.6,
-            "winratePct": 64.3
-          },
-          {
-            "id": 4139877411,
-            "name": "Extra Stamina",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 53.2,
-            "winratePct": 60
-          },
-          {
-            "id": 380806748,
-            "name": "Compress Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 48.9,
-            "winratePct": 52.2
+            "pickPct": 46.9,
+            "winratePct": 48.9
           },
           {
             "id": 7409189,
@@ -10770,18 +10906,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 46.8,
-            "winratePct": 59.1
+            "pickPct": 46.4,
+            "winratePct": 49.2
           },
           {
-            "id": 334300056,
-            "name": "Stamina Mastery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
+            "id": 3077079169,
+            "name": "High-Velocity Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 33.1,
+            "winratePct": 46
+          },
+          {
+            "id": 4139877411,
+            "name": "Extra Stamina",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
             "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 42.6,
-            "winratePct": 65
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 26.6,
+            "winratePct": 48.3
+          }
+        ],
+        "mid": [
+          {
+            "id": 380806748,
+            "name": "Compress Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 55,
+            "winratePct": 47.8
           },
           {
             "id": 3261353684,
@@ -10790,8 +10948,48 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 40.4,
-            "winratePct": 63.2
+            "pickPct": 47.5,
+            "winratePct": 49.6
+          },
+          {
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 46.6,
+            "winratePct": 49.9
+          },
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 37.6,
+            "winratePct": 46.8
+          },
+          {
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 35.4,
+            "winratePct": 49.8
+          },
+          {
+            "id": 4139877411,
+            "name": "Extra Stamina",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_stamina.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 35.3,
+            "winratePct": 47.7
           }
         ],
         "late": [
@@ -10802,18 +11000,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 61.7,
-            "winratePct": 51.7
+            "pickPct": 59.9,
+            "winratePct": 48.8
           },
           {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
             "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 38.3,
-            "winratePct": 50
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 42.2,
+            "winratePct": 52
           },
           {
             "id": 2121044373,
@@ -10822,8 +11020,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 36.2,
-            "winratePct": 52.9
+            "pickPct": 40.9,
+            "winratePct": 46.7
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 37.2,
+            "winratePct": 47.4
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 34.7,
+            "winratePct": 45.7
           },
           {
             "id": 1193964439,
@@ -10832,34 +11050,20 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 27.7,
-            "winratePct": 46.2
-          },
-          {
-            "id": 334300056,
-            "name": "Stamina Mastery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 21.3,
-            "winratePct": 60
-          },
-          {
-            "id": 493591231,
-            "name": "Lightning Scroll",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/lightning_scroll.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 21.3,
-            "winratePct": 70
+            "pickPct": 31.6,
+            "winratePct": 46.1
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 46,
       "pickrate": 15.4,
       "matches": 1739413
+=======
+      "winrate": 47.8,
+      "pickrate": 1.1,
+      "matches": 900094
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 69,
@@ -10886,7 +11090,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "755"
+          "value": "715"
         },
         {
           "label": "Velocidad",
@@ -11004,8 +11208,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 54.9,
-            "winratePct": 45.8
+            "pickPct": 68,
+            "winratePct": 46.4
           },
           {
             "id": 3776945997,
@@ -11014,18 +11218,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 52.2,
-            "winratePct": 45.9
-          },
-          {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 43.6,
-            "winratePct": 44.6
+            "pickPct": 67.5,
+            "winratePct": 46.1
           },
           {
             "id": 754480263,
@@ -11034,8 +11228,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 39.8,
-            "winratePct": 46.7
+            "pickPct": 49,
+            "winratePct": 46.5
+          },
+          {
+            "id": 3077079169,
+            "name": "High-Velocity Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 31.4,
+            "winratePct": 45.8
+          },
+          {
+            "id": 968099481,
+            "name": "Extra Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 28.5,
+            "winratePct": 46.9
           },
           {
             "id": 2064029594,
@@ -11044,17 +11258,7 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 39.7,
-            "winratePct": 45.1
-          },
-          {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 28.6,
+            "pickPct": 21.3,
             "winratePct": 46.2
           }
         ],
@@ -11066,48 +11270,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 45.3,
-            "winratePct": 46.2
-          },
-          {
-            "id": 754480263,
-            "name": "Mystic Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 37.8,
-            "winratePct": 44.2
-          },
-          {
-            "id": 1813726886,
-            "name": "Slowing Hex",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/slowing_hex.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 30.9,
-            "winratePct": 45
-          },
-          {
-            "id": 3074274290,
-            "name": "Trophy Collector",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 29.9,
-            "winratePct": 45.4
-          },
-          {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
-            "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 28.6,
-            "winratePct": 46.3
+            "pickPct": 44.7,
+            "winratePct": 47.3
           },
           {
             "id": 2121044373,
@@ -11116,8 +11280,48 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 26.4,
-            "winratePct": 48.3
+            "pickPct": 39.2,
+            "winratePct": 47.9
+          },
+          {
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 39.2,
+            "winratePct": 46.5
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 29.3,
+            "winratePct": 45.2
+          },
+          {
+            "id": 1193964439,
+            "name": "Greater Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 28.5,
+            "winratePct": 47.9
+          },
+          {
+            "id": 3074274290,
+            "name": "Trophy Collector",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/trophy_collector.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 26.6,
+            "winratePct": 46.3
           }
         ],
         "late": [
@@ -11128,8 +11332,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 49.8,
-            "winratePct": 49.9
+            "pickPct": 50.9,
+            "winratePct": 49.3
           },
           {
             "id": 1193964439,
@@ -11138,18 +11342,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 48.6,
-            "winratePct": 45.5
-          },
-          {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 44.3,
-            "winratePct": 45.5
+            "pickPct": 44.2,
+            "winratePct": 45.9
           },
           {
             "id": 3261353684,
@@ -11158,8 +11352,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 39.5,
-            "winratePct": 47.5
+            "pickPct": 39.2,
+            "winratePct": 47.1
           },
           {
             "id": 915014646,
@@ -11168,24 +11362,39 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 35.9,
-            "winratePct": 49.3
+            "pickPct": 39.1,
+            "winratePct": 48.9
           },
           {
-            "id": 3361811174,
-            "name": "Cheat Death",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/cheat_death.webp",
-            "slot": "vitality",
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 35,
-            "winratePct": 49.8
+            "pickPct": 37,
+            "winratePct": 52.4
+          },
+          {
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 35.9,
+            "winratePct": 45.7
           }
         ]
       },
       "winrate": 46,
+<<<<<<< HEAD
       "pickrate": 17.5,
       "matches": 1992307
+=======
+      "pickrate": 1.5,
+      "matches": 1310340
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 65,
@@ -11212,7 +11421,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "820"
+          "value": "775"
         },
         {
           "label": "Velocidad",
@@ -11274,7 +11483,7 @@ const deadlockHeroesData = {
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/priest/priest_shotgun.webp",
-          "cooldown": 23
+          "cooldown": 20
         },
         {
           "slot": 3,
@@ -11322,8 +11531,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 68.5,
-            "winratePct": 47
+            "pickPct": 70.3,
+            "winratePct": 45.9
           },
           {
             "id": 1342610602,
@@ -11332,8 +11541,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 60.7,
-            "winratePct": 47.2
+            "pickPct": 54.2,
+            "winratePct": 46.2
           },
           {
             "id": 1009965641,
@@ -11342,28 +11551,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 27.5,
+            "pickPct": 37.9,
             "winratePct": 45.6
-          },
-          {
-            "id": 1770441818,
-            "name": "Weakening Headshot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weakening_headshot.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 20.3,
-            "winratePct": 49.5
-          },
-          {
-            "id": 1235347618,
-            "name": "Battle Vest",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 19.8,
-            "winratePct": 48.1
           },
           {
             "id": 1548066885,
@@ -11372,30 +11561,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 17.3,
-            "winratePct": 45.6
-          }
-        ],
-        "mid": [
-          {
-            "id": 499683006,
-            "name": "Bullet Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 54.6,
-            "winratePct": 47.2
-          },
-          {
-            "id": 2447176615,
-            "name": "Enduring Speed",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 52,
-            "winratePct": 47.6
+            "pickPct": 30.3,
+            "winratePct": 45.4
           },
           {
             "id": 1235347618,
@@ -11404,38 +11571,80 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 48.4,
-            "winratePct": 46.5
+            "pickPct": 23,
+            "winratePct": 47.7
           },
           {
-            "id": 2678489038,
-            "name": "Hollow Point",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hollow_point.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 31.1,
-            "winratePct": 49.8
-          },
-          {
-            "id": 1770441818,
-            "name": "Weakening Headshot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/weakening_headshot.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 28.4,
-            "winratePct": 45.7
-          },
-          {
-            "id": 3399065363,
-            "name": "Sprint Boots",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/sprint_boots.webp",
+            "id": 3633614685,
+            "name": "Extra Health",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 28,
-            "winratePct": 47.5
+            "pickPct": 21.8,
+            "winratePct": 46.4
+          }
+        ],
+        "mid": [
+          {
+            "id": 2447176615,
+            "name": "Enduring Speed",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 49.1,
+            "winratePct": 46.6
+          },
+          {
+            "id": 499683006,
+            "name": "Bullet Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 43.2,
+            "winratePct": 45.8
+          },
+          {
+            "id": 1235347618,
+            "name": "Battle Vest",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/battle_vest.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 38.3,
+            "winratePct": 45.3
+          },
+          {
+            "id": 4104549924,
+            "name": "Swift Striker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 37.2,
+            "winratePct": 46.1
+          },
+          {
+            "id": 3585132399,
+            "name": "Fortitude",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 37.2,
+            "winratePct": 46.9
+          },
+          {
+            "id": 2356412290,
+            "name": "Titanic Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 30.2,
+            "winratePct": 45.3
           }
         ],
         "late": [
@@ -11446,38 +11655,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 52,
-            "winratePct": 48.6
+            "pickPct": 42,
+            "winratePct": 47.8
           },
           {
-            "id": 2480592370,
-            "name": "Ricochet",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/ricochet.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 38.4,
-            "winratePct": 50.6
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
+            "id": 2163598980,
+            "name": "Spirit Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_resilience.webp",
+            "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 33.5,
-            "winratePct": 46.8
-          },
-          {
-            "id": 3294954488,
-            "name": "Ballistic Enchantment",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 27,
-            "winratePct": 47.1
+            "pickPct": 31.5,
+            "winratePct": 45.5
           },
           {
             "id": 1113837674,
@@ -11486,8 +11675,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 25.5,
-            "winratePct": 54.4
+            "pickPct": 29.4,
+            "winratePct": 51.6
           },
           {
             "id": 1282141666,
@@ -11496,14 +11685,40 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 25.3,
-            "winratePct": 52.4
+            "pickPct": 24.5,
+            "winratePct": 51.4
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 24.3,
+            "winratePct": 46.1
+          },
+          {
+            "id": 1414319208,
+            "name": "Berserker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/berserker.webp",
+            "slot": "weapon",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 22.5,
+            "winratePct": 45
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 46,
       "pickrate": 41.7,
       "matches": 4744587
+=======
+      "winrate": 45.9,
+      "pickrate": 3.5,
+      "matches": 2976548
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 66,
@@ -11530,7 +11745,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "800"
+          "value": "760"
         },
         {
           "label": "Velocidad",
@@ -11638,24 +11853,14 @@ const deadlockHeroesData = {
       "popularItems": {
         "early": [
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 82,
-            "winratePct": 57.7
-          },
-          {
             "id": 968099481,
             "name": "Extra Spirit",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_spirit.webp",
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 71.6,
-            "winratePct": 57.6
+            "pickPct": 74.9,
+            "winratePct": 54.2
           },
           {
             "id": 7409189,
@@ -11664,18 +11869,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 49.9,
-            "winratePct": 58.1
+            "pickPct": 47.8,
+            "winratePct": 54.7
           },
           {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
             "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 26.2,
-            "winratePct": 57.1
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 44.9,
+            "winratePct": 53
           },
           {
             "id": 3776945997,
@@ -11684,18 +11889,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 23.7,
-            "winratePct": 55.9
+            "pickPct": 24.8,
+            "winratePct": 52.3
           },
           {
-            "id": 1439347412,
-            "name": "Mystic Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 13.3,
-            "winratePct": 58.2
+            "id": 2566692615,
+            "name": "Healing Booster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 18.6,
+            "winratePct": 54.1
+          },
+          {
+            "id": 876563814,
+            "name": "Spirit Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 15.4,
+            "winratePct": 56.5
           }
         ],
         "mid": [
@@ -11706,8 +11921,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 67.7,
-            "winratePct": 58.4
+            "pickPct": 66.7,
+            "winratePct": 53.9
           },
           {
             "id": 2447176615,
@@ -11716,28 +11931,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 63.4,
-            "winratePct": 59.1
-          },
-          {
-            "id": 2566692615,
-            "name": "Healing Booster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 59.5,
-            "winratePct": 57.6
-          },
-          {
-            "id": 395944548,
-            "name": "Torment Pulse",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 55.6,
-            "winratePct": 58.4
+            "pickPct": 65.3,
+            "winratePct": 54.9
           },
           {
             "id": 2081037738,
@@ -11746,8 +11941,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 51.5,
-            "winratePct": 60.3
+            "pickPct": 60.9,
+            "winratePct": 55.5
+          },
+          {
+            "id": 2566692615,
+            "name": "Healing Booster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 55.3,
+            "winratePct": 54.5
           },
           {
             "id": 754480263,
@@ -11756,8 +11961,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 48.2,
-            "winratePct": 60.2
+            "pickPct": 51,
+            "winratePct": 55.7
+          },
+          {
+            "id": 395944548,
+            "name": "Torment Pulse",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 43.2,
+            "winratePct": 54.9
           }
         ],
         "late": [
@@ -11768,8 +11983,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 65.1,
-            "winratePct": 60.4
+            "pickPct": 59.2,
+            "winratePct": 56.7
           },
           {
             "id": 1193964439,
@@ -11778,18 +11993,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 52.7,
-            "winratePct": 61.1
-          },
-          {
-            "id": 1797283378,
-            "name": "Infuser",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/infuser.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 49.9,
-            "winratePct": 56.5
+            "pickPct": 51.5,
+            "winratePct": 56.4
           },
           {
             "id": 3261353684,
@@ -11798,18 +12003,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 35.1,
-            "winratePct": 61.5
-          },
-          {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 31,
-            "winratePct": 64.1
+            "pickPct": 47,
+            "winratePct": 56.3
           },
           {
             "id": 915014646,
@@ -11818,14 +12013,40 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 29.5,
-            "winratePct": 64.2
+            "pickPct": 42.4,
+            "winratePct": 59
+          },
+          {
+            "id": 1797283378,
+            "name": "Infuser",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/infuser.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 40.9,
+            "winratePct": 53.4
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 37,
+            "winratePct": 60.7
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 55,
       "pickrate": 31.8,
       "matches": 3614163
+=======
+      "winrate": 53.6,
+      "pickrate": 2.6,
+      "matches": 2239499
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 3,
@@ -11852,7 +12073,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "755"
+          "value": "715"
         },
         {
           "label": "Velocidad",
@@ -11953,8 +12174,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 76.9,
-            "winratePct": 49.9
+            "pickPct": 72.2,
+            "winratePct": 49.5
           },
           {
             "id": 2064029594,
@@ -11963,8 +12184,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 54.9,
-            "winratePct": 50.6
+            "pickPct": 59.2,
+            "winratePct": 50.2
           },
           {
             "id": 3776945997,
@@ -11973,8 +12194,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 54.1,
-            "winratePct": 51.7
+            "pickPct": 53.4,
+            "winratePct": 50.8
           },
           {
             "id": 968099481,
@@ -11983,28 +12204,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 34.1,
-            "winratePct": 49.4
+            "pickPct": 49.9,
+            "winratePct": 49.8
           },
           {
-            "id": 3331811235,
-            "name": "Long Range",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/long_range.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 26.2,
-            "winratePct": 50.6
-          },
-          {
-            "id": 84321454,
-            "name": "Quicksilver Reload",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp",
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 25.9,
-            "winratePct": 52.5
+            "pickPct": 33.6,
+            "winratePct": 51.2
+          },
+          {
+            "id": 668299740,
+            "name": "Rapid Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 19.1,
+            "winratePct": 47.9
           }
         ],
         "mid": [
@@ -12015,18 +12236,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 71.6,
-            "winratePct": 50.9
-          },
-          {
-            "id": 4104549924,
-            "name": "Swift Striker",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 58.2,
-            "winratePct": 51.3
+            "pickPct": 67.9,
+            "winratePct": 49.8
           },
           {
             "id": 3331811235,
@@ -12035,7 +12246,17 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 46.9,
+            "pickPct": 53.4,
+            "winratePct": 50.1
+          },
+          {
+            "id": 4104549924,
+            "name": "Swift Striker",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 48.1,
             "winratePct": 50.7
           },
           {
@@ -12045,28 +12266,28 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 44.7,
-            "winratePct": 51.8
+            "pickPct": 46.2,
+            "winratePct": 51.4
           },
           {
-            "id": 668299740,
-            "name": "Rapid Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
-            "slot": "weapon",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 41.6,
-            "winratePct": 50.7
-          },
-          {
-            "id": 3776945997,
-            "name": "Extra Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+            "id": 84321454,
+            "name": "Quicksilver Reload",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp",
             "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 34,
-            "winratePct": 47.2
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 41.2,
+            "winratePct": 49.9
+          },
+          {
+            "id": 2447176615,
+            "name": "Enduring Speed",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 33.7,
+            "winratePct": 51.2
           }
         ],
         "late": [
@@ -12077,38 +12298,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 48.2,
-            "winratePct": 49.9
-          },
-          {
-            "id": 2226497419,
-            "name": "Spiritual Overflow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 41.8,
-            "winratePct": 55.3
-          },
-          {
-            "id": 3919289022,
-            "name": "Mercurial Magnum",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mercurial_magnum.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 38.5,
-            "winratePct": 53.9
-          },
-          {
-            "id": 2356412290,
-            "name": "Titanic Magazine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 36.8,
-            "winratePct": 51.6
+            "pickPct": 50.6,
+            "winratePct": 49
           },
           {
             "id": 2152872419,
@@ -12117,24 +12308,60 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 35.2,
-            "winratePct": 48.2
+            "pickPct": 35.1,
+            "winratePct": 46.7
           },
           {
-            "id": 876563814,
-            "name": "Spirit Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
-            "slot": "vitality",
+            "id": 2356412290,
+            "name": "Titanic Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 32.8,
-            "winratePct": 52.7
+            "pickPct": 32.4,
+            "winratePct": 50.7
+          },
+          {
+            "id": 3919289022,
+            "name": "Mercurial Magnum",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mercurial_magnum.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 31.2,
+            "winratePct": 51.6
+          },
+          {
+            "id": 1055679805,
+            "name": "Vampiric Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/vampiric_burst.webp",
+            "slot": "vitality",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 26.5,
+            "winratePct": 53.8
+          },
+          {
+            "id": 1414025773,
+            "name": "Counterspell",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/counterspell.webp",
+            "slot": "vitality",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 24.2,
+            "winratePct": 48.9
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 50,
       "pickrate": 31.6,
       "matches": 3596575
+=======
+      "winrate": 49.4,
+      "pickrate": 2.5,
+      "matches": 2115381
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 86,
@@ -12161,7 +12388,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "710"
+          "value": "675"
         },
         {
           "label": "Velocidad",
@@ -12205,7 +12432,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+1 s de reducción de los tiempos de recarga por impacto y mejora el escalado"
+              "text": "+45% Bullet Damage +1s Cooldown Reduction Per Hit Increased Spirit Damage Scaling"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/artist/artist_livingink.webp",
@@ -12283,18 +12510,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 86.7,
-            "winratePct": 46.2
-          },
-          {
-            "id": 1439347412,
-            "name": "Mystic Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 51.1,
-            "winratePct": 56.5
+            "pickPct": 73.3,
+            "winratePct": 47.9
           },
           {
             "id": 968099481,
@@ -12303,38 +12520,48 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 48.9,
-            "winratePct": 40.9
+            "pickPct": 71.7,
+            "winratePct": 47.9
           },
           {
-            "id": 3077079169,
-            "name": "High-Velocity Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/high_velocity_rounds.webp",
+            "id": 1439347412,
+            "name": "Mystic Regeneration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_regen.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 34.4,
+            "winratePct": 47.7
+          },
+          {
+            "id": 1672893796,
+            "name": "Grit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+            "slot": "vitality",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 34.3,
+            "winratePct": 47.3
+          },
+          {
+            "id": 3862866912,
+            "name": "Restorative Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 40,
-            "winratePct": 27.8
+            "pickPct": 29.9,
+            "winratePct": 47
           },
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 35.6,
-            "winratePct": 43.8
-          },
-          {
-            "id": 3633614685,
-            "name": "Extra Health",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 20,
-            "winratePct": 66.7
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 27.9,
+            "winratePct": 49.2
           }
         ],
         "mid": [
@@ -12345,18 +12572,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 51.1,
-            "winratePct": 39.1
-          },
-          {
-            "id": 3696726732,
-            "name": "Toxic Bullets",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/toxic_bullets.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 46.7,
-            "winratePct": 66.7
+            "pickPct": 56.1,
+            "winratePct": 48.8
           },
           {
             "id": 7409189,
@@ -12365,28 +12582,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 44.4,
-            "winratePct": 60
+            "pickPct": 45.4,
+            "winratePct": 46.9
           },
           {
-            "id": 3970837787,
-            "name": "Enchanter's Emblem",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enchanters_emblem.webp",
+            "id": 112198670,
+            "name": "Spirit Shielding",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_shielding.webp",
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 40,
-            "winratePct": 44.4
-          },
-          {
-            "id": 2947183272,
-            "name": "Radiant Regeneration",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 37.8,
-            "winratePct": 47.1
+            "pickPct": 35.9,
+            "winratePct": 47.8
           },
           {
             "id": 2603935618,
@@ -12395,21 +12602,31 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 31.1,
-            "winratePct": 50
-          }
-        ],
-        "late": [
+            "pickPct": 34.2,
+            "winratePct": 48.4
+          },
           {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "id": 2947183272,
+            "name": "Radiant Regeneration",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/radiant_regeneration.webp",
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 53.3,
-            "winratePct": 62.5
+            "pickPct": 32.8,
+            "winratePct": 48.4
           },
+          {
+            "id": 876563814,
+            "name": "Spirit Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 28.2,
+            "winratePct": 49
+          }
+        ],
+        "late": [
           {
             "id": 2519598785,
             "name": "Boundless Spirit",
@@ -12417,18 +12634,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 51.1,
-            "winratePct": 56.5
-          },
-          {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 51.1,
-            "winratePct": 52.2
+            "pickPct": 54.4,
+            "winratePct": 49.9
           },
           {
             "id": 3261353684,
@@ -12437,34 +12644,60 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 46.7,
-            "winratePct": 76.2
+            "pickPct": 45.9,
+            "winratePct": 48.2
           },
           {
-            "id": 7409189,
-            "name": "Improved Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
             "slot": "spirit",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 28.9,
-            "winratePct": 38.5
-          },
-          {
-            "id": 334300056,
-            "name": "Stamina Mastery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/stamina_mastery.webp",
-            "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 28.9,
-            "winratePct": 53.8
+            "pickPct": 41.7,
+            "winratePct": 47.6
+          },
+          {
+            "id": 915014646,
+            "name": "Transcendent Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 36.3,
+            "winratePct": 49.4
+          },
+          {
+            "id": 787198704,
+            "name": "Rapid Recharge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 27.1,
+            "winratePct": 45.4
+          },
+          {
+            "id": 343572757,
+            "name": "Spirit Burn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 25.6,
+            "winratePct": 54.4
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 50,
       "pickrate": 21.2,
       "matches": 2397280
+=======
+      "winrate": 47.2,
+      "pickrate": 1.7,
+      "matches": 1433392
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 35,
@@ -12491,7 +12724,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -12609,18 +12842,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 53.7,
-            "winratePct": 45.4
-          },
-          {
-            "id": 1437614329,
-            "name": "Melee Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 39.7,
-            "winratePct": 49.4
+            "pickPct": 65,
+            "winratePct": 45.8
           },
           {
             "id": 3077079169,
@@ -12629,28 +12852,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 33.7,
-            "winratePct": 44.7
+            "pickPct": 34.6,
+            "winratePct": 44.8
           },
           {
-            "id": 754480263,
-            "name": "Mystic Expansion",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-            "slot": "spirit",
+            "id": 1437614329,
+            "name": "Melee Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp",
+            "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 24.4,
+            "pickPct": 29.4,
             "winratePct": 48.3
-          },
-          {
-            "id": 3776945997,
-            "name": "Extra Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 23.3,
-            "winratePct": 49.6
           },
           {
             "id": 465043967,
@@ -12659,8 +12872,28 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 21.9,
-            "winratePct": 49.6
+            "pickPct": 21.4,
+            "winratePct": 48.5
+          },
+          {
+            "id": 3776945997,
+            "name": "Extra Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 19.6,
+            "winratePct": 45.9
+          },
+          {
+            "id": 754480263,
+            "name": "Mystic Expansion",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 19.1,
+            "winratePct": 46.5
           }
         ],
         "mid": [
@@ -12671,8 +12904,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 45.5,
-            "winratePct": 46.7
+            "pickPct": 35.5,
+            "winratePct": 47
+          },
+          {
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 27.6,
+            "winratePct": 46.8
           },
           {
             "id": 3190916303,
@@ -12681,8 +12924,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 31.8,
-            "winratePct": 50.1
+            "pickPct": 26.6,
+            "winratePct": 49.9
+          },
+          {
+            "id": 380806748,
+            "name": "Compress Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_cooldown.webp",
+            "slot": "spirit",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 25,
+            "winratePct": 45.5
           },
           {
             "id": 465043967,
@@ -12691,38 +12944,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30.9,
-            "winratePct": 47.8
+            "pickPct": 24.8,
+            "winratePct": 46.4
           },
           {
-            "id": 26002154,
-            "name": "Melee Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/melee_charge.webp",
-            "slot": "weapon",
+            "id": 7409189,
+            "name": "Improved Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/improved_spirit.webp",
+            "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.1,
-            "winratePct": 50.8
-          },
-          {
-            "id": 3776945997,
-            "name": "Extra Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 27.5,
-            "winratePct": 47.5
-          },
-          {
-            "id": 1252627263,
-            "name": "Lifestrike",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 26.6,
-            "winratePct": 51.9
+            "pickPct": 22.9,
+            "winratePct": 44.5
           }
         ],
         "late": [
@@ -12733,8 +12966,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 47.7,
-            "winratePct": 48.7
+            "pickPct": 50.2,
+            "winratePct": 47.3
           },
           {
             "id": 3261353684,
@@ -12744,17 +12977,7 @@ const deadlockHeroesData = {
             "tier": 3,
             "cost": 3200,
             "pickPct": 44.8,
-            "winratePct": 47.9
-          },
-          {
-            "id": 2121044373,
-            "name": "Tankbuster",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 40.3,
-            "winratePct": 47.1
+            "winratePct": 46.9
           },
           {
             "id": 915014646,
@@ -12763,34 +12986,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 37.4,
-            "winratePct": 50.5
+            "pickPct": 39.3,
+            "winratePct": 49.3
           },
           {
-            "id": 787198704,
-            "name": "Rapid Recharge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
+            "id": 2121044373,
+            "name": "Tankbuster",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 34.6,
-            "winratePct": 48.2
+            "pickPct": 36.6,
+            "winratePct": 46
           },
           {
-            "id": 800008313,
-            "name": "Crushing Fists",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/crushing_fists.webp",
-            "slot": "weapon",
+            "id": 3190916303,
+            "name": "Spirit Snatch",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_snatch.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 31.4,
+            "winratePct": 45.6
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 34.2,
-            "winratePct": 51.5
+            "pickPct": 29.9,
+            "winratePct": 49.1
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 47,
       "pickrate": 15.5,
       "matches": 1766488
+=======
+      "winrate": 46.1,
+      "pickrate": 1.2,
+      "matches": 1032455
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 58,
@@ -12817,7 +13056,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "780"
+          "value": "740"
         },
         {
           "label": "Velocidad",
@@ -12919,8 +13158,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 73.3,
-            "winratePct": 47.6
+            "pickPct": 73.1,
+            "winratePct": 46
           },
           {
             "id": 968099481,
@@ -12929,8 +13168,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 56,
-            "winratePct": 47.4
+            "pickPct": 52.7,
+            "winratePct": 45.2
           },
           {
             "id": 668299740,
@@ -12939,18 +13178,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 48.1,
-            "winratePct": 46.7
+            "pickPct": 43.6,
+            "winratePct": 45.6
           },
           {
-            "id": 1672893796,
-            "name": "Grit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+            "id": 2829638276,
+            "name": "Extra Regen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 25.9,
-            "winratePct": 47.9
+            "pickPct": 28.3,
+            "winratePct": 45.2
           },
           {
             "id": 7409189,
@@ -12959,17 +13198,17 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 23.7,
-            "winratePct": 47.7
+            "pickPct": 27.4,
+            "winratePct": 46
           },
           {
-            "id": 1009965641,
-            "name": "Monster Rounds",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/monster_rounds.webp",
-            "slot": "weapon",
+            "id": 1672893796,
+            "name": "Grit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+            "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 20.8,
+            "pickPct": 21.4,
             "winratePct": 46.1
           }
         ],
@@ -12981,18 +13220,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 58.7,
-            "winratePct": 49.5
-          },
-          {
-            "id": 3647584222,
-            "name": "Split Shot",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 46.4,
-            "winratePct": 47.4
+            "pickPct": 55.9,
+            "winratePct": 47.6
           },
           {
             "id": 84321454,
@@ -13001,8 +13230,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 40.4,
-            "winratePct": 48.2
+            "pickPct": 41.7,
+            "winratePct": 45.1
           },
           {
             "id": 811521119,
@@ -13011,18 +13240,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 33.5,
-            "winratePct": 48.7
+            "pickPct": 41.3,
+            "winratePct": 47.2
           },
           {
-            "id": 499683006,
-            "name": "Bullet Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
-            "slot": "vitality",
+            "id": 3647584222,
+            "name": "Split Shot",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 27.6,
-            "winratePct": 47.4
+            "pickPct": 37,
+            "winratePct": 46.5
           },
           {
             "id": 668299740,
@@ -13031,8 +13260,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 27,
-            "winratePct": 48.1
+            "pickPct": 31.9,
+            "winratePct": 45.6
+          },
+          {
+            "id": 499683006,
+            "name": "Bullet Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 29.4,
+            "winratePct": 45.7
           }
         ],
         "late": [
@@ -13043,8 +13282,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 60.8,
-            "winratePct": 49.3
+            "pickPct": 49,
+            "winratePct": 48.2
+          },
+          {
+            "id": 710436191,
+            "name": "Capacitor",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/capacitor.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 29.9,
+            "winratePct": 47.2
           },
           {
             "id": 2480592370,
@@ -13053,8 +13302,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 35,
-            "winratePct": 53.6
+            "pickPct": 28.2,
+            "winratePct": 53.1
           },
           {
             "id": 334300056,
@@ -13063,18 +13312,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 31.2,
-            "winratePct": 46.5
-          },
-          {
-            "id": 2226497419,
-            "name": "Spiritual Overflow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 29.8,
-            "winratePct": 56
+            "pickPct": 27.9,
+            "winratePct": 44.8
           },
           {
             "id": 2739107182,
@@ -13083,8 +13322,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 27.8,
-            "winratePct": 44.6
+            "pickPct": 25.4,
+            "winratePct": 43.1
           },
           {
             "id": 1055679805,
@@ -13093,14 +13332,20 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 23.2,
-            "winratePct": 54.7
+            "pickPct": 22.2,
+            "winratePct": 51.3
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 47,
       "pickrate": 15.7,
       "matches": 1784901
+=======
+      "winrate": 46.1,
+      "pickrate": 1.2,
+      "matches": 1039728
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 25,
@@ -13127,7 +13372,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "805"
+          "value": "765"
         },
         {
           "label": "Velocidad",
@@ -13184,6 +13429,10 @@ const deadlockHeroesData = {
           "description": "Obtienes una barrera y velocidad de movimiento adicional.",
           "upgrades": [
             {
+              "tier": 1,
+              "text": "+20% Move Speed and +50 Barrier"
+            },
+            {
               "tier": 2,
               "text": "-24 s de tiempo de recarga y +2 s de duración"
             },
@@ -13225,7 +13474,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 2,
-              "text": "+50.0 de DPS -40.0 s de tiempo de recarga"
+              "text": "+40.0 de DPS -40.0 s de tiempo de recarga"
             },
             {
               "tier": 3,
@@ -13245,8 +13494,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 74.1,
-            "winratePct": 49.1
+            "pickPct": 75,
+            "winratePct": 51.2
           },
           {
             "id": 2064029594,
@@ -13255,8 +13504,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 71.5,
-            "winratePct": 49.4
+            "pickPct": 66.6,
+            "winratePct": 51.8
           },
           {
             "id": 1548066885,
@@ -13265,8 +13514,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 43.2,
-            "winratePct": 49.4
+            "pickPct": 43.3,
+            "winratePct": 50.9
           },
           {
             "id": 1009965641,
@@ -13275,28 +13524,28 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30.3,
-            "winratePct": 48.4
+            "pickPct": 32.7,
+            "winratePct": 51.3
           },
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 25.4,
-            "winratePct": 49.4
-          },
-          {
-            "id": 84321454,
-            "name": "Quicksilver Reload",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/quicksilver_reload.webp",
-            "slot": "spirit",
+            "id": 2356412290,
+            "name": "Titanic Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
+            "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 22.9,
-            "winratePct": 50.3
+            "pickPct": 26.4,
+            "winratePct": 52.3
+          },
+          {
+            "id": 668299740,
+            "name": "Rapid Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 22.3,
+            "winratePct": 53.7
           }
         ],
         "mid": [
@@ -13307,18 +13556,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 61.5,
-            "winratePct": 48.9
-          },
-          {
-            "id": 2356412290,
-            "name": "Titanic Magazine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 50.2,
-            "winratePct": 48.2
+            "pickPct": 65.4,
+            "winratePct": 51.3
           },
           {
             "id": 2447176615,
@@ -13327,8 +13566,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 49,
-            "winratePct": 50.1
+            "pickPct": 55.2,
+            "winratePct": 52.3
+          },
+          {
+            "id": 2356412290,
+            "name": "Titanic Magazine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/titanic_magazine.webp",
+            "slot": "weapon",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 51.8,
+            "winratePct": 50.8
           },
           {
             "id": 3403085434,
@@ -13337,8 +13586,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 44,
-            "winratePct": 50.8
+            "pickPct": 51,
+            "winratePct": 53.1
           },
           {
             "id": 4104549924,
@@ -13347,8 +13596,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 37.8,
-            "winratePct": 49.4
+            "pickPct": 42.2,
+            "winratePct": 52
           },
           {
             "id": 3399065363,
@@ -13357,8 +13606,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30,
-            "winratePct": 50.5
+            "pickPct": 33.5,
+            "winratePct": 52.1
           }
         ],
         "late": [
@@ -13369,8 +13618,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 55,
-            "winratePct": 47.8
+            "pickPct": 52.7,
+            "winratePct": 50
           },
           {
             "id": 2226497419,
@@ -13379,18 +13628,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 54.7,
-            "winratePct": 53.1
-          },
-          {
-            "id": 876563814,
-            "name": "Spirit Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 31.3,
-            "winratePct": 50.7
+            "pickPct": 50.8,
+            "winratePct": 54.8
           },
           {
             "id": 2163598980,
@@ -13399,18 +13638,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 25.4,
-            "winratePct": 47.1
+            "pickPct": 30,
+            "winratePct": 50
           },
           {
-            "id": 2519598785,
-            "name": "Boundless Spirit",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
-            "slot": "spirit",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 24,
-            "winratePct": 57.3
+            "id": 876563814,
+            "name": "Spirit Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 27.1,
+            "winratePct": 52.5
           },
           {
             "id": 1250307611,
@@ -13419,14 +13658,30 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 19.9,
-            "winratePct": 51.8
+            "pickPct": 26.3,
+            "winratePct": 53.8
+          },
+          {
+            "id": 2519598785,
+            "name": "Boundless Spirit",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+            "slot": "spirit",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 22.9,
+            "winratePct": 55.4
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 50,
       "pickrate": 17.1,
       "matches": 1951633
+=======
+      "winrate": 51.2,
+      "pickrate": 1.5,
+      "matches": 1295475
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 7,
@@ -13453,15 +13708,15 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
-          "value": "7.2"
+          "value": "6.8"
         },
         {
           "label": "Sprint",
-          "value": "1.6"
+          "value": "1.2"
         },
         {
           "label": "Aguante",
@@ -13477,7 +13732,7 @@ const deadlockHeroesData = {
         },
         {
           "label": "Regen. salud",
-          "value": "2"
+          "value": "1"
         }
       ],
       "abilities": [
@@ -13555,8 +13810,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 68,
-            "winratePct": 48.7
+            "pickPct": 78.5,
+            "winratePct": 50.1
           },
           {
             "id": 84321454,
@@ -13565,8 +13820,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 60,
-            "winratePct": 50.3
+            "pickPct": 62.8,
+            "winratePct": 51.4
           },
           {
             "id": 668299740,
@@ -13575,8 +13830,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 54.2,
-            "winratePct": 48.4
+            "pickPct": 47.9,
+            "winratePct": 50.3
           },
           {
             "id": 968099481,
@@ -13585,8 +13840,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 33.8,
-            "winratePct": 49.2
+            "pickPct": 32.4,
+            "winratePct": 50.8
           },
           {
             "id": 2829638276,
@@ -13595,8 +13850,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 24.7,
-            "winratePct": 47.9
+            "pickPct": 26.6,
+            "winratePct": 49.4
           },
           {
             "id": 3633614685,
@@ -13605,21 +13860,11 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 23.3,
-            "winratePct": 50
+            "pickPct": 20.4,
+            "winratePct": 50.9
           }
         ],
         "mid": [
-          {
-            "id": 1292979587,
-            "name": "Surge of Power",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/surge_of_power.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 59,
-            "winratePct": 49.8
-          },
           {
             "id": 811521119,
             "name": "Tesla Bullets",
@@ -13627,8 +13872,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 52.4,
-            "winratePct": 49.8
+            "pickPct": 67.3,
+            "winratePct": 50.9
+          },
+          {
+            "id": 1292979587,
+            "name": "Surge of Power",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/surge_of_power.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 51.3,
+            "winratePct": 51.1
           },
           {
             "id": 4104549924,
@@ -13637,8 +13892,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 44.9,
-            "winratePct": 49.1
+            "pickPct": 51.1,
+            "winratePct": 50.6
           },
           {
             "id": 968099481,
@@ -13647,8 +13902,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 38.5,
-            "winratePct": 47.6
+            "pickPct": 32.4,
+            "winratePct": 49.7
+          },
+          {
+            "id": 668299740,
+            "name": "Rapid Rounds",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+            "slot": "weapon",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 28.8,
+            "winratePct": 49.5
           },
           {
             "id": 84321454,
@@ -13657,18 +13922,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 30.5,
-            "winratePct": 45.2
-          },
-          {
-            "id": 1763073141,
-            "name": "Recharging Rush",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/recharging_rounds.webp",
-            "slot": "weapon",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 27.5,
-            "winratePct": 47.3
+            "pickPct": 24.3,
+            "winratePct": 46.9
           }
         ],
         "late": [
@@ -13679,8 +13934,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 66.2,
-            "winratePct": 50.3
+            "pickPct": 55.1,
+            "winratePct": 52.9
           },
           {
             "id": 2480592370,
@@ -13689,38 +13944,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 55.9,
-            "winratePct": 49.9
-          },
-          {
-            "id": 2226497419,
-            "name": "Spiritual Overflow",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
-            "slot": "weapon",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 46.7,
-            "winratePct": 55.1
-          },
-          {
-            "id": 876563814,
-            "name": "Spirit Lifesteal",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
-            "slot": "vitality",
-            "tier": 2,
-            "cost": 1600,
-            "pickPct": 40.4,
-            "winratePct": 51.2
-          },
-          {
-            "id": 865846625,
-            "name": "Leech",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/leech.webp",
-            "slot": "vitality",
-            "tier": 4,
-            "cost": 6400,
-            "pickPct": 31.6,
-            "winratePct": 53.4
+            "pickPct": 43.7,
+            "winratePct": 54.1
           },
           {
             "id": 2519598785,
@@ -13729,14 +13954,50 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 29.7,
-            "winratePct": 56.1
+            "pickPct": 38.1,
+            "winratePct": 55.3
+          },
+          {
+            "id": 2226497419,
+            "name": "Spiritual Overflow",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 37.6,
+            "winratePct": 56.6
+          },
+          {
+            "id": 710436191,
+            "name": "Capacitor",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/capacitor.webp",
+            "slot": "weapon",
+            "tier": 4,
+            "cost": 6400,
+            "pickPct": 37.5,
+            "winratePct": 50.4
+          },
+          {
+            "id": 876563814,
+            "name": "Spirit Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 36.1,
+            "winratePct": 51.6
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 50,
       "pickrate": 34.7,
       "matches": 3954189
+=======
+      "winrate": 49.5,
+      "pickrate": 2.8,
+      "matches": 2407035
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 27,
@@ -13763,7 +14024,7 @@ const deadlockHeroesData = {
       "stats": [
         {
           "label": "Salud",
-          "value": "730"
+          "value": "695"
         },
         {
           "label": "Velocidad",
@@ -13875,24 +14136,14 @@ const deadlockHeroesData = {
       "popularItems": {
         "early": [
           {
-            "id": 465043967,
-            "name": "Spirit Strike",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
-            "slot": "spirit",
-            "tier": 1,
-            "cost": 800,
-            "pickPct": 64.4,
-            "winratePct": 50.5
-          },
-          {
             "id": 1437614329,
             "name": "Melee Lifesteal",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/melee_lifesteal.webp",
             "slot": "vitality",
             "tier": 1,
             "cost": 800,
-            "pickPct": 64.3,
-            "winratePct": 50.5
+            "pickPct": 65.8,
+            "winratePct": 47.7
           },
           {
             "id": 3862866912,
@@ -13901,18 +14152,18 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 1,
             "cost": 800,
-            "pickPct": 59.6,
-            "winratePct": 50.4
+            "pickPct": 65.5,
+            "winratePct": 47.2
           },
           {
-            "id": 2829638276,
-            "name": "Extra Regen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-            "slot": "vitality",
+            "id": 465043967,
+            "name": "Spirit Strike",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_strike.webp",
+            "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 30.4,
-            "winratePct": 49.3
+            "pickPct": 64.8,
+            "winratePct": 47.8
           },
           {
             "id": 98582110,
@@ -13921,8 +14172,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.7,
-            "winratePct": 53.1
+            "pickPct": 39.4,
+            "winratePct": 49.1
           },
           {
             "id": 968099481,
@@ -13931,8 +14182,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 1,
             "cost": 800,
-            "pickPct": 27.7,
-            "winratePct": 49.4
+            "pickPct": 25.3,
+            "winratePct": 47
+          },
+          {
+            "id": 1998374645,
+            "name": "Mystic Burst",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_burst.webp",
+            "slot": "spirit",
+            "tier": 1,
+            "cost": 800,
+            "pickPct": 19.4,
+            "winratePct": 45.7
           }
         ],
         "mid": [
@@ -13943,8 +14204,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 53.9,
-            "winratePct": 51.6
+            "pickPct": 59.7,
+            "winratePct": 48.6
           },
           {
             "id": 7409189,
@@ -13953,8 +14214,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 39.7,
-            "winratePct": 48.2
+            "pickPct": 46.8,
+            "winratePct": 47.2
           },
           {
             "id": 2603935618,
@@ -13963,8 +14224,18 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 37.5,
-            "winratePct": 51.2
+            "pickPct": 45.4,
+            "winratePct": 48.6
+          },
+          {
+            "id": 876563814,
+            "name": "Spirit Lifesteal",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/spirit_lifesteal.webp",
+            "slot": "vitality",
+            "tier": 2,
+            "cost": 1600,
+            "pickPct": 39.4,
+            "winratePct": 47.8
           },
           {
             "id": 2566692615,
@@ -13973,18 +14244,8 @@ const deadlockHeroesData = {
             "slot": "vitality",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 30.7,
-            "winratePct": 51.7
-          },
-          {
-            "id": 1252627263,
-            "name": "Lifestrike",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/lifestrike.webp",
-            "slot": "vitality",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 30.4,
-            "winratePct": 53.1
+            "pickPct": 37.8,
+            "winratePct": 48.4
           },
           {
             "id": 395867183,
@@ -13993,8 +14254,8 @@ const deadlockHeroesData = {
             "slot": "weapon",
             "tier": 2,
             "cost": 1600,
-            "pickPct": 28.4,
-            "winratePct": 48.7
+            "pickPct": 36.9,
+            "winratePct": 47.7
           }
         ],
         "late": [
@@ -14005,18 +14266,8 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 43.2,
-            "winratePct": 52.4
-          },
-          {
-            "id": 3261353684,
-            "name": "Superior Cooldown",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-            "slot": "spirit",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 36.7,
-            "winratePct": 51.6
+            "pickPct": 54.8,
+            "winratePct": 49.4
           },
           {
             "id": 2121044373,
@@ -14025,8 +14276,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 3,
             "cost": 3200,
-            "pickPct": 33.7,
-            "winratePct": 49.3
+            "pickPct": 45.6,
+            "winratePct": 48.3
+          },
+          {
+            "id": 3261353684,
+            "name": "Superior Cooldown",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 32.5,
+            "winratePct": 48.5
           },
           {
             "id": 3577481646,
@@ -14035,8 +14296,18 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 28.1,
-            "winratePct": 56.6
+            "pickPct": 31.6,
+            "winratePct": 55.3
+          },
+          {
+            "id": 395944548,
+            "name": "Torment Pulse",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/torment_pulse.webp",
+            "slot": "spirit",
+            "tier": 3,
+            "cost": 3200,
+            "pickPct": 29.8,
+            "winratePct": 48.1
           },
           {
             "id": 915014646,
@@ -14045,24 +14316,20 @@ const deadlockHeroesData = {
             "slot": "spirit",
             "tier": 4,
             "cost": 6400,
-            "pickPct": 26.9,
-            "winratePct": 53.1
-          },
-          {
-            "id": 2481177645,
-            "name": "Hunter's Aura",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/hunters_aura.webp",
-            "slot": "weapon",
-            "tier": 3,
-            "cost": 3200,
-            "pickPct": 25.7,
-            "winratePct": 50
+            "pickPct": 25.4,
+            "winratePct": 50.6
           }
         ]
       },
+<<<<<<< HEAD
       "winrate": 48,
       "pickrate": 26.8,
       "matches": 3052437
+=======
+      "winrate": 47.3,
+      "pickrate": 2.2,
+      "matches": 1882425
+>>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     }
   ]
 };

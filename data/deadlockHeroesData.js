@@ -1,19 +1,16 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-17T21:22:56.013Z
+// Generado automáticamente por updateDeadlock.js el 2026-11-30T17:29:35.073Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 const deadlockHeroesData = {
-  "updatedAt": "2026-11-17T21:22:56.013Z",
+  "updatedAt": "2026-11-30T17:29:35.073Z",
   "source": "https://deadlock-api.com",
   "heroCount": 44,
   "heroes": [
     {
       "id": 6,
       "name": "Abrams",
-      "slug": "abrams",
       "className": "hero_atlas",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Tanque / Iniciador",
-      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_sm.webp",
@@ -311,25 +308,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 52,
-      "pickrate": 31.4,
-      "matches": 3569449
-=======
       "winrate": 51.9,
       "pickrate": 2.9,
       "matches": 2447964
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 77,
       "name": "Apollo",
-      "slug": "apollo",
       "className": "hero_fencer",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Asesino / Duelista",
-      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_sm.webp",
@@ -634,25 +622,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 50,
-      "pickrate": 28.3,
-      "matches": 3218645
-=======
       "winrate": 49.5,
       "pickrate": 2.4,
       "matches": 2048229
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 88,
       "name": "Baba",
-      "slug": "baba",
       "className": "hero_baba",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Mago / Control",
-      "tier": "S",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_sm.webp",
@@ -958,25 +937,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 54,
-      "pickrate": 15.2,
-      "matches": 1716174
-=======
       "winrate": 55.2,
       "pickrate": 1,
       "matches": 884765
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 15,
       "name": "Bebop",
-      "slug": "bebop",
       "className": "hero_bebop",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Iniciador / Bruiser",
-      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_sm.webp",
@@ -1270,25 +1240,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 48,
-      "pickrate": 39.8,
-      "matches": 4532847
-=======
       "winrate": 48.4,
       "pickrate": 3.4,
       "matches": 2894090
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 72,
       "name": "Billy",
-      "slug": "billy",
       "className": "hero_punkgoat",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Bruiser / Caos",
-      "tier": "B",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_sm.webp",
@@ -1598,25 +1559,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 48,
-      "pickrate": 34,
-      "matches": 3867468
-=======
       "winrate": 48.9,
       "pickrate": 3.2,
       "matches": 2719426
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 16,
       "name": "Calico",
-      "slug": "calico",
       "className": "hero_nano",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Asesina / Sigilo",
-      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_sm.webp",
@@ -1918,25 +1870,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 49,
-      "pickrate": 17.9,
-      "matches": 2038107
-=======
       "winrate": 48.3,
       "pickrate": 1.4,
       "matches": 1171707
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 81,
       "name": "Celeste",
-      "slug": "celeste",
       "className": "hero_unicorn",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Mago / Soporte",
-      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_sm.webp",
@@ -2242,25 +2185,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 49,
-      "pickrate": 33.3,
-      "matches": 3792346
-=======
       "winrate": 47.6,
       "pickrate": 2.6,
       "matches": 2200252
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 78,
       "name": "Deadman Danny",
-      "slug": "deadman-danny",
       "className": "hero_deadpack",
       "type": "marksman",
       "typeLabel": "Tirador",
-      "roleLabel": "Tirador / Movilidad",
-      "tier": "A",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_sm.webp",
@@ -2570,25 +2504,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 51,
-      "pickrate": 26.2,
-      "matches": 2963899
-=======
       "winrate": 53.7,
       "pickrate": 2,
       "matches": 1740663
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 64,
       "name": "Drifter",
-      "slug": "drifter",
       "className": "hero_drifter",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Asesino / Vampiro",
-      "tier": "A",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_sm.webp",
@@ -2894,25 +2819,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 50,
-      "pickrate": 40.9,
-      "matches": 4653931
-=======
       "winrate": 50.4,
       "pickrate": 3.6,
       "matches": 3057076
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 11,
       "name": "Dynamo",
-      "slug": "dynamo",
       "className": "hero_dynamo",
       "type": "healer",
       "typeLabel": "Versátil",
-      "roleLabel": "Iniciador / Soporte",
-      "tier": "A",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_sm.webp",
@@ -3213,25 +3129,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 52,
-      "pickrate": 24.4,
-      "matches": 2773716
-=======
       "winrate": 51.5,
       "pickrate": 2.1,
       "matches": 1784456
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 76,
       "name": "Graves",
-      "slug": "graves",
       "className": "hero_necro",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Nigromante / Zona",
-      "tier": "S",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_sm.webp",
@@ -3541,25 +3448,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 57,
-      "pickrate": 43.4,
-      "matches": 4930941
-=======
       "winrate": 57.2,
       "pickrate": 3.6,
       "matches": 3051779
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 17,
       "name": "Grey Talon",
-      "slug": "grey-talon",
       "className": "hero_orion",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Tirador / Control",
-      "tier": "C",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_sm.webp",
@@ -3861,25 +3759,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 48,
-      "pickrate": 17.7,
-      "matches": 2016039
-=======
       "winrate": 48.1,
       "pickrate": 1.6,
       "matches": 1404804
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 13,
       "name": "Haze",
-      "slug": "haze",
       "className": "hero_haze",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Carry / Asesina",
-      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_sm.webp",
@@ -4193,25 +4082,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 53,
-      "pickrate": 45,
-      "matches": 5121038
-=======
       "winrate": 54,
       "pickrate": 3.7,
       "matches": 3139808
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 14,
       "name": "Holliday",
-      "slug": "holliday",
       "className": "hero_astro",
       "type": "marksman",
       "typeLabel": "Tirador",
-      "roleLabel": "Tiradora / Control",
-      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_sm.webp",
@@ -4512,25 +4392,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 47,
-      "pickrate": 20.7,
-      "matches": 2356161
-=======
       "winrate": 48.4,
       "pickrate": 1.9,
       "matches": 1645264
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 1,
       "name": "Infernus",
-      "slug": "infernus",
       "className": "hero_inferno",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Carry / Daño sostenido",
-      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_sm.webp",
@@ -4836,25 +4707,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 49,
-      "pickrate": 38.9,
-      "matches": 4431723
-=======
       "winrate": 48.8,
       "pickrate": 3,
       "matches": 2583048
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 20,
       "name": "Ivy",
-      "slug": "ivy",
       "className": "hero_tengu",
       "type": "healer",
       "typeLabel": "Versátil",
-      "roleLabel": "Soporte / Movilidad",
-      "tier": "A",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_sm.webp",
@@ -5160,25 +5022,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 53,
-      "pickrate": 22.8,
-      "matches": 2597508
-=======
       "winrate": 52.1,
       "pickrate": 1.9,
       "matches": 1578896
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 12,
       "name": "Kelvin",
-      "slug": "kelvin",
       "className": "hero_kelvin",
       "type": "healer",
       "typeLabel": "Versátil",
-      "roleLabel": "Soporte / Control",
-      "tier": "S",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_sm.webp",
@@ -5492,25 +5345,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 55,
-      "pickrate": 15.4,
-      "matches": 1759703
-=======
       "winrate": 55.6,
       "pickrate": 1.4,
       "matches": 1204193
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 4,
       "name": "Lady Geist",
-      "slug": "lady-geist",
       "className": "hero_ghost",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Maga / Duelista",
-      "tier": "A",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_sm.webp",
@@ -5812,25 +5656,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 53,
-      "pickrate": 27.3,
-      "matches": 3105166
-=======
       "winrate": 55.2,
       "pickrate": 2.9,
       "matches": 2513187
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 31,
       "name": "Lash",
-      "slug": "lash",
       "className": "hero_lash",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Iniciador / Asesino",
-      "tier": "A",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_sm.webp",
@@ -6136,25 +5971,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 51,
-      "pickrate": 34.6,
-      "matches": 3941790
-=======
       "winrate": 51.4,
       "pickrate": 2.7,
       "matches": 2340410
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 8,
       "name": "McGinnis",
-      "slug": "mcginnis",
       "className": "hero_forge",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Ingeniera / Zona",
-      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_sm.webp",
@@ -6472,25 +6298,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 49,
-      "pickrate": 14.3,
-      "matches": 1629143
-=======
       "winrate": 50.6,
       "pickrate": 1.3,
       "matches": 1088960
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 63,
       "name": "Mina",
-      "slug": "mina",
       "className": "hero_vampirebat",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Vampira / Hostigadora",
-      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_sm.webp",
@@ -6796,25 +6613,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 45,
-      "pickrate": 39.8,
-      "matches": 4526851
-=======
       "winrate": 44.8,
       "pickrate": 3.1,
       "matches": 2668692
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 52,
       "name": "Mirage",
-      "slug": "mirage",
       "className": "hero_mirage",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Asesino / Control",
-      "tier": "D",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_sm.webp",
@@ -7128,25 +6936,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 44,
-      "pickrate": 13,
-      "matches": 1484400
-=======
       "winrate": 43.3,
       "pickrate": 1,
       "matches": 885841
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 18,
       "name": "Mo & Krill",
-      "slug": "mo-and-krill",
       "className": "hero_krill",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Tanque / Supresión",
-      "tier": "B",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_sm.webp",
@@ -7464,25 +7263,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 50,
-      "pickrate": 21.3,
-      "matches": 2432774
-=======
       "winrate": 47.7,
       "pickrate": 1.3,
       "matches": 1115135
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 87,
       "name": "Nurse Harrow",
-      "slug": "nurse-harrow",
       "className": "hero_nurse",
       "type": "healer",
       "typeLabel": "Versátil",
-      "roleLabel": "Soporte / Control",
-      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_sm.webp",
@@ -7800,25 +7590,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 51,
-      "pickrate": 20.8,
-      "matches": 2354191
-=======
       "winrate": 50.8,
       "pickrate": 2.1,
       "matches": 1795340
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 67,
       "name": "Paige",
-      "slug": "paige",
       "className": "hero_bookworm",
       "type": "healer",
       "typeLabel": "Versátil",
-      "roleLabel": "Soporte / Bibliomante",
-      "tier": "S",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_sm.webp",
@@ -8128,25 +7909,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 56,
-      "pickrate": 31.7,
-      "matches": 3612916
-=======
       "winrate": 56.4,
       "pickrate": 2.5,
       "matches": 2104017
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 10,
       "name": "Paradox",
-      "slug": "paradox",
       "className": "hero_chrono",
       "type": "marksman",
       "typeLabel": "Tirador",
-      "roleLabel": "Control / Duelista",
-      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_sm.webp",
@@ -8460,25 +8232,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 46,
-      "pickrate": 29,
-      "matches": 3304478
-=======
       "winrate": 47,
       "pickrate": 2.7,
       "matches": 2285474
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 50,
       "name": "Pocket",
-      "slug": "pocket",
       "className": "hero_synth",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Asesino / Mago",
-      "tier": "D",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_sm.webp",
@@ -8776,25 +8539,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 45,
-      "pickrate": 20,
-      "matches": 2281164
-=======
       "winrate": 44.3,
       "pickrate": 1.6,
       "matches": 1382943
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 84,
       "name": "Rat King",
-      "slug": "rat-king",
       "className": "hero_ratking",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Tanque / Zona",
-      "tier": "S",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_sm.webp",
@@ -9100,25 +8854,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 56,
-      "pickrate": 44.1,
-      "matches": 4994793
-=======
       "winrate": 54.6,
       "pickrate": 3.4,
       "matches": 2898153
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 79,
       "name": "Rem",
-      "slug": "rem",
       "className": "hero_familiar",
       "type": "healer",
       "typeLabel": "Versátil",
-      "roleLabel": "Soporte / Control",
-      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_sm.webp",
@@ -9432,25 +9177,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 46,
-      "pickrate": 34.5,
-      "matches": 3930775
-=======
       "winrate": 45.5,
       "pickrate": 2.6,
       "matches": 2227760
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 2,
       "name": "Seven",
-      "slug": "seven",
       "className": "hero_gigawatt",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Carry / Mago de área",
-      "tier": "S",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_sm.webp",
@@ -9760,25 +9496,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 55,
-      "pickrate": 34.7,
-      "matches": 3953734
-=======
       "winrate": 55.5,
       "pickrate": 2.9,
       "matches": 2488177
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 19,
       "name": "Shiv",
-      "slug": "shiv",
       "className": "hero_shiv",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Asesino / Sangrado",
-      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_sm.webp",
@@ -10079,25 +9806,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 45,
-      "pickrate": 28,
-      "matches": 3187345
-=======
       "winrate": 45.2,
       "pickrate": 2.6,
       "matches": 2226015
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 80,
       "name": "Silver",
-      "slug": "silver",
       "className": "hero_werewolf",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Bruiser / Transformación",
-      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_sm.webp",
@@ -10399,25 +10117,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 46,
-      "pickrate": 30.2,
-      "matches": 3437467
-=======
       "winrate": 46.4,
       "pickrate": 2.6,
       "matches": 2238496
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 60,
       "name": "Sinclair",
-      "slug": "sinclair",
       "className": "hero_magician",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Mago / Control",
-      "tier": "C",
       "complexity": 4,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_sm.webp",
@@ -10723,25 +10432,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 45,
-      "pickrate": 12.6,
-      "matches": 1431317
-=======
       "winrate": 45.1,
       "pickrate": 1,
       "matches": 828809
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 85,
       "name": "Solomon",
-      "slug": "solomon",
       "className": "hero_chessmaster",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Mago / Estratega",
-      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_sm.webp",
@@ -11055,25 +10755,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 46,
-      "pickrate": 15.4,
-      "matches": 1739413
-=======
       "winrate": 47.8,
       "pickrate": 1.1,
       "matches": 900094
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 69,
       "name": "The Doorman",
-      "slug": "the-doorman",
       "className": "hero_doorman",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Mago / Control de mapa",
-      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_sm.webp",
@@ -11388,23 +11079,15 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 46,
-<<<<<<< HEAD
-      "pickrate": 17.5,
-      "matches": 1992307
-=======
       "pickrate": 1.5,
       "matches": 1310340
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 65,
       "name": "Venator",
-      "slug": "venator",
       "className": "hero_priest",
       "type": "marksman",
       "typeLabel": "Tirador",
-      "roleLabel": "Tirador / Cazador",
-      "tier": "C",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_sm.webp",
@@ -11710,25 +11393,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 46,
-      "pickrate": 41.7,
-      "matches": 4744587
-=======
       "winrate": 45.9,
       "pickrate": 3.5,
       "matches": 2976548
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 66,
       "name": "Victor",
-      "slug": "victor",
       "className": "hero_frank",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Bruiser / Resistencia",
-      "tier": "S",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_sm.webp",
@@ -12038,25 +11712,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 55,
-      "pickrate": 31.8,
-      "matches": 3614163
-=======
       "winrate": 53.6,
       "pickrate": 2.6,
       "matches": 2239499
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 3,
       "name": "Vindicta",
-      "slug": "vindicta",
       "className": "hero_hornet",
       "type": "marksman",
       "typeLabel": "Tirador",
-      "roleLabel": "Francotiradora",
-      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_sm.webp",
@@ -12353,25 +12018,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 50,
-      "pickrate": 31.6,
-      "matches": 3596575
-=======
       "winrate": 49.4,
       "pickrate": 2.5,
       "matches": 2115381
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 86,
       "name": "Violet",
-      "slug": "violet",
       "className": "hero_artist",
       "type": "mystic",
       "typeLabel": "Místico",
-      "roleLabel": "Maga / Artista",
-      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_sm.webp",
@@ -12689,25 +12345,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 50,
-      "pickrate": 21.2,
-      "matches": 2397280
-=======
       "winrate": 47.2,
       "pickrate": 1.7,
       "matches": 1433392
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 35,
       "name": "Viscous",
-      "slug": "viscous",
       "className": "hero_viscous",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Tanque / Evasión",
-      "tier": "C",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_sm.webp",
@@ -13021,25 +12668,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 47,
-      "pickrate": 15.5,
-      "matches": 1766488
-=======
       "winrate": 46.1,
       "pickrate": 1.2,
       "matches": 1032455
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 58,
       "name": "Vyper",
-      "slug": "vyper",
       "className": "hero_viper",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Asesina / Veneno",
-      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_sm.webp",
@@ -13337,25 +12975,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 47,
-      "pickrate": 15.7,
-      "matches": 1784901
-=======
       "winrate": 46.1,
       "pickrate": 1.2,
       "matches": 1039728
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 25,
       "name": "Warden",
-      "slug": "warden",
       "className": "hero_warden",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
-      "roleLabel": "Bruiser / Disruptor",
-      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_sm.webp",
@@ -13673,25 +13302,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 50,
-      "pickrate": 17.1,
-      "matches": 1951633
-=======
       "winrate": 51.2,
       "pickrate": 1.5,
       "matches": 1295475
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 7,
       "name": "Wraith",
-      "slug": "wraith",
       "className": "hero_wraith",
       "type": "marksman",
       "typeLabel": "Tirador",
-      "roleLabel": "Carry / Duelista",
-      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_sm.webp",
@@ -13989,25 +13609,16 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 50,
-      "pickrate": 34.7,
-      "matches": 3954189
-=======
       "winrate": 49.5,
       "pickrate": 2.8,
       "matches": 2407035
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     },
     {
       "id": 27,
       "name": "Yamato",
-      "slug": "yamato",
       "className": "hero_yamato",
       "type": "assassin",
       "typeLabel": "Asesino",
-      "roleLabel": "Duelista / Asesina",
-      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_sm.webp",
@@ -14321,15 +13932,9 @@ const deadlockHeroesData = {
           }
         ]
       },
-<<<<<<< HEAD
-      "winrate": 48,
-      "pickrate": 26.8,
-      "matches": 3052437
-=======
       "winrate": 47.3,
       "pickrate": 2.2,
       "matches": 1882425
->>>>>>> 27375392eba32a1ae18b5d143c650402d8071020
     }
   ]
 };

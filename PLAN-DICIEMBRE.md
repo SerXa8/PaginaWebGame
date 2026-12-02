@@ -41,8 +41,8 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 
 | Día | Fecha | Entregable | Min | ✓ |
 |---|---|---|---|---|
-| 1 | mar 1 | `audit.js`: enlaces locales rotos + tabla de `title`/`description`/`h1` | 50 | ☐ |
-| 2 | mié 2 | 0 enlaces rotos + `noindex` en las 6 no publicables | 50 | ☐ |
+| 1 | mar 1 | `audit.js`: enlaces locales rotos + tabla de `title`/`description`/`h1` | 50 | ☑ |
+| 2 | mié 2 | 0 enlaces rotos + `noindex` en las 6 no publicables | 50 | ☑ |
 | 3 | jue 3 | `aviso-legal.html` + `privacidad.html` | 55 | ☐ |
 | 4 | vie 4 | `cookies.html` + enlaces legales en el footer de las 11 | 50 | ☐ |
 | 5 | sáb 5 | **Pages activo** · recorrido en incógnito y en móvil | 40 | ☐ |

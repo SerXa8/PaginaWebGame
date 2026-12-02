@@ -41,6 +41,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 4. Guárdalo en la raíz: se reutiliza el día 5 (en la URL real) y el día 22.
 
 **Notas:**
+- 2026-12-01 · `audit.js` operativo: 11 páginas, 80 enlaces locales, 0 rotos; doble ejecución idéntica y detección de mayúsculas probada con fixture. Sin desviación.
 
 ---
 
@@ -58,6 +59,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 5. Comprueba que el banner de demo de `cs2` y `deadlock` sigue saliendo (depende de `demo: true` en `data/`).
 
 **Notas:**
+- 2026-12-02 · `noindex, follow` + comentario de salida en las 6; las 5 publicables limpias; `audit.js` 0 rotos en dos ejecuciones idénticas; comprobado en el HTML servido (no en el editor) y banner demo de `cs2`/`deadlock` visible. Sin desviación.
 
 ---
 

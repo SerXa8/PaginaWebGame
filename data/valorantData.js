@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-04T16:15:11.109Z",
+  "updatedAt": "2026-12-04T23:25:25.261Z",
   "players": [
     {
       "name": "SerXa08",
@@ -729,30 +729,72 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 5,
-      "elo": 91,
+      "elo": 65,
       "tierName": "Silver",
       "rankTier": "3",
-      "absoluteRR": 891,
-      "win": 5,
-      "loss": 4,
+      "absoluteRR": 865,
+      "win": 4,
+      "loss": 5,
       "draws": 1,
-      "wr": "56%",
-      "gain": 21,
+      "wr": "44%",
+      "gain": 14,
       "lossLp": null,
-      "kd": "0.82",
-      "spark": "M0.0,5.4 L8.3,13.6 L16.7,6.8 L25.0,6.8 L33.3,2.0 L41.7,13.6 L50.0,7.8 L58.3,13.6 L66.7,28.0 L75.0,17.9",
+      "kd": "0.81",
+      "spark": "M0.0,5.6 L8.3,2.0 L16.7,10.5 L25.0,6.3 L33.3,10.5 L41.7,21.2 L50.0,13.8 L58.3,20.9 L66.7,28.0 L75.0,23.0",
       "performanceMetrics": {
-        "kd": 0.82,
-        "headshotPct": "11.7%",
-        "acs": 201,
-        "adr": 128.5,
-        "firstBloods": 23,
+        "kd": 0.81,
+        "headshotPct": "12.1%",
+        "acs": 197,
+        "adr": 129.8,
+        "firstBloods": 20,
         "sampleSize": 10,
-        "wins": 5,
-        "losses": 4,
+        "wins": 4,
+        "losses": 5,
         "draws": 1
       },
       "recentMatches": [
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Abyss",
+          "kills": 11,
+          "deaths": 15,
+          "assists": 5,
+          "acs": 171,
+          "hsPct": "8.3%",
+          "adr": 111.2,
+          "firstBloods": 1,
+          "gameDurationMinutes": 28
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Clove",
+          "map": "Sunset",
+          "kills": 23,
+          "deaths": 21,
+          "assists": 5,
+          "acs": 268,
+          "hsPct": "12.6%",
+          "adr": 182.8,
+          "firstBloods": 2,
+          "gameDurationMinutes": 45
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Lotus",
+          "kills": 11,
+          "deaths": 14,
+          "assists": 3,
+          "acs": 212,
+          "hsPct": "10.0%",
+          "adr": 134.8,
+          "firstBloods": 3,
+          "gameDurationMinutes": 26
+        },
         {
           "win": true,
           "draw": false,
@@ -850,48 +892,6 @@ const gameData = {
           "adr": 84.9,
           "firstBloods": 2,
           "gameDurationMinutes": 52
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Clove",
-          "map": "Corrode",
-          "kills": 17,
-          "deaths": 13,
-          "assists": 5,
-          "acs": 274,
-          "hsPct": "6.8%",
-          "adr": 153.4,
-          "firstBloods": 5,
-          "gameDurationMinutes": 27
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Lotus",
-          "kills": 13,
-          "deaths": 17,
-          "assists": 2,
-          "acs": 213,
-          "hsPct": "10.0%",
-          "adr": 128.1,
-          "firstBloods": 1,
-          "gameDurationMinutes": 33
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Corrode",
-          "kills": 16,
-          "deaths": 19,
-          "assists": 5,
-          "acs": 240,
-          "hsPct": "11.5%",
-          "adr": 152.3,
-          "firstBloods": 3,
-          "gameDurationMinutes": 36
         }
       ],
       "topAgents": [
@@ -904,8 +904,8 @@ const gameData = {
         {
           "agentName": "Clove",
           "games": 2,
-          "kd": "0.71",
-          "winrate": "50%"
+          "kd": "0.72",
+          "winrate": "0%"
         }
       ]
     },

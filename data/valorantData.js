@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-03T11:51:52.835Z",
+  "updatedAt": "2026-12-04T07:29:11.597Z",
   "players": [
     {
       "name": "SerXa08",
@@ -737,22 +737,50 @@ const gameData = {
       "loss": 5,
       "draws": 1,
       "wr": "44%",
-      "gain": -30,
+      "gain": -19,
       "lossLp": null,
-      "kd": "0.75",
-      "spark": "M0.0,2.0 L8.3,20.1 L16.7,28.0 L25.0,28.0 L33.3,17.7 L41.7,28.0 L50.0,19.5 L58.3,19.5 L66.7,13.5 L75.0,28.0",
+      "kd": "0.77",
+      "spark": "M0.0,28.0 L8.3,28.0 L16.7,9.6 L25.0,28.0 L33.3,12.8 L41.7,12.8 L50.0,2.0 L58.3,28.0 L66.7,15.0 L75.0,28.0",
       "performanceMetrics": {
-        "kd": 0.75,
-        "headshotPct": "12.1%",
-        "acs": 187,
-        "adr": 122,
-        "firstBloods": 23,
+        "kd": 0.77,
+        "headshotPct": "11.5%",
+        "acs": 189,
+        "adr": 121.8,
+        "firstBloods": 20,
         "sampleSize": 10,
         "wins": 4,
         "losses": 5,
         "draws": 1
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Lotus",
+          "kills": 15,
+          "deaths": 16,
+          "assists": 3,
+          "acs": 215,
+          "hsPct": "23.9%",
+          "adr": 146.4,
+          "firstBloods": 1,
+          "gameDurationMinutes": 29
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Sunset",
+          "kills": 18,
+          "deaths": 18,
+          "assists": 10,
+          "acs": 210,
+          "hsPct": "6.3%",
+          "adr": 139.7,
+          "firstBloods": 2,
+          "gameDurationMinutes": 40
+        },
         {
           "win": false,
           "draw": false,
@@ -864,41 +892,13 @@ const gameData = {
           "adr": 109.7,
           "firstBloods": 1,
           "gameDurationMinutes": 35
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Bind",
-          "kills": 10,
-          "deaths": 17,
-          "assists": 7,
-          "acs": 197,
-          "hsPct": "14.3%",
-          "adr": 151.9,
-          "firstBloods": 2,
-          "gameDurationMinutes": 31
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Summit",
-          "kills": 17,
-          "deaths": 13,
-          "assists": 3,
-          "acs": 203,
-          "hsPct": "18.2%",
-          "adr": 141.5,
-          "firstBloods": 4,
-          "gameDurationMinutes": 36
         }
       ],
       "topAgents": [
         {
           "agentName": "Hush",
           "games": 8,
-          "kd": "0.76",
+          "kd": "0.78",
           "winrate": "38%"
         },
         {

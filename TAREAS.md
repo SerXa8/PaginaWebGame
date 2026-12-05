@@ -112,6 +112,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 5. **A partir de aquí la web es pública.** No pasa nada: las 6 están con `noindex` y ya hay capa legal.
 
 **Notas:**
+- 2026-12-05 · Día 5 completado. Push con el git de SourceTree (`d6a8d5e..c387ef7`); Pages redesplegó en ~45 s. Las 11 páginas y las 3 legales responden 200 por HTTPS, con la nav legal en las 14 y `noindex` en las 6 no publicables. Todos los recursos locales referenciados cargan (`data/*.js`, `data/live.json`, JS/CSS) y el estado «sin directos» es correcto con `live.json` vacío. La comprobación HTTP cubre el paso 3 (`audit.js` solo mira el disco). **Pendiente manual:** recorrido en incógnito/móvil y consola limpia en las 5; y sustituir `[PON AQUÍ TU CORREO]` en `aviso-legal.html` y `privacidad.html`, que ya están publicadas con el marcador.
 
 ---
 

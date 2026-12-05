@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de privacidad · SoloQ Challenge</title>
+  <meta name="description" content="Qué datos trata SoloQ Challenge, con qué base legal, durante cuánto tiempo y cómo ejercer tus derechos.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #0b0d12;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    .legal h2 {
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.65rem;
+    }
+    .legal h3 {
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+    .legal p,
+    .legal li {
+      color: #cbd5e1;
+      font-size: 0.875rem;
+      line-height: 1.75;
+    }
+    .legal p + p { margin-top: 0.6rem; }
+    .legal ul {
+      list-style: disc;
+      padding-left: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .legal a {
+      color: #facc15;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .legal a:hover { color: #fde047; }
+    .legal strong { color: #e2e8f0; font-weight: 600; }
+    .legal .card {
+      background-color: #121620;
+      border: 1px solid #1e2638;
+      border-radius: 1rem;
+      padding: 1.25rem;
+    }
+    .legal .meta {
+      color: #94a3b8;
+      font-size: 0.75rem;
+      line-height: 1.6;
+      margin-top: 0.6rem;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <header class="border-b border-[#1e2638] bg-[#080a0e]/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-3" aria-label="SoloQ Challenge, volver al inicio">
+        <div class="w-9 h-9 rounded-xl bg-yellow-500/20 border border-yellow-500/50 flex items-center justify-center font-black text-yellow-400">SQ</div>
+        <span class="font-extrabold text-lg tracking-wider text-white uppercase">SoloQ<span class="text-yellow-500">Challenge</span></span>
+      </a>
+      <a href="index.html" class="text-[11px] font-bold uppercase tracking-wider text-slate-400 hover:text-yellow-400 transition-colors">Volver al inicio</a>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-3xl mx-auto px-6 py-12">
+    <p class="text-[11px] font-black uppercase tracking-[0.2em] text-yellow-500 mb-3">Legal</p>
+    <h1 class="text-3xl md:text-4xl font-black text-white uppercase tracking-tight mb-3">Política de privacidad</h1>
+    <p class="text-xs text-slate-500 mb-10">Última actualización: 3 de diciembre de 2026</p>
+
+    <div class="legal space-y-8">
+
+      <section>
+        <h2>1 · Responsable del tratamiento</h2>
+        <p>
+          Responsable: <strong>SerXa8</strong> (alias), titular de SoloQ Challenge.
+        </p>
+        <p>
+          Contacto: <strong class="text-amber-300">[PON AQUÍ TU CORREO]</strong>
+          <!-- TODO Día 3: sustituir [PON AQUÍ TU CORREO] por el correo real antes de enlazar estas páginas (Día 4). -->
+        </p>
+        <p>
+          Este sitio es un proyecto personal. No hay empresa, domicilio social ni delegado de protección de datos.
+          Para ejercer tus derechos o resolver cualquier duda sobre esta política, escribe al correo indicado.
+        </p>
+      </section>
+
+      <section>
+        <h2>2 · Qué datos se tratan</h2>
+        <div class="space-y-4">
+
+          <div class="card">
+            <h3>Datos técnicos de la visita (GitHub Pages)</h3>
+            <p>
+              La web se aloja en GitHub Pages. GitHub registra la dirección IP y datos técnicos de cada solicitud
+              (fecha y hora, URL solicitada, agente de usuario) con fines de seguridad y disponibilidad del servicio.
+            </p>
+            <p class="meta">
+              <strong>Base legal:</strong> interés legítimo en mantener el servicio seguro y operativo
+              (art. 6.1.f RGPD). <strong>Acceso:</strong> no tenemos acceso a esos registros; los trata GitHub Inc.
+              según su propia política de privacidad. <strong>Conservación:</strong> la que fije GitHub para sus
+              registros de seguridad.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Recursos de terceros cargados por la página</h3>
+            <p>
+              Para mostrar el diseño se cargan Tailwind CSS (cdn.tailwindcss.com) y Lucide (unpkg.com); las imágenes
+              de portada se sirven desde Contentstack y Akamai/Steam. Al cargarlos, tu navegador envía a esos
+              proveedores tu IP y datos técnicos de la conexión.
+            </p>
+            <p class="meta">
+              <strong>Base legal:</strong> interés legítimo en servir la web con los recursos necesarios
+              (art. 6.1.f RGPD). <strong>Acceso:</strong> los proveedores reciben la solicitud directamente; no
+              recibimos ni almacenamos esos datos.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Reproductores de Twitch</h3>
+            <p>
+              En las páginas de League of Legends, Valorant, CS2 y Deadlock se inserta un reproductor de
+              <strong>player.twitch.tv</strong> cuando hay un directo disponible. Twitch puede usar cookies y tratar
+              tu IP, dispositivo y actividad dentro del reproductor.
+            </p>
+            <p class="meta">
+              <strong>Base legal:</strong> consentimiento (art. 6.1.a RGPD), que otorgas al cargar la página y que
+              puedes retirar bloqueando cookies de terceros o cerrando la página. <strong>Acceso:</strong> Twitch
+              Interactive (Amazon) trata esos datos conforme a su propia política; no recibimos sus analíticas.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Vídeos de Twitch, TikTok y YouTube en la guía de lineups</h3>
+            <p>
+              La guía de lineups de Valorant carga un vídeo incrustado de TikTok, YouTube o Twitch solo cuando abres
+              el detalle de un lineup. En ese momento el proveedor puede tratar tu IP, dispositivo y actividad.
+            </p>
+            <p class="meta">
+              <strong>Base legal:</strong> consentimiento (art. 6.1.a RGPD) al abrir el vídeo.
+              <strong>Acceso:</strong> cada plataforma trata los datos según su propia política.
+            </p>
+          </div>
+
+          <div class="card">
+            <h3>Correo de contacto</h3>
+            <p>
+              Si escribes al correo de contacto, se tratan tu dirección, tu nombre si lo incluyes y el contenido del
+              mensaje, con la única finalidad de responderte o atender una solicitud de retirada de contenido.
+            </p>
+            <p class="meta">
+              <strong>Base legal:</strong> consentimiento y, en su caso, interés legítimo en atender la consulta
+              (art. 6.1.a y 6.1.f RGPD). <strong>Conservación:</strong> durante el tiempo necesario para resolverla
+              y, después, solo mientras exista una obligación legal.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <section>
+        <h2>3 · Lo que no se hace</h2>
+        <ul>
+          <li>No hay cuentas de usuario, formularios, newsletter ni área privada.</li>
+          <li>No se usa analítica, publicidad ni píxeles de seguimiento.</li>
+          <li>No se usan cookies propias ni almacenamiento local del navegador.</li>
+          <li>No se elaboran perfiles ni se toman decisiones automatizadas sobre las personas.</li>
+          <li>No se venden ni se ceden datos a terceros con fines publicitarios.</li>
+        </ul>
+        <p class="mt-3">
+          Los rankings que ves son estadísticas públicas de jugadores y creadores, no datos personales de quienes
+          visitan la web.
+        </p>
+      </section>
+
+      <section>
+        <h2>4 · Cookies</h2>
+        <p>
+          Esta web no instala cookies propias. Los reproductores de Twitch, TikTok y YouTube pueden instalar cookies
+          de terceros cuando se cargan. Puedes bloquearlas o eliminarlas desde la configuración de tu navegador; el
+          resto de la web seguirá funcionando, aunque los vídeos pueden no reproducirse.
+        </p>
+        <p>
+          Las cookies estrictamente necesarias para el hosting las gestiona GitHub. No se muestra un banner de
+          cookies porque no existen cookies propias ni herramientas de analítica que lo requieran.
+        </p>
+      </section>
+
+      <section>
+        <h2>5 · Destinatarios y transferencias internacionales</h2>
+        <p>
+          Los proveedores citados (GitHub, Twitch/Amazon, TikTok, Google/YouTube, Cloudflare y los servidores de
+          imágenes) pueden estar fuera del Espacio Económico Europeo. En ese caso, aplican sus propias garantías
+          contractuales para las transferencias internacionales, como las cláusulas contractuales tipo o el marco
+          de privacidad UE-EE. UU.
+        </p>
+        <p>
+          No compartimos datos con otros terceros salvo obligación legal.
+        </p>
+      </section>
+
+      <section>
+        <h2>6 · Tus derechos</h2>
+        <p>Puedes ejercer los siguientes derechos escribiendo al correo de contacto:</p>
+        <ul>
+          <li><strong>Acceso:</strong> saber qué datos tuyos se tratan.</li>
+          <li><strong>Rectificación:</strong> corregir datos inexactos.</li>
+          <li><strong>Supresión:</strong> pedir que se eliminen.</li>
+          <li><strong>Limitación:</strong> pedir que se restrinja su tratamiento.</li>
+          <li><strong>Oposición:</strong> oponerte al tratamiento basado en interés legítimo.</li>
+          <li><strong>Portabilidad:</strong> recibir tus datos en un formato estructurado.</li>
+          <li><strong>Retirar el consentimiento</strong> en cualquier momento, sin que afecte a lo ya realizado.</li>
+        </ul>
+        <p class="mt-3">
+          Si lo necesitas, puedes acreditarte de forma razonable para evitar que un tercero ejerza derechos en tu
+          nombre. También puedes reclamar ante la Agencia Española de Protección de Datos
+          (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">www.aepd.es</a>) o ante la
+          autoridad de control de tu país de residencia.
+        </p>
+      </section>
+
+      <section>
+        <h2>7 · Menores</h2>
+        <p>
+          La web no está dirigida a menores de 14 años y no se recogen conscientemente datos de menores. Si crees que
+          un menor ha enviado datos personales, escribe al contacto para eliminarlos.
+        </p>
+      </section>
+
+      <section>
+        <h2>8 · Cambios en esta política</h2>
+        <p>
+          Esta política puede actualizarse si cambian los servicios de la web (por ejemplo, al añadir analítica o
+          nuevas integraciones). La fecha del encabezado indica la versión vigente. El aviso legal completo está en
+          el <a href="aviso-legal.html">aviso legal</a>.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="border-t border-[#1e2638] py-6 text-center text-xs text-slate-500">
+    <p>SoloQ Challenge Multijuego &copy; 2026 — Proyecto de entretenimiento</p>
+    <!-- legal-links: inicio -->
+    <nav aria-label="Enlaces legales" class="mt-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+      <a href="aviso-legal.html" class="hover:text-yellow-400 transition-colors">Aviso legal</a>
+      <a href="privacidad.html" class="hover:text-yellow-400 transition-colors">Privacidad</a>
+      <a href="cookies.html" class="hover:text-yellow-400 transition-colors">Cookies</a>
+    </nav>
+    <!-- legal-links: fin -->
+  </footer>
+
+</body>
+</html>

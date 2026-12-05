@@ -77,22 +77,24 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 5. DeepSeek solo si te atascas con la redacción. **Nunca publiques texto legal generado por un 14B sin leerlo**: afirmará cosas falsas sobre tus datos.
 
 **Notas:**
+- 2026-12-03 · `aviso-legal.html` y `privacidad.html` creadas con el diseño del hub; `audit.js` 0 rotos en 13 páginas (86 enlaces). Declarados solo los tratamientos reales: logs de GitHub Pages, recursos CDN, embeds de Twitch/TikTok/YouTube y correo. Sin cookies propias ni analítica. **Pendiente antes del Día 4:** sustituir `[PON AQUÍ TU CORREO]` (2 sitios) y lectura completa en voz alta; el ☑ del plan queda sin marcar hasta entonces.
 
 ---
 
 ## Día 4 · vie 4 — Cookies y enlaces legales
 
-**Entregable:** `cookies.html` + los 3 enlaces legales en el footer de las 11 páginas.
-**Verificación:** el script de inserción ejecutado dos veces no duplica nada; las 11 tienen los 3 enlaces.
+**Entregable:** `cookies.html` + los 3 enlaces legales en el footer de las 13 páginas (las 11 + las 2 legales).
+**Verificación:** el script de inserción ejecutado dos veces no duplica nada; las 13 tienen los 3 enlaces.
 **Mínimo si no llego:** enlazar solo desde las 5 publicables.
 **Depende de:** Día 3.
 
 1. `cookies.html` v1 habla solo de lo que hay: almacenamiento y cookies de terceros de los embeds de Twitch (y de la propia página de Twitch si se abre). Sin banner mientras no haya cookies propias: se explica, no se pide permiso.
 2. El día 19 se reescribe el apartado de analítica cuando elijas proveedor. Deja el hueco marcado.
-3. Pide al coder un script idempotente que meta los 3 `<a>` en el `<footer>` de cada HTML, con el mismo estilo que los enlaces existentes.
+3. Pide al coder un script idempotente que meta los 3 `<a>` en el `<footer>` de cada HTML (13 archivos), con el mismo estilo que los enlaces existentes.
 4. Revisa a ojo un footer móvil: 3 enlaces más no deben romper la línea.
 
 **Notas:**
+- 2026-12-05 · Día 4 completado. `cookies.html` v1 habla solo de terceros (Twitch, vídeos de TikTok/YouTube/Twitch en lineups y recursos CDN), sin banner y con el hueco de analítica marcado para el Día 19. `addLegalLinks.js` inserta la nav legal en el footer de las 13 páginas y crea footer en las 6 que no tenían; ejecutado dos veces: 13/13 con los 3 enlaces, sin duplicados. `audit.js`: 0 rotos en 14 páginas (133 enlaces). La nav usa `flex-wrap`, pero **falta la comprobación visual en móvil**. **Sigue pendiente del Día 3:** sustituir `[PON AQUÍ TU CORREO]` en `aviso-legal.html` y `privacidad.html` antes de publicar.
 
 ---
 

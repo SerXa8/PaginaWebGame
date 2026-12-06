@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-06T11:04:35.010Z",
+  "updatedAt": "2026-12-06T19:27:10.701Z",
   "players": [
     {
       "name": "SerXa08",
@@ -341,30 +341,72 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 3,
-      "elo": 19,
+      "elo": 71,
       "tierName": "Platinum",
       "rankTier": "1",
-      "absoluteRR": 1219,
-      "win": 5,
-      "loss": 5,
+      "absoluteRR": 1271,
+      "win": 6,
+      "loss": 4,
       "draws": 0,
-      "wr": "50%",
+      "wr": "60%",
       "gain": 19,
       "lossLp": null,
-      "kd": "1.01",
-      "spark": "M0.0,14.4 L8.3,2.0 L16.7,10.9 L25.0,22.1 L33.3,15.6 L41.7,5.5 L50.0,19.1 L58.3,28.0 L66.7,28.0 L75.0,16.8",
+      "kd": "0.92",
+      "spark": "M0.0,24.3 L8.3,20.3 L16.7,14.1 L25.0,22.5 L33.3,28.0 L41.7,28.0 L50.0,21.0 L58.3,14.5 L66.7,9.0 L75.0,2.0",
       "performanceMetrics": {
-        "kd": 1.01,
-        "headshotPct": "23.8%",
-        "acs": 218,
-        "adr": 147.2,
-        "firstBloods": 33,
+        "kd": 0.92,
+        "headshotPct": "24.9%",
+        "acs": 199,
+        "adr": 133.6,
+        "firstBloods": 30,
         "sampleSize": 10,
-        "wins": 5,
-        "losses": 5,
+        "wins": 6,
+        "losses": 4,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Chamber",
+          "map": "Lotus",
+          "kills": 17,
+          "deaths": 16,
+          "assists": 4,
+          "acs": 213,
+          "hsPct": "30.6%",
+          "adr": 143.8,
+          "firstBloods": 4,
+          "gameDurationMinutes": 35
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Brimstone",
+          "map": "Bind",
+          "kills": 13,
+          "deaths": 18,
+          "assists": 12,
+          "acs": 177,
+          "hsPct": "16.7%",
+          "adr": 118.4,
+          "firstBloods": 2,
+          "gameDurationMinutes": 40
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Chamber",
+          "map": "Summit",
+          "kills": 15,
+          "deaths": 14,
+          "assists": 6,
+          "acs": 175,
+          "hsPct": "38.7%",
+          "adr": 124.3,
+          "firstBloods": 4,
+          "gameDurationMinutes": 44
+        },
         {
           "win": true,
           "draw": false,
@@ -462,68 +504,26 @@ const gameData = {
           "adr": 76.3,
           "firstBloods": 1,
           "gameDurationMinutes": 26
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Waylay",
-          "map": "Summit",
-          "kills": 28,
-          "deaths": 20,
-          "assists": 9,
-          "acs": 292,
-          "hsPct": "25.0%",
-          "adr": 199.8,
-          "firstBloods": 7,
-          "gameDurationMinutes": 52
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Raze",
-          "map": "Bind",
-          "kills": 17,
-          "deaths": 16,
-          "assists": 5,
-          "acs": 223,
-          "hsPct": "24.1%",
-          "adr": 151.4,
-          "firstBloods": 3,
-          "gameDurationMinutes": 43
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Raze",
-          "map": "Lotus",
-          "kills": 18,
-          "deaths": 16,
-          "assists": 5,
-          "acs": 217,
-          "hsPct": "20.3%",
-          "adr": 152.5,
-          "firstBloods": 3,
-          "gameDurationMinutes": 36
         }
       ],
       "topAgents": [
         {
           "agentName": "Chamber",
-          "games": 3,
-          "kd": "1.39",
-          "winrate": "67%"
-        },
-        {
-          "agentName": "Raze",
-          "games": 3,
-          "kd": "1.04",
-          "winrate": "67%"
+          "games": 5,
+          "kd": "1.26",
+          "winrate": "80%"
         },
         {
           "agentName": "Brimstone",
-          "games": 1,
-          "kd": "0.65",
+          "games": 2,
+          "kd": "0.69",
           "winrate": "100%"
+        },
+        {
+          "agentName": "Raze",
+          "games": 1,
+          "kd": "0.94",
+          "winrate": "0%"
         }
       ]
     },

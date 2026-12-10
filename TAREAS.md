@@ -148,6 +148,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 4. `deadlockHeroes` y `deadlockMeta` ya tienen `description`: revísala, no la reescribas por reescribir.
 
 **Notas:**
+- 2026-12-08 · Día 8 hecho: las 5 publicables con `title` propio ≤60 (54–58), `description` de 140–155 (142–149) y canonical absoluto; `h2`→`h1` en `lol.html` y `valorant.html` con las mismas clases (sin cambio visual). `node audit.js --seo`: 5 OK; `node audit.js`: 14 páginas y 0 rotos. Sincronizados `og:title`/`og:description` de `index.html`. **Pendiente:** commit y comprobación en vivo (git no está en el PATH).
 
 ---
 
@@ -163,6 +164,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 3. Aquí la prueba real es pegar el enlace en un DM propio. Si sale pelado, falta `og:image` o la ruta no es absoluta.
 
 **Notas:**
+- 2026-12-10 · Día 9 implementado en las 5 publicables: `og:title`, `og:description`, `og:image`, `og:url`, `og:type` (`website`), `og:site_name` (`SoloQ Challenge`) y `twitter:card` (`summary_large_image`) + `twitter:title`/`description`/`image`. Textos reutilizados del Día 8; `og:url` idéntico al canonical de cada página; imagen absoluta a `assets/og-default.jpg` (200, 97 KB). Comprobación local: 0 etiquetas faltantes y 0 duplicadas en las 5; `node audit.js` 0 rotos (175 enlaces). **Pendiente para marcar el ☑:** publicar con SourceTree (`git` sigue sin estar en el PATH) y validar 3 páginas en `opengraph.xyz` + DM propio, que es la verificación del día.
 
 ---
 
@@ -179,6 +181,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 4. Valida el XML antes de subirlo. Un `<loc>` con espacio o sin `https` rompe el envío del día 11.
 
 **Notas:**
+- 2026-12-10 · Día 10 implementado: `404.html` con el diseño del hub (header con logo, «404» en degradado, 3 cards a LoL/Valorant/Deadlock Meta y footer legal), `noindex` y rutas absolutas para que funcione desde cualquier URL desconocida; `audit.js`: 0 rotos en 15 páginas. `sitemap.xml` parseado como XML válido con 5 URLs: home + `lol`, `valorant`, `deadlockMeta` y `deadlockHeroes`; las 5 responden 200 en vivo. **Desviación detectada:** el plan pide «6 URLs», pero V1 solo tiene 5 páginas publicables (la home es una de ellas); la sexta no existe y las 6 restantes son `noindex`, que el paso 2 prohíbe incluir. **Pendiente para el ☑:** publicar y comprobar en Network que una URL inventada devuelve el 404 personalizado con status 404.
 
 ---
 

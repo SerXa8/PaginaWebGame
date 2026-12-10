@@ -13,6 +13,11 @@
  *
  * Uso:  node audit.js
  * Sale con código 1 si hay enlaces rotos, 0 si no hay.
+ *
+ * Modo SEO (día 8):  node audit.js --seo
+ *   Solo las 5 páginas publicables: title, description, un <h1> y
+ *   canonical correcta. Avisa de duplicados y longitudes fuera de rango.
+ *   Sale con código 1 si algo falla.
  * Sin dependencias.
  */
 
@@ -79,6 +84,17 @@ function readAttr(tag, attr) {
 
 function countH1(html) {
   return (html.match(/<h1\b/gi) || []).length;
+}
+
+function extractCanonical(html) {
+  const linkTags = html.match(/<link\b[^>]*>/gi) || [];
+  for (const tag of linkTags) {
+    const rel = readAttr(tag, 'rel');
+    if (rel && rel.toLowerCase().split(/\s+/).includes('canonical')) {
+      return readAttr(tag, 'href');
+    }
+  }
+  return null;
 }
 
 function extractLinks(html) {
@@ -195,8 +211,8 @@ function pad(value, width) {
   return text + ' '.repeat(Math.max(0, width - text.length));
 }
 
-function printTable(rows) {
-  const headers = ['Archivo', 'Title', 'Desc', 'H1', 'Rotos'];
+function printTable(rows, headers) {
+  headers = headers || ['Archivo', 'Title', 'Desc', 'H1', 'Rotos'];
   const widths = headers.map((h) => h.length);
   for (const row of rows) {
     row.forEach((cell, i) => {
@@ -210,6 +226,125 @@ function printTable(rows) {
   console.log(line(headers));
   console.log(widths.map((w) => '-'.repeat(w)).join('  '));
   for (const row of rows) console.log(line(row));
+}
+
+// ---------- SEO on-page (día 8) ----------
+
+const PUBLICABLES = {
+  'index.html': 'https://serxa8.github.io/PaginaWebGame/',
+  'lol.html': 'https://serxa8.github.io/PaginaWebGame/lol.html',
+  'valorant.html': 'https://serxa8.github.io/PaginaWebGame/valorant.html',
+  'deadlockMeta.html': 'https://serxa8.github.io/PaginaWebGame/deadlockMeta.html',
+  'deadlockHeroes.html': 'https://serxa8.github.io/PaginaWebGame/deadlockHeroes.html',
+};
+
+const TITLE_MAX = 60;
+const DESC_MIN = 140;
+const DESC_MAX = 155;
+
+function runSeo() {
+  const files = Object.keys(PUBLICABLES);
+  const records = [];
+  const issues = [];
+  const titles = new Map();
+  const descriptions = new Map();
+
+  for (const file of files) {
+    const full = path.join(ROOT, file);
+    if (!fs.existsSync(full)) {
+      issues.push(file + ': no existe');
+      continue;
+    }
+
+    const html = fs.readFileSync(full, 'utf8');
+    const clean = stripScriptsAndStyles(stripComments(html));
+    const title = extractTitle(html);
+    const description = extractDescription(clean);
+    const h1 = countH1(clean);
+    const canonical = extractCanonical(clean);
+
+    if (!title) {
+      issues.push(file + ': falta <title>');
+    } else {
+      if (title.length > TITLE_MAX) {
+        issues.push(file + ': title ' + title.length + ' caracteres (máx. ' + TITLE_MAX + ')');
+      }
+      if (titles.has(title)) {
+        issues.push(file + ': title duplicado con ' + titles.get(title));
+      } else {
+        titles.set(title, file);
+      }
+    }
+
+    if (!description) {
+      issues.push(file + ': falta meta description');
+    } else {
+      if (description.length < DESC_MIN || description.length > DESC_MAX) {
+        issues.push(
+          file + ': description ' + description.length + ' caracteres (' + DESC_MIN + '–' + DESC_MAX + ')'
+        );
+      }
+      if (descriptions.has(description)) {
+        issues.push(file + ': description duplicada con ' + descriptions.get(description));
+      } else {
+        descriptions.set(description, file);
+      }
+    }
+
+    if (h1 !== 1) issues.push(file + ': ' + h1 + ' <h1> (debe haber exactamente 1)');
+
+    let canonicalState;
+    const expected = PUBLICABLES[file];
+    if (!canonical) {
+      issues.push(file + ': falta rel="canonical"');
+      canonicalState = 'FALTA';
+    } else if (!/^https?:\/\//i.test(canonical)) {
+      issues.push(file + ': canonical no absoluta → ' + canonical);
+      canonicalState = 'NO ABS.';
+    } else if (canonical !== expected) {
+      issues.push(file + ': canonical distinta → ' + canonical + ' (esperada: ' + expected + ')');
+      canonicalState = 'DISTINTA';
+    } else {
+      canonicalState = 'OK';
+    }
+
+    records.push({
+      file,
+      title,
+      description,
+      h1,
+      canonical,
+      row: [
+        file,
+        title ? String(title.length) : 'FALTA',
+        description ? String(description.length) : 'FALTA',
+        String(h1),
+        canonicalState,
+      ],
+    });
+  }
+
+  console.log('SEO on-page · ' + files.length + ' páginas publicables\n');
+  printTable(records.map((record) => record.row), ['Archivo', 'Title', 'Desc', 'H1', 'Canonical']);
+  console.log('');
+
+  console.log('Textos:');
+  for (const record of records) {
+    console.log('  ' + record.file);
+    console.log('    title: ' + (record.title || 'FALTA'));
+    console.log('    desc:  ' + (record.description || 'FALTA'));
+    console.log('    canon: ' + (record.canonical || 'FALTA'));
+  }
+  console.log('');
+
+  if (issues.length > 0) {
+    console.log('Problemas (' + issues.length + '):');
+    for (const issue of issues) console.log('  · ' + issue);
+    console.log('');
+    process.exitCode = 1;
+  } else {
+    console.log('Sin problemas: las 5 pasan title, description, h1 y canonical.');
+  }
 }
 
 // ---------- principal ----------
@@ -281,4 +416,8 @@ function main() {
   process.exitCode = totalBroken > 0 ? 1 : 0;
 }
 
-main();
+if (process.argv.includes('--seo')) {
+  runSeo();
+} else {
+  main();
+}

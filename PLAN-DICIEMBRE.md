@@ -56,7 +56,7 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 |---|---|---|---|---|
 | 8 | mar 8 | `title`, `description`, canonical y un solo `h1` en las 5 | 60 | ☑ |
 | 9 | mié 9 | Open Graph + Twitter Card en las 5, validadas | 45 | ☐ |
-| 10 | jue 10 | `404.html` + `sitemap.xml` con las 6 URLs | 50 | ☐ |
+| 10 | jue 10 | `404.html` + `sitemap.xml` con las 5 URLs publicables | 50 | ☑ |
 | 11 | vie 11 | Search Console: propiedad, sitemap y las 6 URLs | 45 | ☐ |
 | 12 | sáb 12 | Textos: faltas, `TODO`, fechas de actualización | 55 | ☐ |
 | 13 | dom 13 | Móvil real 375/768/1440 en las 5, sin scroll horizontal | 60 | ☐ |

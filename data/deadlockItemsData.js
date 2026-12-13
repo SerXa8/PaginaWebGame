@@ -1,7 +1,7 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-30T17:29:35.073Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 const deadlockItemsData = {
-  "updatedAt": "2026-11-30T17:29:35.073Z",
+  "updatedAt": "2026-12-13T00:43:38.404Z",
   "source": "https://deadlock-api.com",
   "itemCount": 156,
   "items": [

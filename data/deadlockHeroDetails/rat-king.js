@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-17T21:22:56.013Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 84,
@@ -14,42 +14,42 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/ratking_bg.webp",
   "stats": {
     "d7": {
-      "matches": 511960,
-      "wins": 278072,
-      "losses": 233888,
-      "bans": 22554,
-      "decided": 511960,
-      "wr": 54.3,
-      "adjWr": 54.3,
-      "pickRate": 38.9,
-      "banRate": 2.6,
-      "presence": 41.5,
+      "matches": 508945,
+      "wins": 284584,
+      "losses": 224361,
+      "bans": 20940,
+      "decided": 508945,
+      "wr": 55.9,
+      "adjWr": 55.9,
+      "pickRate": 36.8,
+      "banRate": 2.1,
+      "presence": 38.9,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 3142413,
-      "wins": 1734038,
-      "losses": 1408375,
-      "bans": 70888,
-      "decided": 3142413,
-      "wr": 55.2,
-      "adjWr": 55.2,
-      "pickRate": 48,
-      "banRate": 1.7,
-      "presence": 49.7,
+      "matches": 2620682,
+      "wins": 1444708,
+      "losses": 1175974,
+      "bans": 113468,
+      "decided": 2620682,
+      "wr": 55.1,
+      "adjWr": 55.1,
+      "pickRate": 37.8,
+      "banRate": 2.2,
+      "presence": 40,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 4994793,
-      "wins": 2802474,
-      "losses": 2192319,
-      "bans": 70888,
-      "decided": 4994793,
-      "wr": 56.1,
-      "adjWr": 56.1,
-      "pickRate": 44.1,
-      "banRate": 1.4,
-      "presence": 45.5,
+      "matches": 7643982,
+      "wins": 4270952,
+      "losses": 3373030,
+      "bans": 173996,
+      "decided": 7643982,
+      "wr": 55.9,
+      "adjWr": 55.9,
+      "pickRate": 45.8,
+      "banRate": 1.8,
+      "presence": 47.6,
       "confidence": "alta"
     }
   },
@@ -57,7 +57,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 146935,
+      "matches": 157132,
       "wr": 60.5,
       "adjWr": 60.5,
       "pickRate": 25.5,
@@ -68,40 +68,40 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 781621,
-      "wr": 58,
-      "adjWr": 58,
-      "pickRate": 90.6,
+      "matches": 834088,
+      "wr": 58.1,
+      "adjWr": 58.1,
+      "pickRate": 90.4,
       "banRate": 0,
-      "presence": 90.6,
+      "presence": 90.4,
       "partial": false
     },
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 821193,
+      "matches": 874834,
       "wr": 56.9,
       "adjWr": 56.9,
-      "pickRate": 71.3,
+      "pickRate": 71.2,
       "banRate": 0,
-      "presence": 71.3,
+      "presence": 71.2,
       "partial": false
     },
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 835537,
+      "matches": 881258,
       "wr": 56.3,
       "adjWr": 56.3,
-      "pickRate": 57,
+      "pickRate": 56.9,
       "banRate": 0,
-      "presence": 57,
+      "presence": 56.9,
       "partial": false
     },
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 888753,
+      "matches": 941222,
       "wr": 55.6,
       "adjWr": 55.6,
       "pickRate": 55.3,
@@ -112,119 +112,152 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 734654,
-      "wr": 54.5,
-      "adjWr": 54.5,
-      "pickRate": 44.3,
+      "matches": 791925,
+      "wr": 54.6,
+      "adjWr": 54.6,
+      "pickRate": 44.7,
       "banRate": 2.5,
-      "presence": 46.8,
+      "presence": 47.2,
       "partial": false
     },
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 629659,
+      "matches": 744208,
       "wr": 54.6,
       "adjWr": 54.6,
-      "pickRate": 40.9,
+      "pickRate": 41.5,
       "banRate": 2.7,
-      "presence": 43.6,
+      "presence": 44.2,
       "partial": false
     },
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 156441,
+      "matches": 643691,
       "wr": 54.3,
       "adjWr": 54.3,
-      "pickRate": 37,
-      "banRate": 2.4,
-      "presence": 39.4,
-      "partial": true
+      "pickRate": 38.2,
+      "banRate": 2.3,
+      "presence": 40.5,
+      "partial": false
+    },
+    {
+      "week": "2026-11-22",
+      "bucket": 1795305600,
+      "matches": 637183,
+      "wr": 54.9,
+      "adjWr": 54.9,
+      "pickRate": 38.1,
+      "banRate": 2.1,
+      "presence": 40.2,
+      "partial": false
+    },
+    {
+      "week": "2026-11-29",
+      "bucket": 1795910400,
+      "matches": 629496,
+      "wr": 55.9,
+      "adjWr": 55.9,
+      "pickRate": 37.4,
+      "banRate": 2.1,
+      "presence": 39.5,
+      "partial": false
+    },
+    {
+      "week": "2026-12-06",
+      "bucket": 1796515200,
+      "matches": 508945,
+      "wr": 55.9,
+      "adjWr": 55.9,
+      "pickRate": 36.8,
+      "banRate": 2.1,
+      "presence": 38.9,
+      "partial": false
     }
   ],
   "movement": {
-    "presenceDelta": -14.1,
-    "wrDelta": -1.2,
-    "presence": 43.6,
-    "previousPresence": 57.7,
-    "wr": 54.6,
-    "matches": 629659,
-    "weeks": 7,
+    "presenceDelta": -2.2,
+    "wrDelta": 1,
+    "presence": 38.9,
+    "previousPresence": 41.1,
+    "wr": 55.9,
+    "matches": 508945,
+    "weeks": 11,
     "previousWeeks": 4
   },
   "counters": {
     "strong": [
       {
+        "name": "Mina",
+        "slug": "mina",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
+        "wr": 61.8,
+        "delta": 11.8,
+        "matches": 430341,
+        "confidence": "alta"
+      },
+      {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 62.1,
-        "delta": 12.1,
-        "matches": 89042,
+        "wr": 61.7,
+        "delta": 11.7,
+        "matches": 139052,
         "confidence": "alta"
       },
       {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 61.7,
-        "delta": 11.7,
-        "matches": 163329,
-        "confidence": "alta"
-      },
-      {
-        "name": "Mina",
-        "slug": "mina",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 61.7,
-        "delta": 11.7,
-        "matches": 287340,
+        "wr": 61.5,
+        "delta": 11.5,
+        "matches": 250537,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 61.3,
-        "delta": 11.3,
-        "matches": 132060,
-        "confidence": "alta"
-      },
-      {
-        "name": "Solomon",
-        "slug": "solomon",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
         "wr": 61,
         "delta": 11,
-        "matches": 179451,
-        "confidence": "alta"
-      },
-      {
-        "name": "Viscous",
-        "slug": "viscous",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
-        "wr": 60.5,
-        "delta": 10.5,
-        "matches": 120208,
+        "matches": 214042,
         "confidence": "alta"
       },
       {
         "name": "Venator",
         "slug": "venator",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
-        "wr": 60.4,
-        "delta": 10.4,
-        "matches": 324460,
+        "wr": 60.5,
+        "delta": 10.5,
+        "matches": 505804,
+        "confidence": "alta"
+      },
+      {
+        "name": "Solomon",
+        "slug": "solomon",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
+        "wr": 60.3,
+        "delta": 10.3,
+        "matches": 238816,
+        "confidence": "alta"
+      },
+      {
+        "name": "Viscous",
+        "slug": "viscous",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
+        "wr": 60.2,
+        "delta": 10.2,
+        "matches": 188731,
         "confidence": "alta"
       },
       {
         "name": "Paradox",
         "slug": "paradox",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
-        "wr": 60,
-        "delta": 10,
-        "matches": 218957,
+        "wr": 59.6,
+        "delta": 9.6,
+        "matches": 350607,
         "confidence": "alta"
       }
     ],
@@ -233,220 +266,113 @@ window.DL_HERO_DETAIL = {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
+        "wr": 49.5,
+        "delta": -0.5,
+        "matches": 373392,
+        "confidence": "alta"
+      },
+      {
+        "name": "Graves",
+        "slug": "graves",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
         "wr": 49.9,
         "delta": -0.1,
-        "matches": 247233,
+        "matches": 549743,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 63,
-      "delta": 7.7,
-      "expected": 55.3,
-      "matches": 76058,
+      "wr": 62.1,
+      "delta": 7.3,
+      "expected": 54.9,
+      "matches": 117175,
       "confidence": "alta",
       "name": "Victor",
       "slug": "victor",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
     },
     {
-      "wr": 63.4,
-      "delta": 6.7,
-      "expected": 56.7,
-      "matches": 231642,
+      "wr": 63.2,
+      "delta": 6.6,
+      "expected": 56.6,
+      "matches": 355883,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 60.9,
-      "delta": 5.6,
-      "expected": 55.3,
-      "matches": 59270,
+      "wr": 60.2,
+      "delta": 5.2,
+      "expected": 55.1,
+      "matches": 87459,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
     },
     {
-      "wr": 59.4,
-      "delta": 5.5,
-      "expected": 53.9,
-      "matches": 76158,
-      "confidence": "alta",
-      "name": "Abrams",
-      "slug": "abrams",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp"
-    },
-    {
-      "wr": 59.6,
-      "delta": 5.3,
-      "expected": 54.4,
-      "matches": 73264,
+      "wr": 59.9,
+      "delta": 5.1,
+      "expected": 54.8,
+      "matches": 121163,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     },
     {
-      "wr": 61.2,
-      "delta": 5.2,
-      "expected": 56,
-      "matches": 184676,
+      "wr": 58.8,
+      "delta": 5,
+      "expected": 53.8,
+      "matches": 123152,
+      "confidence": "alta",
+      "name": "Abrams",
+      "slug": "abrams",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp"
+    },
+    {
+      "wr": 61.1,
+      "delta": 5,
+      "expected": 56.1,
+      "matches": 280335,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 57.9,
-      "delta": 4.7,
-      "expected": 53.2,
-      "matches": 52881,
-      "confidence": "alta",
-      "name": "Mo & Krill",
-      "slug": "mo-and-krill",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_card.webp"
-    },
-    {
-      "wr": 60.2,
+      "wr": 60.3,
       "delta": 4.6,
-      "expected": 55.6,
-      "matches": 186719,
+      "expected": 55.7,
+      "matches": 300844,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
+    },
+    {
+      "wr": 57.9,
+      "delta": 4.6,
+      "expected": 53.3,
+      "matches": 208751,
+      "confidence": "alta",
+      "name": "Drifter",
+      "slug": "drifter",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp"
     }
   ],
-  "updatedAt": "2026-11-17T21:22:56.013Z",
+  "updatedAt": "2026-12-13T00:43:38.404Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 72404,
-        "losses": 46130,
-        "matches": 118534,
-        "players": 60938,
-        "wr": 61.1,
-        "adjWr": 61.1,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 690412829,
-            "name": "Royal Pestments",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
-            "slot": 3,
-            "level": 1
-          },
-          {
-            "id": 690412829,
-            "name": "Royal Pestments",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
-            "slot": 3,
-            "level": 2
-          },
-          {
-            "id": 3002308408,
-            "name": "Scrap Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
-            "id": 3002308408,
-            "name": "Scrap Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
-            "slot": 1,
-            "level": 4
-          },
-          {
-            "id": 3681399397,
-            "name": "Rat Swarm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_swarm.webp",
-            "slot": 2,
-            "level": 5
-          },
-          {
-            "id": 690412829,
-            "name": "Royal Pestments",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
-            "slot": 3,
-            "level": 6
-          },
-          {
-            "id": 1627989937,
-            "name": "Rule, Ratannia!",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 3002308408,
-            "name": "Scrap Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
-            "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 3681399397,
-            "name": "Rat Swarm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_swarm.webp",
-            "slot": 2,
-            "level": 9
-          },
-          {
-            "id": 1627989937,
-            "name": "Rule, Ratannia!",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
-            "slot": 4,
-            "level": 10
-          },
-          {
-            "id": 1627989937,
-            "name": "Rule, Ratannia!",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
-            "slot": 4,
-            "level": 11
-          },
-          {
-            "id": 1627989937,
-            "name": "Rule, Ratannia!",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 690412829,
-            "name": "Royal Pestments",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
-            "slot": 3,
-            "level": 13
-          },
-          {
-            "id": 3002308408,
-            "name": "Scrap Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
-            "slot": 1,
-            "level": 14
-          },
-          {
-            "id": 3681399397,
-            "name": "Rat Swarm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_swarm.webp",
-            "slot": 2,
-            "level": 15
-          }
-        ]
-      },
-      {
-        "wins": 57417,
-        "losses": 46377,
-        "matches": 103794,
-        "players": 52939,
+        "wins": 87517,
+        "losses": 70860,
+        "matches": 158377,
+        "players": 74918,
         "wr": 55.3,
         "adjWr": 55.3,
         "confidence": "alta",
@@ -557,16 +483,132 @@ window.DL_HERO_DETAIL = {
             "level": 15
           }
         ]
+      },
+      {
+        "wins": 81428,
+        "losses": 52231,
+        "matches": 133659,
+        "players": 64893,
+        "wr": 60.9,
+        "adjWr": 60.9,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 690412829,
+            "name": "Royal Pestments",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
+            "slot": 3,
+            "level": 1
+          },
+          {
+            "id": 690412829,
+            "name": "Royal Pestments",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 3002308408,
+            "name": "Scrap Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
+            "slot": 1,
+            "level": 3
+          },
+          {
+            "id": 3002308408,
+            "name": "Scrap Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
+            "slot": 1,
+            "level": 4
+          },
+          {
+            "id": 3681399397,
+            "name": "Rat Swarm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_swarm.webp",
+            "slot": 2,
+            "level": 5
+          },
+          {
+            "id": 690412829,
+            "name": "Royal Pestments",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
+            "slot": 3,
+            "level": 6
+          },
+          {
+            "id": 1627989937,
+            "name": "Rule, Ratannia!",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
+            "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 3002308408,
+            "name": "Scrap Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
+            "slot": 1,
+            "level": 8
+          },
+          {
+            "id": 3681399397,
+            "name": "Rat Swarm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_swarm.webp",
+            "slot": 2,
+            "level": 9
+          },
+          {
+            "id": 1627989937,
+            "name": "Rule, Ratannia!",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
+            "slot": 4,
+            "level": 10
+          },
+          {
+            "id": 1627989937,
+            "name": "Rule, Ratannia!",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 1627989937,
+            "name": "Rule, Ratannia!",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 690412829,
+            "name": "Royal Pestments",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
+            "slot": 3,
+            "level": 13
+          },
+          {
+            "id": 3002308408,
+            "name": "Scrap Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
+            "slot": 1,
+            "level": 14
+          },
+          {
+            "id": 3681399397,
+            "name": "Rat Swarm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_swarm.webp",
+            "slot": 2,
+            "level": 15
+          }
+        ]
       }
     ],
     "best": [
       {
-        "wins": 2919,
-        "losses": 1116,
-        "matches": 4035,
-        "players": 3382,
-        "wr": 72.3,
-        "adjWr": 72.1,
+        "wins": 3083,
+        "losses": 1194,
+        "matches": 4277,
+        "players": 3534,
+        "wr": 72.1,
+        "adjWr": 71.8,
         "confidence": "alta",
         "sequence": [
           {
@@ -684,12 +726,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 144,
-        "losses": 48,
-        "matches": 192,
-        "players": 187,
-        "wr": 75,
-        "adjWr": 69.8,
+        "wins": 98,
+        "losses": 28,
+        "matches": 126,
+        "players": 118,
+        "wr": 77.8,
+        "adjWr": 69.9,
         "confidence": "media",
         "sequence": [
           {
@@ -700,38 +742,38 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
+            "id": 690412829,
+            "name": "Royal Pestments",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 690412829,
+            "name": "Royal Pestments",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
+            "slot": 3,
+            "level": 3
+          },
+          {
             "id": 3681399397,
             "name": "Rat Swarm",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_swarm.webp",
             "slot": 2,
-            "level": 2
-          },
-          {
-            "id": 3002308408,
-            "name": "Scrap Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
-            "id": 690412829,
-            "name": "Royal Pestments",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
-            "slot": 3,
             "level": 4
           },
           {
-            "id": 3002308408,
-            "name": "Scrap Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
-            "slot": 1,
-            "level": 5
-          },
-          {
             "id": 690412829,
             "name": "Royal Pestments",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
             "slot": 3,
+            "level": 5
+          },
+          {
+            "id": 3002308408,
+            "name": "Scrap Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
+            "slot": 1,
             "level": 6
           },
           {
@@ -742,10 +784,10 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 690412829,
-            "name": "Royal Pestments",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
-            "slot": 3,
+            "id": 1627989937,
+            "name": "Rule, Ratannia!",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
+            "slot": 4,
             "level": 8
           },
           {
@@ -770,17 +812,17 @@ window.DL_HERO_DETAIL = {
             "level": 11
           },
           {
-            "id": 3002308408,
-            "name": "Scrap Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
-            "slot": 1,
-            "level": 12
-          },
-          {
             "id": 690412829,
             "name": "Royal Pestments",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_shield.webp",
             "slot": 3,
+            "level": 12
+          },
+          {
+            "id": 1627989937,
+            "name": "Rule, Ratannia!",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
+            "slot": 4,
             "level": 13
           },
           {
@@ -791,17 +833,17 @@ window.DL_HERO_DETAIL = {
             "level": 14
           },
           {
-            "id": 1627989937,
-            "name": "Rule, Ratannia!",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
-            "slot": 4,
+            "id": 3002308408,
+            "name": "Scrap Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
+            "slot": 1,
             "level": 15
           },
           {
-            "id": 1627989937,
-            "name": "Rule, Ratannia!",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_flag.webp",
-            "slot": 4,
+            "id": 3002308408,
+            "name": "Scrap Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/ratking/ratking_grenade.webp",
+            "slot": 1,
             "level": 16
           }
         ]
@@ -849,7 +891,7 @@ window.DL_HERO_DETAIL = {
       "upgrades": [
         {
           "tier": 2,
-          "text": "-8 s de tiempo de recarga y +15 % de probabilidad de desviar balas"
+          "text": "-8 s de tiempo de recarga y +20 % de probabilidad de desviar balas"
         },
         {
           "tier": 3,
@@ -867,7 +909,7 @@ window.DL_HERO_DETAIL = {
       "upgrades": [
         {
           "tier": 1,
-          "text": "+2m Move Speed -25s Cooldown"
+          "text": "+2 m de velocidad de movimiento y -25 s de tiempo de recarga"
         },
         {
           "tier": 2,
@@ -885,7 +927,7 @@ window.DL_HERO_DETAIL = {
   "baseStats": [
     {
       "label": "Salud",
-      "value": "800"
+      "value": "760"
     },
     {
       "label": "Velocidad",
@@ -921,18 +963,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 75.6,
-        "winratePct": 61.5
-      },
-      {
-        "id": 2064029594,
-        "name": "Opening Rounds",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
-        "slot": "weapon",
-        "tier": 2,
-        "cost": 1600,
-        "pickPct": 63.3,
-        "winratePct": 62.1
+        "pickPct": 68.5,
+        "winratePct": 54.9
       },
       {
         "id": 3633614685,
@@ -941,8 +973,8 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 1,
         "cost": 800,
-        "pickPct": 42.1,
-        "winratePct": 61.7
+        "pickPct": 59,
+        "winratePct": 55.1
       },
       {
         "id": 1009965641,
@@ -951,60 +983,18 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 40,
-        "winratePct": 61.6
+        "pickPct": 48.1,
+        "winratePct": 54.9
       },
       {
-        "id": 2829638276,
-        "name": "Extra Regen",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-        "slot": "vitality",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 34.7,
-        "winratePct": 61.3
-      },
-      {
-        "id": 1548066885,
-        "name": "Extended Magazine",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
+        "id": 2064029594,
+        "name": "Opening Rounds",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/opening_rounds.webp",
         "slot": "weapon",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 28.4,
-        "winratePct": 61.2
-      }
-    ],
-    "mid": [
-      {
-        "id": 2447176615,
-        "name": "Enduring Speed",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
-        "slot": "vitality",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 60.3,
-        "winratePct": 62
-      },
-      {
-        "id": 3585132399,
-        "name": "Fortitude",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
-        "slot": "vitality",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 52.1,
-        "winratePct": 63
-      },
-      {
-        "id": 709540378,
-        "name": "Cultist Sacrifice",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
-        "slot": "weapon",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 37.6,
-        "winratePct": 61.7
+        "pickPct": 47.9,
+        "winratePct": 55.3
       },
       {
         "id": 3399065363,
@@ -1013,8 +1003,70 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 1,
         "cost": 800,
-        "pickPct": 35.3,
-        "winratePct": 61.3
+        "pickPct": 26.6,
+        "winratePct": 55
+      },
+      {
+        "id": 1548066885,
+        "name": "Extended Magazine",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/basic_magazine.webp",
+        "slot": "weapon",
+        "tier": 1,
+        "cost": 800,
+        "pickPct": 22.9,
+        "winratePct": 54.7
+      }
+    ],
+    "mid": [
+      {
+        "id": 3585132399,
+        "name": "Fortitude",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/fortitude.webp",
+        "slot": "vitality",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 64.5,
+        "winratePct": 55.6
+      },
+      {
+        "id": 2447176615,
+        "name": "Enduring Speed",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/enduring_speed.webp",
+        "slot": "vitality",
+        "tier": 2,
+        "cost": 1600,
+        "pickPct": 49.2,
+        "winratePct": 55.2
+      },
+      {
+        "id": 709540378,
+        "name": "Cultist Sacrifice",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
+        "slot": "weapon",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 28.4,
+        "winratePct": 54.6
+      },
+      {
+        "id": 3294954488,
+        "name": "Ballistic Enchantment",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/alchemical_seal.webp",
+        "slot": "weapon",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 28.3,
+        "winratePct": 58.4
+      },
+      {
+        "id": 4104549924,
+        "name": "Swift Striker",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+        "slot": "weapon",
+        "tier": 2,
+        "cost": 1600,
+        "pickPct": 26.7,
+        "winratePct": 54.1
       },
       {
         "id": 3403085434,
@@ -1023,18 +1075,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 33.7,
-        "winratePct": 62.2
-      },
-      {
-        "id": 3633614685,
-        "name": "Extra Health",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_health.webp",
-        "slot": "vitality",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 31.2,
-        "winratePct": 61.3
+        "pickPct": 24.9,
+        "winratePct": 56.2
       }
     ],
     "late": [
@@ -1045,8 +1087,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 38.7,
-        "winratePct": 60.5
+        "pickPct": 44.6,
+        "winratePct": 53.7
       },
       {
         "id": 1250307611,
@@ -1055,18 +1097,8 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 4,
         "cost": 6400,
-        "pickPct": 32.8,
-        "winratePct": 59.3
-      },
-      {
-        "id": 1282141666,
-        "name": "Siphon Bullets",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp",
-        "slot": "vitality",
-        "tier": 4,
-        "cost": 6400,
-        "pickPct": 32,
-        "winratePct": 64
+        "pickPct": 36.1,
+        "winratePct": 54.7
       },
       {
         "id": 2163598980,
@@ -1075,18 +1107,18 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 31.7,
-        "winratePct": 58.4
+        "pickPct": 33.3,
+        "winratePct": 53
       },
       {
-        "id": 3261353684,
-        "name": "Superior Cooldown",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
-        "slot": "spirit",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 29.5,
-        "winratePct": 61.4
+        "id": 1282141666,
+        "name": "Siphon Bullets",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/siphon_bullets.webp",
+        "slot": "vitality",
+        "tier": 4,
+        "cost": 6400,
+        "pickPct": 33,
+        "winratePct": 57.7
       },
       {
         "id": 3294954488,
@@ -1095,8 +1127,18 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 24.5,
-        "winratePct": 59.1
+        "pickPct": 31.2,
+        "winratePct": 53
+      },
+      {
+        "id": 3261353684,
+        "name": "Superior Cooldown",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+        "slot": "spirit",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 29.3,
+        "winratePct": 54.3
       }
     ]
   },

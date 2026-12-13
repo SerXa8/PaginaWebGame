@@ -1,16 +1,19 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-30T17:29:35.073Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 const deadlockHeroesData = {
-  "updatedAt": "2026-11-30T17:29:35.073Z",
+  "updatedAt": "2026-12-13T00:43:38.404Z",
   "source": "https://deadlock-api.com",
   "heroCount": 44,
   "heroes": [
     {
       "id": 6,
       "name": "Abrams",
+      "slug": "abrams",
       "className": "hero_atlas",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Tanque / Iniciador",
+      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_sm.webp",
@@ -308,16 +311,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 51.9,
-      "pickrate": 2.9,
-      "matches": 2447964
+      "winrate": 52,
+      "pickrate": 32.2,
+      "matches": 5389059
     },
     {
       "id": 77,
       "name": "Apollo",
+      "slug": "apollo",
       "className": "hero_fencer",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Asesino / Duelista",
+      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/fencer_sm.webp",
@@ -388,11 +394,11 @@ const deadlockHeroesData = {
           "slot": 2,
           "name": "Riposte",
           "className": "ability_fencer_riposte",
-          "description": "Prepare to deflect all incoming ability and melee damage. On a successful deflection, briefly become invulnerable and gain the ability to dash to an enemy hero whose attack you deflected. Hitting them deals daño espiritual, knocks them back, applies ralentización and prevents stamina usage. While deflecting, bullets are reflected back at the attacker. Press Habilidad 2 to counter attack. Reflected bullets do not trigger the counter attack.",
+          "description": "Prepárate para desviar el daño de todas las habilidades y cuerpo a cuerpo que recibas. Si consigues desviarlo, te vuelves invulnerable brevemente y obtienes la habilidad de impulsarte hacia el héroe enemigo cuyo ataque desviaste. Al alcanzar al enemigo, le infliges daño espiritual, haces que retroceda, le aplicas ralentización e impides que use el aguante. Mientras desvías el daño, las balas regresan hacia el atacante. Pulsa Habilidad 2 para contratacar. Las balas reflejadas no activan el contrataque.",
           "upgrades": [
             {
               "tier": 2,
-              "text": "+100 Damage +1.25s Debuff Duration"
+              "text": "+100 de daño y +1.25 s de duración de la desventaja"
             },
             {
               "tier": 3,
@@ -622,16 +628,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 49.5,
-      "pickrate": 2.4,
-      "matches": 2048229
+      "winrate": 49,
+      "pickrate": 28,
+      "matches": 4683052
     },
     {
       "id": 88,
       "name": "Baba",
+      "slug": "baba",
       "className": "hero_baba",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Mago / Control",
+      "tier": "S",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_sm.webp",
@@ -698,7 +707,7 @@ const deadlockHeroesData = {
           "slot": 2,
           "name": "Granny Long Legs",
           "className": "ability_baba_bench_run",
-          "description": "Las patas de tu banco se extienden, lo que otorga bonus move speed, saltos más altos, resistencia a desventajas y resistencia cuerpo a cuerpo. Cuerpo a cuerpo ligero: Da una patada que hace retroceder a los enemigos. Cuerpo a cuerpo pesado: Realiza un golpe contra el suelo que lanza por los aires, aplica ralentización e inflige daño espiritual. Mantén pulsado Agacharse/deslizarse para cargar un salto de gran altura y suéltalo para saltar.",
+          "description": "Las patas de tu banco se extienden, lo que otorga bonus move speed, saltos más altos, resistencia a desventajas y resistencia cuerpo a cuerpo. Cuerpo a cuerpo ligero: Da una patada que hace retroceder a los enemigos e inflige daño espiritual. Cuerpo a cuerpo pesado: Realiza un golpe contra el suelo que lanza por los aires, aplica ralentización e inflige daño espiritual. Mantén pulsado Agacharse/deslizarse para cargar un salto de gran altura y suéltalo para saltar.",
           "upgrades": [
             {
               "tier": 1,
@@ -937,16 +946,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 55.2,
-      "pickrate": 1,
-      "matches": 884765
+      "winrate": 54,
+      "pickrate": 14.6,
+      "matches": 2430531
     },
     {
       "id": 15,
       "name": "Bebop",
+      "slug": "bebop",
       "className": "hero_bebop",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Iniciador / Bruiser",
+      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bebop_sm.webp",
@@ -1240,16 +1252,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 48.4,
-      "pickrate": 3.4,
-      "matches": 2894090
+      "winrate": 48,
+      "pickrate": 40,
+      "matches": 6699261
     },
     {
       "id": 72,
       "name": "Billy",
+      "slug": "billy",
       "className": "hero_punkgoat",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Bruiser / Caos",
+      "tier": "B",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/punkgoat_sm.webp",
@@ -1559,16 +1574,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 48.9,
-      "pickrate": 3.2,
-      "matches": 2719426
+      "winrate": 49,
+      "pickrate": 35.7,
+      "matches": 5971711
     },
     {
       "id": 16,
       "name": "Calico",
+      "slug": "calico",
       "className": "hero_nano",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Asesina / Sigilo",
+      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nano_sm.webp",
@@ -1870,16 +1888,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 48.3,
-      "pickrate": 1.4,
-      "matches": 1171707
+      "winrate": 49,
+      "pickrate": 17.4,
+      "matches": 2916006
     },
     {
       "id": 81,
       "name": "Celeste",
+      "slug": "celeste",
       "className": "hero_unicorn",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Mago / Soporte",
+      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/unicorn_sm.webp",
@@ -1965,12 +1986,7 @@ const deadlockHeroesData = {
           "name": "Radiant Daggers",
           "className": "ability_unicorn_luminousstrike",
           "description": "Invoca un rayo de luz desde el cielo. Tras un breve intervalo, el rayo se forma por completo y provoca una explosión que inflige daño espiritual a todos los objetivos en el área. Celeste recibirá una mejora acumulable que aumentará su daño espiritual cada vez que alcance a un héroe enemigo.",
-          "upgrades": [
-            {
-              "tier": 3,
-              "text": "+5 % de amplificación espiritual y +9 % de cadencia de tiro por acumulación"
-            }
-          ],
+          "upgrades": [],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/unicorn/unicorn_luminousflux.webp",
           "cooldown": 33
         },
@@ -2185,16 +2201,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 47.6,
-      "pickrate": 2.6,
-      "matches": 2200252
+      "winrate": 48,
+      "pickrate": 32.5,
+      "matches": 5449215
     },
     {
       "id": 78,
       "name": "Deadman Danny",
+      "slug": "deadman-danny",
       "className": "hero_deadpack",
       "type": "marksman",
       "typeLabel": "Tirador",
+      "roleLabel": "Tirador / Movilidad",
+      "tier": "A",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_sm.webp",
@@ -2504,16 +2523,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 53.7,
-      "pickrate": 2,
-      "matches": 1740663
+      "winrate": 51,
+      "pickrate": 26.2,
+      "matches": 4378521
     },
     {
       "id": 64,
       "name": "Drifter",
+      "slug": "drifter",
       "className": "hero_drifter",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Asesino / Vampiro",
+      "tier": "A",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_sm.webp",
@@ -2580,7 +2602,7 @@ const deadlockHeroesData = {
           "slot": 2,
           "name": "Stalker's Mark",
           "className": "drifter_shadow_mark",
-          "description": "Envía una marca que hace sangrar al primer objetivo al que alcanza, infligiéndole daño espiritual a lo largo del tiempo. Mientras el enemigo sangre, puedes reactivar Marca del Acechador para aparecer inmediatamente detrás de él.",
+          "description": "Envía una marca que hace sangrar al primer objetivo al que alcanza, infligiéndole daño espiritual a lo largo del tiempo basado en su vida actual. Mientras el enemigo sangre, puedes reactivar Marca del Acechador para aparecer inmediatamente detrás de él.",
           "upgrades": [
             {
               "tier": 1,
@@ -2819,16 +2841,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 50.4,
-      "pickrate": 3.6,
-      "matches": 3057076
+      "winrate": 51,
+      "pickrate": 41.8,
+      "matches": 6997516
     },
     {
       "id": 11,
       "name": "Dynamo",
+      "slug": "dynamo",
       "className": "hero_dynamo",
       "type": "healer",
       "typeLabel": "Versátil",
+      "roleLabel": "Iniciador / Soporte",
+      "tier": "A",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_sm.webp",
@@ -3129,16 +3154,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 51.5,
-      "pickrate": 2.1,
-      "matches": 1784456
+      "winrate": 52,
+      "pickrate": 25,
+      "matches": 4184172
     },
     {
       "id": 76,
       "name": "Graves",
+      "slug": "graves",
       "className": "hero_necro",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Nigromante / Zona",
+      "tier": "S",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_sm.webp",
@@ -3448,16 +3476,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 57.2,
-      "pickrate": 3.6,
-      "matches": 3051779
+      "winrate": 57,
+      "pickrate": 43.4,
+      "matches": 7259803
     },
     {
       "id": 17,
       "name": "Grey Talon",
+      "slug": "grey-talon",
       "className": "hero_orion",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Tirador / Control",
+      "tier": "C",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_sm.webp",
@@ -3759,16 +3790,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 48.1,
-      "pickrate": 1.6,
-      "matches": 1404804
+      "winrate": 48,
+      "pickrate": 18.2,
+      "matches": 3054744
     },
     {
       "id": 13,
       "name": "Haze",
+      "slug": "haze",
       "className": "hero_haze",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Carry / Asesina",
+      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_sm.webp",
@@ -4083,15 +4117,18 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 54,
-      "pickrate": 3.7,
-      "matches": 3139808
+      "pickrate": 45.1,
+      "matches": 7546021
     },
     {
       "id": 14,
       "name": "Holliday",
+      "slug": "holliday",
       "className": "hero_astro",
       "type": "marksman",
       "typeLabel": "Tirador",
+      "roleLabel": "Tiradora / Control",
+      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/astro_sm.webp",
@@ -4392,16 +4429,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 48.4,
-      "pickrate": 1.9,
-      "matches": 1645264
+      "winrate": 48,
+      "pickrate": 21.5,
+      "matches": 3596317
     },
     {
       "id": 1,
       "name": "Infernus",
+      "slug": "infernus",
       "className": "hero_inferno",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Carry / Daño sostenido",
+      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/inferno_sm.webp",
@@ -4707,16 +4747,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 48.8,
-      "pickrate": 3,
-      "matches": 2583048
+      "winrate": 49,
+      "pickrate": 37.3,
+      "matches": 6245097
     },
     {
       "id": 20,
       "name": "Ivy",
+      "slug": "ivy",
       "className": "hero_tengu",
       "type": "healer",
       "typeLabel": "Versátil",
+      "roleLabel": "Soporte / Movilidad",
+      "tier": "A",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_sm.webp",
@@ -4805,7 +4848,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 3,
-              "text": "-25s Cooldown and increased Damage spirit scaling"
+              "text": "-25 s de tiempo de recarga y escalado espiritual del daño aumentado"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
@@ -4819,11 +4862,11 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 1,
-              "text": "+32% Slow for 3s on enemies hit"
+              "text": "+32 % de ralentización durante 3 s en los enemigos alcanzados"
             },
             {
               "tier": 2,
-              "text": "On Fly End : 300 Barrier to Hiedra and ally that scales with Spirit"
+              "text": "Al dejar de volar, 300 de barrera para Hiedra y el aliado que aumenta con el poder espiritual"
             },
             {
               "tier": 3,
@@ -5022,16 +5065,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 52.1,
-      "pickrate": 1.9,
-      "matches": 1578896
+      "winrate": 52,
+      "pickrate": 21.4,
+      "matches": 3591249
     },
     {
       "id": 12,
       "name": "Kelvin",
+      "slug": "kelvin",
       "className": "hero_kelvin",
       "type": "healer",
       "typeLabel": "Versátil",
+      "roleLabel": "Soporte / Control",
+      "tier": "S",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_sm.webp",
@@ -5120,7 +5166,7 @@ const deadlockHeroesData = {
           "slot": 3,
           "name": "Arctic Beam",
           "className": "ability_icebeam",
-          "description": "Dispara energía helada frente a ti que inflige daño a los objetivos y reduce progresivamente su velocidad de movimiento y cadencia de tiro a medida que el rayo impacta contra ellos. Mientras usas Rayo Ártico, tienes una velocidad de movimiento reducida. El rayo también recoge almas.",
+          "description": "Dispara energía helada frente a ti que inflige daño a los objetivos, aumenta progresivamente tu daño y reduce su velocidad de movimiento y cadencia de tiro a medida que el rayo impacta contra ellos. Mientras usas Rayo Ártico, tienes una velocidad de movimiento reducida. El rayo también recoge almas.",
           "upgrades": [
             {
               "tier": 1,
@@ -5345,16 +5391,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 55.6,
-      "pickrate": 1.4,
-      "matches": 1204193
+      "winrate": 54,
+      "pickrate": 14.9,
+      "matches": 2492721
     },
     {
       "id": 4,
       "name": "Lady Geist",
+      "slug": "lady-geist",
       "className": "hero_ghost",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Maga / Duelista",
+      "tier": "A",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_sm.webp",
@@ -5656,16 +5705,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 55.2,
-      "pickrate": 2.9,
-      "matches": 2513187
+      "winrate": 54,
+      "pickrate": 29.8,
+      "matches": 4980343
     },
     {
       "id": 31,
       "name": "Lash",
+      "slug": "lash",
       "className": "hero_lash",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Iniciador / Asesino",
+      "tier": "A",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/lash_sm.webp",
@@ -5971,16 +6023,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 51.4,
-      "pickrate": 2.7,
-      "matches": 2340410
+      "winrate": 51,
+      "pickrate": 34,
+      "matches": 5700182
     },
     {
       "id": 8,
       "name": "McGinnis",
+      "slug": "mcginnis",
       "className": "hero_forge",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Ingeniera / Zona",
+      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_sm.webp",
@@ -6298,16 +6353,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 50.6,
-      "pickrate": 1.3,
-      "matches": 1088960
+      "winrate": 50,
+      "pickrate": 14.7,
+      "matches": 2455187
     },
     {
       "id": 63,
       "name": "Mina",
+      "slug": "mina",
       "className": "hero_vampirebat",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Vampira / Hostigadora",
+      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_sm.webp",
@@ -6400,7 +6458,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 2,
-              "text": "+3.0 Spirit Damage per Bullet & +45.0 Bonus Damage with increased Spirit scaling"
+              "text": "+3.0 de daño espiritual por bala y +45.0 de daño adicional con escalado espiritual aumentado"
             },
             {
               "tier": 3,
@@ -6613,16 +6671,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 44.8,
-      "pickrate": 3.1,
-      "matches": 2668692
+      "winrate": 45,
+      "pickrate": 38.5,
+      "matches": 6449379
     },
     {
       "id": 52,
       "name": "Mirage",
+      "slug": "mirage",
       "className": "hero_mirage",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Asesino / Control",
+      "tier": "D",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_sm.webp",
@@ -6733,7 +6794,7 @@ const deadlockHeroesData = {
           "slot": 4,
           "name": "Traveler",
           "className": "mirage_teleport",
-          "description": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted. After teleporting, gain a Barrier. to target your base's healing area.",
+          "description": "Elige una ubicación del minimapa como objetivo para teletransportarte a ese punto tras un breve retraso. Si recibes daño o quedas aturdido⁠/⁠a, inmovilizado⁠/⁠a, dormido⁠/⁠a⁠⁠ o con el movimiento silenciado durante la espera, el teletransporte se interrumpe. Tras teletransportarte, obtienes una barrera. Usa para elegir el área de curación de tu base.",
           "upgrades": [
             {
               "tier": 1,
@@ -6936,16 +6997,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 43.3,
-      "pickrate": 1,
-      "matches": 885841
+      "winrate": 44,
+      "pickrate": 12.4,
+      "matches": 2081878
     },
     {
       "id": 18,
       "name": "Mo & Krill",
+      "slug": "mo-and-krill",
       "className": "hero_krill",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Tanque / Supresión",
+      "tier": "B",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/digger_sm.webp",
@@ -7263,16 +7327,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 47.7,
-      "pickrate": 1.3,
-      "matches": 1115135
+      "winrate": 49,
+      "pickrate": 18.1,
+      "matches": 3045447
     },
     {
       "id": 87,
       "name": "Nurse Harrow",
+      "slug": "nurse-harrow",
       "className": "hero_nurse",
       "type": "healer",
       "typeLabel": "Versátil",
+      "roleLabel": "Soporte / Control",
+      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/nurse_sm.webp",
@@ -7590,16 +7657,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 50.8,
-      "pickrate": 2.1,
-      "matches": 1795340
+      "winrate": 51,
+      "pickrate": 23.2,
+      "matches": 3866072
     },
     {
       "id": 67,
       "name": "Paige",
+      "slug": "paige",
       "className": "hero_bookworm",
       "type": "healer",
       "typeLabel": "Versátil",
+      "roleLabel": "Soporte / Bibliomante",
+      "tier": "S",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_sm.webp",
@@ -7909,16 +7979,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 56.4,
-      "pickrate": 2.5,
-      "matches": 2104017
+      "winrate": 56,
+      "pickrate": 31.1,
+      "matches": 5203189
     },
     {
       "id": 10,
       "name": "Paradox",
+      "slug": "paradox",
       "className": "hero_chrono",
       "type": "marksman",
       "typeLabel": "Tirador",
+      "roleLabel": "Control / Duelista",
+      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_sm.webp",
@@ -8233,15 +8306,18 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 47,
-      "pickrate": 2.7,
-      "matches": 2285474
+      "pickrate": 28.9,
+      "matches": 4851088
     },
     {
       "id": 50,
       "name": "Pocket",
+      "slug": "pocket",
       "className": "hero_synth",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Asesino / Mago",
+      "tier": "D",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_sm.webp",
@@ -8539,16 +8615,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 44.3,
-      "pickrate": 1.6,
-      "matches": 1382943
+      "winrate": 45,
+      "pickrate": 19.3,
+      "matches": 3236260
     },
     {
       "id": 84,
       "name": "Rat King",
+      "slug": "rat-king",
       "className": "hero_ratking",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Tanque / Zona",
+      "tier": "S",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_sm.webp",
@@ -8651,7 +8730,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 1,
-              "text": "+2m Move Speed -25s Cooldown"
+              "text": "+2 m de velocidad de movimiento y -25 s de tiempo de recarga"
             },
             {
               "tier": 2,
@@ -8854,16 +8933,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 54.6,
-      "pickrate": 3.4,
-      "matches": 2898153
+      "winrate": 56,
+      "pickrate": 45.8,
+      "matches": 7643982
     },
     {
       "id": 79,
       "name": "Rem",
+      "slug": "rem",
       "className": "hero_familiar",
       "type": "healer",
       "typeLabel": "Versátil",
+      "roleLabel": "Soporte / Control",
+      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_sm.webp",
@@ -9177,16 +9259,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 45.5,
-      "pickrate": 2.6,
-      "matches": 2227760
+      "winrate": 46,
+      "pickrate": 33.4,
+      "matches": 5596297
     },
     {
       "id": 2,
       "name": "Seven",
+      "slug": "seven",
       "className": "hero_gigawatt",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Carry / Mago de área",
+      "tier": "S",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_sm.webp",
@@ -9496,16 +9581,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 55.5,
-      "pickrate": 2.9,
-      "matches": 2488177
+      "winrate": 55,
+      "pickrate": 35.5,
+      "matches": 5950637
     },
     {
       "id": 19,
       "name": "Shiv",
+      "slug": "shiv",
       "className": "hero_shiv",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Asesino / Sangrado",
+      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_sm.webp",
@@ -9576,11 +9664,11 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 2,
-              "text": "+50 Impact Damage +2m Dash Range"
+              "text": "+50 de daño por impacto y +2 m de alcance del impulso"
             },
             {
               "tier": 3,
-              "text": "-4% Spirit Resist -2s Cooldown per Hero hit."
+              "text": "-4 % de resistencia espiritual y -2 s de tiempo de recarga por héroe alcanzado"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/shiv/shiv_flash.webp",
@@ -9806,16 +9894,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 45.2,
-      "pickrate": 2.6,
-      "matches": 2226015
+      "winrate": 45,
+      "pickrate": 31.4,
+      "matches": 5257160
     },
     {
       "id": 80,
       "name": "Silver",
+      "slug": "silver",
       "className": "hero_werewolf",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Bruiser / Transformación",
+      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_sm.webp",
@@ -10117,16 +10208,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 46.4,
-      "pickrate": 2.6,
-      "matches": 2238496
+      "winrate": 46,
+      "pickrate": 31.6,
+      "matches": 5278300
     },
     {
       "id": 60,
       "name": "Sinclair",
+      "slug": "sinclair",
       "className": "hero_magician",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Mago / Control",
+      "tier": "C",
       "complexity": 4,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_sm.webp",
@@ -10432,16 +10526,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 45.1,
-      "pickrate": 1,
-      "matches": 828809
+      "winrate": 45,
+      "pickrate": 12.5,
+      "matches": 2095335
     },
     {
       "id": 85,
       "name": "Solomon",
+      "slug": "solomon",
       "className": "hero_chessmaster",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Mago / Estratega",
+      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_sm.webp",
@@ -10542,7 +10639,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+1 Wall Reflects -10s Cooldown +0.5s Immobilize Duration"
+              "text": "+1 rebotes contra paredes, -10 s de tiempo de recarga y +0.5 s de inmovilización"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
@@ -10755,16 +10852,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 47.8,
-      "pickrate": 1.1,
-      "matches": 900094
+      "winrate": 47,
+      "pickrate": 15.7,
+      "matches": 2625902
     },
     {
       "id": 69,
       "name": "The Doorman",
+      "slug": "the-doorman",
       "className": "hero_doorman",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Mago / Control de mapa",
+      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_sm.webp",
@@ -11079,15 +11179,18 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 46,
-      "pickrate": 1.5,
-      "matches": 1310340
+      "pickrate": 18.3,
+      "matches": 3058905
     },
     {
       "id": 65,
       "name": "Venator",
+      "slug": "venator",
       "className": "hero_priest",
       "type": "marksman",
       "typeLabel": "Tirador",
+      "roleLabel": "Tirador / Cazador",
+      "tier": "C",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_sm.webp",
@@ -11393,16 +11496,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 45.9,
-      "pickrate": 3.5,
-      "matches": 2976548
+      "winrate": 46,
+      "pickrate": 42,
+      "matches": 7025310
     },
     {
       "id": 66,
       "name": "Victor",
+      "slug": "victor",
       "className": "hero_frank",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Bruiser / Resistencia",
+      "tier": "S",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_sm.webp",
@@ -11712,16 +11818,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 53.6,
-      "pickrate": 2.6,
-      "matches": 2239499
+      "winrate": 54,
+      "pickrate": 30.8,
+      "matches": 5157817
     },
     {
       "id": 3,
       "name": "Vindicta",
+      "slug": "vindicta",
       "className": "hero_hornet",
       "type": "marksman",
       "typeLabel": "Tirador",
+      "roleLabel": "Francotiradora",
+      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/hornet_sm.webp",
@@ -12018,16 +12127,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 49.4,
-      "pickrate": 2.5,
-      "matches": 2115381
+      "winrate": 49,
+      "pickrate": 30.6,
+      "matches": 5128592
     },
     {
       "id": 86,
       "name": "Violet",
+      "slug": "violet",
       "className": "hero_artist",
       "type": "mystic",
       "typeLabel": "Místico",
+      "roleLabel": "Maga / Artista",
+      "tier": "B",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/artist_sm.webp",
@@ -12088,7 +12200,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "+45% Bullet Damage +1s Cooldown Reduction Per Hit Increased Spirit Damage Scaling"
+              "text": "+45 % de daño balístico, +1 s de reducción del tiempo de recarga por impacto y escalado del daño espiritual aumentado"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/artist/artist_livingink.webp",
@@ -12345,16 +12457,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 47.2,
-      "pickrate": 1.7,
-      "matches": 1433392
+      "winrate": 49,
+      "pickrate": 22.3,
+      "matches": 3713162
     },
     {
       "id": 35,
       "name": "Viscous",
+      "slug": "viscous",
       "className": "hero_viscous",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Tanque / Evasión",
+      "tier": "C",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_sm.webp",
@@ -12668,16 +12783,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 46.1,
-      "pickrate": 1.2,
-      "matches": 1032455
+      "winrate": 46,
+      "pickrate": 14.4,
+      "matches": 2420559
     },
     {
       "id": 58,
       "name": "Vyper",
+      "slug": "vyper",
       "className": "hero_viper",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Asesina / Veneno",
+      "tier": "C",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_sm.webp",
@@ -12975,16 +13093,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 46.1,
-      "pickrate": 1.2,
-      "matches": 1039728
+      "winrate": 47,
+      "pickrate": 15.2,
+      "matches": 2553447
     },
     {
       "id": 25,
       "name": "Warden",
+      "slug": "warden",
       "className": "hero_warden",
       "type": "brawler",
       "typeLabel": "Tanque / Bruiser",
+      "roleLabel": "Bruiser / Disruptor",
+      "tier": "B",
       "complexity": 2,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_sm.webp",
@@ -13059,7 +13180,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 1,
-              "text": "+20% Move Speed and +50 Barrier"
+              "text": "+20 % de velocidad de movimiento y +50 de barrera"
             },
             {
               "tier": 2,
@@ -13103,7 +13224,7 @@ const deadlockHeroesData = {
           "upgrades": [
             {
               "tier": 2,
-              "text": "+40.0 de DPS -40.0 s de tiempo de recarga"
+              "text": "+40.0 de DPS, -40.0 s de tiempo de recarga y +20 % de robo de vida en héroes"
             },
             {
               "tier": 3,
@@ -13302,16 +13423,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 51.2,
-      "pickrate": 1.5,
-      "matches": 1295475
+      "winrate": 50,
+      "pickrate": 17.3,
+      "matches": 2911501
     },
     {
       "id": 7,
       "name": "Wraith",
+      "slug": "wraith",
       "className": "hero_wraith",
       "type": "marksman",
       "typeLabel": "Tirador",
+      "roleLabel": "Carry / Duelista",
+      "tier": "A",
       "complexity": 1,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/wraith_sm.webp",
@@ -13368,7 +13492,7 @@ const deadlockHeroesData = {
             },
             {
               "tier": 3,
-              "text": "Todos los palos mejoran y hay más probabilidades de que aparezcan comodines"
+              "text": "Mejoran todos los palos, hay más probabilidades de que aparezcan comodines y +8 % de tasa de invocación de cartas"
             }
           ],
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/wraith_card_trick.webp",
@@ -13609,16 +13733,19 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 49.5,
-      "pickrate": 2.8,
-      "matches": 2407035
+      "winrate": 50,
+      "pickrate": 31.7,
+      "matches": 5311498
     },
     {
       "id": 27,
       "name": "Yamato",
+      "slug": "yamato",
       "className": "hero_yamato",
       "type": "assassin",
       "typeLabel": "Asesino",
+      "roleLabel": "Duelista / Asesina",
+      "tier": "C",
       "complexity": 3,
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_card.webp",
       "smallImage": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_sm.webp",
@@ -13932,9 +14059,9 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 47.3,
-      "pickrate": 2.2,
-      "matches": 1882425
+      "winrate": 47,
+      "pickrate": 26.7,
+      "matches": 4462617
     }
   ]
 };

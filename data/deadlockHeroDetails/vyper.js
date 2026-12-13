@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-17T21:22:56.013Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 58,
@@ -14,85 +14,52 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/vyper_bg.webp",
   "stats": {
     "d7": {
-      "matches": 190542,
-      "wins": 87576,
-      "losses": 102966,
-      "bans": 14019,
-      "decided": 190542,
-      "wr": 46,
-      "adjWr": 46,
-      "pickRate": 14.5,
-      "banRate": 1.6,
-      "presence": 16.1,
+      "matches": 227689,
+      "wins": 108376,
+      "losses": 119313,
+      "bans": 20773,
+      "decided": 227689,
+      "wr": 47.6,
+      "adjWr": 47.6,
+      "pickRate": 16.5,
+      "banRate": 2.1,
+      "presence": 18.6,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 933127,
-      "wins": 427958,
-      "losses": 505169,
-      "bans": 80937,
-      "decided": 933127,
-      "wr": 45.9,
-      "adjWr": 45.9,
-      "pickRate": 14.3,
-      "banRate": 1.9,
-      "presence": 16.2,
+      "matches": 1068114,
+      "wins": 499877,
+      "losses": 568237,
+      "bans": 86063,
+      "decided": 1068114,
+      "wr": 46.8,
+      "adjWr": 46.8,
+      "pickRate": 15.4,
+      "banRate": 1.7,
+      "presence": 17.1,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 1773380,
-      "wins": 834582,
-      "losses": 938798,
-      "bans": 104486,
-      "decided": 1773380,
-      "wr": 47.1,
-      "adjWr": 47.1,
-      "pickRate": 15.7,
-      "banRate": 2,
-      "presence": 17.7,
+      "matches": 2541236,
+      "wins": 1183135,
+      "losses": 1358101,
+      "bans": 181550,
+      "decided": 2541236,
+      "wr": 46.6,
+      "adjWr": 46.6,
+      "pickRate": 15.2,
+      "banRate": 1.9,
+      "presence": 17.1,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-08-23",
-      "bucket": 1787443200,
-      "matches": 80626,
-      "wr": 50.5,
-      "adjWr": 50.5,
-      "pickRate": 20.7,
-      "banRate": 4.6,
-      "presence": 25.3,
-      "partial": false
-    },
-    {
-      "week": "2026-08-30",
-      "bucket": 1788048000,
-      "matches": 78365,
-      "wr": 50.1,
-      "adjWr": 50.1,
-      "pickRate": 20.2,
-      "banRate": 4.2,
-      "presence": 24.4,
-      "partial": false
-    },
-    {
-      "week": "2026-09-06",
-      "bucket": 1788652800,
-      "matches": 76410,
-      "wr": 50.5,
-      "adjWr": 50.5,
-      "pickRate": 20,
-      "banRate": 4.3,
-      "presence": 24.3,
-      "partial": false
-    },
-    {
       "week": "2026-09-13",
       "bucket": 1789257600,
-      "matches": 66335,
-      "wr": 49.9,
-      "adjWr": 49.9,
+      "matches": 69149,
+      "wr": 49.8,
+      "adjWr": 49.8,
       "pickRate": 18.9,
       "banRate": 4.9,
       "presence": 23.8,
@@ -101,9 +68,9 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-09-20",
       "bucket": 1789862400,
-      "matches": 66441,
-      "wr": 48.7,
-      "adjWr": 48.7,
+      "matches": 69361,
+      "wr": 48.6,
+      "adjWr": 48.6,
       "pickRate": 18.3,
       "banRate": 4.1,
       "presence": 22.4,
@@ -112,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 116289,
+      "matches": 124369,
       "wr": 47.9,
       "adjWr": 47.9,
       "pickRate": 20.2,
@@ -123,20 +90,20 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 134149,
-      "wr": 47.1,
-      "adjWr": 47.1,
-      "pickRate": 15.5,
+      "matches": 144070,
+      "wr": 47,
+      "adjWr": 47,
+      "pickRate": 15.6,
       "banRate": 2.9,
-      "presence": 18.4,
+      "presence": 18.5,
       "partial": false
     },
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 165265,
-      "wr": 46.2,
-      "adjWr": 46.2,
+      "matches": 177446,
+      "wr": 46.1,
+      "adjWr": 46.1,
       "pickRate": 14.4,
       "banRate": 2.6,
       "presence": 17,
@@ -145,141 +112,174 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 201108,
-      "wr": 45.8,
-      "adjWr": 45.8,
-      "pickRate": 13.7,
+      "matches": 213284,
+      "wr": 45.7,
+      "adjWr": 45.7,
+      "pickRate": 13.8,
       "banRate": 2.4,
-      "presence": 16.1,
+      "presence": 16.2,
       "partial": false
     },
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 230586,
-      "wr": 45.9,
-      "adjWr": 45.9,
-      "pickRate": 14.3,
+      "matches": 244701,
+      "wr": 45.8,
+      "adjWr": 45.8,
+      "pickRate": 14.4,
       "banRate": 2.2,
-      "presence": 16.5,
+      "presence": 16.6,
       "partial": false
     },
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 237448,
+      "matches": 254560,
       "wr": 45.8,
       "adjWr": 45.8,
-      "pickRate": 14.3,
+      "pickRate": 14.4,
       "banRate": 1.7,
-      "presence": 16,
+      "presence": 16.1,
       "partial": false
     },
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 223707,
-      "wr": 45.8,
-      "adjWr": 45.8,
-      "pickRate": 14.5,
-      "banRate": 1.7,
+      "matches": 261902,
+      "wr": 45.7,
+      "adjWr": 45.7,
+      "pickRate": 14.6,
+      "banRate": 1.6,
       "presence": 16.2,
       "partial": false
     },
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 60183,
-      "wr": 46.3,
-      "adjWr": 46.3,
+      "matches": 240484,
+      "wr": 45.9,
+      "adjWr": 45.9,
       "pickRate": 14.3,
       "banRate": 1.5,
       "presence": 15.8,
-      "partial": true
+      "partial": false
+    },
+    {
+      "week": "2026-11-22",
+      "bucket": 1795305600,
+      "matches": 254573,
+      "wr": 46.5,
+      "adjWr": 46.5,
+      "pickRate": 15.2,
+      "banRate": 1.5,
+      "presence": 16.7,
+      "partial": false
+    },
+    {
+      "week": "2026-11-29",
+      "bucket": 1795910400,
+      "matches": 271859,
+      "wr": 47.5,
+      "adjWr": 47.5,
+      "pickRate": 16.2,
+      "banRate": 1.8,
+      "presence": 18,
+      "partial": false
+    },
+    {
+      "week": "2026-12-06",
+      "bucket": 1796515200,
+      "matches": 227689,
+      "wr": 47.6,
+      "adjWr": 47.6,
+      "pickRate": 16.5,
+      "banRate": 2.1,
+      "presence": 18.6,
+      "partial": false
     }
   ],
   "movement": {
-    "presenceDelta": -0.2,
-    "wrDelta": -0.1,
-    "presence": 16.2,
-    "previousPresence": 16.4,
-    "wr": 45.8,
-    "matches": 223707,
-    "weeks": 12,
+    "presenceDelta": 1.9,
+    "wrDelta": 1.2,
+    "presence": 18.6,
+    "previousPresence": 16.7,
+    "wr": 47.6,
+    "matches": 227689,
+    "weeks": 13,
     "previousWeeks": 4
   },
   "counters": {
     "strong": [
       {
-        "name": "Mirage",
-        "slug": "mirage",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 53,
-        "delta": 3,
-        "matches": 42250,
-        "confidence": "alta"
-      },
-      {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 52.9,
-        "delta": 2.9,
-        "matches": 47460,
+        "wr": 52.5,
+        "delta": 2.5,
+        "matches": 64183,
+        "confidence": "alta"
+      },
+      {
+        "name": "Mirage",
+        "slug": "mirage",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
+        "wr": 52.2,
+        "delta": 2.2,
+        "matches": 56252,
         "confidence": "alta"
       },
       {
         "name": "Shiv",
         "slug": "shiv",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-        "wr": 52.7,
-        "delta": 2.7,
-        "matches": 85733,
+        "wr": 52,
+        "delta": 2,
+        "matches": 139513,
         "confidence": "alta"
       },
       {
         "name": "Sinclair",
         "slug": "sinclair",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-        "wr": 52.6,
-        "delta": 2.6,
-        "matches": 40951,
-        "confidence": "alta"
-      },
-      {
-        "name": "The Doorman",
-        "slug": "the-doorman",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 51.6,
-        "delta": 1.6,
-        "matches": 48568,
-        "confidence": "alta"
-      },
-      {
-        "name": "Mina",
-        "slug": "mina",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 51.6,
-        "delta": 1.6,
-        "matches": 111962,
+        "wr": 51.5,
+        "delta": 1.5,
+        "matches": 56996,
         "confidence": "alta"
       },
       {
         "name": "Paradox",
         "slug": "paradox",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
-        "wr": 51.6,
-        "delta": 1.6,
-        "matches": 64677,
+        "wr": 51,
+        "delta": 1,
+        "matches": 89475,
         "confidence": "alta"
       },
       {
-        "name": "Silver",
-        "slug": "silver",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
+        "name": "Viscous",
+        "slug": "viscous",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
         "wr": 51,
         "delta": 1,
-        "matches": 94848,
+        "matches": 68152,
+        "confidence": "alta"
+      },
+      {
+        "name": "Mina",
+        "slug": "mina",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
+        "wr": 51,
+        "delta": 1,
+        "matches": 154043,
+        "confidence": "alta"
+      },
+      {
+        "name": "The Doorman",
+        "slug": "the-doorman",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
+        "wr": 50.8,
+        "delta": 0.8,
+        "matches": 71984,
         "confidence": "alta"
       }
     ],
@@ -288,72 +288,72 @@ window.DL_HERO_DETAIL = {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 39,
-        "delta": -11,
-        "matches": 125825,
-        "confidence": "alta"
-      },
-      {
-        "name": "Rat King",
-        "slug": "rat-king",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-        "wr": 41.1,
-        "delta": -8.9,
-        "matches": 121209,
+        "wr": 38.6,
+        "delta": -11.4,
+        "matches": 179086,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 41.4,
-        "delta": -8.6,
-        "matches": 108640,
+        "wr": 40.4,
+        "delta": -9.6,
+        "matches": 150630,
+        "confidence": "alta"
+      },
+      {
+        "name": "Rat King",
+        "slug": "rat-king",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
+        "wr": 41.5,
+        "delta": -8.5,
+        "matches": 191529,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 42.4,
-        "delta": -7.6,
-        "matches": 120055,
-        "confidence": "alta"
-      },
-      {
-        "name": "Victor",
-        "slug": "victor",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 42.9,
-        "delta": -7.1,
-        "matches": 109273,
-        "confidence": "alta"
-      },
-      {
-        "name": "Kelvin",
-        "slug": "kelvin",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 43.7,
-        "delta": -6.3,
-        "matches": 49989,
+        "wr": 41.7,
+        "delta": -8.3,
+        "matches": 175015,
         "confidence": "alta"
       },
       {
         "name": "Lady Geist",
         "slug": "lady-geist",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
-        "wr": 44.3,
-        "delta": -5.7,
-        "matches": 89434,
+        "wr": 42.9,
+        "delta": -7.1,
+        "matches": 139275,
+        "confidence": "alta"
+      },
+      {
+        "name": "Kelvin",
+        "slug": "kelvin",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+        "wr": 43.2,
+        "delta": -6.8,
+        "matches": 66975,
+        "confidence": "alta"
+      },
+      {
+        "name": "Victor",
+        "slug": "victor",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
+        "wr": 43.3,
+        "delta": -6.7,
+        "matches": 151016,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 44.3,
-        "delta": -5.7,
-        "matches": 42302,
+        "wr": 43.7,
+        "delta": -6.3,
+        "matches": 60904,
         "confidence": "alta"
       }
     ]
@@ -363,94 +363,94 @@ window.DL_HERO_DETAIL = {
       "wr": 53.9,
       "delta": 2.4,
       "expected": 51.5,
-      "matches": 54627,
+      "matches": 75294,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 54.1,
-      "delta": 1.9,
-      "expected": 52.2,
-      "matches": 69928,
-      "confidence": "alta",
-      "name": "Graves",
-      "slug": "graves",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
-    },
-    {
-      "wr": 52.5,
-      "delta": 1.7,
-      "expected": 50.8,
-      "matches": 28417,
-      "confidence": "alta",
-      "name": "Kelvin",
-      "slug": "kelvin",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
-    },
-    {
-      "wr": 52.4,
-      "delta": 1.6,
-      "expected": 50.8,
-      "matches": 38128,
-      "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
-    },
-    {
-      "wr": 52.6,
-      "delta": 1.5,
-      "expected": 51.1,
-      "matches": 42848,
+      "wr": 53,
+      "delta": 2,
+      "expected": 51,
+      "matches": 61571,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 52.5,
-      "delta": 0.9,
-      "expected": 51.6,
-      "matches": 64222,
+      "wr": 53.7,
+      "delta": 1.8,
+      "expected": 52,
+      "matches": 101184,
+      "confidence": "alta",
+      "name": "Graves",
+      "slug": "graves",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
+    },
+    {
+      "wr": 52.2,
+      "delta": 1,
+      "expected": 51.3,
+      "matches": 102058,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 50.7,
-      "delta": 0.8,
-      "expected": 50,
-      "matches": 37935,
+      "wr": 51,
+      "delta": 0.9,
+      "expected": 50.1,
+      "matches": 53494,
       "confidence": "alta",
-      "name": "Ivy",
-      "slug": "ivy",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp"
+      "name": "Lady Geist",
+      "slug": "lady-geist",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     },
     {
-      "wr": 51,
-      "delta": 0.6,
+      "wr": 51.1,
+      "delta": 0.9,
+      "expected": 50.2,
+      "matches": 51599,
+      "confidence": "alta",
+      "name": "Victor",
+      "slug": "victor",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
+    },
+    {
+      "wr": 51.1,
+      "delta": 0.7,
       "expected": 50.4,
-      "matches": 19428,
+      "matches": 38399,
+      "confidence": "alta",
+      "name": "Kelvin",
+      "slug": "kelvin",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
+    },
+    {
+      "wr": 50.9,
+      "delta": 0.7,
+      "expected": 50.2,
+      "matches": 28451,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     }
   ],
-  "updatedAt": "2026-11-17T21:22:56.013Z",
+  "updatedAt": "2026-12-13T00:43:38.404Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 42874,
-        "losses": 39147,
-        "matches": 82021,
-        "players": 35712,
-        "wr": 52.3,
-        "adjWr": 52.3,
+        "wins": 49407,
+        "losses": 47029,
+        "matches": 96436,
+        "players": 40312,
+        "wr": 51.2,
+        "adjWr": 51.2,
         "confidence": "alta",
         "sequence": [
           {
@@ -561,12 +561,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 30917,
-        "losses": 27677,
-        "matches": 58594,
-        "players": 28250,
-        "wr": 52.8,
-        "adjWr": 52.8,
+        "wins": 35872,
+        "losses": 33965,
+        "matches": 69837,
+        "players": 33610,
+        "wr": 51.4,
+        "adjWr": 51.4,
         "confidence": "alta",
         "sequence": [
           {
@@ -679,26 +679,26 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 275,
-        "losses": 108,
-        "matches": 383,
-        "players": 186,
-        "wr": 71.8,
-        "adjWr": 69.3,
+        "wins": 246,
+        "losses": 93,
+        "matches": 339,
+        "players": 175,
+        "wr": 72.6,
+        "adjWr": 69.7,
         "confidence": "alta",
         "sequence": [
           {
-            "id": 645773760,
-            "name": "Screwjab Dagger",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_debuffdagger.webp",
-            "slot": 1,
+            "id": 1469918191,
+            "name": "Slither",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
+            "slot": 3,
             "level": 1
           },
           {
-            "id": 3428732129,
-            "name": "Lethal Venom",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
-            "slot": 2,
+            "id": 1469918191,
+            "name": "Slither",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
+            "slot": 3,
             "level": 2
           },
           {
@@ -709,17 +709,17 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
-            "id": 1469918191,
-            "name": "Slither",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
-            "slot": 3,
+            "id": 3428732129,
+            "name": "Lethal Venom",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
+            "slot": 2,
             "level": 4
           },
           {
-            "id": 1469918191,
-            "name": "Slither",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
-            "slot": 3,
+            "id": 645773760,
+            "name": "Screwjab Dagger",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_debuffdagger.webp",
+            "slot": 1,
             "level": 5
           },
           {
@@ -758,10 +758,10 @@ window.DL_HERO_DETAIL = {
             "level": 10
           },
           {
-            "id": 1594727071,
-            "name": "Petrifying Bola",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_petrifybola.webp",
-            "slot": 4,
+            "id": 3428732129,
+            "name": "Lethal Venom",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
+            "slot": 2,
             "level": 11
           },
           {
@@ -772,10 +772,10 @@ window.DL_HERO_DETAIL = {
             "level": 12
           },
           {
-            "id": 3428732129,
-            "name": "Lethal Venom",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
-            "slot": 2,
+            "id": 1594727071,
+            "name": "Petrifying Bola",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_petrifybola.webp",
+            "slot": 4,
             "level": 13
           },
           {
@@ -802,26 +802,26 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 1053,
-        "losses": 469,
-        "matches": 1522,
-        "players": 976,
-        "wr": 69.2,
-        "adjWr": 68.6,
+        "wins": 307,
+        "losses": 120,
+        "matches": 427,
+        "players": 190,
+        "wr": 71.9,
+        "adjWr": 69.6,
         "confidence": "alta",
         "sequence": [
           {
-            "id": 1469918191,
-            "name": "Slither",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
-            "slot": 3,
+            "id": 645773760,
+            "name": "Screwjab Dagger",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_debuffdagger.webp",
+            "slot": 1,
             "level": 1
           },
           {
-            "id": 1469918191,
-            "name": "Slither",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
-            "slot": 3,
+            "id": 3428732129,
+            "name": "Lethal Venom",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
+            "slot": 2,
             "level": 2
           },
           {
@@ -832,17 +832,17 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
-            "id": 3428732129,
-            "name": "Lethal Venom",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
-            "slot": 2,
+            "id": 1469918191,
+            "name": "Slither",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
+            "slot": 3,
             "level": 4
           },
           {
-            "id": 645773760,
-            "name": "Screwjab Dagger",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_debuffdagger.webp",
-            "slot": 1,
+            "id": 1469918191,
+            "name": "Slither",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
+            "slot": 3,
             "level": 5
           },
           {
@@ -860,24 +860,24 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 3428732129,
-            "name": "Lethal Venom",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
-            "slot": 2,
-            "level": 8
-          },
-          {
             "id": 1469918191,
             "name": "Slither",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_snakedash.webp",
             "slot": 3,
+            "level": 8
+          },
+          {
+            "id": 1594727071,
+            "name": "Petrifying Bola",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_petrifybola.webp",
+            "slot": 4,
             "level": 9
           },
           {
-            "id": 3428732129,
-            "name": "Lethal Venom",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
-            "slot": 2,
+            "id": 1594727071,
+            "name": "Petrifying Bola",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_petrifybola.webp",
+            "slot": 4,
             "level": 10
           },
           {
@@ -888,17 +888,17 @@ window.DL_HERO_DETAIL = {
             "level": 11
           },
           {
-            "id": 1594727071,
-            "name": "Petrifying Bola",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_petrifybola.webp",
-            "slot": 4,
+            "id": 3428732129,
+            "name": "Lethal Venom",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
+            "slot": 2,
             "level": 12
           },
           {
-            "id": 1594727071,
-            "name": "Petrifying Bola",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_petrifybola.webp",
-            "slot": 4,
+            "id": 3428732129,
+            "name": "Lethal Venom",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/viper/viper_venom.webp",
+            "slot": 2,
             "level": 13
           },
           {
@@ -995,7 +995,7 @@ window.DL_HERO_DETAIL = {
   "baseStats": [
     {
       "label": "Salud",
-      "value": "780"
+      "value": "740"
     },
     {
       "label": "Velocidad",
@@ -1031,8 +1031,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 73.3,
-        "winratePct": 47.6
+        "pickPct": 73.1,
+        "winratePct": 46
       },
       {
         "id": 968099481,
@@ -1041,8 +1041,8 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 1,
         "cost": 800,
-        "pickPct": 56,
-        "winratePct": 47.4
+        "pickPct": 52.7,
+        "winratePct": 45.2
       },
       {
         "id": 668299740,
@@ -1051,18 +1051,18 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 48.1,
-        "winratePct": 46.7
+        "pickPct": 43.6,
+        "winratePct": 45.6
       },
       {
-        "id": 1672893796,
-        "name": "Grit",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+        "id": 2829638276,
+        "name": "Extra Regen",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
         "slot": "vitality",
         "tier": 1,
         "cost": 800,
-        "pickPct": 25.9,
-        "winratePct": 47.9
+        "pickPct": 28.3,
+        "winratePct": 45.2
       },
       {
         "id": 7409189,
@@ -1071,17 +1071,17 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 23.7,
-        "winratePct": 47.7
+        "pickPct": 27.4,
+        "winratePct": 46
       },
       {
-        "id": 1009965641,
-        "name": "Monster Rounds",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/monster_rounds.webp",
-        "slot": "weapon",
+        "id": 1672893796,
+        "name": "Grit",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/grit.webp",
+        "slot": "vitality",
         "tier": 1,
         "cost": 800,
-        "pickPct": 20.8,
+        "pickPct": 21.4,
         "winratePct": 46.1
       }
     ],
@@ -1093,18 +1093,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 58.7,
-        "winratePct": 49.5
-      },
-      {
-        "id": 3647584222,
-        "name": "Split Shot",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp",
-        "slot": "weapon",
-        "tier": 2,
-        "cost": 1600,
-        "pickPct": 46.4,
-        "winratePct": 47.4
+        "pickPct": 55.9,
+        "winratePct": 47.6
       },
       {
         "id": 84321454,
@@ -1113,8 +1103,8 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 40.4,
-        "winratePct": 48.2
+        "pickPct": 41.7,
+        "winratePct": 45.1
       },
       {
         "id": 811521119,
@@ -1123,18 +1113,18 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 33.5,
-        "winratePct": 48.7
+        "pickPct": 41.3,
+        "winratePct": 47.2
       },
       {
-        "id": 499683006,
-        "name": "Bullet Lifesteal",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
-        "slot": "vitality",
+        "id": 3647584222,
+        "name": "Split Shot",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/split_shot.webp",
+        "slot": "weapon",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 27.6,
-        "winratePct": 47.4
+        "pickPct": 37,
+        "winratePct": 46.5
       },
       {
         "id": 668299740,
@@ -1143,8 +1133,18 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 27,
-        "winratePct": 48.1
+        "pickPct": 31.9,
+        "winratePct": 45.6
+      },
+      {
+        "id": 499683006,
+        "name": "Bullet Lifesteal",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/bullet_lifesteal.webp",
+        "slot": "vitality",
+        "tier": 2,
+        "cost": 1600,
+        "pickPct": 29.4,
+        "winratePct": 45.7
       }
     ],
     "late": [
@@ -1155,8 +1155,18 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 4,
         "cost": 6400,
-        "pickPct": 60.8,
-        "winratePct": 49.3
+        "pickPct": 49,
+        "winratePct": 48.2
+      },
+      {
+        "id": 710436191,
+        "name": "Capacitor",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/capacitor.webp",
+        "slot": "weapon",
+        "tier": 4,
+        "cost": 6400,
+        "pickPct": 29.9,
+        "winratePct": 47.2
       },
       {
         "id": 2480592370,
@@ -1165,8 +1175,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 4,
         "cost": 6400,
-        "pickPct": 35,
-        "winratePct": 53.6
+        "pickPct": 28.2,
+        "winratePct": 53.1
       },
       {
         "id": 334300056,
@@ -1175,18 +1185,8 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 31.2,
-        "winratePct": 46.5
-      },
-      {
-        "id": 2226497419,
-        "name": "Spiritual Overflow",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/spiritual_overflow.webp",
-        "slot": "weapon",
-        "tier": 4,
-        "cost": 6400,
-        "pickPct": 29.8,
-        "winratePct": 56
+        "pickPct": 27.9,
+        "winratePct": 44.8
       },
       {
         "id": 2739107182,
@@ -1195,8 +1195,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 27.8,
-        "winratePct": 44.6
+        "pickPct": 25.4,
+        "winratePct": 43.1
       },
       {
         "id": 1055679805,
@@ -1205,8 +1205,8 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 4,
         "cost": 6400,
-        "pickPct": 23.2,
-        "winratePct": 54.7
+        "pickPct": 22.2,
+        "winratePct": 51.3
       }
     ]
   },

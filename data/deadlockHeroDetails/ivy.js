@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-17T21:22:56.013Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 20,
@@ -14,83 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/ivy_bg.webp",
   "stats": {
     "d7": {
-      "matches": 311985,
-      "wins": 162846,
-      "losses": 149139,
-      "bans": 7889,
-      "decided": 311985,
-      "wr": 52.2,
-      "adjWr": 52.2,
-      "pickRate": 23.7,
+      "matches": 270955,
+      "wins": 138207,
+      "losses": 132748,
+      "bans": 8871,
+      "decided": 270955,
+      "wr": 51,
+      "adjWr": 51,
+      "pickRate": 19.6,
       "banRate": 0.9,
-      "presence": 24.6,
+      "presence": 20.5,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 1355012,
-      "wins": 710341,
-      "losses": 644671,
-      "bans": 39315,
-      "decided": 1355012,
-      "wr": 52.4,
-      "adjWr": 52.4,
-      "pickRate": 20.7,
+      "matches": 1485471,
+      "wins": 764454,
+      "losses": 721017,
+      "bans": 45808,
+      "decided": 1485471,
+      "wr": 51.5,
+      "adjWr": 51.5,
+      "pickRate": 21.4,
       "banRate": 0.9,
-      "presence": 21.6,
+      "presence": 22.3,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 2580666,
-      "wins": 1363455,
-      "losses": 1217211,
-      "bans": 49661,
-      "decided": 2580666,
-      "wr": 52.8,
-      "adjWr": 52.8,
-      "pickRate": 22.8,
-      "banRate": 1,
-      "presence": 23.8,
+      "matches": 3573733,
+      "wins": 1863826,
+      "losses": 1709907,
+      "bans": 90133,
+      "decided": 3573733,
+      "wr": 52.2,
+      "adjWr": 52.2,
+      "pickRate": 21.4,
+      "banRate": 0.9,
+      "presence": 22.3,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-08-23",
-      "bucket": 1787443200,
-      "matches": 122633,
-      "wr": 54,
-      "adjWr": 54,
-      "pickRate": 31.6,
-      "banRate": 2.7,
-      "presence": 34.3,
-      "partial": false
-    },
-    {
-      "week": "2026-08-30",
-      "bucket": 1788048000,
-      "matches": 119360,
-      "wr": 53.9,
-      "adjWr": 53.9,
-      "pickRate": 30.8,
-      "banRate": 2.5,
-      "presence": 33.3,
-      "partial": false
-    },
-    {
-      "week": "2026-09-06",
-      "bucket": 1788652800,
-      "matches": 112411,
-      "wr": 53.6,
-      "adjWr": 53.6,
-      "pickRate": 29.5,
-      "banRate": 2.1,
-      "presence": 31.6,
-      "partial": false
-    },
-    {
       "week": "2026-09-13",
       "bucket": 1789257600,
-      "matches": 100935,
+      "matches": 105050,
       "wr": 53.3,
       "adjWr": 53.3,
       "pickRate": 28.7,
@@ -101,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-09-20",
       "bucket": 1789862400,
-      "matches": 103470,
+      "matches": 107716,
       "wr": 52.6,
       "adjWr": 52.6,
       "pickRate": 28.5,
@@ -112,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 158805,
+      "matches": 168908,
       "wr": 53,
       "adjWr": 53,
       "pickRate": 27.5,
@@ -123,31 +90,31 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 193194,
-      "wr": 53,
-      "adjWr": 53,
-      "pickRate": 22.4,
+      "matches": 205914,
+      "wr": 52.9,
+      "adjWr": 52.9,
+      "pickRate": 22.3,
       "banRate": 1.2,
-      "presence": 23.6,
+      "presence": 23.5,
       "partial": false
     },
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 233227,
+      "matches": 248129,
       "wr": 52.9,
       "adjWr": 52.9,
-      "pickRate": 20.3,
+      "pickRate": 20.2,
       "banRate": 1.1,
-      "presence": 21.4,
+      "presence": 21.3,
       "partial": false
     },
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 271193,
-      "wr": 52.6,
-      "adjWr": 52.6,
+      "matches": 285540,
+      "wr": 52.5,
+      "adjWr": 52.5,
       "pickRate": 18.5,
       "banRate": 1.1,
       "presence": 19.6,
@@ -156,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 296495,
+      "matches": 312700,
       "wr": 52.2,
       "adjWr": 52.2,
       "pickRate": 18.4,
@@ -167,45 +134,78 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 354478,
+      "matches": 376623,
       "wr": 52.9,
       "adjWr": 52.9,
-      "pickRate": 21.4,
+      "pickRate": 21.2,
       "banRate": 0.8,
-      "presence": 22.2,
+      "presence": 22,
       "partial": false
     },
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 360674,
-      "wr": 52.3,
-      "adjWr": 52.3,
-      "pickRate": 23.4,
+      "matches": 413391,
+      "wr": 52.2,
+      "adjWr": 52.2,
+      "pickRate": 23.1,
       "banRate": 0.9,
-      "presence": 24.3,
+      "presence": 24,
       "partial": false
     },
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 101019,
-      "wr": 52.3,
-      "adjWr": 52.3,
-      "pickRate": 23.9,
+      "matches": 385874,
+      "wr": 52,
+      "adjWr": 52,
+      "pickRate": 22.9,
       "banRate": 0.9,
-      "presence": 24.8,
-      "partial": true
+      "presence": 23.8,
+      "partial": false
+    },
+    {
+      "week": "2026-11-22",
+      "bucket": 1795305600,
+      "matches": 365980,
+      "wr": 51.4,
+      "adjWr": 51.4,
+      "pickRate": 21.9,
+      "banRate": 0.9,
+      "presence": 22.8,
+      "partial": false
+    },
+    {
+      "week": "2026-11-29",
+      "bucket": 1795910400,
+      "matches": 344469,
+      "wr": 50.9,
+      "adjWr": 50.9,
+      "pickRate": 20.5,
+      "banRate": 0.9,
+      "presence": 21.4,
+      "partial": false
+    },
+    {
+      "week": "2026-12-06",
+      "bucket": 1796515200,
+      "matches": 270955,
+      "wr": 51,
+      "adjWr": 51,
+      "pickRate": 19.6,
+      "banRate": 0.9,
+      "presence": 20.5,
+      "partial": false
     }
   ],
   "movement": {
-    "presenceDelta": 3.7,
-    "wrDelta": -0.4,
-    "presence": 24.3,
-    "previousPresence": 20.7,
-    "wr": 52.3,
-    "matches": 360674,
-    "weeks": 12,
+    "presenceDelta": -2.5,
+    "wrDelta": -0.6,
+    "presence": 20.5,
+    "previousPresence": 23,
+    "wr": 51,
+    "matches": 270955,
+    "weeks": 13,
     "previousWeeks": 4
   },
   "counters": {
@@ -214,72 +214,72 @@ window.DL_HERO_DETAIL = {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 58.3,
-        "delta": 8.3,
-        "matches": 79374,
+        "wr": 58.1,
+        "delta": 8.1,
+        "matches": 102612,
         "confidence": "alta"
       },
       {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 58.3,
-        "delta": 8.3,
-        "matches": 65234,
+        "wr": 57.5,
+        "delta": 7.5,
+        "matches": 83504,
         "confidence": "alta"
       },
       {
         "name": "Sinclair",
         "slug": "sinclair",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-        "wr": 58,
-        "delta": 8,
-        "matches": 58197,
-        "confidence": "alta"
-      },
-      {
-        "name": "Shiv",
-        "slug": "shiv",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
         "wr": 57.2,
         "delta": 7.2,
-        "matches": 136016,
+        "matches": 78045,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 57,
-        "delta": 7,
-        "matches": 149774,
+        "wr": 56.7,
+        "delta": 6.7,
+        "matches": 199614,
+        "confidence": "alta"
+      },
+      {
+        "name": "Shiv",
+        "slug": "shiv",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+        "wr": 56.4,
+        "delta": 6.4,
+        "matches": 210085,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 56.8,
-        "delta": 6.8,
-        "matches": 73768,
-        "confidence": "alta"
-      },
-      {
-        "name": "Silver",
-        "slug": "silver",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
-        "wr": 56.7,
-        "delta": 6.7,
-        "matches": 125452,
+        "wr": 56,
+        "delta": 6,
+        "matches": 105382,
         "confidence": "alta"
       },
       {
         "name": "Venator",
         "slug": "venator",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
-        "wr": 56.4,
-        "delta": 6.4,
-        "matches": 176574,
+        "wr": 55.9,
+        "delta": 5.9,
+        "matches": 245390,
+        "confidence": "alta"
+      },
+      {
+        "name": "Silver",
+        "slug": "silver",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
+        "wr": 55.8,
+        "delta": 5.8,
+        "matches": 183396,
         "confidence": "alta"
       }
     ],
@@ -288,45 +288,63 @@ window.DL_HERO_DETAIL = {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 45.9,
-        "delta": -4.1,
-        "matches": 170680,
-        "confidence": "alta"
-      },
-      {
-        "name": "Rat King",
-        "slug": "rat-king",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-        "wr": 46.8,
-        "delta": -3.2,
-        "matches": 164878,
+        "wr": 45.1,
+        "delta": -4.9,
+        "matches": 236054,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 47.4,
-        "delta": -2.6,
-        "matches": 165782,
+        "wr": 46.5,
+        "delta": -3.5,
+        "matches": 232838,
+        "confidence": "alta"
+      },
+      {
+        "name": "Rat King",
+        "slug": "rat-king",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
+        "wr": 46.5,
+        "delta": -3.5,
+        "matches": 251323,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 47.7,
-        "delta": -2.3,
-        "matches": 188516,
+        "wr": 46.6,
+        "delta": -3.4,
+        "matches": 252712,
         "confidence": "alta"
       },
       {
         "name": "Kelvin",
         "slug": "kelvin",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+        "wr": 48,
+        "delta": -2,
+        "matches": 96470,
+        "confidence": "alta"
+      },
+      {
+        "name": "Haze",
+        "slug": "haze",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
+        "wr": 48.3,
+        "delta": -1.7,
+        "matches": 247890,
+        "confidence": "alta"
+      },
+      {
+        "name": "Lady Geist",
+        "slug": "lady-geist",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
         "wr": 48.6,
         "delta": -1.4,
-        "matches": 73494,
+        "matches": 203109,
         "confidence": "alta"
       },
       {
@@ -335,122 +353,104 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
         "wr": 48.6,
         "delta": -1.4,
-        "matches": 157311,
-        "confidence": "alta"
-      },
-      {
-        "name": "Baba",
-        "slug": "baba",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 49.5,
-        "delta": -0.5,
-        "matches": 65123,
-        "confidence": "alta"
-      },
-      {
-        "name": "Haze",
-        "slug": "haze",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
-        "wr": 49.6,
-        "delta": -0.4,
-        "matches": 177772,
+        "matches": 210143,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 58.9,
-      "delta": 5.3,
-      "expected": 53.7,
-      "matches": 16905,
-      "confidence": "alta",
-      "name": "Kelvin",
-      "slug": "kelvin",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
-    },
-    {
-      "wr": 59.6,
-      "delta": 5.3,
-      "expected": 54.4,
-      "matches": 26045,
+      "wr": 59.2,
+      "delta": 5,
+      "expected": 54.3,
+      "matches": 33756,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 60.2,
-      "delta": 5.2,
-      "expected": 55,
-      "matches": 103641,
+      "wr": 59.8,
+      "delta": 5,
+      "expected": 54.8,
+      "matches": 147024,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 57.7,
-      "delta": 4.5,
-      "expected": 53.3,
-      "matches": 25604,
+      "wr": 58,
+      "delta": 4.8,
+      "expected": 53.2,
+      "matches": 20996,
+      "confidence": "alta",
+      "name": "Kelvin",
+      "slug": "kelvin",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
+    },
+    {
+      "wr": 57.6,
+      "delta": 4.6,
+      "expected": 53,
+      "matches": 36125,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     },
     {
-      "wr": 58.9,
-      "delta": 4.4,
-      "expected": 54.5,
-      "matches": 105596,
+      "wr": 58.3,
+      "delta": 4.3,
+      "expected": 54.1,
+      "matches": 159554,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 56.5,
-      "delta": 4.2,
-      "expected": 52.4,
-      "matches": 25655,
+      "wr": 55.6,
+      "delta": 3.6,
+      "expected": 52,
+      "matches": 34377,
       "confidence": "alta",
       "name": "Dynamo",
       "slug": "dynamo",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
     },
     {
-      "wr": 56.7,
-      "delta": 3.6,
+      "wr": 56.6,
+      "delta": 3.5,
       "expected": 53.1,
-      "matches": 114585,
+      "matches": 158847,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     },
     {
-      "wr": 57.1,
-      "delta": 3.5,
-      "expected": 53.7,
-      "matches": 71015,
+      "wr": 56.9,
+      "delta": 3.1,
+      "expected": 53.8,
+      "matches": 105250,
       "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
+      "name": "Seven",
+      "slug": "seven",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     }
   ],
-  "updatedAt": "2026-11-17T21:22:56.013Z",
+  "updatedAt": "2026-12-13T00:43:38.404Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 35133,
-        "losses": 24674,
-        "matches": 59807,
-        "players": 24771,
-        "wr": 58.7,
-        "adjWr": 58.7,
+        "wins": 40108,
+        "losses": 28984,
+        "matches": 69092,
+        "players": 25689,
+        "wr": 58.1,
+        "adjWr": 58,
         "confidence": "alta",
         "sequence": [
           {
@@ -561,19 +561,19 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 28554,
-        "losses": 19193,
-        "matches": 47747,
-        "players": 19852,
-        "wr": 59.8,
-        "adjWr": 59.8,
+        "wins": 33862,
+        "losses": 25053,
+        "matches": 58915,
+        "players": 27232,
+        "wr": 57.5,
+        "adjWr": 57.5,
         "confidence": "alta",
         "sequence": [
           {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
+            "id": 3642273386,
+            "name": "Stone Form",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
+            "slot": 3,
             "level": 1
           },
           {
@@ -584,10 +584,10 @@ window.DL_HERO_DETAIL = {
             "level": 2
           },
           {
-            "id": 3642273386,
-            "name": "Stone Form",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
-            "slot": 3,
+            "id": 4111222521,
+            "name": "Entangling Thorns",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
+            "slot": 1,
             "level": 3
           },
           {
@@ -605,10 +605,10 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
+            "id": 1247583368,
+            "name": "Air Drop",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
+            "slot": 4,
             "level": 6
           },
           {
@@ -640,10 +640,10 @@ window.DL_HERO_DETAIL = {
             "level": 10
           },
           {
-            "id": 1247583368,
-            "name": "Air Drop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
-            "slot": 4,
+            "id": 3642273386,
+            "name": "Stone Form",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
+            "slot": 3,
             "level": 11
           },
           {
@@ -661,10 +661,10 @@ window.DL_HERO_DETAIL = {
             "level": 13
           },
           {
-            "id": 3642273386,
-            "name": "Stone Form",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
-            "slot": 3,
+            "id": 4111222521,
+            "name": "Entangling Thorns",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
+            "slot": 1,
             "level": 14
           },
           {
@@ -679,177 +679,135 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 180,
-        "losses": 58,
-        "matches": 238,
-        "players": 213,
-        "wr": 75.6,
-        "adjWr": 71.2,
-        "confidence": "alta",
+        "wins": 127,
+        "losses": 4,
+        "matches": 131,
+        "players": 59,
+        "wr": 96.9,
+        "adjWr": 84,
+        "confidence": "media",
         "sequence": [
           {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
+            "id": 3642273386,
+            "name": "Stone Form",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
+            "slot": 3,
             "level": 1
           },
           {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
+            "id": 3642273386,
+            "name": "Stone Form",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
+            "slot": 3,
             "level": 2
           },
           {
-            "id": 3642273386,
-            "name": "Stone Form",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
-            "slot": 3,
+            "id": 4111222521,
+            "name": "Entangling Thorns",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
+            "slot": 1,
             "level": 3
           },
           {
-            "id": 1531378655,
-            "name": "Kudzu Connection",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
-            "slot": 2,
+            "id": 4111222521,
+            "name": "Entangling Thorns",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
+            "slot": 1,
             "level": 4
           },
           {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
+            "id": 1531378655,
+            "name": "Kudzu Connection",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
+            "slot": 2,
             "level": 5
           },
           {
-            "id": 1247583368,
-            "name": "Air Drop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
-            "slot": 4,
+            "id": 1531378655,
+            "name": "Kudzu Connection",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
+            "slot": 2,
             "level": 6
           },
           {
-            "id": 3642273386,
-            "name": "Stone Form",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
-            "slot": 3,
+            "id": 1247583368,
+            "name": "Air Drop",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
+            "slot": 4,
             "level": 7
-          },
-          {
-            "id": 3642273386,
-            "name": "Stone Form",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
-            "slot": 3,
-            "level": 8
           },
           {
             "id": 1247583368,
             "name": "Air Drop",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
             "slot": 4,
-            "level": 9
+            "level": 8
           },
           {
             "id": 3642273386,
             "name": "Stone Form",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
             "slot": 3,
-            "level": 10
+            "level": 9
           },
           {
             "id": 4111222521,
             "name": "Entangling Thorns",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
             "slot": 1,
-            "level": 11
-          },
-          {
-            "id": 1247583368,
-            "name": "Air Drop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 1247583368,
-            "name": "Air Drop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 1531378655,
-            "name": "Kudzu Connection",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
-            "slot": 2,
-            "level": 14
-          },
-          {
-            "id": 1531378655,
-            "name": "Kudzu Connection",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
-            "slot": 2,
-            "level": 15
-          },
-          {
-            "id": 1531378655,
-            "name": "Kudzu Connection",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
-            "slot": 2,
-            "level": 16
+            "level": 10
           }
         ]
       },
       {
-        "wins": 131,
-        "losses": 39,
-        "matches": 170,
-        "players": 141,
-        "wr": 77.1,
-        "adjWr": 70.9,
+        "wins": 98,
+        "losses": 8,
+        "matches": 106,
+        "players": 66,
+        "wr": 92.5,
+        "adjWr": 78.8,
         "confidence": "media",
         "sequence": [
           {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
+            "id": 3642273386,
+            "name": "Stone Form",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
+            "slot": 3,
             "level": 1
-          },
-          {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
-            "level": 2
           },
           {
             "id": 3642273386,
             "name": "Stone Form",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
             "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 4111222521,
+            "name": "Entangling Thorns",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
+            "slot": 1,
             "level": 3
+          },
+          {
+            "id": 4111222521,
+            "name": "Entangling Thorns",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
+            "slot": 1,
+            "level": 4
           },
           {
             "id": 1531378655,
             "name": "Kudzu Connection",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
             "slot": 2,
-            "level": 4
-          },
-          {
-            "id": 3642273386,
-            "name": "Stone Form",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
-            "slot": 3,
             "level": 5
           },
           {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
+            "id": 1531378655,
+            "name": "Kudzu Connection",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
+            "slot": 2,
             "level": 6
           },
           {
@@ -860,67 +818,18 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 3642273386,
-            "name": "Stone Form",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
-            "slot": 3,
+            "id": 1247583368,
+            "name": "Air Drop",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
+            "slot": 4,
             "level": 8
           },
           {
-            "id": 1247583368,
-            "name": "Air Drop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
-            "slot": 4,
-            "level": 9
-          },
-          {
             "id": 3642273386,
             "name": "Stone Form",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
             "slot": 3,
-            "level": 10
-          },
-          {
-            "id": 4111222521,
-            "name": "Entangling Thorns",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_storm_flask.webp",
-            "slot": 1,
-            "level": 11
-          },
-          {
-            "id": 1247583368,
-            "name": "Air Drop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 1247583368,
-            "name": "Air Drop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_lightning_crash.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 1531378655,
-            "name": "Kudzu Connection",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
-            "slot": 2,
-            "level": 14
-          },
-          {
-            "id": 1531378655,
-            "name": "Kudzu Connection",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
-            "slot": 2,
-            "level": 15
-          },
-          {
-            "id": 1531378655,
-            "name": "Kudzu Connection",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_tether.webp",
-            "slot": 2,
-            "level": 16
+            "level": 9
           }
         ]
       }
@@ -971,7 +880,7 @@ window.DL_HERO_DETAIL = {
       "upgrades": [
         {
           "tier": 3,
-          "text": "+0.75 s de duración del aturdimiento y escalado espiritual de daño aumentado"
+          "text": "-25 s de tiempo de recarga y escalado espiritual del daño aumentado"
         }
       ],
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/tengu/tengu_stone_form.webp",
@@ -985,11 +894,11 @@ window.DL_HERO_DETAIL = {
       "upgrades": [
         {
           "tier": 1,
-          "text": "Al dejar de volar, 300 de barrera para Hiedra y el aliado que aumenta con el poder espiritual"
+          "text": "+32 % de ralentización durante 3 s en los enemigos alcanzados"
         },
         {
           "tier": 2,
-          "text": "+32 % de ralentización durante 3 s en los enemigos alcanzados"
+          "text": "Al dejar de volar, 300 de barrera para Hiedra y el aliado que aumenta con el poder espiritual"
         },
         {
           "tier": 3,
@@ -1003,7 +912,7 @@ window.DL_HERO_DETAIL = {
   "baseStats": [
     {
       "label": "Salud",
-      "value": "755"
+      "value": "715"
     },
     {
       "label": "Velocidad",
@@ -1039,8 +948,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 63.1,
-        "winratePct": 52.3
+        "pickPct": 67.8,
+        "winratePct": 51.9
       },
       {
         "id": 2356412290,
@@ -1049,38 +958,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 55.4,
-        "winratePct": 52.6
-      },
-      {
-        "id": 3776945997,
-        "name": "Extra Charge",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
-        "slot": "spirit",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 33.1,
-        "winratePct": 52.3
-      },
-      {
-        "id": 754480263,
-        "name": "Mystic Expansion",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-        "slot": "spirit",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 20.5,
-        "winratePct": 53
-      },
-      {
-        "id": 2829638276,
-        "name": "Extra Regen",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/extra_regen.webp",
-        "slot": "vitality",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 20.1,
-        "winratePct": 52.7
+        "pickPct": 55.5,
+        "winratePct": 52.2
       },
       {
         "id": 1009965641,
@@ -1089,8 +968,38 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 18.7,
-        "winratePct": 52.2
+        "pickPct": 26.3,
+        "winratePct": 51.2
+      },
+      {
+        "id": 3776945997,
+        "name": "Extra Charge",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/extra_charge.webp",
+        "slot": "spirit",
+        "tier": 1,
+        "cost": 800,
+        "pickPct": 23.1,
+        "winratePct": 52.4
+      },
+      {
+        "id": 754480263,
+        "name": "Mystic Expansion",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+        "slot": "spirit",
+        "tier": 1,
+        "cost": 800,
+        "pickPct": 19.4,
+        "winratePct": 52.4
+      },
+      {
+        "id": 811521119,
+        "name": "Tesla Bullets",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/tesla_bullets.webp",
+        "slot": "weapon",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 16,
+        "winratePct": 56.7
       }
     ],
     "mid": [
@@ -1101,38 +1010,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 50.2,
-        "winratePct": 52
-      },
-      {
-        "id": 754480263,
-        "name": "Mystic Expansion",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-        "slot": "spirit",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 29.4,
-        "winratePct": 54
-      },
-      {
-        "id": 2603935618,
-        "name": "Healbane",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
-        "slot": "vitality",
-        "tier": 2,
-        "cost": 1600,
-        "pickPct": 26,
-        "winratePct": 54.6
-      },
-      {
-        "id": 2566692615,
-        "name": "Healing Booster",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
-        "slot": "vitality",
-        "tier": 2,
-        "cost": 1600,
-        "pickPct": 26,
-        "winratePct": 53.2
+        "pickPct": 49.5,
+        "winratePct": 51.2
       },
       {
         "id": 710436191,
@@ -1141,18 +1020,48 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 4,
         "cost": 6400,
-        "pickPct": 22.7,
-        "winratePct": 55.4
+        "pickPct": 32.2,
+        "winratePct": 54.1
       },
       {
-        "id": 1102081447,
-        "name": "Mystic Slow",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_slow.webp",
-        "slot": "spirit",
+        "id": 381961617,
+        "name": "Active Reload",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/active_reload.webp",
+        "slot": "weapon",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 21.9,
-        "winratePct": 54.1
+        "pickPct": 30.8,
+        "winratePct": 52.7
+      },
+      {
+        "id": 2566692615,
+        "name": "Healing Booster",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healing_booster.webp",
+        "slot": "vitality",
+        "tier": 2,
+        "cost": 1600,
+        "pickPct": 28.5,
+        "winratePct": 53.2
+      },
+      {
+        "id": 754480263,
+        "name": "Mystic Expansion",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+        "slot": "spirit",
+        "tier": 1,
+        "cost": 800,
+        "pickPct": 23,
+        "winratePct": 52.5
+      },
+      {
+        "id": 2603935618,
+        "name": "Healbane",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/vitality/healbane.webp",
+        "slot": "vitality",
+        "tier": 2,
+        "cost": 1600,
+        "pickPct": 22,
+        "winratePct": 53.4
       }
     ],
     "late": [
@@ -1163,18 +1072,8 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 45.3,
-        "winratePct": 54.2
-      },
-      {
-        "id": 787198704,
-        "name": "Rapid Recharge",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/rapid_recharge.webp",
-        "slot": "spirit",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 30.7,
-        "winratePct": 52.6
+        "pickPct": 33.2,
+        "winratePct": 52.8
       },
       {
         "id": 1427630806,
@@ -1183,18 +1082,8 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 4,
         "cost": 6400,
-        "pickPct": 28.1,
-        "winratePct": 56.1
-      },
-      {
-        "id": 2717651715,
-        "name": "Superior Duration",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-        "slot": "spirit",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 27.6,
-        "winratePct": 56.3
+        "pickPct": 32.2,
+        "winratePct": 55.2
       },
       {
         "id": 710436191,
@@ -1203,18 +1092,38 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 4,
         "cost": 6400,
-        "pickPct": 27,
-        "winratePct": 51.7
+        "pickPct": 23.4,
+        "winratePct": 50.3
       },
       {
-        "id": 3261353684,
-        "name": "Superior Cooldown",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+        "id": 3005970438,
+        "name": "Escalating Exposure",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/escalating_exposure.webp",
+        "slot": "spirit",
+        "tier": 4,
+        "cost": 6400,
+        "pickPct": 22.3,
+        "winratePct": 56.2
+      },
+      {
+        "id": 2717651715,
+        "name": "Superior Duration",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
         "slot": "spirit",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 24.7,
-        "winratePct": 55.2
+        "pickPct": 21.8,
+        "winratePct": 54.2
+      },
+      {
+        "id": 2519598785,
+        "name": "Boundless Spirit",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+        "slot": "spirit",
+        "tier": 4,
+        "cost": 6400,
+        "pickPct": 21.5,
+        "winratePct": 55.5
       }
     ]
   },

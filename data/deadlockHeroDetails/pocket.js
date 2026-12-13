@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-11-17T21:22:56.013Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 50,
@@ -14,127 +14,83 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/pocket_bg.webp",
   "stats": {
     "d7": {
-      "matches": 260786,
-      "wins": 115007,
-      "losses": 145779,
-      "bans": 8276,
-      "decided": 260786,
-      "wr": 44.1,
-      "adjWr": 44.1,
-      "pickRate": 19.8,
+      "matches": 281183,
+      "wins": 125127,
+      "losses": 156056,
+      "bans": 10346,
+      "decided": 281183,
+      "wr": 44.5,
+      "adjWr": 44.5,
+      "pickRate": 20.3,
       "banRate": 1,
-      "presence": 20.8,
+      "presence": 21.3,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 1184952,
-      "wins": 524490,
-      "losses": 660462,
-      "bans": 48297,
-      "decided": 1184952,
-      "wr": 44.3,
-      "adjWr": 44.3,
-      "pickRate": 18.1,
-      "banRate": 1.1,
-      "presence": 19.2,
+      "matches": 1370238,
+      "wins": 608687,
+      "losses": 761551,
+      "bans": 48319,
+      "decided": 1370238,
+      "wr": 44.4,
+      "adjWr": 44.4,
+      "pickRate": 19.8,
+      "banRate": 0.9,
+      "presence": 20.7,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 2267014,
-      "wins": 1014816,
-      "losses": 1252198,
-      "bans": 62161,
-      "decided": 2267014,
-      "wr": 44.8,
-      "adjWr": 44.8,
-      "pickRate": 20,
-      "banRate": 1.2,
-      "presence": 21.2,
+      "matches": 3221475,
+      "wins": 1434931,
+      "losses": 1786544,
+      "bans": 104975,
+      "decided": 3221475,
+      "wr": 44.5,
+      "adjWr": 44.5,
+      "pickRate": 19.3,
+      "banRate": 1.1,
+      "presence": 20.4,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-08-23",
-      "bucket": 1787443200,
-      "matches": 105290,
-      "wr": 45.8,
-      "adjWr": 45.8,
-      "pickRate": 27.1,
-      "banRate": 3.1,
-      "presence": 30.2,
-      "partial": false
-    },
-    {
-      "week": "2026-08-30",
-      "bucket": 1788048000,
-      "matches": 102954,
-      "wr": 45.6,
-      "adjWr": 45.6,
-      "pickRate": 26.6,
-      "banRate": 2.9,
-      "presence": 29.5,
-      "partial": false
-    },
-    {
-      "week": "2026-09-06",
-      "bucket": 1788652800,
-      "matches": 98826,
-      "wr": 45.8,
-      "adjWr": 45.8,
-      "pickRate": 25.9,
-      "banRate": 2.4,
-      "presence": 28.3,
-      "partial": false
-    },
-    {
-      "week": "2026-09-13",
-      "bucket": 1789257600,
-      "matches": 86354,
-      "wr": 46.1,
-      "adjWr": 46.1,
-      "pickRate": 24.6,
-      "banRate": 2.2,
-      "presence": 26.8,
-      "partial": false
-    },
-    {
       "week": "2026-09-20",
       "bucket": 1789862400,
-      "matches": 89974,
-      "wr": 46.3,
-      "adjWr": 46.3,
-      "pickRate": 24.8,
+      "matches": 93491,
+      "wr": 46.2,
+      "adjWr": 46.2,
+      "pickRate": 24.7,
       "banRate": 1.7,
-      "presence": 26.5,
+      "presence": 26.4,
       "partial": false
     },
     {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 144682,
+      "matches": 153816,
       "wr": 45.2,
       "adjWr": 45.2,
-      "pickRate": 25.1,
+      "pickRate": 25,
       "banRate": 1.8,
-      "presence": 26.9,
+      "presence": 26.8,
       "partial": false
     },
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 181322,
+      "matches": 193116,
       "wr": 44.5,
       "adjWr": 44.5,
-      "pickRate": 21,
+      "pickRate": 20.9,
       "banRate": 1.7,
-      "presence": 22.7,
+      "presence": 22.6,
       "partial": false
     },
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 202821,
+      "matches": 216150,
       "wr": 44.7,
       "adjWr": 44.7,
       "pickRate": 17.6,
@@ -145,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 237124,
+      "matches": 249999,
       "wr": 44.4,
       "adjWr": 44.4,
       "pickRate": 16.2,
@@ -156,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 265290,
+      "matches": 279963,
       "wr": 44.2,
       "adjWr": 44.2,
       "pickRate": 16.5,
@@ -167,103 +123,128 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 318567,
+      "matches": 338933,
       "wr": 44.4,
       "adjWr": 44.4,
-      "pickRate": 19.2,
+      "pickRate": 19.1,
       "banRate": 1,
-      "presence": 20.2,
+      "presence": 20.1,
       "partial": false
     },
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 303994,
-      "wr": 44.2,
-      "adjWr": 44.2,
-      "pickRate": 19.7,
+      "matches": 349816,
+      "wr": 44.3,
+      "adjWr": 44.3,
+      "pickRate": 19.5,
       "banRate": 1,
-      "presence": 20.7,
+      "presence": 20.5,
       "partial": false
     },
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 84127,
-      "wr": 43.9,
-      "adjWr": 43.9,
-      "pickRate": 19.9,
+      "matches": 333516,
+      "wr": 44.2,
+      "adjWr": 44.2,
+      "pickRate": 19.8,
       "banRate": 0.9,
+      "presence": 20.7,
+      "partial": false
+    },
+    {
+      "week": "2026-11-22",
+      "bucket": 1795305600,
+      "matches": 324176,
+      "wr": 44.4,
+      "adjWr": 44.4,
+      "pickRate": 19.4,
+      "banRate": 0.9,
+      "presence": 20.3,
+      "partial": false
+    },
+    {
+      "week": "2026-11-29",
+      "bucket": 1795910400,
+      "matches": 332431,
+      "wr": 44.6,
+      "adjWr": 44.6,
+      "pickRate": 19.8,
+      "banRate": 1,
       "presence": 20.8,
+      "partial": false
+    },
+    {
+      "week": "2026-12-06",
+      "bucket": 1796515200,
+      "matches": 281183,
+      "wr": 44.5,
+      "adjWr": 44.5,
+      "pickRate": 20.3,
+      "banRate": 1,
+      "presence": 21.3,
+      "partial": false
+    },
+    {
+      "week": "2026-12-13",
+      "bucket": 1797120000,
+      "matches": 0,
+      "wr": null,
+      "adjWr": null,
+      "pickRate": null,
+      "banRate": 33.3,
+      "presence": 33.3,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 2,
-    "wrDelta": -0.2,
-    "presence": 20.7,
-    "previousPresence": 18.7,
-    "wr": 44.2,
-    "matches": 303994,
+    "presenceDelta": 0.7,
+    "wrDelta": 0.1,
+    "presence": 21.3,
+    "previousPresence": 20.6,
+    "wr": 44.5,
+    "matches": 281183,
     "weeks": 12,
     "previousWeeks": 4
   },
   "counters": {
-    "strong": [
-      {
-        "name": "Mirage",
-        "slug": "mirage",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 50.4,
-        "delta": 0.4,
-        "matches": 52580,
-        "confidence": "alta"
-      }
-    ],
+    "strong": [],
     "weak": [
       {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 37.7,
-        "delta": -12.3,
-        "matches": 170502,
+        "wr": 37.5,
+        "delta": -12.5,
+        "matches": 242879,
         "confidence": "alta"
       },
       {
         "name": "Rat King",
         "slug": "rat-king",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-        "wr": 38.3,
-        "delta": -11.7,
-        "matches": 163329,
-        "confidence": "alta"
-      },
-      {
-        "name": "Seven",
-        "slug": "seven",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 39.4,
-        "delta": -10.6,
-        "matches": 119027,
+        "wr": 38.5,
+        "delta": -11.5,
+        "matches": 250537,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 39.4,
-        "delta": -10.6,
-        "matches": 89297,
+        "wr": 38.7,
+        "delta": -11.3,
+        "matches": 124111,
         "confidence": "alta"
       },
       {
-        "name": "Victor",
-        "slug": "victor",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 39.4,
-        "delta": -10.6,
-        "matches": 100236,
+        "name": "Seven",
+        "slug": "seven",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
+        "wr": 38.8,
+        "delta": -11.2,
+        "matches": 173200,
         "confidence": "alta"
       },
       {
@@ -272,122 +253,131 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
         "wr": 39.8,
         "delta": -10.2,
-        "matches": 69622,
+        "matches": 93299,
+        "confidence": "alta"
+      },
+      {
+        "name": "Victor",
+        "slug": "victor",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
+        "wr": 40,
+        "delta": -10,
+        "matches": 137127,
+        "confidence": "alta"
+      },
+      {
+        "name": "Lady Geist",
+        "slug": "lady-geist",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
+        "wr": 40.3,
+        "delta": -9.7,
+        "matches": 136225,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 41.1,
-        "delta": -8.9,
-        "matches": 57223,
-        "confidence": "alta"
-      },
-      {
-        "name": "Ivy",
-        "slug": "ivy",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp",
-        "wr": 41.6,
-        "delta": -8.4,
-        "matches": 79374,
+        "wr": 40.8,
+        "delta": -9.2,
+        "matches": 81195,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 52,
-      "delta": 1,
-      "expected": 51,
-      "matches": 87551,
+      "wr": 51.8,
+      "delta": 0.9,
+      "expected": 50.9,
+      "matches": 124690,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 49.7,
-      "delta": 0.1,
-      "expected": 49.7,
-      "matches": 27558,
+      "wr": 49.6,
+      "delta": 0.3,
+      "expected": 49.4,
+      "matches": 37677,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
     },
     {
-      "wr": 50.5,
-      "delta": 0,
-      "expected": 50.5,
-      "matches": 82934,
-      "confidence": "alta",
-      "name": "Rat King",
-      "slug": "rat-king",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
-    },
-    {
-      "wr": 49.9,
-      "delta": -0.1,
+      "wr": 50.1,
+      "delta": 0.1,
       "expected": 50,
-      "matches": 63518,
+      "matches": 92596,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 49.4,
-      "delta": -0.2,
-      "expected": 49.7,
-      "matches": 64663,
+      "wr": 49.1,
+      "delta": -0.1,
+      "expected": 49.3,
+      "matches": 111364,
       "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
+      "name": "Haze",
+      "slug": "haze",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     },
     {
-      "wr": 48.3,
-      "delta": -0.5,
-      "expected": 48.8,
-      "matches": 49041,
+      "wr": 50.1,
+      "delta": -0.1,
+      "expected": 50.2,
+      "matches": 128762,
       "confidence": "alta",
-      "name": "Ivy",
-      "slug": "ivy",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp"
+      "name": "Rat King",
+      "slug": "rat-king",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 49.8,
-      "delta": -0.5,
-      "expected": 50.3,
-      "matches": 65027,
+      "wr": 50,
+      "delta": -0.4,
+      "expected": 50.4,
+      "matches": 90953,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 48.5,
-      "delta": -0.6,
-      "expected": 49.1,
-      "matches": 79594,
+      "wr": 48.6,
+      "delta": -0.5,
+      "expected": 49.2,
+      "matches": 88428,
       "confidence": "alta",
-      "name": "Haze",
-      "slug": "haze",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
+      "name": "Victor",
+      "slug": "victor",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
+    },
+    {
+      "wr": 46.9,
+      "delta": -1.2,
+      "expected": 48.1,
+      "matches": 95702,
+      "confidence": "alta",
+      "name": "Abrams",
+      "slug": "abrams",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bull_card.webp"
     }
   ],
-  "updatedAt": "2026-11-17T21:22:56.013Z",
+  "updatedAt": "2026-12-13T00:43:38.404Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 60844,
-        "losses": 75069,
-        "matches": 135913,
-        "players": 61570,
-        "wr": 44.8,
-        "adjWr": 44.8,
+        "wins": 64559,
+        "losses": 84051,
+        "matches": 148610,
+        "players": 56096,
+        "wr": 43.4,
+        "adjWr": 43.4,
         "confidence": "alta",
         "sequence": [
           {
@@ -454,24 +444,24 @@ window.DL_HERO_DETAIL = {
             "level": 9
           },
           {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
             "level": 10
           },
           {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
             "level": 11
           },
           {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
             "level": 12
           },
           {
@@ -482,28 +472,28 @@ window.DL_HERO_DETAIL = {
             "level": 13
           },
           {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
+            "id": 2954330093,
+            "name": "Affliction",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
+            "slot": 4,
             "level": 14
           },
           {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
+            "id": 2954330093,
+            "name": "Affliction",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
+            "slot": 4,
             "level": 15
           }
         ]
       },
       {
-        "wins": 55374,
-        "losses": 35926,
-        "matches": 91300,
-        "players": 43443,
-        "wr": 60.7,
-        "adjWr": 60.6,
+        "wins": 53854,
+        "losses": 69092,
+        "matches": 122946,
+        "players": 58532,
+        "wr": 43.8,
+        "adjWr": 43.8,
         "confidence": "alta",
         "sequence": [
           {
@@ -610,148 +600,18 @@ window.DL_HERO_DETAIL = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
             "slot": 1,
             "level": 15
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 16
           }
         ]
       }
     ],
     "best": [
       {
-        "wins": 262,
-        "losses": 132,
-        "matches": 394,
-        "players": 285,
-        "wr": 66.5,
-        "adjWr": 64.6,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 1976701714,
-            "name": "Flying Cloak",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
-            "slot": 2,
-            "level": 1
-          },
-          {
-            "id": 1976701714,
-            "name": "Flying Cloak",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
-            "slot": 2,
-            "level": 2
-          },
-          {
-            "id": 3747867012,
-            "name": "Enchanter's Satchel",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
-            "slot": 3,
-            "level": 3
-          },
-          {
-            "id": 3747867012,
-            "name": "Enchanter's Satchel",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
-            "slot": 3,
-            "level": 4
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 5
-          },
-          {
-            "id": 3747867012,
-            "name": "Enchanter's Satchel",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
-            "slot": 3,
-            "level": 6
-          },
-          {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 9
-          },
-          {
-            "id": 1976701714,
-            "name": "Flying Cloak",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
-            "slot": 2,
-            "level": 10
-          },
-          {
-            "id": 1976701714,
-            "name": "Flying Cloak",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
-            "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
-            "level": 14
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 15
-          },
-          {
-            "id": 3747867012,
-            "name": "Enchanter's Satchel",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
-            "slot": 3,
-            "level": 16
-          }
-        ]
-      },
-      {
-        "wins": 75,
-        "losses": 30,
-        "matches": 105,
-        "players": 102,
-        "wr": 71.4,
-        "adjWr": 64.5,
+        "wins": 137,
+        "losses": 50,
+        "matches": 187,
+        "players": 136,
+        "wr": 73.3,
+        "adjWr": 68.4,
         "confidence": "media",
         "sequence": [
           {
@@ -776,10 +636,133 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
+            "id": 3747867012,
+            "name": "Enchanter's Satchel",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
+            "slot": 3,
+            "level": 4
+          },
+          {
             "id": 938149308,
             "name": "Barrage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
             "slot": 1,
+            "level": 5
+          },
+          {
+            "id": 1976701714,
+            "name": "Flying Cloak",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
+            "slot": 2,
+            "level": 6
+          },
+          {
+            "id": 2954330093,
+            "name": "Affliction",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
+            "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 1976701714,
+            "name": "Flying Cloak",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
+            "slot": 2,
+            "level": 8
+          },
+          {
+            "id": 3747867012,
+            "name": "Enchanter's Satchel",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
+            "slot": 3,
+            "level": 9
+          },
+          {
+            "id": 3747867012,
+            "name": "Enchanter's Satchel",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
+            "slot": 3,
+            "level": 10
+          },
+          {
+            "id": 2954330093,
+            "name": "Affliction",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 2954330093,
+            "name": "Affliction",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 2954330093,
+            "name": "Affliction",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
+            "slot": 4,
+            "level": 13
+          },
+          {
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
+            "level": 14
+          },
+          {
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
+            "level": 15
+          },
+          {
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
+            "level": 16
+          }
+        ]
+      },
+      {
+        "wins": 86,
+        "losses": 32,
+        "matches": 118,
+        "players": 72,
+        "wr": 72.9,
+        "adjWr": 66.1,
+        "confidence": "media",
+        "sequence": [
+          {
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
+            "level": 1
+          },
+          {
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
+            "level": 2
+          },
+          {
+            "id": 1976701714,
+            "name": "Flying Cloak",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
+            "slot": 2,
+            "level": 3
+          },
+          {
+            "id": 1976701714,
+            "name": "Flying Cloak",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
+            "slot": 2,
             "level": 4
           },
           {
@@ -804,67 +787,18 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 1976701714,
-            "name": "Flying Cloak",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
-            "slot": 2,
+            "id": 2954330093,
+            "name": "Affliction",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
+            "slot": 4,
             "level": 8
           },
           {
-            "id": 1976701714,
-            "name": "Flying Cloak",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_plasma_flux.webp",
-            "slot": 2,
+            "id": 938149308,
+            "name": "Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
+            "slot": 1,
             "level": 9
-          },
-          {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
-            "level": 10
-          },
-          {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
-            "level": 11
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 12
-          },
-          {
-            "id": 2954330093,
-            "name": "Affliction",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_affliction.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 3747867012,
-            "name": "Enchanter's Satchel",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_pulse.webp",
-            "slot": 3,
-            "level": 14
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 15
-          },
-          {
-            "id": 938149308,
-            "name": "Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/synth/synth_barrage.webp",
-            "slot": 1,
-            "level": 16
           }
         ]
       }
@@ -939,7 +873,7 @@ window.DL_HERO_DETAIL = {
   "baseStats": [
     {
       "label": "Salud",
-      "value": "780"
+      "value": "740"
     },
     {
       "label": "Velocidad",
@@ -975,8 +909,8 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 1,
         "cost": 800,
-        "pickPct": 87.6,
-        "winratePct": 46
+        "pickPct": 83.3,
+        "winratePct": 44.4
       },
       {
         "id": 1009965641,
@@ -985,8 +919,8 @@ window.DL_HERO_DETAIL = {
         "slot": "weapon",
         "tier": 1,
         "cost": 800,
-        "pickPct": 69.2,
-        "winratePct": 45.7
+        "pickPct": 50.2,
+        "winratePct": 43.7
       },
       {
         "id": 2829638276,
@@ -995,8 +929,18 @@ window.DL_HERO_DETAIL = {
         "slot": "vitality",
         "tier": 1,
         "cost": 800,
-        "pickPct": 51,
-        "winratePct": 45.9
+        "pickPct": 38.4,
+        "winratePct": 43.7
+      },
+      {
+        "id": 3862866912,
+        "name": "Restorative Shot",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/restorative_shot.webp",
+        "slot": "weapon",
+        "tier": 1,
+        "cost": 800,
+        "pickPct": 35.4,
+        "winratePct": 44.3
       },
       {
         "id": 1976391348,
@@ -1005,8 +949,8 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 34.1,
-        "winratePct": 46.8
+        "pickPct": 29.1,
+        "winratePct": 45.7
       },
       {
         "id": 968099481,
@@ -1015,41 +959,11 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 1,
         "cost": 800,
-        "pickPct": 18.7,
-        "winratePct": 47.1
-      },
-      {
-        "id": 668299740,
-        "name": "Rapid Rounds",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
-        "slot": "weapon",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 13.3,
-        "winratePct": 44.9
+        "pickPct": 22.4,
+        "winratePct": 46.6
       }
     ],
     "mid": [
-      {
-        "id": 709540378,
-        "name": "Cultist Sacrifice",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
-        "slot": "weapon",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 62,
-        "winratePct": 45.4
-      },
-      {
-        "id": 4104549924,
-        "name": "Swift Striker",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
-        "slot": "weapon",
-        "tier": 2,
-        "cost": 1600,
-        "pickPct": 57.6,
-        "winratePct": 45.2
-      },
       {
         "id": 2121044373,
         "name": "Tankbuster",
@@ -1057,18 +971,8 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 48.7,
-        "winratePct": 47.8
-      },
-      {
-        "id": 754480263,
-        "name": "Mystic Expansion",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
-        "slot": "spirit",
-        "tier": 1,
-        "cost": 800,
-        "pickPct": 48.1,
-        "winratePct": 46.5
+        "pickPct": 53.1,
+        "winratePct": 45.5
       },
       {
         "id": 380806748,
@@ -1077,60 +981,38 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 2,
         "cost": 1600,
-        "pickPct": 47.2,
-        "winratePct": 46.9
+        "pickPct": 50.5,
+        "winratePct": 45.2
       },
       {
-        "id": 668299740,
-        "name": "Rapid Rounds",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/rapid_rounds.webp",
+        "id": 709540378,
+        "name": "Cultist Sacrifice",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/cultist_sacrifice.webp",
         "slot": "weapon",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 50.2,
+        "winratePct": 43.2
+      },
+      {
+        "id": 4104549924,
+        "name": "Swift Striker",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/weapon/swift_striker.webp",
+        "slot": "weapon",
+        "tier": 2,
+        "cost": 1600,
+        "pickPct": 45.9,
+        "winratePct": 43.1
+      },
+      {
+        "id": 754480263,
+        "name": "Mystic Expansion",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/mystic_reach.webp",
+        "slot": "spirit",
         "tier": 1,
         "cost": 800,
-        "pickPct": 31.2,
-        "winratePct": 45.5
-      }
-    ],
-    "late": [
-      {
-        "id": 343572757,
-        "name": "Spirit Burn",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
-        "slot": "spirit",
-        "tier": 4,
-        "cost": 6400,
-        "pickPct": 65.4,
-        "winratePct": 50.1
-      },
-      {
-        "id": 1193964439,
-        "name": "Greater Expansion",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
-        "slot": "spirit",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 62.6,
-        "winratePct": 48.2
-      },
-      {
-        "id": 2717651715,
-        "name": "Superior Duration",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
-        "slot": "spirit",
-        "tier": 3,
-        "cost": 3200,
-        "pickPct": 58.2,
-        "winratePct": 48.1
-      },
-      {
-        "id": 915014646,
-        "name": "Transcendent Cooldown",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
-        "slot": "spirit",
-        "tier": 4,
-        "cost": 6400,
-        "pickPct": 50,
-        "winratePct": 50.1
+        "pickPct": 42.9,
+        "winratePct": 44.7
       },
       {
         "id": 3261353684,
@@ -1139,18 +1021,70 @@ window.DL_HERO_DETAIL = {
         "slot": "spirit",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 48.3,
-        "winratePct": 45.7
-      },
+        "pickPct": 32.6,
+        "winratePct": 47.3
+      }
+    ],
+    "late": [
       {
-        "id": 2121044373,
-        "name": "Tankbuster",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/tankbuster.webp",
+        "id": 1193964439,
+        "name": "Greater Expansion",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/greater_expansion.webp",
         "slot": "spirit",
         "tier": 3,
         "cost": 3200,
-        "pickPct": 38.9,
-        "winratePct": 44.3
+        "pickPct": 59.5,
+        "winratePct": 46.3
+      },
+      {
+        "id": 343572757,
+        "name": "Spirit Burn",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/spirit_burn.webp",
+        "slot": "spirit",
+        "tier": 4,
+        "cost": 6400,
+        "pickPct": 57.8,
+        "winratePct": 48.5
+      },
+      {
+        "id": 2717651715,
+        "name": "Superior Duration",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_duration.webp",
+        "slot": "spirit",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 54.2,
+        "winratePct": 45.7
+      },
+      {
+        "id": 915014646,
+        "name": "Transcendent Cooldown",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/transcendent_cooldown.webp",
+        "slot": "spirit",
+        "tier": 4,
+        "cost": 6400,
+        "pickPct": 51.2,
+        "winratePct": 47.6
+      },
+      {
+        "id": 3261353684,
+        "name": "Superior Cooldown",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/superior_cooldown.webp",
+        "slot": "spirit",
+        "tier": 3,
+        "cost": 3200,
+        "pickPct": 47,
+        "winratePct": 43.5
+      },
+      {
+        "id": 2519598785,
+        "name": "Boundless Spirit",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/spirit/boundless_spirit.webp",
+        "slot": "spirit",
+        "tier": 4,
+        "cost": 6400,
+        "pickPct": 33.1,
+        "winratePct": 50.6
       }
     ]
   },

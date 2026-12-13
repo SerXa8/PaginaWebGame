@@ -199,6 +199,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 5. Bing Webmaster Tools solo si te sobra tiempo. No es bloqueante.
 
 **Notas:**
+- 2026-12-13 · Día 11 cerrado. Verificación por archivo HTML `google01c7c7a64315de38.html` (53 B, contenido `google-site-verification: google01c7c7a64315de38.html`) añadida a la raíz y publicada en `597a89f`; la URL live respondió 200 (~30 s tras el deploy) y el contenido se comprobó con GET. El usuario confirma la propiedad de prefijo `https://serxa8.github.io/PaginaWebGame/` verificada y el envío del sitemap; la indexación se pidió sobre las **5** URLs publicables (la sexta del plan no existe, ver Día 10). **Pendiente de adjuntar:** capturas de «Sitemap: Correcto» e «Inspección de URL».
 
 ---
 
@@ -215,6 +216,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 4. En las 6 `noindex` no gastes tiempo: se revisan cuando vuelvan al índice.
 
 **Notas:**
+- 2026-12-13 · Día 12 (sáb 12) cerrado en las 5 publicables. Textos revisados: 0 `TODO`/`lorem`/`xxx` en las 5; cifras contrastadas con `data/` (44 héroes = `heroCount` y longitud del array, umbral 500 = `MIN_SAMPLE`, 7/30/90 = `periodDays`, «cuatro semanas» = `movement`); fechas visibles conectadas (`meta-updated` 17-nov, `hero-updated`/`footer-updated` 30-nov, guías 12-nov). Enlaces externos: OP.GG 200 (redirige a `op.gg/lol/...`), Twitch 200 y `deadlock-api.com` 200; **Tracker.gg devuelve 403 a peticiones automáticas**, comprobar 2 fichas a mano en el navegador. Ajustes de texto: separador «FPS · FACEIT» en `index`, guion largo en el footer de `lol`/`valorant` y comentario del Día 19 en `cookies` reformulado. `audit.js` ignora el archivo de verificación de Google: 15 páginas y 0 rotos (175 enlaces). **Hallazgo:** el workflow `update-deadlock` falló el 7-dic (último éxito 30-nov), así que `deadlockMetaData` sigue en 17-nov; la fecha se muestra, pero toca relanzar/arreglar el workflow antes del lanzamiento (Día 22). **Pendiente heredado:** el correo real en `aviso-legal`/`privacidad` (Día 3), aplazado por decisión del usuario.
 
 ---
 

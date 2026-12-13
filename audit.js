@@ -352,7 +352,7 @@ function runSeo() {
 function main() {
   const files = fs
     .readdirSync(ROOT, { withFileTypes: true })
-    .filter((e) => e.isFile() && /\.html$/i.test(e.name))
+    .filter((e) => e.isFile() && /\.html$/i.test(e.name) && !/^google[0-9a-f]+\.html$/i.test(e.name))
     .map((e) => e.name)
     .sort();
 

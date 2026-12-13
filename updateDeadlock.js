@@ -244,16 +244,28 @@ async function getJSON(endpoint, params = {}, attempt = 0) {
     url.searchParams.set(key, String(value));
   }
 
-  const response = await fetch(url, {
-    headers: {
-      'User-Agent': 'SoloQChallenge/1.0 (+https://github.com/)',
-      Accept: 'application/json'
+  let response;
+  try {
+    response = await fetch(url, {
+      headers: {
+        'User-Agent': 'SoloQChallenge/1.0 (+https://github.com/)',
+        Accept: 'application/json'
+      },
+      signal: AbortSignal.timeout(120000)
+    });
+  } catch (error) {
+    if (attempt < 4) {
+      const wait = 3000 * (attempt + 1);
+      console.warn(`Error de red en ${endpoint} (${error.message}). Reintento ${attempt + 1}/4 en ${wait} ms...`);
+      await sleep(wait);
+      return getJSON(endpoint, params, attempt + 1);
     }
-  });
+    throw error;
+  }
 
-  if (response.status === 429 && attempt < 4) {
-    const wait = 2500 * (attempt + 1);
-    console.warn(`Rate limit en ${endpoint}. Esperando ${wait} ms...`);
+  if ((response.status === 429 || response.status >= 500) && attempt < 4) {
+    const wait = 3000 * (attempt + 1);
+    console.warn(`HTTP ${response.status} en ${endpoint}. Reintento ${attempt + 1}/4 en ${wait} ms...`);
     await sleep(wait);
     return getJSON(endpoint, params, attempt + 1);
   }
@@ -262,6 +274,31 @@ async function getJSON(endpoint, params = {}, attempt = 0) {
     throw new Error(`HTTP ${response.status} en ${url.pathname}${url.search}`);
   }
   return response.json();
+}
+
+// La consulta de ban stats sin bucket falla con 504 a partir de ~90 días.
+// Se trocea en ventanas de 30 días y se suman los bans por héroe.
+async function getPeriodBans(since, until) {
+  const WINDOW = 30 * DAY;
+  const heroBans = new Map();
+  let matches = 0;
+
+  for (let start = since; start < until; start += WINDOW) {
+    const end = Math.min(start + WINDOW, until);
+    const rows = await getJSON('/v1/analytics/hero-ban-stats', {
+      min_unix_timestamp: start,
+      max_unix_timestamp: end < until ? end : undefined
+    });
+    let chunkMatches = 0;
+    for (const row of rows) {
+      heroBans.set(row.hero_id, (heroBans.get(row.hero_id) || 0) + (row.bans || 0));
+      chunkMatches = Math.max(chunkMatches, row.matches || 0);
+    }
+    matches += chunkMatches;
+    if (end < until) await sleep(250);
+  }
+
+  return Array.from(heroBans, ([hero_id, bans]) => ({ hero_id, bans, matches }));
 }
 
 function confidenceFor(matches) {
@@ -421,9 +458,7 @@ async function main() {
       min_matches: 1
     });
     await sleep(250);
-    periodBansRaw[period] = await getJSON('/v1/analytics/hero-ban-stats', {
-      min_unix_timestamp: since
-    });
+    periodBansRaw[period] = await getPeriodBans(since, now);
     await sleep(250);
     console.log(`Periodo ${period} descargado.`);
   }

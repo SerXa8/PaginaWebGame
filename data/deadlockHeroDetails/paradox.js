@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 10,
@@ -14,61 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/paradox_bg.webp",
   "stats": {
     "d7": {
-      "matches": 376719,
-      "wins": 175831,
-      "losses": 200888,
-      "bans": 27871,
-      "decided": 376719,
+      "matches": 363466,
+      "wins": 169810,
+      "losses": 193656,
+      "bans": 33234,
+      "decided": 363466,
       "wr": 46.7,
       "adjWr": 46.7,
-      "pickRate": 27.2,
+      "pickRate": 26.8,
       "banRate": 2.8,
-      "presence": 30,
+      "presence": 29.6,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 2182645,
-      "wins": 1021814,
-      "losses": 1160831,
-      "bans": 148662,
-      "decided": 2182645,
+      "matches": 2136942,
+      "wins": 999372,
+      "losses": 1137570,
+      "bans": 176344,
+      "decided": 2136942,
       "wr": 46.8,
       "adjWr": 46.8,
-      "pickRate": 31.5,
-      "banRate": 2.9,
-      "presence": 34.4,
+      "pickRate": 30.9,
+      "banRate": 3,
+      "presence": 33.9,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 4828638,
-      "wins": 2248216,
-      "losses": 2580422,
-      "bans": 226005,
-      "decided": 4828638,
+      "matches": 4913508,
+      "wins": 2287883,
+      "losses": 2625625,
+      "bans": 262165,
+      "decided": 4913508,
       "wr": 46.6,
       "adjWr": 46.6,
-      "pickRate": 28.9,
-      "banRate": 2.3,
+      "pickRate": 28.8,
+      "banRate": 2.4,
       "presence": 31.2,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-13",
-      "bucket": 1789257600,
-      "matches": 129163,
-      "wr": 46.3,
-      "adjWr": 46.3,
-      "pickRate": 35.3,
-      "banRate": 2.6,
-      "presence": 37.9,
-      "partial": false
-    },
-    {
       "week": "2026-09-20",
       "bucket": 1789862400,
-      "matches": 123010,
+      "matches": 123289,
       "wr": 46,
       "adjWr": 46,
       "pickRate": 32.5,
@@ -79,18 +68,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 187299,
+      "matches": 187817,
       "wr": 45.8,
       "adjWr": 45.8,
-      "pickRate": 30.5,
+      "pickRate": 30.4,
       "banRate": 2.1,
-      "presence": 32.6,
+      "presence": 32.5,
       "partial": false
     },
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 237847,
+      "matches": 238549,
       "wr": 46,
       "adjWr": 46,
       "pickRate": 25.8,
@@ -101,7 +90,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 287747,
+      "matches": 288522,
       "wr": 46.6,
       "adjWr": 46.6,
       "pickRate": 23.4,
@@ -112,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 361660,
+      "matches": 362347,
       "wr": 45.7,
       "adjWr": 45.7,
       "pickRate": 23.4,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 415944,
+      "matches": 416612,
       "wr": 46,
       "adjWr": 46,
       "pickRate": 24.5,
@@ -134,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 500850,
+      "matches": 501575,
       "wr": 46.9,
       "adjWr": 46.9,
       "pickRate": 28.3,
@@ -145,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 603145,
+      "matches": 604161,
       "wr": 47.1,
       "adjWr": 47.1,
       "pickRate": 33.6,
@@ -156,18 +145,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 585732,
+      "matches": 587149,
       "wr": 47.2,
       "adjWr": 47.2,
-      "pickRate": 34.8,
+      "pickRate": 34.7,
       "banRate": 2.7,
-      "presence": 37.5,
+      "presence": 37.4,
       "partial": false
     },
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 557519,
+      "matches": 559723,
       "wr": 46.7,
       "adjWr": 46.7,
       "pickRate": 33.4,
@@ -178,24 +167,35 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 484453,
+      "matches": 489626,
       "wr": 46.4,
       "adjWr": 46.4,
       "pickRate": 28.8,
-      "banRate": 3.1,
-      "presence": 31.9,
+      "banRate": 3.2,
+      "presence": 32,
       "partial": false
     },
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 376719,
+      "matches": 412407,
       "wr": 46.7,
       "adjWr": 46.7,
-      "pickRate": 27.2,
-      "banRate": 2.8,
+      "pickRate": 27.1,
+      "banRate": 2.9,
       "presence": 30,
       "partial": false
+    },
+    {
+      "week": "2026-12-13",
+      "bucket": 1797120000,
+      "matches": 69733,
+      "wr": 46.6,
+      "adjWr": 46.6,
+      "pickRate": 26.6,
+      "banRate": 2.7,
+      "presence": 29.3,
+      "partial": true
     }
   ],
   "movement": {
@@ -204,8 +204,8 @@ window.DL_HERO_DETAIL = {
     "presence": 30,
     "previousPresence": 35.4,
     "wr": 46.7,
-    "matches": 376719,
-    "weeks": 13,
+    "matches": 412407,
+    "weeks": 12,
     "previousWeeks": 4
   },
   "counters": {
@@ -216,16 +216,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
         "wr": 52.7,
         "delta": 2.7,
-        "matches": 80474,
+        "matches": 82199,
         "confidence": "alta"
       },
       {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 52.1,
-        "delta": 2.1,
-        "matches": 217784,
+        "wr": 52.2,
+        "delta": 2.2,
+        "matches": 222015,
         "confidence": "alta"
       },
       {
@@ -234,25 +234,25 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
         "wr": 51.7,
         "delta": 1.7,
-        "matches": 361128,
+        "matches": 368024,
         "confidence": "alta"
       },
       {
         "name": "Sinclair",
         "slug": "sinclair",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-        "wr": 51.6,
-        "delta": 1.6,
-        "matches": 95989,
+        "wr": 51.5,
+        "delta": 1.5,
+        "matches": 97958,
         "confidence": "alta"
       },
       {
         "name": "Shiv",
         "slug": "shiv",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-        "wr": 51.4,
-        "delta": 1.4,
-        "matches": 209757,
+        "wr": 51.3,
+        "delta": 1.3,
+        "matches": 216299,
         "confidence": "alta"
       },
       {
@@ -261,7 +261,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
         "wr": 50.9,
         "delta": 0.9,
-        "matches": 125125,
+        "matches": 127424,
         "confidence": "alta"
       },
       {
@@ -270,7 +270,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
         "wr": 50.6,
         "delta": 0.6,
-        "matches": 170932,
+        "matches": 174996,
         "confidence": "alta"
       },
       {
@@ -279,7 +279,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
         "wr": 50.2,
         "delta": 0.2,
-        "matches": 365491,
+        "matches": 373481,
         "confidence": "alta"
       }
     ],
@@ -290,7 +290,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
         "wr": 38.8,
         "delta": -11.2,
-        "matches": 378079,
+        "matches": 385886,
         "confidence": "alta"
       },
       {
@@ -299,7 +299,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 40.4,
         "delta": -9.6,
-        "matches": 350607,
+        "matches": 359380,
         "confidence": "alta"
       },
       {
@@ -308,7 +308,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
         "wr": 40.4,
         "delta": -9.6,
-        "matches": 213453,
+        "matches": 217937,
         "confidence": "alta"
       },
       {
@@ -317,7 +317,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
         "wr": 41.4,
         "delta": -8.6,
-        "matches": 182000,
+        "matches": 185373,
         "confidence": "alta"
       },
       {
@@ -326,7 +326,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
         "wr": 41.5,
         "delta": -8.5,
-        "matches": 227256,
+        "matches": 232964,
         "confidence": "alta"
       },
       {
@@ -335,16 +335,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
         "wr": 41.6,
         "delta": -8.4,
-        "matches": 182426,
+        "matches": 186092,
         "confidence": "alta"
       },
       {
         "name": "Kelvin",
         "slug": "kelvin",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 41.8,
-        "delta": -8.2,
-        "matches": 120172,
+        "wr": 41.9,
+        "delta": -8.1,
+        "matches": 121249,
         "confidence": "alta"
       },
       {
@@ -353,7 +353,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
         "wr": 42.7,
         "delta": -7.3,
-        "matches": 110340,
+        "matches": 112248,
         "confidence": "alta"
       }
     ]
@@ -363,7 +363,7 @@ window.DL_HERO_DETAIL = {
       "wr": 54.2,
       "delta": 2.3,
       "expected": 52,
-      "matches": 157517,
+      "matches": 160953,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
@@ -372,18 +372,18 @@ window.DL_HERO_DETAIL = {
     {
       "wr": 51.9,
       "delta": 0.9,
-      "expected": 51,
-      "matches": 158289,
+      "expected": 51.1,
+      "matches": 162549,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 51.3,
-      "delta": 0.9,
+      "wr": 51.1,
+      "delta": 0.8,
       "expected": 50.4,
-      "matches": 71544,
+      "matches": 72278,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
@@ -393,7 +393,7 @@ window.DL_HERO_DETAIL = {
       "wr": 50.7,
       "delta": 0.5,
       "expected": 50.2,
-      "matches": 166313,
+      "matches": 169433,
       "confidence": "alta",
       "name": "Victor",
       "slug": "victor",
@@ -403,7 +403,7 @@ window.DL_HERO_DETAIL = {
       "wr": 51.7,
       "delta": 0.5,
       "expected": 51.3,
-      "matches": 200567,
+      "matches": 205719,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
@@ -413,7 +413,7 @@ window.DL_HERO_DETAIL = {
       "wr": 50.7,
       "delta": 0.4,
       "expected": 50.3,
-      "matches": 174306,
+      "matches": 177784,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
@@ -423,7 +423,7 @@ window.DL_HERO_DETAIL = {
       "wr": 50.4,
       "delta": 0.3,
       "expected": 50.1,
-      "matches": 192389,
+      "matches": 196035,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
@@ -433,22 +433,22 @@ window.DL_HERO_DETAIL = {
       "wr": 51.7,
       "delta": 0.3,
       "expected": 51.5,
-      "matches": 108944,
+      "matches": 111158,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     }
   ],
-  "updatedAt": "2026-12-13T00:43:38.404Z",
+  "updatedAt": "2026-12-14T23:38:22.323Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 66555,
-        "losses": 63756,
-        "matches": 130311,
-        "players": 53553,
+        "wins": 67774,
+        "losses": 64794,
+        "matches": 132568,
+        "players": 55217,
         "wr": 51.1,
         "adjWr": 51.1,
         "confidence": "alta",
@@ -561,10 +561,10 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 61697,
-        "losses": 56835,
-        "matches": 118532,
-        "players": 50109,
+        "wins": 62290,
+        "losses": 57330,
+        "matches": 119620,
+        "players": 50391,
         "wr": 52.1,
         "adjWr": 52.1,
         "confidence": "alta",
@@ -679,135 +679,12 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 268,
-        "losses": 123,
-        "matches": 391,
-        "players": 174,
-        "wr": 68.5,
-        "adjWr": 66.4,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 1128670012,
-            "name": "Kinetic Carbine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
-            "slot": 3,
-            "level": 1
-          },
-          {
-            "id": 1128670012,
-            "name": "Kinetic Carbine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
-            "slot": 3,
-            "level": 2
-          },
-          {
-            "id": 58655583,
-            "name": "Pulse Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
-            "id": 1366719170,
-            "name": "Time Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
-            "slot": 2,
-            "level": 4
-          },
-          {
-            "id": 1128670012,
-            "name": "Kinetic Carbine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
-            "slot": 3,
-            "level": 5
-          },
-          {
-            "id": 58655583,
-            "name": "Pulse Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
-            "slot": 1,
-            "level": 6
-          },
-          {
-            "id": 2917891787,
-            "name": "Paradoxical Swap",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 58655583,
-            "name": "Pulse Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
-            "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 2917891787,
-            "name": "Paradoxical Swap",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
-            "slot": 4,
-            "level": 9
-          },
-          {
-            "id": 1128670012,
-            "name": "Kinetic Carbine",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
-            "slot": 3,
-            "level": 10
-          },
-          {
-            "id": 1366719170,
-            "name": "Time Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
-            "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 1366719170,
-            "name": "Time Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
-            "slot": 2,
-            "level": 12
-          },
-          {
-            "id": 58655583,
-            "name": "Pulse Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
-            "slot": 1,
-            "level": 13
-          },
-          {
-            "id": 1366719170,
-            "name": "Time Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
-            "slot": 2,
-            "level": 14
-          },
-          {
-            "id": 2917891787,
-            "name": "Paradoxical Swap",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
-            "slot": 4,
-            "level": 15
-          },
-          {
-            "id": 2917891787,
-            "name": "Paradoxical Swap",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
-            "slot": 4,
-            "level": 16
-          }
-        ]
-      },
-      {
-        "wins": 123,
-        "losses": 50,
-        "matches": 173,
-        "players": 119,
+        "wins": 138,
+        "losses": 56,
+        "matches": 194,
+        "players": 126,
         "wr": 71.1,
-        "adjWr": 66.4,
+        "adjWr": 66.8,
         "confidence": "media",
         "sequence": [
           {
@@ -920,6 +797,129 @@ window.DL_HERO_DETAIL = {
             "name": "Time Wall",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
             "slot": 2,
+            "level": 16
+          }
+        ]
+      },
+      {
+        "wins": 268,
+        "losses": 125,
+        "matches": 393,
+        "players": 175,
+        "wr": 68.2,
+        "adjWr": 66.1,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 1128670012,
+            "name": "Kinetic Carbine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
+            "slot": 3,
+            "level": 1
+          },
+          {
+            "id": 1128670012,
+            "name": "Kinetic Carbine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 58655583,
+            "name": "Pulse Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
+            "slot": 1,
+            "level": 3
+          },
+          {
+            "id": 1366719170,
+            "name": "Time Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
+            "slot": 2,
+            "level": 4
+          },
+          {
+            "id": 1128670012,
+            "name": "Kinetic Carbine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
+            "slot": 3,
+            "level": 5
+          },
+          {
+            "id": 58655583,
+            "name": "Pulse Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
+            "slot": 1,
+            "level": 6
+          },
+          {
+            "id": 2917891787,
+            "name": "Paradoxical Swap",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
+            "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 58655583,
+            "name": "Pulse Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
+            "slot": 1,
+            "level": 8
+          },
+          {
+            "id": 2917891787,
+            "name": "Paradoxical Swap",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
+            "slot": 4,
+            "level": 9
+          },
+          {
+            "id": 1128670012,
+            "name": "Kinetic Carbine",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/duo/duo_attack.webp",
+            "slot": 3,
+            "level": 10
+          },
+          {
+            "id": 1366719170,
+            "name": "Time Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
+            "slot": 2,
+            "level": 11
+          },
+          {
+            "id": 1366719170,
+            "name": "Time Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
+            "slot": 2,
+            "level": 12
+          },
+          {
+            "id": 58655583,
+            "name": "Pulse Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_bomb.webp",
+            "slot": 1,
+            "level": 13
+          },
+          {
+            "id": 1366719170,
+            "name": "Time Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_time_wall.webp",
+            "slot": 2,
+            "level": 14
+          },
+          {
+            "id": 2917891787,
+            "name": "Paradoxical Swap",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
+            "slot": 4,
+            "level": 15
+          },
+          {
+            "id": 2917891787,
+            "name": "Paradoxical Swap",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chrono/chrono_swap.webp",
+            "slot": 4,
             "level": 16
           }
         ]

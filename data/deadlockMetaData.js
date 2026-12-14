@@ -1,11 +1,11 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 const deadlockMetaData = {
-  "updatedAt": "2026-12-13T00:43:38.404Z",
+  "updatedAt": "2026-12-14T23:38:22.323Z",
   "source": "https://deadlock-api.com",
   "heroCount": 44,
   "coverage": {
-    "matches": 16685959,
+    "matches": 17040495,
     "weeks": 13,
     "periodDays": {
       "d7": 7,
@@ -32,43 +32,43 @@ const deadlockMetaData = {
       "previousPresence": 37.5,
       "presenceDelta": 13,
       "wr": 46.9,
-      "matches": 638606,
+      "matches": 699767,
       "previousWeeks": 4
     },
     "topPick": {
       "name": "Drifter",
       "slug": "drifter",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp",
-      "value": 48.2,
-      "matches": 666068
+      "value": 48.6,
+      "matches": 660517
     },
     "topBan": {
       "name": "Deadman Danny",
       "slug": "deadman-danny",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/deadpack_card.webp",
-      "value": 23.4,
-      "matches": 255016
+      "value": 23.1,
+      "matches": 247498
     },
     "topWr": {
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
       "value": 57.1,
-      "matches": 2917305
+      "matches": 2905568
     },
     "topRiser": {
       "name": "Shiv",
       "slug": "shiv",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
       "value": 13,
-      "matches": 638606
+      "matches": 699767
     },
     "topFaller": {
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
-      "value": -10.8,
-      "matches": 357977
+      "value": -11,
+      "matches": 393608
     }
   },
   "heroes": [
@@ -86,24 +86,24 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/abrams_bg.webp",
       "stats": {
         "d7": {
-          "matches": 481654,
-          "wins": 248311,
-          "losses": 233343,
-          "bans": 31110,
-          "decided": 481654,
-          "wr": 51.6,
-          "adjWr": 51.6,
-          "pickRate": 34.8,
+          "matches": 473845,
+          "wins": 244208,
+          "losses": 229637,
+          "bans": 36563,
+          "decided": 473845,
+          "wr": 51.5,
+          "adjWr": 51.5,
+          "pickRate": 34.9,
           "banRate": 3.1,
-          "presence": 37.9,
+          "presence": 38,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2390021,
-          "wins": 1233010,
-          "losses": 1157011,
-          "bans": 163175,
-          "decided": 2390021,
+          "matches": 2383335,
+          "wins": 1229922,
+          "losses": 1153413,
+          "bans": 184859,
+          "decided": 2383335,
           "wr": 51.6,
           "adjWr": 51.6,
           "pickRate": 34.5,
@@ -112,11 +112,11 @@ const deadlockMetaData = {
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5370018,
-          "wins": 2773790,
-          "losses": 2596228,
-          "bans": 321490,
-          "decided": 5370018,
+          "matches": 5492663,
+          "wins": 2837361,
+          "losses": 2655302,
+          "bans": 356179,
+          "decided": 5492663,
           "wr": 51.7,
           "adjWr": 51.7,
           "pickRate": 32.2,
@@ -127,20 +127,9 @@ const deadlockMetaData = {
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 119203,
-          "wr": 51.8,
-          "adjWr": 51.8,
-          "pickRate": 32.6,
-          "banRate": 1.7,
-          "presence": 34.3,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 123630,
+          "matches": 123900,
           "wr": 52.4,
           "adjWr": 52.4,
           "pickRate": 32.7,
@@ -151,7 +140,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 197514,
+          "matches": 198098,
           "wr": 51.7,
           "adjWr": 51.7,
           "pickRate": 32.1,
@@ -162,7 +151,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 245295,
+          "matches": 246046,
           "wr": 49.8,
           "adjWr": 49.8,
           "pickRate": 26.6,
@@ -173,7 +162,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 326035,
+          "matches": 326933,
           "wr": 50.4,
           "adjWr": 50.4,
           "pickRate": 26.5,
@@ -184,7 +173,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 414589,
+          "matches": 415351,
           "wr": 51.9,
           "adjWr": 51.9,
           "pickRate": 26.8,
@@ -195,7 +184,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 526556,
+          "matches": 527447,
           "wr": 52,
           "adjWr": 52,
           "pickRate": 31,
@@ -206,18 +195,18 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 614215,
+          "matches": 615080,
           "wr": 52.4,
           "adjWr": 52.4,
-          "pickRate": 34.7,
+          "pickRate": 34.6,
           "banRate": 3.4,
-          "presence": 38.1,
+          "presence": 38,
           "partial": false
         },
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 607297,
+          "matches": 608323,
           "wr": 51.8,
           "adjWr": 51.8,
           "pickRate": 33.9,
@@ -228,7 +217,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 584696,
+          "matches": 586189,
           "wr": 51.8,
           "adjWr": 51.8,
           "pickRate": 34.7,
@@ -239,7 +228,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 567606,
+          "matches": 569810,
           "wr": 51.3,
           "adjWr": 51.3,
           "pickRate": 34,
@@ -250,7 +239,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 580769,
+          "matches": 586954,
           "wr": 51.7,
           "adjWr": 51.7,
           "pickRate": 34.5,
@@ -261,13 +250,24 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 481654,
+          "matches": 528196,
           "wr": 51.6,
           "adjWr": 51.6,
           "pickRate": 34.8,
           "banRate": 3.1,
           "presence": 37.9,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 90298,
+          "wr": 51.6,
+          "adjWr": 51.6,
+          "pickRate": 34.5,
+          "banRate": 3.1,
+          "presence": 37.6,
+          "partial": true
         }
       ],
       "movement": {
@@ -276,8 +276,8 @@ const deadlockMetaData = {
         "presence": 37.9,
         "previousPresence": 37.5,
         "wr": 51.6,
-        "matches": 481654,
-        "weeks": 13,
+        "matches": 528196,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -288,7 +288,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 57.6,
             "delta": 7.6,
-            "matches": 113811,
+            "matches": 117246,
             "confidence": "alta"
           },
           {
@@ -297,7 +297,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 57,
             "delta": 7,
-            "matches": 156739,
+            "matches": 160727,
             "confidence": "alta"
           },
           {
@@ -306,7 +306,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
             "wr": 56.6,
             "delta": 6.6,
-            "matches": 114220,
+            "matches": 117371,
             "confidence": "alta"
           }
         ],
@@ -317,7 +317,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 44.2,
             "delta": -5.8,
-            "matches": 391086,
+            "matches": 401583,
             "confidence": "alta"
           },
           {
@@ -326,7 +326,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 45.5,
             "delta": -4.5,
-            "matches": 295801,
+            "matches": 303467,
             "confidence": "alta"
           },
           {
@@ -335,7 +335,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 45.7,
             "delta": -4.3,
-            "matches": 319806,
+            "matches": 329835,
             "confidence": "alta"
           }
         ]
@@ -345,7 +345,7 @@ const deadlockMetaData = {
           "wr": 58.8,
           "delta": 5,
           "expected": 53.8,
-          "matches": 123152,
+          "matches": 126769,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -355,7 +355,7 @@ const deadlockMetaData = {
           "wr": 58.4,
           "delta": 4.4,
           "expected": 54,
-          "matches": 159985,
+          "matches": 164354,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -365,7 +365,7 @@ const deadlockMetaData = {
           "wr": 58.9,
           "delta": 4.4,
           "expected": 54.5,
-          "matches": 189403,
+          "matches": 194210,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -387,61 +387,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/fencer_bg.webp",
       "stats": {
         "d7": {
-          "matches": 341193,
-          "wins": 168635,
-          "losses": 172558,
-          "bans": 102768,
-          "decided": 341193,
-          "wr": 49.4,
-          "adjWr": 49.4,
-          "pickRate": 24.7,
+          "matches": 339744,
+          "wins": 168238,
+          "losses": 171506,
+          "bans": 121953,
+          "decided": 339744,
+          "wr": 49.5,
+          "adjWr": 49.5,
+          "pickRate": 25,
           "banRate": 10.3,
-          "presence": 35,
+          "presence": 35.3,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1912030,
-          "wins": 945862,
-          "losses": 966168,
-          "bans": 623274,
-          "decided": 1912030,
-          "wr": 49.5,
-          "adjWr": 49.5,
-          "pickRate": 27.6,
-          "banRate": 12.2,
-          "presence": 39.8,
+          "matches": 1888249,
+          "wins": 933104,
+          "losses": 955145,
+          "bans": 704891,
+          "decided": 1888249,
+          "wr": 49.4,
+          "adjWr": 49.4,
+          "pickRate": 27.3,
+          "banRate": 12,
+          "presence": 39.3,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 4666257,
-          "wins": 2305134,
-          "losses": 2361123,
-          "bans": 1130574,
-          "decided": 4666257,
+          "matches": 4755360,
+          "wins": 2348765,
+          "losses": 2406595,
+          "bans": 1259545,
+          "decided": 4755360,
           "wr": 49.4,
           "adjWr": 49.4,
-          "pickRate": 28,
+          "pickRate": 27.9,
           "banRate": 11.6,
-          "presence": 39.6,
+          "presence": 39.5,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 102136,
-          "wr": 50.8,
-          "adjWr": 50.8,
-          "pickRate": 27.9,
-          "banRate": 11.4,
-          "presence": 39.3,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 103239,
+          "matches": 103486,
           "wr": 50.6,
           "adjWr": 50.6,
           "pickRate": 27.3,
@@ -452,7 +441,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 180015,
+          "matches": 180565,
           "wr": 50.2,
           "adjWr": 50.2,
           "pickRate": 29.3,
@@ -463,7 +452,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 262808,
+          "matches": 263625,
           "wr": 49,
           "adjWr": 49,
           "pickRate": 28.5,
@@ -474,7 +463,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 345659,
+          "matches": 346665,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 28.1,
@@ -485,18 +474,18 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 426311,
+          "matches": 427155,
           "wr": 49.2,
           "adjWr": 49.2,
-          "pickRate": 27.5,
+          "pickRate": 27.6,
           "banRate": 11.3,
-          "presence": 38.8,
+          "presence": 38.9,
           "partial": false
         },
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 507935,
+          "matches": 508814,
           "wr": 48.8,
           "adjWr": 48.8,
           "pickRate": 29.9,
@@ -507,9 +496,9 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 466529,
-          "wr": 49,
-          "adjWr": 49,
+          "matches": 467308,
+          "wr": 48.9,
+          "adjWr": 48.9,
           "pickRate": 26.3,
           "banRate": 9.8,
           "presence": 36.1,
@@ -518,7 +507,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 526736,
+          "matches": 527679,
           "wr": 50.1,
           "adjWr": 50.1,
           "pickRate": 29.4,
@@ -529,7 +518,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 512967,
+          "matches": 514337,
           "wr": 50,
           "adjWr": 50,
           "pickRate": 30.4,
@@ -540,45 +529,56 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 504206,
+          "matches": 506238,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 30.2,
-          "banRate": 13.5,
-          "presence": 43.7,
+          "banRate": 13.6,
+          "presence": 43.8,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 403318,
+          "matches": 407959,
           "wr": 48.9,
           "adjWr": 48.9,
           "pickRate": 24,
-          "banRate": 11.4,
-          "presence": 35.4,
+          "banRate": 11.6,
+          "presence": 35.6,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 341193,
+          "matches": 376139,
           "wr": 49.4,
           "adjWr": 49.4,
-          "pickRate": 24.7,
-          "banRate": 10.3,
-          "presence": 35,
+          "pickRate": 24.8,
+          "banRate": 10.4,
+          "presence": 35.2,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 66618,
+          "wr": 49.8,
+          "adjWr": 49.8,
+          "pickRate": 25.4,
+          "banRate": 10.1,
+          "presence": 35.5,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -5.9,
+        "presenceDelta": -5.8,
         "wrDelta": -0.2,
-        "presence": 35,
-        "previousPresence": 40.9,
+        "presence": 35.2,
+        "previousPresence": 41,
         "wr": 49.4,
-        "matches": 341193,
-        "weeks": 13,
+        "matches": 376139,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -589,16 +589,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 55.5,
             "delta": 5.5,
-            "matches": 95155,
+            "matches": 97370,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 54.6,
-            "delta": 4.6,
-            "matches": 160295,
+            "wr": 54.7,
+            "delta": 4.7,
+            "matches": 163742,
             "confidence": "alta"
           },
           {
@@ -607,7 +607,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 54.3,
             "delta": 4.3,
-            "matches": 331673,
+            "matches": 338396,
             "confidence": "alta"
           }
         ],
@@ -618,7 +618,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 41.3,
             "delta": -8.7,
-            "matches": 362204,
+            "matches": 370269,
             "confidence": "alta"
           },
           {
@@ -627,7 +627,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 42.5,
             "delta": -7.5,
-            "matches": 225163,
+            "matches": 230446,
             "confidence": "alta"
           },
           {
@@ -636,7 +636,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
             "wr": 43.7,
             "delta": -6.3,
-            "matches": 114470,
+            "matches": 116335,
             "confidence": "alta"
           }
         ]
@@ -646,7 +646,7 @@ const deadlockMetaData = {
           "wr": 57.4,
           "delta": 4.1,
           "expected": 53.4,
-          "matches": 178433,
+          "matches": 182454,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -656,7 +656,7 @@ const deadlockMetaData = {
           "wr": 56.6,
           "delta": 3.8,
           "expected": 52.9,
-          "matches": 154785,
+          "matches": 158056,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -666,7 +666,7 @@ const deadlockMetaData = {
           "wr": 56,
           "delta": 3.4,
           "expected": 52.7,
-          "matches": 160248,
+          "matches": 163843,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -688,41 +688,41 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/baba_bg.webp",
       "stats": {
         "d7": {
-          "matches": 107710,
-          "wins": 57519,
-          "losses": 50191,
-          "bans": 46411,
-          "decided": 107710,
+          "matches": 106973,
+          "wins": 57114,
+          "losses": 49859,
+          "bans": 53966,
+          "decided": 106973,
           "wr": 53.4,
           "adjWr": 53.4,
-          "pickRate": 7.8,
-          "banRate": 4.6,
+          "pickRate": 7.9,
+          "banRate": 4.5,
           "presence": 12.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 715755,
-          "wins": 391341,
-          "losses": 324414,
-          "bans": 367658,
-          "decided": 715755,
-          "wr": 54.7,
-          "adjWr": 54.7,
-          "pickRate": 10.3,
-          "banRate": 7.2,
-          "presence": 17.5,
+          "matches": 686453,
+          "wins": 374226,
+          "losses": 312227,
+          "bans": 404108,
+          "decided": 686453,
+          "wr": 54.5,
+          "adjWr": 54.5,
+          "pickRate": 9.9,
+          "banRate": 6.9,
+          "presence": 16.8,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2430531,
-          "wins": 1308627,
-          "losses": 1121904,
-          "bans": 484585,
-          "decided": 2430531,
+          "matches": 2469134,
+          "wins": 1329105,
+          "losses": 1140029,
+          "bans": 549554,
+          "decided": 2469134,
           "wr": 53.8,
           "adjWr": 53.8,
-          "pickRate": 14.6,
-          "banRate": 5,
+          "pickRate": 14.5,
+          "banRate": 5.1,
           "presence": 19.6,
           "confidence": "alta"
         }
@@ -731,7 +731,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 424254,
+          "matches": 425397,
           "wr": 49.9,
           "adjWr": 49.9,
           "pickRate": 46,
@@ -742,7 +742,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 418513,
+          "matches": 419562,
           "wr": 55.7,
           "adjWr": 55.7,
           "pickRate": 34,
@@ -753,7 +753,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 240583,
+          "matches": 240992,
           "wr": 53.2,
           "adjWr": 53.2,
           "pickRate": 15.5,
@@ -764,8 +764,8 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 239304,
-          "wr": 53.9,
+          "matches": 239682,
+          "wr": 53.8,
           "adjWr": 53.8,
           "pickRate": 14.1,
           "banRate": 0.4,
@@ -775,8 +775,8 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 225779,
-          "wr": 54.8,
+          "matches": 226119,
+          "wr": 54.7,
           "adjWr": 54.7,
           "pickRate": 12.7,
           "banRate": 4.2,
@@ -786,7 +786,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 236492,
+          "matches": 236916,
           "wr": 55.2,
           "adjWr": 55.2,
           "pickRate": 13.2,
@@ -797,7 +797,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 224728,
+          "matches": 225368,
           "wr": 56.2,
           "adjWr": 56.2,
           "pickRate": 13.3,
@@ -808,9 +808,9 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 183799,
-          "wr": 54.7,
-          "adjWr": 54.7,
+          "matches": 184620,
+          "wr": 54.6,
+          "adjWr": 54.6,
           "pickRate": 11,
           "banRate": 9.1,
           "presence": 20.1,
@@ -819,33 +819,44 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 129369,
+          "matches": 130868,
           "wr": 52.6,
           "adjWr": 52.6,
           "pickRate": 7.7,
-          "banRate": 5.7,
-          "presence": 13.4,
+          "banRate": 5.9,
+          "presence": 13.6,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 107710,
+          "matches": 118977,
           "wr": 53.4,
           "adjWr": 53.4,
           "pickRate": 7.8,
-          "banRate": 4.6,
-          "presence": 12.4,
+          "banRate": 4.7,
+          "presence": 12.5,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 20633,
+          "wr": 53.2,
+          "adjWr": 53.2,
+          "pickRate": 7.9,
+          "banRate": 4.3,
+          "presence": 12.2,
+          "partial": true
         }
       ],
       "movement": {
         "presenceDelta": -6.4,
-        "wrDelta": -1.3,
-        "presence": 12.4,
-        "previousPresence": 18.8,
+        "wrDelta": -1.2,
+        "presence": 12.5,
+        "previousPresence": 18.9,
         "wr": 53.4,
-        "matches": 107710,
+        "matches": 118977,
         "weeks": 10,
         "previousWeeks": 4
       },
@@ -855,9 +866,9 @@ const deadlockMetaData = {
             "name": "Solomon",
             "slug": "solomon",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chessmaster_card.webp",
-            "wr": 59.5,
-            "delta": 9.5,
-            "matches": 107391,
+            "wr": 59.4,
+            "delta": 9.4,
+            "matches": 108535,
             "confidence": "alta"
           },
           {
@@ -866,7 +877,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 59.4,
             "delta": 9.4,
-            "matches": 52987,
+            "matches": 54045,
             "confidence": "alta"
           },
           {
@@ -875,7 +886,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 59.2,
             "delta": 9.2,
-            "matches": 81195,
+            "matches": 82720,
             "confidence": "alta"
           }
         ],
@@ -884,9 +895,9 @@ const deadlockMetaData = {
             "name": "Rat King",
             "slug": "rat-king",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-            "wr": 46,
-            "delta": -4,
-            "matches": 245598,
+            "wr": 45.9,
+            "delta": -4.1,
+            "matches": 248772,
             "confidence": "alta"
           },
           {
@@ -895,7 +906,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 47.6,
             "delta": -2.4,
-            "matches": 172831,
+            "matches": 176104,
             "confidence": "alta"
           },
           {
@@ -904,37 +915,37 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 47.6,
             "delta": -2.4,
-            "matches": 131356,
+            "matches": 133708,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 59.7,
-          "delta": 5.7,
-          "expected": 54,
-          "matches": 24225,
-          "confidence": "alta",
-          "name": "Kelvin",
-          "slug": "kelvin",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
-        },
-        {
           "wr": 61.2,
           "delta": 5.7,
           "expected": 55.6,
-          "matches": 97118,
+          "matches": 98901,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
+          "wr": 59.6,
+          "delta": 5.6,
+          "expected": 54,
+          "matches": 24556,
+          "confidence": "alta",
+          "name": "Kelvin",
+          "slug": "kelvin",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
+        },
+        {
           "wr": 60.5,
           "delta": 5.5,
           "expected": 55.1,
-          "matches": 65335,
+          "matches": 66510,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -956,61 +967,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/bebop_bg.webp",
       "stats": {
         "d7": {
-          "matches": 620890,
-          "wins": 299291,
-          "losses": 321599,
-          "bans": 121831,
-          "decided": 620890,
+          "matches": 622878,
+          "wins": 299968,
+          "losses": 322910,
+          "bans": 149401,
+          "decided": 622878,
           "wr": 48.2,
           "adjWr": 48.2,
-          "pickRate": 44.9,
-          "banRate": 12.2,
-          "presence": 57.1,
+          "pickRate": 45.9,
+          "banRate": 12.6,
+          "presence": 58.5,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2925469,
-          "wins": 1412781,
-          "losses": 1512688,
-          "bans": 567261,
-          "decided": 2925469,
+          "matches": 2950042,
+          "wins": 1423997,
+          "losses": 1526045,
+          "bans": 664776,
+          "decided": 2950042,
           "wr": 48.3,
           "adjWr": 48.3,
-          "pickRate": 42.2,
-          "banRate": 11.1,
-          "presence": 53.3,
+          "pickRate": 42.7,
+          "banRate": 11.4,
+          "presence": 54.1,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 6670395,
-          "wins": 3217040,
-          "losses": 3453355,
-          "bans": 1109293,
-          "decided": 6670395,
+          "matches": 6826908,
+          "wins": 3292938,
+          "losses": 3533970,
+          "bans": 1249116,
+          "decided": 6826908,
           "wr": 48.2,
           "adjWr": 48.2,
-          "pickRate": 40,
-          "banRate": 11.4,
-          "presence": 51.4,
+          "pickRate": 40.1,
+          "banRate": 11.5,
+          "presence": 51.6,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 175530,
-          "wr": 47.1,
-          "adjWr": 47.1,
-          "pickRate": 47.9,
-          "banRate": 12.4,
-          "presence": 60.3,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 178971,
+          "matches": 179366,
           "wr": 46.7,
           "adjWr": 46.7,
           "pickRate": 47.3,
@@ -1021,7 +1021,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 265035,
+          "matches": 265822,
           "wr": 47.6,
           "adjWr": 47.6,
           "pickRate": 43.1,
@@ -1032,7 +1032,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 341457,
+          "matches": 342448,
           "wr": 47.6,
           "adjWr": 47.6,
           "pickRate": 37,
@@ -1043,7 +1043,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 423070,
+          "matches": 424183,
           "wr": 48.3,
           "adjWr": 48.3,
           "pickRate": 34.4,
@@ -1054,7 +1054,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 530406,
+          "matches": 531358,
           "wr": 48.6,
           "adjWr": 48.6,
           "pickRate": 34.3,
@@ -1065,7 +1065,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 628738,
+          "matches": 629679,
           "wr": 48.4,
           "adjWr": 48.4,
           "pickRate": 37,
@@ -1076,7 +1076,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 716393,
+          "matches": 717502,
           "wr": 48.5,
           "adjWr": 48.5,
           "pickRate": 40.4,
@@ -1087,7 +1087,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 713936,
+          "matches": 715207,
           "wr": 48.5,
           "adjWr": 48.5,
           "pickRate": 39.8,
@@ -1098,7 +1098,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 689935,
+          "matches": 691716,
           "wr": 48.3,
           "adjWr": 48.3,
           "pickRate": 40.9,
@@ -1109,7 +1109,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 696877,
+          "matches": 699783,
           "wr": 48.4,
           "adjWr": 48.4,
           "pickRate": 41.7,
@@ -1120,34 +1120,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 718023,
+          "matches": 725783,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 42.7,
-          "banRate": 11.3,
-          "presence": 54,
+          "banRate": 11.5,
+          "presence": 54.2,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 620890,
+          "matches": 682011,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 44.9,
-          "banRate": 12.2,
-          "presence": 57.1,
+          "banRate": 12.4,
+          "presence": 57.3,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 121736,
+          "wr": 47.9,
+          "adjWr": 47.9,
+          "pickRate": 46.5,
+          "banRate": 12.9,
+          "presence": 59.4,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 5,
+        "presenceDelta": 5.1,
         "wrDelta": -0.1,
-        "presence": 57.1,
-        "previousPresence": 52.1,
+        "presence": 57.3,
+        "previousPresence": 52.2,
         "wr": 48.2,
-        "matches": 620890,
-        "weeks": 13,
+        "matches": 682011,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -1156,9 +1167,9 @@ const deadlockMetaData = {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 53.4,
-            "delta": 3.4,
-            "matches": 124491,
+            "wr": 53.5,
+            "delta": 3.5,
+            "matches": 127951,
             "confidence": "alta"
           },
           {
@@ -1167,16 +1178,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 53.1,
             "delta": 3.1,
-            "matches": 476253,
+            "matches": 488676,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 52.9,
-            "delta": 2.9,
-            "matches": 232080,
+            "wr": 53,
+            "delta": 3,
+            "matches": 238148,
             "confidence": "alta"
           }
         ],
@@ -1187,7 +1198,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 41.6,
             "delta": -8.4,
-            "matches": 312848,
+            "matches": 321610,
             "confidence": "alta"
           },
           {
@@ -1196,7 +1207,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 42.2,
             "delta": -7.8,
-            "matches": 524359,
+            "matches": 539171,
             "confidence": "alta"
           },
           {
@@ -1205,7 +1216,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 42.5,
             "delta": -7.5,
-            "matches": 506346,
+            "matches": 521856,
             "confidence": "alta"
           }
         ]
@@ -1215,17 +1226,17 @@ const deadlockMetaData = {
           "wr": 56.3,
           "delta": 3.5,
           "expected": 52.8,
-          "matches": 212962,
+          "matches": 218857,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 53.6,
-          "delta": 1.8,
-          "expected": 51.8,
-          "matches": 231749,
+          "wr": 53.7,
+          "delta": 1.9,
+          "expected": 51.9,
+          "matches": 239463,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -1235,7 +1246,7 @@ const deadlockMetaData = {
           "wr": 53.4,
           "delta": 1.4,
           "expected": 52.1,
-          "matches": 240952,
+          "matches": 247829,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -1257,37 +1268,37 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/billy_bg.webp",
       "stats": {
         "d7": {
-          "matches": 523327,
-          "wins": 255954,
-          "losses": 267373,
-          "bans": 26867,
-          "decided": 523327,
+          "matches": 514553,
+          "wins": 251511,
+          "losses": 263042,
+          "bans": 31471,
+          "decided": 514553,
           "wr": 48.9,
           "adjWr": 48.9,
-          "pickRate": 37.8,
+          "pickRate": 37.9,
           "banRate": 2.7,
-          "presence": 40.5,
+          "presence": 40.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2688335,
-          "wins": 1315403,
-          "losses": 1372932,
-          "bans": 138862,
-          "decided": 2688335,
+          "matches": 2675132,
+          "wins": 1308586,
+          "losses": 1366546,
+          "bans": 158764,
+          "decided": 2675132,
           "wr": 48.9,
           "adjWr": 48.9,
-          "pickRate": 38.8,
+          "pickRate": 38.7,
           "banRate": 2.7,
-          "presence": 41.5,
+          "presence": 41.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5951061,
-          "wins": 2886935,
-          "losses": 3064126,
-          "bans": 259997,
-          "decided": 5951061,
+          "matches": 6087864,
+          "wins": 2953723,
+          "losses": 3134141,
+          "bans": 290094,
+          "decided": 6087864,
           "wr": 48.5,
           "adjWr": 48.5,
           "pickRate": 35.7,
@@ -1298,22 +1309,11 @@ const deadlockMetaData = {
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 125812,
-          "wr": 48.6,
-          "adjWr": 48.6,
-          "pickRate": 34.4,
-          "banRate": 2.2,
-          "presence": 36.6,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 132145,
-          "wr": 49.1,
-          "adjWr": 49.1,
+          "matches": 132459,
+          "wr": 49,
+          "adjWr": 49,
           "pickRate": 34.9,
           "banRate": 2.2,
           "presence": 37.1,
@@ -1322,7 +1322,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 213826,
+          "matches": 214504,
           "wr": 47.9,
           "adjWr": 47.9,
           "pickRate": 34.8,
@@ -1333,7 +1333,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 275705,
+          "matches": 276627,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 29.9,
@@ -1344,7 +1344,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 373658,
+          "matches": 374807,
           "wr": 46.8,
           "adjWr": 46.8,
           "pickRate": 30.4,
@@ -1355,7 +1355,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 462482,
+          "matches": 463400,
           "wr": 48.1,
           "adjWr": 48.1,
           "pickRate": 29.9,
@@ -1366,7 +1366,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 564350,
+          "matches": 565354,
           "wr": 48.5,
           "adjWr": 48.5,
           "pickRate": 33.2,
@@ -1377,7 +1377,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 652033,
+          "matches": 653092,
           "wr": 49.1,
           "adjWr": 49.1,
           "pickRate": 36.8,
@@ -1388,7 +1388,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 682244,
+          "matches": 683564,
           "wr": 48.7,
           "adjWr": 48.7,
           "pickRate": 38.1,
@@ -1399,7 +1399,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 660921,
+          "matches": 662788,
           "wr": 49,
           "adjWr": 49,
           "pickRate": 39.2,
@@ -1410,7 +1410,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 665815,
+          "matches": 668640,
           "wr": 48.8,
           "adjWr": 48.8,
           "pickRate": 39.9,
@@ -1421,7 +1421,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 639393,
+          "matches": 646703,
           "wr": 49,
           "adjWr": 49,
           "pickRate": 38,
@@ -1432,23 +1432,34 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 523327,
+          "matches": 576212,
           "wr": 48.9,
           "adjWr": 48.9,
-          "pickRate": 37.8,
+          "pickRate": 37.9,
           "banRate": 2.7,
-          "presence": 40.5,
+          "presence": 40.6,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 96766,
+          "wr": 49,
+          "adjWr": 49,
+          "pickRate": 37,
+          "banRate": 2.7,
+          "presence": 39.7,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -1,
+        "presenceDelta": -0.9,
         "wrDelta": 0,
-        "presence": 40.5,
+        "presence": 40.6,
         "previousPresence": 41.5,
         "wr": 48.9,
-        "matches": 523327,
-        "weeks": 13,
+        "matches": 576212,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -1457,9 +1468,9 @@ const deadlockMetaData = {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 54.8,
-            "delta": 4.8,
-            "matches": 126631,
+            "wr": 54.7,
+            "delta": 4.7,
+            "matches": 130527,
             "confidence": "alta"
           },
           {
@@ -1468,7 +1479,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
             "wr": 54.3,
             "delta": 4.3,
-            "matches": 127403,
+            "matches": 130968,
             "confidence": "alta"
           },
           {
@@ -1477,7 +1488,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 53.7,
             "delta": 3.7,
-            "matches": 140577,
+            "matches": 144225,
             "confidence": "alta"
           }
         ],
@@ -1488,7 +1499,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 40.7,
             "delta": -9.3,
-            "matches": 449751,
+            "matches": 461689,
             "confidence": "alta"
           },
           {
@@ -1497,7 +1508,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 42.1,
             "delta": -7.9,
-            "matches": 365724,
+            "matches": 375008,
             "confidence": "alta"
           },
           {
@@ -1506,7 +1517,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 42.7,
             "delta": -7.3,
-            "matches": 414639,
+            "matches": 427523,
             "confidence": "alta"
           }
         ]
@@ -1516,7 +1527,7 @@ const deadlockMetaData = {
           "wr": 56,
           "delta": 3.6,
           "expected": 52.4,
-          "matches": 186898,
+          "matches": 191908,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -1524,9 +1535,9 @@ const deadlockMetaData = {
         },
         {
           "wr": 55.2,
-          "delta": 3.3,
+          "delta": 3.2,
           "expected": 52,
-          "matches": 184828,
+          "matches": 189957,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -1536,7 +1547,7 @@ const deadlockMetaData = {
           "wr": 55.3,
           "delta": 3.1,
           "expected": 52.2,
-          "matches": 166256,
+          "matches": 171327,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -1558,37 +1569,37 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/calico_bg.webp",
       "stats": {
         "d7": {
-          "matches": 310927,
-          "wins": 154264,
-          "losses": 156663,
-          "bans": 24428,
-          "decided": 310927,
+          "matches": 296657,
+          "wins": 147241,
+          "losses": 149416,
+          "bans": 31171,
+          "decided": 296657,
           "wr": 49.6,
           "adjWr": 49.6,
-          "pickRate": 22.5,
-          "banRate": 2.4,
-          "presence": 24.9,
+          "pickRate": 21.8,
+          "banRate": 2.6,
+          "presence": 24.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1285567,
-          "wins": 627370,
-          "losses": 658197,
-          "bans": 100042,
-          "decided": 1285567,
-          "wr": 48.8,
-          "adjWr": 48.8,
-          "pickRate": 18.6,
-          "banRate": 2,
-          "presence": 20.6,
+          "matches": 1306775,
+          "wins": 638909,
+          "losses": 667866,
+          "bans": 120586,
+          "decided": 1306775,
+          "wr": 48.9,
+          "adjWr": 48.9,
+          "pickRate": 18.9,
+          "banRate": 2.1,
+          "presence": 21,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2900577,
-          "wins": 1411970,
-          "losses": 1488607,
-          "bans": 221304,
-          "decided": 2900577,
+          "matches": 2966528,
+          "wins": 1444031,
+          "losses": 1522497,
+          "bans": 249464,
+          "decided": 2966528,
           "wr": 48.7,
           "adjWr": 48.7,
           "pickRate": 17.4,
@@ -1599,20 +1610,9 @@ const deadlockMetaData = {
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 96872,
-          "wr": 51.2,
-          "adjWr": 51.2,
-          "pickRate": 26.5,
-          "banRate": 5.6,
-          "presence": 32.1,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 100085,
+          "matches": 100275,
           "wr": 51.8,
           "adjWr": 51.8,
           "pickRate": 26.4,
@@ -1623,7 +1623,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 141233,
+          "matches": 141646,
           "wr": 49.6,
           "adjWr": 49.6,
           "pickRate": 23,
@@ -1634,7 +1634,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 158640,
+          "matches": 159053,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 17.2,
@@ -1645,7 +1645,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 178468,
+          "matches": 178935,
           "wr": 48.1,
           "adjWr": 48.1,
           "pickRate": 14.5,
@@ -1656,7 +1656,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 205726,
+          "matches": 206123,
           "wr": 47.8,
           "adjWr": 47.8,
           "pickRate": 13.3,
@@ -1667,7 +1667,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 247775,
+          "matches": 248164,
           "wr": 47.8,
           "adjWr": 47.8,
           "pickRate": 14.6,
@@ -1678,7 +1678,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 291006,
+          "matches": 291427,
           "wr": 48.5,
           "adjWr": 48.5,
           "pickRate": 16.4,
@@ -1689,7 +1689,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 290060,
+          "matches": 290493,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 16.2,
@@ -1700,7 +1700,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 267898,
+          "matches": 268543,
           "wr": 47.7,
           "adjWr": 47.7,
           "pickRate": 15.9,
@@ -1711,7 +1711,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 280360,
+          "matches": 281446,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 16.8,
@@ -1722,34 +1722,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 346956,
+          "matches": 350479,
           "wr": 49.6,
           "adjWr": 49.6,
           "pickRate": 20.6,
-          "banRate": 2,
-          "presence": 22.6,
+          "banRate": 2.1,
+          "presence": 22.7,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 310927,
+          "matches": 339166,
           "wr": 49.6,
           "adjWr": 49.6,
-          "pickRate": 22.5,
-          "banRate": 2.4,
-          "presence": 24.9,
+          "pickRate": 22.3,
+          "banRate": 2.5,
+          "presence": 24.8,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 54736,
+          "wr": 49.4,
+          "adjWr": 49.4,
+          "pickRate": 20.9,
+          "banRate": 2.7,
+          "presence": 23.6,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 5.6,
+        "presenceDelta": 5.5,
         "wrDelta": 1.2,
-        "presence": 24.9,
+        "presence": 24.8,
         "previousPresence": 19.3,
         "wr": 49.6,
-        "matches": 310927,
-        "weeks": 13,
+        "matches": 339166,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -1758,18 +1769,18 @@ const deadlockMetaData = {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 55.2,
-            "delta": 5.2,
-            "matches": 61207,
+            "wr": 55.3,
+            "delta": 5.3,
+            "matches": 62851,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 53.9,
-            "delta": 3.9,
-            "matches": 80757,
+            "wr": 54,
+            "delta": 4,
+            "matches": 82733,
             "confidence": "alta"
           },
           {
@@ -1778,7 +1789,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 53.4,
             "delta": 3.4,
-            "matches": 196068,
+            "matches": 200608,
             "confidence": "alta"
           }
         ],
@@ -1789,25 +1800,25 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 41.3,
             "delta": -8.7,
-            "matches": 210475,
+            "matches": 216385,
             "confidence": "alta"
           },
           {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 42.6,
-            "delta": -7.4,
-            "matches": 147993,
+            "wr": 42.5,
+            "delta": -7.5,
+            "matches": 152019,
             "confidence": "alta"
           },
           {
             "name": "Rat King",
             "slug": "rat-king",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-            "wr": 43.7,
-            "delta": -6.3,
-            "matches": 232651,
+            "wr": 43.8,
+            "delta": -6.2,
+            "matches": 239828,
             "confidence": "alta"
           }
         ]
@@ -1817,7 +1828,7 @@ const deadlockMetaData = {
           "wr": 55.2,
           "delta": 2.9,
           "expected": 52.3,
-          "matches": 72174,
+          "matches": 74283,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -1827,17 +1838,17 @@ const deadlockMetaData = {
           "wr": 55.7,
           "delta": 2.7,
           "expected": 53,
-          "matches": 91441,
+          "matches": 93865,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 54.5,
+          "wr": 54.6,
           "delta": 2.5,
           "expected": 52.1,
-          "matches": 109056,
+          "matches": 112479,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -1859,42 +1870,42 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/unicorn_bg.webp",
       "stats": {
         "d7": {
-          "matches": 460101,
-          "wins": 224888,
-          "losses": 235213,
-          "bans": 31971,
-          "decided": 460101,
-          "wr": 48.9,
-          "adjWr": 48.9,
-          "pickRate": 33.3,
-          "banRate": 3.2,
-          "presence": 36.5,
+          "matches": 447434,
+          "wins": 218417,
+          "losses": 229017,
+          "bans": 38906,
+          "decided": 447434,
+          "wr": 48.8,
+          "adjWr": 48.8,
+          "pickRate": 33,
+          "banRate": 3.3,
+          "presence": 36.3,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2226436,
-          "wins": 1071059,
-          "losses": 1155377,
-          "bans": 174231,
-          "decided": 2226436,
-          "wr": 48.1,
-          "adjWr": 48.1,
-          "pickRate": 32.1,
+          "matches": 2237156,
+          "wins": 1077764,
+          "losses": 1159392,
+          "bans": 196948,
+          "decided": 2237156,
+          "wr": 48.2,
+          "adjWr": 48.2,
+          "pickRate": 32.4,
           "banRate": 3.4,
-          "presence": 35.5,
+          "presence": 35.8,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5427013,
-          "wins": 2620518,
-          "losses": 2806495,
-          "bans": 480192,
-          "decided": 5427013,
+          "matches": 5541000,
+          "wins": 2674956,
+          "losses": 2866044,
+          "bans": 519054,
+          "decided": 5541000,
           "wr": 48.3,
           "adjWr": 48.3,
           "pickRate": 32.5,
-          "banRate": 4.9,
-          "presence": 37.4,
+          "banRate": 4.8,
+          "presence": 37.3,
           "confidence": "alta"
         }
       },
@@ -1902,7 +1913,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 110174,
+          "matches": 110448,
           "wr": 49.4,
           "adjWr": 49.4,
           "pickRate": 29.1,
@@ -1913,7 +1924,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 201015,
+          "matches": 201701,
           "wr": 48.9,
           "adjWr": 48.9,
           "pickRate": 32.7,
@@ -1924,7 +1935,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 305165,
+          "matches": 306143,
           "wr": 48.8,
           "adjWr": 48.8,
           "pickRate": 33.1,
@@ -1935,7 +1946,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 418518,
+          "matches": 419775,
           "wr": 48.9,
           "adjWr": 48.9,
           "pickRate": 34,
@@ -1946,7 +1957,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 522607,
+          "matches": 523649,
           "wr": 48.6,
           "adjWr": 48.6,
           "pickRate": 33.8,
@@ -1957,7 +1968,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 596419,
+          "matches": 597507,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 35.1,
@@ -1968,7 +1979,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 565703,
+          "matches": 566659,
           "wr": 47.9,
           "adjWr": 47.9,
           "pickRate": 31.9,
@@ -1979,18 +1990,18 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 533907,
+          "matches": 534950,
           "wr": 47.5,
           "adjWr": 47.5,
           "pickRate": 29.8,
-          "banRate": 4.6,
-          "presence": 34.4,
+          "banRate": 4.5,
+          "presence": 34.3,
           "partial": false
         },
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 516640,
+          "matches": 518202,
           "wr": 47.3,
           "adjWr": 47.3,
           "pickRate": 30.7,
@@ -2001,55 +2012,55 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 526940,
+          "matches": 529339,
           "wr": 47.7,
           "adjWr": 47.7,
-          "pickRate": 31.5,
-          "banRate": 3.2,
-          "presence": 34.7,
+          "pickRate": 31.6,
+          "banRate": 3.3,
+          "presence": 34.9,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 571320,
+          "matches": 578039,
           "wr": 48.7,
           "adjWr": 48.7,
           "pickRate": 34,
-          "banRate": 3.1,
-          "presence": 37.1,
+          "banRate": 3.3,
+          "presence": 37.3,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 460101,
+          "matches": 507074,
           "wr": 48.9,
           "adjWr": 48.9,
-          "pickRate": 33.3,
-          "banRate": 3.2,
-          "presence": 36.5,
+          "pickRate": 33.4,
+          "banRate": 3.3,
+          "presence": 36.7,
           "partial": false
         },
         {
           "week": "2026-12-13",
           "bucket": 1797120000,
-          "matches": 0,
-          "wr": null,
-          "adjWr": null,
-          "pickRate": null,
-          "banRate": 33.3,
-          "presence": 33.3,
+          "matches": 83786,
+          "wr": 48.5,
+          "adjWr": 48.5,
+          "pickRate": 32,
+          "banRate": 3.3,
+          "presence": 35.3,
           "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 1.4,
+        "presenceDelta": 1.5,
         "wrDelta": 1.1,
-        "presence": 36.5,
+        "presence": 36.7,
         "previousPresence": 35.2,
         "wr": 48.9,
-        "matches": 460101,
+        "matches": 507074,
         "weeks": 12,
         "previousWeeks": 4
       },
@@ -2061,25 +2072,25 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 54.2,
             "delta": 4.2,
-            "matches": 183839,
+            "matches": 188160,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 53.9,
-            "delta": 3.9,
-            "matches": 110355,
+            "wr": 53.8,
+            "delta": 3.8,
+            "matches": 113155,
             "confidence": "alta"
           },
           {
             "name": "Mina",
             "slug": "mina",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-            "wr": 53.5,
-            "delta": 3.5,
-            "matches": 424365,
+            "wr": 53.4,
+            "delta": 3.4,
+            "matches": 433156,
             "confidence": "alta"
           }
         ],
@@ -2090,7 +2101,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 41.5,
             "delta": -8.5,
-            "matches": 272349,
+            "matches": 279147,
+            "confidence": "alta"
+          },
+          {
+            "name": "Rat King",
+            "slug": "rat-king",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
+            "wr": 42,
+            "delta": -8,
+            "matches": 446113,
             "confidence": "alta"
           },
           {
@@ -2099,16 +2119,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 42,
             "delta": -8,
-            "matches": 444491,
-            "confidence": "alta"
-          },
-          {
-            "name": "Rat King",
-            "slug": "rat-king",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-            "wr": 42.1,
-            "delta": -7.9,
-            "matches": 434314,
+            "matches": 455416,
             "confidence": "alta"
           }
         ]
@@ -2118,17 +2129,17 @@ const deadlockMetaData = {
           "wr": 56,
           "delta": 3.2,
           "expected": 52.8,
-          "matches": 217905,
+          "matches": 223115,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 54,
-          "delta": 1.9,
+          "wr": 54.1,
+          "delta": 2,
           "expected": 52.1,
-          "matches": 221296,
+          "matches": 227242,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -2138,7 +2149,7 @@ const deadlockMetaData = {
           "wr": 54,
           "delta": 1.7,
           "expected": 52.3,
-          "matches": 189338,
+          "matches": 193581,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -2160,42 +2171,42 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/deadpack_bg.webp",
       "stats": {
         "d7": {
-          "matches": 255016,
-          "wins": 130293,
-          "losses": 124723,
-          "bans": 234352,
-          "decided": 255016,
-          "wr": 51.1,
-          "adjWr": 51.1,
-          "pickRate": 18.4,
-          "banRate": 23.4,
-          "presence": 41.8,
+          "matches": 247498,
+          "wins": 126809,
+          "losses": 120689,
+          "bans": 273977,
+          "decided": 247498,
+          "wr": 51.2,
+          "adjWr": 51.2,
+          "pickRate": 18.2,
+          "banRate": 23.1,
+          "presence": 41.3,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1432651,
-          "wins": 752128,
-          "losses": 680523,
-          "bans": 1303398,
-          "decided": 1432651,
-          "wr": 52.5,
-          "adjWr": 52.5,
-          "pickRate": 20.7,
-          "banRate": 25.4,
-          "presence": 46.1,
+          "matches": 1403724,
+          "wins": 734979,
+          "losses": 668745,
+          "bans": 1462945,
+          "decided": 1403724,
+          "wr": 52.4,
+          "adjWr": 52.4,
+          "pickRate": 20.3,
+          "banRate": 25,
+          "presence": 45.3,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 4378521,
-          "wins": 2246823,
-          "losses": 2131698,
-          "bans": 1866465,
-          "decided": 4378521,
+          "matches": 4462902,
+          "wins": 2290134,
+          "losses": 2172768,
+          "bans": 2131886,
+          "decided": 4462902,
           "wr": 51.3,
           "adjWr": 51.3,
           "pickRate": 26.2,
-          "banRate": 19.1,
-          "presence": 45.3,
+          "banRate": 19.6,
+          "presence": 45.8,
           "confidence": "alta"
         }
       },
@@ -2203,9 +2214,9 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 596712,
-          "wr": 44.9,
-          "adjWr": 44.9,
+          "matches": 598039,
+          "wr": 44.8,
+          "adjWr": 44.8,
           "pickRate": 48.5,
           "banRate": 0,
           "presence": 48.5,
@@ -2214,7 +2225,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 835324,
+          "matches": 836613,
           "wr": 50.2,
           "adjWr": 50.2,
           "pickRate": 54,
@@ -2225,7 +2236,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 685560,
+          "matches": 686541,
           "wr": 52.5,
           "adjWr": 52.5,
           "pickRate": 40.3,
@@ -2236,7 +2247,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 507502,
+          "matches": 508203,
           "wr": 54.4,
           "adjWr": 54.4,
           "pickRate": 28.6,
@@ -2247,7 +2258,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 441597,
+          "matches": 442392,
           "wr": 53.4,
           "adjWr": 53.4,
           "pickRate": 24.6,
@@ -2258,7 +2269,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 379261,
+          "matches": 380280,
           "wr": 53.4,
           "adjWr": 53.4,
           "pickRate": 22.5,
@@ -2269,7 +2280,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 351681,
+          "matches": 353147,
           "wr": 53.1,
           "adjWr": 53.1,
           "pickRate": 21.1,
@@ -2280,7 +2291,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 325868,
+          "matches": 329511,
           "wr": 51.6,
           "adjWr": 51.6,
           "pickRate": 19.4,
@@ -2291,33 +2302,33 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 255016,
+          "matches": 281106,
           "wr": 51.1,
           "adjWr": 51.1,
-          "pickRate": 18.4,
+          "pickRate": 18.5,
           "banRate": 23.4,
-          "presence": 41.8,
+          "presence": 41.9,
           "partial": false
         },
         {
           "week": "2026-12-13",
           "bucket": 1797120000,
-          "matches": 0,
-          "wr": null,
-          "adjWr": null,
-          "pickRate": null,
-          "banRate": 33.3,
-          "presence": 33.3,
+          "matches": 47070,
+          "wr": 51.2,
+          "adjWr": 51.2,
+          "pickRate": 18,
+          "banRate": 22.8,
+          "presence": 40.8,
           "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -6.2,
+        "presenceDelta": -6.1,
         "wrDelta": -1.8,
-        "presence": 41.8,
+        "presence": 41.9,
         "previousPresence": 48,
         "wr": 51.1,
-        "matches": 255016,
+        "matches": 281106,
         "weeks": 9,
         "previousWeeks": 4
       },
@@ -2327,9 +2338,9 @@ const deadlockMetaData = {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 57.4,
-            "delta": 7.4,
-            "matches": 86108,
+            "wr": 57.3,
+            "delta": 7.3,
+            "matches": 88362,
             "confidence": "alta"
           },
           {
@@ -2338,16 +2349,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 57,
             "delta": 7,
-            "matches": 143745,
+            "matches": 147128,
             "confidence": "alta"
           },
           {
-            "name": "Sinclair",
-            "slug": "sinclair",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-            "wr": 56.3,
-            "delta": 6.3,
-            "matches": 80586,
+            "name": "Silver",
+            "slug": "silver",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
+            "wr": 56.2,
+            "delta": 6.2,
+            "matches": 227660,
             "confidence": "alta"
           }
         ],
@@ -2358,7 +2369,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 44,
             "delta": -6,
-            "matches": 318813,
+            "matches": 325996,
             "confidence": "alta"
           },
           {
@@ -2367,16 +2378,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 45.1,
             "delta": -4.9,
-            "matches": 409758,
+            "matches": 416382,
             "confidence": "alta"
           },
           {
-            "name": "Kelvin",
-            "slug": "kelvin",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+            "name": "Seven",
+            "slug": "seven",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 45.3,
             "delta": -4.7,
-            "matches": 102065,
+            "matches": 263260,
             "confidence": "alta"
           }
         ]
@@ -2386,17 +2397,17 @@ const deadlockMetaData = {
           "wr": 59.5,
           "delta": 5.2,
           "expected": 54.3,
-          "matches": 151696,
+          "matches": 154808,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 56.3,
-          "delta": 3.8,
+          "wr": 56.2,
+          "delta": 3.7,
           "expected": 52.6,
-          "matches": 129599,
+          "matches": 132518,
           "confidence": "alta",
           "name": "Victor",
           "slug": "victor",
@@ -2406,7 +2417,7 @@ const deadlockMetaData = {
           "wr": 57.2,
           "delta": 3.4,
           "expected": 53.8,
-          "matches": 122845,
+          "matches": 125621,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -2428,61 +2439,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/drifter_bg.webp",
       "stats": {
         "d7": {
-          "matches": 666068,
-          "wins": 345615,
-          "losses": 320453,
-          "bans": 74276,
-          "decided": 666068,
-          "wr": 51.9,
-          "adjWr": 51.9,
-          "pickRate": 48.2,
-          "banRate": 7.4,
-          "presence": 55.6,
+          "matches": 660517,
+          "wins": 342147,
+          "losses": 318370,
+          "bans": 89725,
+          "decided": 660517,
+          "wr": 51.8,
+          "adjWr": 51.8,
+          "pickRate": 48.6,
+          "banRate": 7.6,
+          "presence": 56.2,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 3069471,
-          "wins": 1563002,
-          "losses": 1506469,
-          "bans": 333313,
-          "decided": 3069471,
-          "wr": 50.9,
-          "adjWr": 50.9,
-          "pickRate": 44.3,
-          "banRate": 6.5,
-          "presence": 50.8,
+          "matches": 3095560,
+          "wins": 1580121,
+          "losses": 1515439,
+          "bans": 388979,
+          "decided": 3095560,
+          "wr": 51,
+          "adjWr": 51,
+          "pickRate": 44.8,
+          "banRate": 6.6,
+          "presence": 51.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 6970569,
-          "wins": 3530412,
-          "losses": 3440157,
-          "bans": 620725,
-          "decided": 6970569,
-          "wr": 50.6,
-          "adjWr": 50.6,
-          "pickRate": 41.8,
+          "matches": 7142647,
+          "wins": 3619854,
+          "losses": 3522793,
+          "bans": 701086,
+          "decided": 7142647,
+          "wr": 50.7,
+          "adjWr": 50.7,
+          "pickRate": 41.9,
           "banRate": 6.4,
-          "presence": 48.2,
+          "presence": 48.3,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 167137,
-          "wr": 50.9,
-          "adjWr": 50.9,
-          "pickRate": 45.7,
-          "banRate": 5.8,
-          "presence": 51.5,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 172341,
+          "matches": 172729,
           "wr": 51.1,
           "adjWr": 51.1,
           "pickRate": 45.5,
@@ -2493,9 +2493,9 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 282857,
-          "wr": 50,
-          "adjWr": 50,
+          "matches": 283673,
+          "wr": 50.1,
+          "adjWr": 50.1,
           "pickRate": 46,
           "banRate": 4.9,
           "presence": 50.9,
@@ -2504,7 +2504,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 348559,
+          "matches": 349569,
           "wr": 49.1,
           "adjWr": 49.1,
           "pickRate": 37.8,
@@ -2515,7 +2515,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 435122,
+          "matches": 436271,
           "wr": 50.6,
           "adjWr": 50.6,
           "pickRate": 35.4,
@@ -2526,7 +2526,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 536550,
+          "matches": 537532,
           "wr": 50.5,
           "adjWr": 50.5,
           "pickRate": 34.7,
@@ -2537,7 +2537,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 650341,
+          "matches": 651388,
           "wr": 50.4,
           "adjWr": 50.4,
           "pickRate": 38.2,
@@ -2548,7 +2548,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 782810,
+          "matches": 783932,
           "wr": 51,
           "adjWr": 51,
           "pickRate": 44.2,
@@ -2559,7 +2559,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 764648,
+          "matches": 765975,
           "wr": 50.1,
           "adjWr": 50.1,
           "pickRate": 42.7,
@@ -2570,7 +2570,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 709524,
+          "matches": 711472,
           "wr": 49.9,
           "adjWr": 49.9,
           "pickRate": 42.1,
@@ -2581,7 +2581,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 713918,
+          "matches": 716821,
           "wr": 50.4,
           "adjWr": 50.4,
           "pickRate": 42.7,
@@ -2592,34 +2592,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 767641,
+          "matches": 776037,
           "wr": 51.8,
           "adjWr": 51.8,
           "pickRate": 45.7,
-          "banRate": 6.6,
-          "presence": 52.3,
+          "banRate": 6.7,
+          "presence": 52.4,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 666068,
+          "matches": 732056,
           "wr": 51.9,
           "adjWr": 51.9,
           "pickRate": 48.2,
-          "banRate": 7.4,
-          "presence": 55.6,
+          "banRate": 7.5,
+          "presence": 55.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 128301,
+          "wr": 51.8,
+          "adjWr": 51.8,
+          "pickRate": 49,
+          "banRate": 7.7,
+          "presence": 56.7,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 6,
+        "presenceDelta": 6.1,
         "wrDelta": 1.4,
-        "presence": 55.6,
-        "previousPresence": 49.6,
+        "presence": 55.7,
+        "previousPresence": 49.7,
         "wr": 51.9,
-        "matches": 666068,
-        "weeks": 13,
+        "matches": 732056,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -2630,7 +2641,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 57,
             "delta": 7,
-            "matches": 160346,
+            "matches": 165349,
             "confidence": "alta"
           },
           {
@@ -2639,16 +2650,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
             "wr": 56.4,
             "delta": 6.4,
-            "matches": 151744,
+            "matches": 156135,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 55.9,
-            "delta": 5.9,
-            "matches": 191467,
+            "wr": 56,
+            "delta": 6,
+            "matches": 196717,
             "confidence": "alta"
           }
         ],
@@ -2659,7 +2670,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 43.5,
             "delta": -6.5,
-            "matches": 510320,
+            "matches": 525085,
             "confidence": "alta"
           },
           {
@@ -2668,7 +2679,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 44.4,
             "delta": -5.6,
-            "matches": 378811,
+            "matches": 389889,
             "confidence": "alta"
           },
           {
@@ -2677,17 +2688,17 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 45.4,
             "delta": -4.6,
-            "matches": 467236,
+            "matches": 483005,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 57.7,
+          "wr": 57.8,
           "delta": 4.7,
-          "expected": 53,
-          "matches": 228606,
+          "expected": 53.1,
+          "matches": 236430,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -2697,7 +2708,7 @@ const deadlockMetaData = {
           "wr": 57.9,
           "delta": 4.6,
           "expected": 53.3,
-          "matches": 208751,
+          "matches": 214891,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -2707,7 +2718,7 @@ const deadlockMetaData = {
           "wr": 57.8,
           "delta": 4.3,
           "expected": 53.5,
-          "matches": 233268,
+          "matches": 240019,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -2729,61 +2740,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/dynamo_bg.webp",
       "stats": {
         "d7": {
-          "matches": 403930,
-          "wins": 212396,
-          "losses": 191534,
-          "bans": 32725,
-          "decided": 403930,
-          "wr": 52.6,
-          "adjWr": 52.6,
-          "pickRate": 29.2,
-          "banRate": 3.3,
-          "presence": 32.5,
+          "matches": 398322,
+          "wins": 209951,
+          "losses": 188371,
+          "bans": 41500,
+          "decided": 398322,
+          "wr": 52.7,
+          "adjWr": 52.7,
+          "pickRate": 29.3,
+          "banRate": 3.5,
+          "presence": 32.8,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1890658,
-          "wins": 978916,
-          "losses": 911742,
-          "bans": 140981,
-          "decided": 1890658,
-          "wr": 51.8,
-          "adjWr": 51.8,
-          "pickRate": 27.3,
-          "banRate": 2.7,
-          "presence": 30,
+          "matches": 1904338,
+          "wins": 987613,
+          "losses": 916725,
+          "bans": 170022,
+          "decided": 1904338,
+          "wr": 51.9,
+          "adjWr": 51.9,
+          "pickRate": 27.5,
+          "banRate": 2.9,
+          "presence": 30.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 4164997,
-          "wins": 2159390,
-          "losses": 2005607,
-          "bans": 286684,
-          "decided": 4164997,
-          "wr": 51.8,
-          "adjWr": 51.8,
+          "matches": 4263880,
+          "wins": 2211670,
+          "losses": 2052210,
+          "bans": 325760,
+          "decided": 4263880,
+          "wr": 51.9,
+          "adjWr": 51.9,
           "pickRate": 25,
-          "banRate": 2.9,
-          "presence": 27.9,
+          "banRate": 3,
+          "presence": 28,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 115694,
-          "wr": 52.5,
-          "adjWr": 52.5,
-          "pickRate": 31.6,
-          "banRate": 6.1,
-          "presence": 37.7,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 118372,
+          "matches": 118626,
           "wr": 52.3,
           "adjWr": 52.3,
           "pickRate": 31.3,
@@ -2794,7 +2794,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 181886,
+          "matches": 182415,
           "wr": 52.4,
           "adjWr": 52.4,
           "pickRate": 29.6,
@@ -2805,9 +2805,9 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 218389,
+          "matches": 219034,
           "wr": 52.8,
-          "adjWr": 52.7,
+          "adjWr": 52.8,
           "pickRate": 23.7,
           "banRate": 4.5,
           "presence": 28.2,
@@ -2816,7 +2816,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 265540,
+          "matches": 266284,
           "wr": 51.4,
           "adjWr": 51.4,
           "pickRate": 21.6,
@@ -2827,7 +2827,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 316348,
+          "matches": 316914,
           "wr": 51.9,
           "adjWr": 51.9,
           "pickRate": 20.4,
@@ -2838,7 +2838,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 352518,
+          "matches": 353078,
           "wr": 51.5,
           "adjWr": 51.5,
           "pickRate": 20.7,
@@ -2849,7 +2849,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 404124,
+          "matches": 404693,
           "wr": 51.9,
           "adjWr": 51.9,
           "pickRate": 22.8,
@@ -2860,7 +2860,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 450103,
+          "matches": 450858,
           "wr": 51.5,
           "adjWr": 51.5,
           "pickRate": 25.1,
@@ -2871,56 +2871,67 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 451399,
+          "matches": 452618,
           "wr": 51,
           "adjWr": 51,
           "pickRate": 26.8,
-          "banRate": 2.5,
-          "presence": 29.3,
+          "banRate": 2.6,
+          "presence": 29.4,
           "partial": false
         },
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 440233,
+          "matches": 442061,
           "wr": 51.4,
           "adjWr": 51.4,
           "pickRate": 26.4,
-          "banRate": 2.5,
-          "presence": 28.9,
+          "banRate": 2.6,
+          "presence": 29,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 465636,
+          "matches": 470754,
           "wr": 52.2,
           "adjWr": 52.2,
           "pickRate": 27.7,
-          "banRate": 2.8,
-          "presence": 30.5,
+          "banRate": 3,
+          "presence": 30.7,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 403930,
+          "matches": 443214,
           "wr": 52.6,
           "adjWr": 52.6,
           "pickRate": 29.2,
-          "banRate": 3.3,
-          "presence": 32.5,
+          "banRate": 3.4,
+          "presence": 32.6,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 77280,
+          "wr": 53,
+          "adjWr": 53,
+          "pickRate": 29.5,
+          "banRate": 3.5,
+          "presence": 33,
+          "partial": true
         }
       ],
       "movement": {
         "presenceDelta": 3.4,
         "wrDelta": 1.1,
-        "presence": 32.5,
-        "previousPresence": 29.1,
+        "presence": 32.6,
+        "previousPresence": 29.2,
         "wr": 52.6,
-        "matches": 403930,
-        "weeks": 13,
+        "matches": 443214,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -2931,7 +2942,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 58,
             "delta": 8,
-            "matches": 98865,
+            "matches": 101399,
             "confidence": "alta"
           },
           {
@@ -2940,16 +2951,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 57.1,
             "delta": 7.1,
-            "matches": 109976,
+            "matches": 113180,
             "confidence": "alta"
           },
           {
             "name": "The Doorman",
             "slug": "the-doorman",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-            "wr": 56.6,
-            "delta": 6.6,
-            "matches": 118970,
+            "wr": 56.7,
+            "delta": 6.7,
+            "matches": 122864,
             "confidence": "alta"
           }
         ],
@@ -2960,7 +2971,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 45.3,
             "delta": -4.7,
-            "matches": 285543,
+            "matches": 293322,
             "confidence": "alta"
           },
           {
@@ -2969,7 +2980,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 45.5,
             "delta": -4.5,
-            "matches": 289941,
+            "matches": 299277,
             "confidence": "alta"
           },
           {
@@ -2978,7 +2989,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 45.8,
             "delta": -4.2,
-            "matches": 338174,
+            "matches": 347691,
             "confidence": "alta"
           }
         ]
@@ -2986,33 +2997,33 @@ const deadlockMetaData = {
       "synergies": [
         {
           "wr": 60,
-          "delta": 6,
+          "delta": 5.9,
           "expected": 54.1,
-          "matches": 34551,
+          "matches": 35276,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
-          "wr": 59.4,
-          "delta": 4.9,
-          "expected": 54.6,
-          "matches": 193455,
-          "confidence": "alta",
-          "name": "Graves",
-          "slug": "graves",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
-        },
-        {
-          "wr": 58.4,
+          "wr": 58.5,
           "delta": 4.8,
-          "expected": 53.6,
-          "matches": 120985,
+          "expected": 53.7,
+          "matches": 124886,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
+        },
+        {
+          "wr": 59.4,
+          "delta": 4.8,
+          "expected": 54.6,
+          "matches": 199130,
+          "confidence": "alta",
+          "name": "Graves",
+          "slug": "graves",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         }
       ]
     },
@@ -3030,61 +3041,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/necro_bg.webp",
       "stats": {
         "d7": {
-          "matches": 570141,
-          "wins": 324457,
-          "losses": 245684,
-          "bans": 161400,
-          "decided": 570141,
-          "wr": 56.9,
-          "adjWr": 56.9,
+          "matches": 559907,
+          "wins": 319084,
+          "losses": 240823,
+          "bans": 193080,
+          "decided": 559907,
+          "wr": 57,
+          "adjWr": 57,
           "pickRate": 41.2,
-          "banRate": 16.1,
-          "presence": 57.3,
+          "banRate": 16.3,
+          "presence": 57.5,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2917305,
-          "wins": 1666748,
-          "losses": 1250557,
-          "bans": 813033,
-          "decided": 2917305,
+          "matches": 2905568,
+          "wins": 1659737,
+          "losses": 1245831,
+          "bans": 927250,
+          "decided": 2905568,
           "wr": 57.1,
           "adjWr": 57.1,
-          "pickRate": 42.1,
-          "banRate": 15.9,
-          "presence": 58,
+          "pickRate": 42,
+          "banRate": 15.8,
+          "presence": 57.8,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 7235326,
-          "wins": 4142776,
-          "losses": 3092550,
-          "bans": 1637728,
-          "decided": 7235326,
+          "matches": 7387406,
+          "wins": 4229880,
+          "losses": 3157526,
+          "bans": 1817519,
+          "decided": 7387406,
           "wr": 57.3,
           "adjWr": 57.3,
           "pickRate": 43.4,
-          "banRate": 16.8,
-          "presence": 60.2,
+          "banRate": 16.7,
+          "presence": 60.1,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 149619,
-          "wr": 56.7,
-          "adjWr": 56.7,
-          "pickRate": 40.9,
-          "banRate": 10.8,
-          "presence": 51.7,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 159691,
+          "matches": 160099,
           "wr": 57.1,
           "adjWr": 57.1,
           "pickRate": 42.2,
@@ -3095,9 +3095,9 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 272988,
+          "matches": 273887,
           "wr": 56.8,
-          "adjWr": 56.7,
+          "adjWr": 56.8,
           "pickRate": 44.4,
           "banRate": 12.7,
           "presence": 57.1,
@@ -3106,7 +3106,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 409647,
+          "matches": 410971,
           "wr": 56.6,
           "adjWr": 56.6,
           "pickRate": 44.4,
@@ -3117,7 +3117,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 535108,
+          "matches": 536779,
           "wr": 57.8,
           "adjWr": 57.8,
           "pickRate": 43.5,
@@ -3128,7 +3128,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 718941,
+          "matches": 720433,
           "wr": 57.7,
           "adjWr": 57.7,
           "pickRate": 46.5,
@@ -3139,7 +3139,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 762464,
+          "matches": 763785,
           "wr": 57.7,
           "adjWr": 57.7,
           "pickRate": 44.8,
@@ -3150,7 +3150,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 774834,
+          "matches": 776144,
           "wr": 57.3,
           "adjWr": 57.3,
           "pickRate": 43.7,
@@ -3161,7 +3161,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 778424,
+          "matches": 779995,
           "wr": 57.1,
           "adjWr": 57.1,
           "pickRate": 43.4,
@@ -3172,7 +3172,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 724853,
+          "matches": 727015,
           "wr": 57.3,
           "adjWr": 57.3,
           "pickRate": 43,
@@ -3183,45 +3183,56 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 714130,
+          "matches": 717389,
           "wr": 57.4,
           "adjWr": 57.4,
-          "pickRate": 42.7,
+          "pickRate": 42.8,
           "banRate": 15.3,
-          "presence": 58,
+          "presence": 58.1,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 688963,
+          "matches": 697226,
           "wr": 56.9,
           "adjWr": 56.9,
           "pickRate": 41,
-          "banRate": 15.6,
-          "presence": 56.6,
+          "banRate": 15.7,
+          "presence": 56.7,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 570141,
+          "matches": 629434,
           "wr": 56.9,
           "adjWr": 56.9,
-          "pickRate": 41.2,
-          "banRate": 16.1,
-          "presence": 57.3,
+          "pickRate": 41.4,
+          "banRate": 16.2,
+          "presence": 57.6,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 107328,
+          "wr": 56.8,
+          "adjWr": 56.8,
+          "pickRate": 41,
+          "banRate": 16.2,
+          "presence": 57.2,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -1.2,
+        "presenceDelta": -1,
         "wrDelta": -0.3,
-        "presence": 57.3,
-        "previousPresence": 58.5,
+        "presence": 57.6,
+        "previousPresence": 58.6,
         "wr": 56.9,
-        "matches": 570141,
-        "weeks": 13,
+        "matches": 629434,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -3232,16 +3243,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 63.3,
             "delta": 13.3,
-            "matches": 142030,
+            "matches": 145758,
             "confidence": "alta"
           },
           {
             "name": "Silver",
             "slug": "silver",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
-            "wr": 62.7,
-            "delta": 12.7,
-            "matches": 378164,
+            "wr": 62.6,
+            "delta": 12.6,
+            "matches": 388943,
             "confidence": "alta"
           },
           {
@@ -3250,7 +3261,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 62.5,
             "delta": 12.5,
-            "matches": 242879,
+            "matches": 248746,
             "confidence": "alta"
           }
         ],
@@ -3261,7 +3272,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 49,
             "delta": -1,
-            "matches": 407266,
+            "matches": 416927,
             "confidence": "alta"
           }
         ]
@@ -3271,7 +3282,7 @@ const deadlockMetaData = {
           "wr": 63.9,
           "delta": 7.1,
           "expected": 56.8,
-          "matches": 203085,
+          "matches": 208088,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -3281,17 +3292,17 @@ const deadlockMetaData = {
           "wr": 63.2,
           "delta": 6.6,
           "expected": 56.6,
-          "matches": 355883,
+          "matches": 365444,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
         },
         {
-          "wr": 62.7,
+          "wr": 62.8,
           "delta": 6.4,
           "expected": 56.4,
-          "matches": 242790,
+          "matches": 249895,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -3313,61 +3324,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/grey_talon_bg.webp",
       "stats": {
         "d7": {
-          "matches": 267408,
-          "wins": 127909,
-          "losses": 139499,
-          "bans": 15290,
-          "decided": 267408,
+          "matches": 259479,
+          "wins": 124035,
+          "losses": 135444,
+          "bans": 18342,
+          "decided": 259479,
           "wr": 47.8,
           "adjWr": 47.8,
-          "pickRate": 19.3,
+          "pickRate": 19.1,
           "banRate": 1.5,
-          "presence": 20.8,
+          "presence": 20.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1338706,
-          "wins": 643308,
-          "losses": 695398,
-          "bans": 73684,
-          "decided": 1338706,
-          "wr": 48.1,
-          "adjWr": 48.1,
-          "pickRate": 19.3,
-          "banRate": 1.4,
+          "matches": 1329124,
+          "wins": 638504,
+          "losses": 690620,
+          "bans": 84867,
+          "decided": 1329124,
+          "wr": 48,
+          "adjWr": 48,
+          "pickRate": 19.2,
+          "banRate": 1.5,
           "presence": 20.7,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3044549,
-          "wins": 1455936,
-          "losses": 1588613,
-          "bans": 147251,
-          "decided": 3044549,
+          "matches": 3111704,
+          "wins": 1488047,
+          "losses": 1623657,
+          "bans": 164287,
+          "decided": 3111704,
           "wr": 47.8,
           "adjWr": 47.8,
-          "pickRate": 18.2,
+          "pickRate": 18.3,
           "banRate": 1.5,
-          "presence": 19.7,
+          "presence": 19.8,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 61898,
-          "wr": 47.6,
-          "adjWr": 47.6,
-          "pickRate": 16.9,
-          "banRate": 1.3,
-          "presence": 18.2,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 63673,
+          "matches": 63828,
           "wr": 48.1,
           "adjWr": 48.1,
           "pickRate": 16.8,
@@ -3378,7 +3378,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 105800,
+          "matches": 106089,
           "wr": 47.8,
           "adjWr": 47.8,
           "pickRate": 17.2,
@@ -3389,9 +3389,9 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 149528,
-          "wr": 47,
-          "adjWr": 47,
+          "matches": 150005,
+          "wr": 46.9,
+          "adjWr": 46.9,
           "pickRate": 16.2,
           "banRate": 1.5,
           "presence": 17.7,
@@ -3400,7 +3400,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 187642,
+          "matches": 188136,
           "wr": 47.6,
           "adjWr": 47.6,
           "pickRate": 15.3,
@@ -3411,7 +3411,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 233632,
+          "matches": 234041,
           "wr": 46.7,
           "adjWr": 46.7,
           "pickRate": 15.1,
@@ -3422,7 +3422,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 294450,
+          "matches": 294892,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 17.3,
@@ -3433,7 +3433,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 359198,
+          "matches": 359746,
           "wr": 48.3,
           "adjWr": 48.3,
           "pickRate": 20.3,
@@ -3444,7 +3444,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 362740,
+          "matches": 363345,
           "wr": 48.1,
           "adjWr": 48.1,
           "pickRate": 20.2,
@@ -3455,7 +3455,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 327099,
+          "matches": 327941,
           "wr": 48,
           "adjWr": 48,
           "pickRate": 19.4,
@@ -3466,7 +3466,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 314457,
+          "matches": 315716,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 18.8,
@@ -3477,7 +3477,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 327219,
+          "matches": 330734,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 19.5,
@@ -3488,23 +3488,34 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 267408,
+          "matches": 292968,
           "wr": 47.8,
           "adjWr": 47.8,
           "pickRate": 19.3,
-          "banRate": 1.5,
-          "presence": 20.8,
+          "banRate": 1.6,
+          "presence": 20.9,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 48975,
+          "wr": 47.5,
+          "adjWr": 47.5,
+          "pickRate": 18.7,
+          "banRate": 1.6,
+          "presence": 20.3,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -0.1,
+        "presenceDelta": 0,
         "wrDelta": -0.3,
-        "presence": 20.8,
+        "presence": 20.9,
         "previousPresence": 20.9,
         "wr": 47.8,
-        "matches": 267408,
-        "weeks": 13,
+        "matches": 292968,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -3515,16 +3526,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 54.1,
             "delta": 4.1,
-            "matches": 122217,
+            "matches": 125284,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 53.2,
-            "delta": 3.2,
-            "matches": 60285,
+            "wr": 53.3,
+            "delta": 3.3,
+            "matches": 62000,
             "confidence": "alta"
           },
           {
@@ -3533,7 +3544,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 53,
             "delta": 3,
-            "matches": 212234,
+            "matches": 217277,
             "confidence": "alta"
           }
         ],
@@ -3544,25 +3555,25 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 40.7,
             "delta": -9.3,
-            "matches": 225522,
+            "matches": 231472,
             "confidence": "alta"
           },
           {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 41.6,
-            "delta": -8.4,
-            "matches": 135413,
+            "wr": 41.5,
+            "delta": -8.5,
+            "matches": 138919,
             "confidence": "alta"
           },
           {
             "name": "Kelvin",
             "slug": "kelvin",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-            "wr": 42.2,
-            "delta": -7.8,
-            "matches": 76824,
+            "wr": 42.3,
+            "delta": -7.7,
+            "matches": 77923,
             "confidence": "alta"
           }
         ]
@@ -3572,17 +3583,17 @@ const deadlockMetaData = {
           "wr": 56,
           "delta": 3.5,
           "expected": 52.6,
-          "matches": 94102,
+          "matches": 96515,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 53.7,
-          "delta": 1.9,
+          "wr": 53.6,
+          "delta": 1.8,
           "expected": 51.9,
-          "matches": 104754,
+          "matches": 107756,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -3592,7 +3603,7 @@ const deadlockMetaData = {
           "wr": 52.3,
           "delta": 1.6,
           "expected": 50.7,
-          "matches": 85049,
+          "matches": 87018,
           "confidence": "alta",
           "name": "Lady Geist",
           "slug": "lady-geist",
@@ -3614,42 +3625,42 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/haze_bg.webp",
       "stats": {
         "d7": {
-          "matches": 619386,
-          "wins": 339105,
-          "losses": 280281,
-          "bans": 171815,
-          "decided": 619386,
+          "matches": 604476,
+          "wins": 330705,
+          "losses": 273771,
+          "bans": 209305,
+          "decided": 604476,
           "wr": 54.7,
           "adjWr": 54.7,
-          "pickRate": 44.8,
-          "banRate": 17.2,
-          "presence": 62,
+          "pickRate": 44.5,
+          "banRate": 17.6,
+          "presence": 62.1,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 3064526,
-          "wins": 1666145,
-          "losses": 1398381,
-          "bans": 754109,
-          "decided": 3064526,
+          "matches": 3061889,
+          "wins": 1666503,
+          "losses": 1395386,
+          "bans": 891036,
+          "decided": 3061889,
           "wr": 54.4,
           "adjWr": 54.4,
-          "pickRate": 44.2,
-          "banRate": 14.7,
-          "presence": 58.9,
+          "pickRate": 44.3,
+          "banRate": 15.2,
+          "presence": 59.5,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 7519032,
-          "wins": 4057447,
-          "losses": 3461585,
-          "bans": 1405339,
-          "decided": 7519032,
+          "matches": 7673284,
+          "wins": 4142992,
+          "losses": 3530292,
+          "bans": 1596944,
+          "decided": 7673284,
           "wr": 54,
           "adjWr": 54,
-          "pickRate": 45.1,
-          "banRate": 14.4,
-          "presence": 59.5,
+          "pickRate": 45,
+          "banRate": 14.7,
+          "presence": 59.7,
           "confidence": "alta"
         }
       },
@@ -3657,7 +3668,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 207724,
+          "matches": 208167,
           "wr": 53.2,
           "adjWr": 53.2,
           "pickRate": 54.9,
@@ -3668,7 +3679,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 309603,
+          "matches": 310488,
           "wr": 53.8,
           "adjWr": 53.8,
           "pickRate": 50.3,
@@ -3679,7 +3690,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 454775,
+          "matches": 456066,
           "wr": 55.3,
           "adjWr": 55.3,
           "pickRate": 49.3,
@@ -3690,7 +3701,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 542896,
+          "matches": 544343,
           "wr": 54.1,
           "adjWr": 54.1,
           "pickRate": 44.2,
@@ -3701,7 +3712,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 675321,
+          "matches": 676438,
           "wr": 52.8,
           "adjWr": 52.8,
           "pickRate": 43.6,
@@ -3712,7 +3723,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 738925,
+          "matches": 740059,
           "wr": 53.2,
           "adjWr": 53.2,
           "pickRate": 43.4,
@@ -3723,7 +3734,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 795060,
+          "matches": 796281,
           "wr": 53.7,
           "adjWr": 53.7,
           "pickRate": 44.9,
@@ -3734,7 +3745,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 795446,
+          "matches": 796788,
           "wr": 53.9,
           "adjWr": 53.9,
           "pickRate": 44.4,
@@ -3745,7 +3756,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 737105,
+          "matches": 739003,
           "wr": 53.9,
           "adjWr": 53.9,
           "pickRate": 43.7,
@@ -3756,55 +3767,55 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 727756,
+          "matches": 730725,
           "wr": 54.4,
           "adjWr": 54.4,
           "pickRate": 43.6,
-          "banRate": 13.3,
-          "presence": 56.9,
+          "banRate": 13.4,
+          "presence": 57,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 758818,
+          "matches": 767129,
           "wr": 54.7,
           "adjWr": 54.7,
           "pickRate": 45.1,
-          "banRate": 15.3,
-          "presence": 60.4,
+          "banRate": 15.7,
+          "presence": 60.8,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 619386,
-          "wr": 54.7,
-          "adjWr": 54.7,
-          "pickRate": 44.8,
-          "banRate": 17.2,
-          "presence": 62,
+          "matches": 678596,
+          "wr": 54.8,
+          "adjWr": 54.8,
+          "pickRate": 44.7,
+          "banRate": 17.4,
+          "presence": 62.1,
           "partial": false
         },
         {
           "week": "2026-12-13",
           "bucket": 1797120000,
-          "matches": 0,
-          "wr": null,
-          "adjWr": null,
-          "pickRate": null,
-          "banRate": 100,
-          "presence": 100,
+          "matches": 117759,
+          "wr": 54.6,
+          "adjWr": 54.6,
+          "pickRate": 45,
+          "banRate": 17.7,
+          "presence": 62.7,
           "partial": true
         }
       ],
       "movement": {
         "presenceDelta": 3.7,
-        "wrDelta": 0.5,
-        "presence": 62,
-        "previousPresence": 58.3,
-        "wr": 54.7,
-        "matches": 619386,
+        "wrDelta": 0.6,
+        "presence": 62.1,
+        "previousPresence": 58.4,
+        "wr": 54.8,
+        "matches": 678596,
         "weeks": 12,
         "previousWeeks": 4
       },
@@ -3816,7 +3827,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
             "wr": 60.1,
             "delta": 10.1,
-            "matches": 323144,
+            "matches": 334911,
             "confidence": "alta"
           },
           {
@@ -3825,16 +3836,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 59.3,
             "delta": 9.3,
-            "matches": 163561,
+            "matches": 167809,
             "confidence": "alta"
           },
           {
             "name": "Sinclair",
             "slug": "sinclair",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-            "wr": 59.1,
-            "delta": 9.1,
-            "matches": 152683,
+            "wr": 59.2,
+            "delta": 9.2,
+            "matches": 156453,
             "confidence": "alta"
           }
         ],
@@ -3845,7 +3856,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 47.4,
             "delta": -2.6,
-            "matches": 573931,
+            "matches": 588110,
             "confidence": "alta"
           },
           {
@@ -3854,7 +3865,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 47.9,
             "delta": -2.1,
-            "matches": 362612,
+            "matches": 371235,
             "confidence": "alta"
           },
           {
@@ -3863,41 +3874,41 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 48.8,
             "delta": -1.2,
-            "matches": 482531,
+            "matches": 494911,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 60.7,
+          "wr": 60.8,
           "delta": 6,
-          "expected": 54.7,
-          "matches": 141125,
+          "expected": 54.8,
+          "matches": 144818,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
         },
         {
-          "wr": 59.5,
-          "delta": 5.7,
-          "expected": 53.8,
-          "matches": 176460,
-          "confidence": "alta",
-          "name": "Lady Geist",
-          "slug": "lady-geist",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
-        },
-        {
-          "wr": 60.8,
-          "delta": 5.6,
+          "wr": 60.9,
+          "delta": 5.8,
           "expected": 55.2,
-          "matches": 230395,
+          "matches": 236146,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
+        },
+        {
+          "wr": 59.5,
+          "delta": 5.7,
+          "expected": 53.8,
+          "matches": 180347,
+          "confidence": "alta",
+          "name": "Lady Geist",
+          "slug": "lady-geist",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
         }
       ]
     },
@@ -3915,61 +3926,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/astro_bg.webp",
       "stats": {
         "d7": {
-          "matches": 285819,
-          "wins": 134537,
-          "losses": 151282,
-          "bans": 26752,
-          "decided": 285819,
-          "wr": 47.1,
-          "adjWr": 47.1,
-          "pickRate": 20.7,
-          "banRate": 2.7,
-          "presence": 23.4,
+          "matches": 278133,
+          "wins": 130789,
+          "losses": 147344,
+          "bans": 33579,
+          "decided": 278133,
+          "wr": 47,
+          "adjWr": 47,
+          "pickRate": 20.5,
+          "banRate": 2.8,
+          "presence": 23.3,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1591765,
-          "wins": 764706,
-          "losses": 827059,
-          "bans": 124369,
-          "decided": 1591765,
-          "wr": 48,
-          "adjWr": 48,
-          "pickRate": 23,
-          "banRate": 2.4,
+          "matches": 1573928,
+          "wins": 754658,
+          "losses": 819270,
+          "bans": 151098,
+          "decided": 1573928,
+          "wr": 47.9,
+          "adjWr": 47.9,
+          "pickRate": 22.8,
+          "banRate": 2.6,
           "presence": 25.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3585042,
-          "wins": 1710042,
-          "losses": 1875000,
-          "bans": 227395,
-          "decided": 3585042,
+          "matches": 3656431,
+          "wins": 1743167,
+          "losses": 1913264,
+          "bans": 261987,
+          "decided": 3656431,
           "wr": 47.7,
           "adjWr": 47.7,
           "pickRate": 21.5,
-          "banRate": 2.3,
-          "presence": 23.8,
+          "banRate": 2.4,
+          "presence": 23.9,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 76450,
-          "wr": 47.5,
-          "adjWr": 47.5,
-          "pickRate": 20.9,
-          "banRate": 2.8,
-          "presence": 23.7,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 87177,
+          "matches": 87382,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 23,
@@ -3980,7 +3980,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 132625,
+          "matches": 132977,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 21.6,
@@ -3991,7 +3991,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 199527,
+          "matches": 200041,
           "wr": 47.9,
           "adjWr": 47.9,
           "pickRate": 21.6,
@@ -4002,7 +4002,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 247436,
+          "matches": 248055,
           "wr": 47.7,
           "adjWr": 47.7,
           "pickRate": 20.1,
@@ -4013,7 +4013,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 271665,
+          "matches": 272169,
           "wr": 46.2,
           "adjWr": 46.2,
           "pickRate": 17.6,
@@ -4024,7 +4024,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 326564,
+          "matches": 327034,
           "wr": 46.8,
           "adjWr": 46.8,
           "pickRate": 19.2,
@@ -4035,7 +4035,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 378523,
+          "matches": 379012,
           "wr": 47.9,
           "adjWr": 47.9,
           "pickRate": 21.4,
@@ -4046,7 +4046,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 402212,
+          "matches": 402830,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 22.4,
@@ -4057,18 +4057,18 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 408700,
+          "matches": 409638,
           "wr": 48.7,
           "adjWr": 48.7,
-          "pickRate": 24.3,
+          "pickRate": 24.2,
           "banRate": 2.2,
-          "presence": 26.5,
+          "presence": 26.4,
           "partial": false
         },
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 415784,
+          "matches": 417261,
           "wr": 48.9,
           "adjWr": 48.9,
           "pickRate": 24.9,
@@ -4079,34 +4079,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 363835,
+          "matches": 367528,
           "wr": 47,
           "adjWr": 47,
           "pickRate": 21.6,
-          "banRate": 2.5,
-          "presence": 24.1,
+          "banRate": 2.7,
+          "presence": 24.3,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 285819,
-          "wr": 47.1,
-          "adjWr": 47.1,
-          "pickRate": 20.7,
-          "banRate": 2.7,
-          "presence": 23.4,
+          "matches": 312079,
+          "wr": 47,
+          "adjWr": 47,
+          "pickRate": 20.5,
+          "banRate": 2.8,
+          "presence": 23.3,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 53903,
+          "wr": 46.6,
+          "adjWr": 46.6,
+          "pickRate": 20.6,
+          "banRate": 2.9,
+          "presence": 23.5,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -2.2,
-        "wrDelta": -1.1,
-        "presence": 23.4,
-        "previousPresence": 25.6,
-        "wr": 47.1,
-        "matches": 285819,
-        "weeks": 13,
+        "presenceDelta": -2.3,
+        "wrDelta": -1.2,
+        "presence": 23.3,
+        "previousPresence": 25.7,
+        "wr": 47,
+        "matches": 312079,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -4117,25 +4128,25 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 53.2,
             "delta": 3.2,
-            "matches": 169303,
+            "matches": 173118,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 53,
-            "delta": 3,
-            "matches": 60447,
+            "wr": 52.9,
+            "delta": 2.9,
+            "matches": 61891,
             "confidence": "alta"
           },
           {
             "name": "Mina",
             "slug": "mina",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-            "wr": 52.8,
-            "delta": 2.8,
-            "matches": 262660,
+            "wr": 52.7,
+            "delta": 2.7,
+            "matches": 268423,
             "confidence": "alta"
           }
         ],
@@ -4146,7 +4157,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 40.5,
             "delta": -9.5,
-            "matches": 293803,
+            "matches": 300624,
             "confidence": "alta"
           },
           {
@@ -4155,16 +4166,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 41.6,
             "delta": -8.4,
-            "matches": 278679,
+            "matches": 285349,
             "confidence": "alta"
           },
           {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 41.9,
-            "delta": -8.1,
-            "matches": 141918,
+            "wr": 41.8,
+            "delta": -8.2,
+            "matches": 145328,
             "confidence": "alta"
           }
         ]
@@ -4174,7 +4185,7 @@ const deadlockMetaData = {
           "wr": 55.5,
           "delta": 3,
           "expected": 52.5,
-          "matches": 88338,
+          "matches": 90255,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -4182,9 +4193,9 @@ const deadlockMetaData = {
         },
         {
           "wr": 53.4,
-          "delta": 1.9,
+          "delta": 1.8,
           "expected": 51.6,
-          "matches": 110953,
+          "matches": 114012,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -4194,7 +4205,7 @@ const deadlockMetaData = {
           "wr": 53.2,
           "delta": 1.4,
           "expected": 51.8,
-          "matches": 132203,
+          "matches": 135577,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -4216,63 +4227,52 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/infernus_bg.webp",
       "stats": {
         "d7": {
-          "matches": 505338,
-          "wins": 248963,
-          "losses": 256375,
-          "bans": 33659,
-          "decided": 505338,
-          "wr": 49.3,
-          "adjWr": 49.3,
+          "matches": 496203,
+          "wins": 244270,
+          "losses": 251933,
+          "bans": 42107,
+          "decided": 496203,
+          "wr": 49.2,
+          "adjWr": 49.2,
           "pickRate": 36.5,
-          "banRate": 3.4,
-          "presence": 39.9,
+          "banRate": 3.5,
+          "presence": 40,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2474337,
-          "wins": 1209113,
-          "losses": 1265224,
-          "bans": 156467,
-          "decided": 2474337,
+          "matches": 2475007,
+          "wins": 1210717,
+          "losses": 1264290,
+          "bans": 183195,
+          "decided": 2475007,
           "wr": 48.9,
           "adjWr": 48.9,
-          "pickRate": 35.7,
+          "pickRate": 35.8,
           "banRate": 3.1,
-          "presence": 38.8,
+          "presence": 38.9,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 6217117,
-          "wins": 3049058,
-          "losses": 3168059,
-          "bans": 333530,
-          "decided": 6217117,
+          "matches": 6337559,
+          "wins": 3108233,
+          "losses": 3229326,
+          "bans": 372490,
+          "decided": 6337559,
           "wr": 49,
           "adjWr": 49,
-          "pickRate": 37.3,
+          "pickRate": 37.2,
           "banRate": 3.4,
-          "presence": 40.7,
+          "presence": 40.6,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 169044,
-          "wr": 49.5,
-          "adjWr": 49.5,
-          "pickRate": 46.2,
-          "banRate": 4.9,
-          "presence": 51.1,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 172379,
-          "wr": 49.2,
-          "adjWr": 49.2,
+          "matches": 172779,
+          "wr": 49.3,
+          "adjWr": 49.3,
           "pickRate": 45.5,
           "banRate": 4.9,
           "presence": 50.4,
@@ -4281,7 +4281,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 268685,
+          "matches": 269526,
           "wr": 48.9,
           "adjWr": 48.9,
           "pickRate": 43.7,
@@ -4292,7 +4292,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 368597,
+          "matches": 369722,
           "wr": 49.4,
           "adjWr": 49.4,
           "pickRate": 39.9,
@@ -4303,7 +4303,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 457646,
+          "matches": 458958,
           "wr": 49.3,
           "adjWr": 49.3,
           "pickRate": 37.2,
@@ -4314,7 +4314,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 546127,
+          "matches": 547158,
           "wr": 49.4,
           "adjWr": 49.4,
           "pickRate": 35.3,
@@ -4325,7 +4325,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 627306,
+          "matches": 628369,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 36.9,
@@ -4336,7 +4336,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 687968,
+          "matches": 689058,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 38.8,
@@ -4347,18 +4347,18 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 653338,
-          "wr": 48.6,
-          "adjWr": 48.6,
-          "pickRate": 36.4,
+          "matches": 654582,
+          "wr": 48.5,
+          "adjWr": 48.5,
+          "pickRate": 36.5,
           "banRate": 3.2,
-          "presence": 39.6,
+          "presence": 39.7,
           "partial": false
         },
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 587706,
+          "matches": 589351,
           "wr": 48.4,
           "adjWr": 48.4,
           "pickRate": 34.9,
@@ -4369,7 +4369,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 585211,
+          "matches": 587722,
           "wr": 48.7,
           "adjWr": 48.7,
           "pickRate": 35,
@@ -4380,34 +4380,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 615752,
+          "matches": 622796,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 36.6,
-          "banRate": 3.1,
-          "presence": 39.7,
+          "banRate": 3.2,
+          "presence": 39.8,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 505338,
+          "matches": 555913,
           "wr": 49.3,
           "adjWr": 49.3,
-          "pickRate": 36.5,
+          "pickRate": 36.6,
           "banRate": 3.4,
-          "presence": 39.9,
+          "presence": 40,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 95347,
+          "wr": 49.1,
+          "adjWr": 49.1,
+          "pickRate": 36.4,
+          "banRate": 3.6,
+          "presence": 40,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 1.1,
+        "presenceDelta": 1.2,
         "wrDelta": 0.6,
-        "presence": 39.9,
+        "presence": 40,
         "previousPresence": 38.8,
         "wr": 49.3,
-        "matches": 505338,
-        "weeks": 13,
+        "matches": 555913,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -4418,7 +4429,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 54.2,
             "delta": 4.2,
-            "matches": 183308,
+            "matches": 187271,
             "confidence": "alta"
           },
           {
@@ -4427,7 +4438,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
             "wr": 54.2,
             "delta": 4.2,
-            "matches": 134399,
+            "matches": 137572,
             "confidence": "alta"
           },
           {
@@ -4436,7 +4447,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 54,
             "delta": 4,
-            "matches": 145179,
+            "matches": 148720,
             "confidence": "alta"
           }
         ],
@@ -4447,7 +4458,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 42,
             "delta": -8,
-            "matches": 461953,
+            "matches": 472409,
             "confidence": "alta"
           },
           {
@@ -4456,7 +4467,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 43,
             "delta": -7,
-            "matches": 377546,
+            "matches": 385923,
             "confidence": "alta"
           },
           {
@@ -4465,37 +4476,37 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 43.8,
             "delta": -6.2,
-            "matches": 453847,
+            "matches": 466151,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 56.3,
+          "wr": 55.7,
           "delta": 3.1,
-          "expected": 53.2,
-          "matches": 243991,
-          "confidence": "alta",
-          "name": "Graves",
-          "slug": "graves",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
-        },
-        {
-          "wr": 55.6,
-          "delta": 3,
           "expected": 52.7,
-          "matches": 147400,
+          "matches": 150625,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
+          "wr": 56.3,
+          "delta": 3.1,
+          "expected": 53.2,
+          "matches": 249682,
+          "confidence": "alta",
+          "name": "Graves",
+          "slug": "graves",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
+        },
+        {
           "wr": 55,
           "delta": 2.5,
           "expected": 52.5,
-          "matches": 270476,
+          "matches": 277447,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -4517,61 +4528,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/ivy_bg.webp",
       "stats": {
         "d7": {
-          "matches": 270955,
-          "wins": 138207,
-          "losses": 132748,
-          "bans": 8871,
-          "decided": 270955,
-          "wr": 51,
-          "adjWr": 51,
-          "pickRate": 19.6,
+          "matches": 265055,
+          "wins": 135420,
+          "losses": 129635,
+          "bans": 10819,
+          "decided": 265055,
+          "wr": 51.1,
+          "adjWr": 51.1,
+          "pickRate": 19.5,
           "banRate": 0.9,
-          "presence": 20.5,
+          "presence": 20.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1485471,
-          "wins": 764454,
-          "losses": 721017,
-          "bans": 45808,
-          "decided": 1485471,
-          "wr": 51.5,
-          "adjWr": 51.5,
-          "pickRate": 21.4,
+          "matches": 1464802,
+          "wins": 752526,
+          "losses": 712276,
+          "bans": 53889,
+          "decided": 1464802,
+          "wr": 51.4,
+          "adjWr": 51.4,
+          "pickRate": 21.2,
           "banRate": 0.9,
-          "presence": 22.3,
+          "presence": 22.1,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3573733,
-          "wins": 1863826,
-          "losses": 1709907,
-          "bans": 90133,
-          "decided": 3573733,
-          "wr": 52.2,
-          "adjWr": 52.2,
-          "pickRate": 21.4,
+          "matches": 3634007,
+          "wins": 1893982,
+          "losses": 1740025,
+          "bans": 101575,
+          "decided": 3634007,
+          "wr": 52.1,
+          "adjWr": 52.1,
+          "pickRate": 21.3,
           "banRate": 0.9,
-          "presence": 22.3,
+          "presence": 22.2,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 105050,
-          "wr": 53.3,
-          "adjWr": 53.3,
-          "pickRate": 28.7,
-          "banRate": 1.6,
-          "presence": 30.3,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 107716,
+          "matches": 107954,
           "wr": 52.6,
           "adjWr": 52.6,
           "pickRate": 28.5,
@@ -4582,7 +4582,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 168908,
+          "matches": 169411,
           "wr": 53,
           "adjWr": 53,
           "pickRate": 27.5,
@@ -4593,7 +4593,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 205914,
+          "matches": 206445,
           "wr": 52.9,
           "adjWr": 52.9,
           "pickRate": 22.3,
@@ -4604,7 +4604,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 248129,
+          "matches": 248777,
           "wr": 52.9,
           "adjWr": 52.9,
           "pickRate": 20.2,
@@ -4615,7 +4615,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 285540,
+          "matches": 286064,
           "wr": 52.5,
           "adjWr": 52.5,
           "pickRate": 18.5,
@@ -4626,7 +4626,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 312700,
+          "matches": 313176,
           "wr": 52.2,
           "adjWr": 52.2,
           "pickRate": 18.4,
@@ -4637,7 +4637,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 376623,
+          "matches": 377122,
           "wr": 52.9,
           "adjWr": 52.9,
           "pickRate": 21.2,
@@ -4648,7 +4648,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 413391,
+          "matches": 414047,
           "wr": 52.2,
           "adjWr": 52.2,
           "pickRate": 23.1,
@@ -4659,7 +4659,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 385874,
+          "matches": 386777,
           "wr": 52,
           "adjWr": 52,
           "pickRate": 22.9,
@@ -4670,7 +4670,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 365980,
+          "matches": 367345,
           "wr": 51.4,
           "adjWr": 51.4,
           "pickRate": 21.9,
@@ -4681,7 +4681,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 344469,
+          "matches": 348001,
           "wr": 50.9,
           "adjWr": 50.9,
           "pickRate": 20.5,
@@ -4692,23 +4692,34 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 270955,
+          "matches": 296790,
           "wr": 51,
           "adjWr": 51,
-          "pickRate": 19.6,
+          "pickRate": 19.5,
           "banRate": 0.9,
-          "presence": 20.5,
+          "presence": 20.4,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 52557,
+          "wr": 51.3,
+          "adjWr": 51.3,
+          "pickRate": 20.1,
+          "banRate": 0.9,
+          "presence": 21,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -2.5,
+        "presenceDelta": -2.6,
         "wrDelta": -0.6,
-        "presence": 20.5,
+        "presence": 20.4,
         "previousPresence": 23,
         "wr": 51,
-        "matches": 270955,
-        "weeks": 13,
+        "matches": 296790,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -4719,7 +4730,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 58.1,
             "delta": 8.1,
-            "matches": 102612,
+            "matches": 104428,
             "confidence": "alta"
           },
           {
@@ -4728,16 +4739,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 57.5,
             "delta": 7.5,
-            "matches": 83504,
+            "matches": 85235,
             "confidence": "alta"
           },
           {
             "name": "Sinclair",
             "slug": "sinclair",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-            "wr": 57.2,
-            "delta": 7.2,
-            "matches": 78045,
+            "wr": 57.1,
+            "delta": 7.1,
+            "matches": 79525,
             "confidence": "alta"
           }
         ],
@@ -4748,16 +4759,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 45.1,
             "delta": -4.9,
-            "matches": 236054,
+            "matches": 240713,
             "confidence": "alta"
           },
           {
             "name": "Seven",
             "slug": "seven",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-            "wr": 46.5,
-            "delta": -3.5,
-            "matches": 232838,
+            "wr": 46.4,
+            "delta": -3.6,
+            "matches": 238317,
             "confidence": "alta"
           },
           {
@@ -4766,17 +4777,17 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 46.5,
             "delta": -3.5,
-            "matches": 251323,
+            "matches": 257682,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 59.2,
-          "delta": 5,
-          "expected": 54.3,
-          "matches": 33756,
+          "wr": 59.3,
+          "delta": 5.1,
+          "expected": 54.2,
+          "matches": 34297,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -4784,19 +4795,19 @@ const deadlockMetaData = {
         },
         {
           "wr": 59.8,
-          "delta": 5,
-          "expected": 54.8,
-          "matches": 147024,
+          "delta": 5.1,
+          "expected": 54.7,
+          "matches": 150327,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 58,
+          "wr": 57.9,
           "delta": 4.8,
-          "expected": 53.2,
-          "matches": 20996,
+          "expected": 53.1,
+          "matches": 21119,
           "confidence": "alta",
           "name": "Kelvin",
           "slug": "kelvin",
@@ -4818,61 +4829,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/kelvin_bg.webp",
       "stats": {
         "d7": {
-          "matches": 137237,
-          "wins": 67486,
-          "losses": 69751,
-          "bans": 62242,
-          "decided": 137237,
-          "wr": 49.2,
-          "adjWr": 49.2,
-          "pickRate": 9.9,
-          "banRate": 6.2,
-          "presence": 16.1,
+          "matches": 130387,
+          "wins": 64245,
+          "losses": 66142,
+          "bans": 71996,
+          "decided": 130387,
+          "wr": 49.3,
+          "adjWr": 49.3,
+          "pickRate": 9.6,
+          "banRate": 6.1,
+          "presence": 15.7,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1057550,
-          "wins": 569022,
-          "losses": 488528,
-          "bans": 342019,
-          "decided": 1057550,
-          "wr": 53.8,
-          "adjWr": 53.8,
-          "pickRate": 15.3,
-          "banRate": 6.7,
-          "presence": 22,
+          "matches": 1017036,
+          "wins": 543663,
+          "losses": 473373,
+          "bans": 401369,
+          "decided": 1017036,
+          "wr": 53.5,
+          "adjWr": 53.5,
+          "pickRate": 14.7,
+          "banRate": 6.9,
+          "presence": 21.6,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2481475,
-          "wins": 1344343,
-          "losses": 1137132,
-          "bans": 557360,
-          "decided": 2481475,
-          "wr": 54.2,
-          "adjWr": 54.2,
-          "pickRate": 14.9,
-          "banRate": 5.7,
+          "matches": 2508548,
+          "wins": 1357297,
+          "losses": 1151251,
+          "bans": 636968,
+          "decided": 2508548,
+          "wr": 54.1,
+          "adjWr": 54.1,
+          "pickRate": 14.7,
+          "banRate": 5.9,
           "presence": 20.6,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 70454,
-          "wr": 53.7,
-          "adjWr": 53.7,
-          "pickRate": 19.2,
-          "banRate": 4.8,
-          "presence": 24,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 72580,
+          "matches": 72769,
           "wr": 54.4,
           "adjWr": 54.4,
           "pickRate": 19.2,
@@ -4883,7 +4883,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 107990,
+          "matches": 108283,
           "wr": 53.9,
           "adjWr": 53.9,
           "pickRate": 17.6,
@@ -4894,7 +4894,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 132636,
+          "matches": 133013,
           "wr": 53.5,
           "adjWr": 53.5,
           "pickRate": 14.4,
@@ -4905,7 +4905,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 163214,
+          "matches": 163644,
           "wr": 54.2,
           "adjWr": 54.2,
           "pickRate": 13.3,
@@ -4916,7 +4916,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 193668,
+          "matches": 193999,
           "wr": 54,
           "adjWr": 54,
           "pickRate": 12.5,
@@ -4927,7 +4927,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 220315,
+          "matches": 220636,
           "wr": 53.8,
           "adjWr": 53.8,
           "pickRate": 13,
@@ -4938,7 +4938,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 265320,
+          "matches": 265682,
           "wr": 55.4,
           "adjWr": 55.4,
           "pickRate": 15,
@@ -4949,7 +4949,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 298448,
+          "matches": 298953,
           "wr": 55.7,
           "adjWr": 55.7,
           "pickRate": 16.6,
@@ -4960,7 +4960,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 305675,
+          "matches": 306434,
           "wr": 56,
           "adjWr": 56,
           "pickRate": 18.1,
@@ -4971,7 +4971,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 309546,
+          "matches": 310689,
           "wr": 55.7,
           "adjWr": 55.7,
           "pickRate": 18.5,
@@ -4982,34 +4982,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 215638,
+          "matches": 217859,
           "wr": 50.1,
           "adjWr": 50.1,
           "pickRate": 12.8,
-          "banRate": 7.5,
-          "presence": 20.3,
+          "banRate": 7.8,
+          "presence": 20.6,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 137237,
+          "matches": 150282,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 9.9,
-          "banRate": 6.2,
-          "presence": 16.1,
+          "banRate": 6.3,
+          "presence": 16.2,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 24777,
+          "wr": 49.2,
+          "adjWr": 49.2,
+          "pickRate": 9.5,
+          "banRate": 5.7,
+          "presence": 15.2,
+          "partial": true
         }
       ],
       "movement": {
         "presenceDelta": -6.8,
         "wrDelta": -5.2,
-        "presence": 16.1,
+        "presence": 16.2,
         "previousPresence": 23,
         "wr": 49.2,
-        "matches": 137237,
-        "weeks": 13,
+        "matches": 150282,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -5018,27 +5029,27 @@ const deadlockMetaData = {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 60.2,
-            "delta": 10.2,
-            "matches": 93299,
+            "wr": 60.1,
+            "delta": 10.1,
+            "matches": 94308,
             "confidence": "alta"
           },
           {
             "name": "Mina",
             "slug": "mina",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-            "wr": 60,
-            "delta": 10,
-            "matches": 147221,
+            "wr": 59.9,
+            "delta": 9.9,
+            "matches": 149094,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 59.7,
-            "delta": 9.7,
-            "matches": 53774,
+            "wr": 59.5,
+            "delta": 9.5,
+            "matches": 54427,
             "confidence": "alta"
           }
         ],
@@ -5049,55 +5060,55 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 46.9,
             "delta": -3.1,
-            "matches": 168927,
+            "matches": 171288,
             "confidence": "alta"
           },
           {
             "name": "Seven",
             "slug": "seven",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-            "wr": 48,
-            "delta": -2,
-            "matches": 142918,
+            "wr": 47.9,
+            "delta": -2.1,
+            "matches": 145298,
             "confidence": "alta"
           },
           {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 48,
-            "delta": -2,
-            "matches": 139423,
+            "wr": 47.9,
+            "delta": -2.1,
+            "matches": 141197,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 61.8,
+          "wr": 61.7,
           "delta": 6,
-          "expected": 55.8,
-          "matches": 103458,
+          "expected": 55.7,
+          "matches": 104986,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 61,
-          "delta": 5.8,
-          "expected": 55.3,
-          "matches": 22656,
+          "wr": 60.9,
+          "delta": 5.7,
+          "expected": 55.2,
+          "matches": 22813,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
-          "wr": 59.7,
-          "delta": 5.7,
+          "wr": 59.6,
+          "delta": 5.6,
           "expected": 54,
-          "matches": 24225,
+          "matches": 24556,
           "confidence": "alta",
           "name": "Baba",
           "slug": "baba",
@@ -5119,61 +5130,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/geist_bg.webp",
       "stats": {
         "d7": {
-          "matches": 357977,
-          "wins": 187939,
-          "losses": 170038,
-          "bans": 81701,
-          "decided": 357977,
-          "wr": 52.5,
-          "adjWr": 52.5,
-          "pickRate": 25.9,
-          "banRate": 8.2,
-          "presence": 34.1,
+          "matches": 349388,
+          "wins": 183852,
+          "losses": 165536,
+          "bans": 93260,
+          "decided": 349388,
+          "wr": 52.6,
+          "adjWr": 52.6,
+          "pickRate": 25.7,
+          "banRate": 7.9,
+          "presence": 33.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2413173,
-          "wins": 1321846,
-          "losses": 1091327,
-          "bans": 473897,
-          "decided": 2413173,
-          "wr": 54.8,
-          "adjWr": 54.8,
-          "pickRate": 34.8,
-          "banRate": 9.2,
-          "presence": 44,
+          "matches": 2328226,
+          "wins": 1269658,
+          "losses": 1058568,
+          "bans": 557854,
+          "decided": 2328226,
+          "wr": 54.5,
+          "adjWr": 54.5,
+          "pickRate": 33.7,
+          "banRate": 9.5,
+          "presence": 43.2,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 4965670,
-          "wins": 2660482,
-          "losses": 2305188,
-          "bans": 608775,
-          "decided": 4965670,
+          "matches": 5060142,
+          "wins": 2711168,
+          "losses": 2348974,
+          "bans": 712689,
+          "decided": 5060142,
           "wr": 53.6,
           "adjWr": 53.6,
-          "pickRate": 29.8,
-          "banRate": 6.2,
-          "presence": 36,
+          "pickRate": 29.7,
+          "banRate": 6.6,
+          "presence": 36.3,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 105060,
-          "wr": 51.3,
-          "adjWr": 51.3,
-          "pickRate": 28.7,
-          "banRate": 2.1,
-          "presence": 30.8,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 121015,
+          "matches": 121286,
           "wr": 53.1,
           "adjWr": 53.1,
           "pickRate": 32,
@@ -5184,7 +5184,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 188048,
+          "matches": 188653,
           "wr": 51.9,
           "adjWr": 51.9,
           "pickRate": 30.6,
@@ -5195,7 +5195,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 222202,
+          "matches": 222887,
           "wr": 49.3,
           "adjWr": 49.3,
           "pickRate": 24.1,
@@ -5206,7 +5206,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 279068,
+          "matches": 279878,
           "wr": 51.5,
           "adjWr": 51.5,
           "pickRate": 22.7,
@@ -5217,7 +5217,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 343028,
+          "matches": 343682,
           "wr": 51.6,
           "adjWr": 51.6,
           "pickRate": 22.2,
@@ -5228,7 +5228,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 404662,
+          "matches": 405316,
           "wr": 51.5,
           "adjWr": 51.5,
           "pickRate": 23.8,
@@ -5239,7 +5239,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 462892,
+          "matches": 463603,
           "wr": 53.2,
           "adjWr": 53.2,
           "pickRate": 26.1,
@@ -5250,67 +5250,78 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 657353,
+          "matches": 658448,
           "wr": 55.9,
           "adjWr": 55.9,
           "pickRate": 36.7,
-          "banRate": 3.7,
-          "presence": 40.4,
+          "banRate": 3.8,
+          "presence": 40.5,
           "partial": false
         },
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 718136,
+          "matches": 719847,
           "wr": 56.5,
           "adjWr": 56.5,
           "pickRate": 42.6,
-          "banRate": 8.1,
-          "presence": 50.7,
+          "banRate": 8.2,
+          "presence": 50.8,
           "partial": false
         },
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 655165,
+          "matches": 657747,
           "wr": 55.4,
           "adjWr": 55.4,
           "pickRate": 39.2,
-          "banRate": 11.8,
-          "presence": 51,
+          "banRate": 11.9,
+          "presence": 51.1,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 465737,
+          "matches": 470973,
           "wr": 52.3,
           "adjWr": 52.3,
           "pickRate": 27.7,
-          "banRate": 9.9,
-          "presence": 37.6,
+          "banRate": 10.2,
+          "presence": 37.9,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 357977,
+          "matches": 393608,
           "wr": 52.5,
           "adjWr": 52.5,
           "pickRate": 25.9,
           "banRate": 8.2,
           "presence": 34.1,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 66890,
+          "wr": 52.7,
+          "adjWr": 52.7,
+          "pickRate": 25.5,
+          "banRate": 7.2,
+          "presence": 32.7,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -10.8,
+        "presenceDelta": -11,
         "wrDelta": -2.5,
         "presence": 34.1,
-        "previousPresence": 44.9,
+        "previousPresence": 45.1,
         "wr": 52.5,
-        "matches": 357977,
-        "weeks": 13,
+        "matches": 393608,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -5321,7 +5332,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 59.7,
             "delta": 9.7,
-            "matches": 136225,
+            "matches": 139194,
             "confidence": "alta"
           },
           {
@@ -5330,16 +5341,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 59.6,
             "delta": 9.6,
-            "matches": 113372,
+            "matches": 115961,
             "confidence": "alta"
           },
           {
             "name": "Mina",
             "slug": "mina",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-            "wr": 58.7,
-            "delta": 8.7,
-            "matches": 338314,
+            "wr": 58.8,
+            "delta": 8.8,
+            "matches": 345027,
             "confidence": "alta"
           }
         ],
@@ -5350,7 +5361,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 47,
             "delta": -3,
-            "matches": 274875,
+            "matches": 281002,
             "confidence": "alta"
           },
           {
@@ -5359,7 +5370,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 47.2,
             "delta": -2.8,
-            "matches": 330196,
+            "matches": 337522,
             "confidence": "alta"
           },
           {
@@ -5368,7 +5379,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
             "wr": 48.1,
             "delta": -1.9,
-            "matches": 110860,
+            "matches": 112745,
             "confidence": "alta"
           }
         ]
@@ -5378,7 +5389,7 @@ const deadlockMetaData = {
           "wr": 59.5,
           "delta": 5.7,
           "expected": 53.8,
-          "matches": 176460,
+          "matches": 180347,
           "confidence": "alta",
           "name": "Haze",
           "slug": "haze",
@@ -5388,7 +5399,7 @@ const deadlockMetaData = {
           "wr": 59.9,
           "delta": 5.1,
           "expected": 54.8,
-          "matches": 121163,
+          "matches": 124162,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -5398,7 +5409,7 @@ const deadlockMetaData = {
           "wr": 60.5,
           "delta": 5,
           "expected": 55.5,
-          "matches": 234098,
+          "matches": 239407,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -5420,61 +5431,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/lash_bg.webp",
       "stats": {
         "d7": {
-          "matches": 536373,
-          "wins": 279651,
-          "losses": 256722,
-          "bans": 59693,
-          "decided": 536373,
-          "wr": 52.1,
-          "adjWr": 52.1,
-          "pickRate": 38.8,
-          "banRate": 6,
-          "presence": 44.8,
+          "matches": 531054,
+          "wins": 277847,
+          "losses": 253207,
+          "bans": 73460,
+          "decided": 531054,
+          "wr": 52.3,
+          "adjWr": 52.3,
+          "pickRate": 39.1,
+          "banRate": 6.2,
+          "presence": 45.3,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2446899,
-          "wins": 1264788,
-          "losses": 1182111,
-          "bans": 275638,
-          "decided": 2446899,
-          "wr": 51.7,
-          "adjWr": 51.7,
-          "pickRate": 35.3,
-          "banRate": 5.4,
-          "presence": 40.7,
+          "matches": 2470839,
+          "wins": 1279481,
+          "losses": 1191358,
+          "bans": 324003,
+          "decided": 2470839,
+          "wr": 51.8,
+          "adjWr": 51.8,
+          "pickRate": 35.7,
+          "banRate": 5.5,
+          "presence": 41.2,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5675660,
-          "wins": 2910557,
-          "losses": 2765103,
-          "bans": 583138,
-          "decided": 5675660,
+          "matches": 5805345,
+          "wins": 2978927,
+          "losses": 2826418,
+          "bans": 652761,
+          "decided": 5805345,
           "wr": 51.3,
           "adjWr": 51.3,
-          "pickRate": 34,
+          "pickRate": 34.1,
           "banRate": 6,
-          "presence": 40,
+          "presence": 40.1,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 161540,
-          "wr": 51.5,
-          "adjWr": 51.5,
-          "pickRate": 44.1,
-          "banRate": 8.6,
-          "presence": 52.7,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 174772,
+          "matches": 175114,
           "wr": 50.9,
           "adjWr": 50.9,
           "pickRate": 46.2,
@@ -5485,7 +5485,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 272545,
+          "matches": 273286,
           "wr": 50.7,
           "adjWr": 50.7,
           "pickRate": 44.3,
@@ -5496,7 +5496,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 328641,
+          "matches": 329533,
           "wr": 51.2,
           "adjWr": 51.2,
           "pickRate": 35.6,
@@ -5507,7 +5507,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 380398,
+          "matches": 381332,
           "wr": 51.4,
           "adjWr": 51.4,
           "pickRate": 30.9,
@@ -5518,7 +5518,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 453789,
+          "matches": 454476,
           "wr": 50.4,
           "adjWr": 50.4,
           "pickRate": 29.3,
@@ -5529,9 +5529,9 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 504835,
-          "wr": 50.4,
-          "adjWr": 50.4,
+          "matches": 505534,
+          "wr": 50.3,
+          "adjWr": 50.3,
           "pickRate": 29.7,
           "banRate": 7.2,
           "presence": 36.9,
@@ -5540,7 +5540,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 552715,
+          "matches": 553441,
           "wr": 51.2,
           "adjWr": 51.2,
           "pickRate": 31.2,
@@ -5551,7 +5551,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 588560,
+          "matches": 589421,
           "wr": 51.4,
           "adjWr": 51.4,
           "pickRate": 32.8,
@@ -5562,7 +5562,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 561020,
+          "matches": 562349,
           "wr": 51.3,
           "adjWr": 51.3,
           "pickRate": 33.3,
@@ -5573,7 +5573,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 564880,
+          "matches": 566985,
           "wr": 51.5,
           "adjWr": 51.5,
           "pickRate": 33.8,
@@ -5584,34 +5584,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 620114,
+          "matches": 626275,
           "wr": 51.9,
           "adjWr": 51.9,
-          "pickRate": 36.9,
-          "banRate": 5.4,
-          "presence": 42.3,
+          "pickRate": 36.8,
+          "banRate": 5.6,
+          "presence": 42.4,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 536373,
-          "wr": 52.1,
-          "adjWr": 52.1,
-          "pickRate": 38.8,
-          "banRate": 6,
-          "presence": 44.8,
+          "matches": 586576,
+          "wr": 52.2,
+          "adjWr": 52.2,
+          "pickRate": 38.6,
+          "banRate": 6.1,
+          "presence": 44.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 104401,
+          "wr": 52.7,
+          "adjWr": 52.7,
+          "pickRate": 39.9,
+          "banRate": 6.3,
+          "presence": 46.2,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 5.3,
-        "wrDelta": 0.6,
-        "presence": 44.8,
-        "previousPresence": 39.5,
-        "wr": 52.1,
-        "matches": 536373,
-        "weeks": 13,
+        "presenceDelta": 5.2,
+        "wrDelta": 0.7,
+        "presence": 44.7,
+        "previousPresence": 39.6,
+        "wr": 52.2,
+        "matches": 586576,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -5622,16 +5633,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 57.3,
             "delta": 7.3,
-            "matches": 115976,
+            "matches": 119259,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 56.4,
-            "delta": 6.4,
-            "matches": 216763,
+            "wr": 56.5,
+            "delta": 6.5,
+            "matches": 222497,
             "confidence": "alta"
           },
           {
@@ -5640,7 +5651,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
             "wr": 56.1,
             "delta": 6.1,
-            "matches": 126633,
+            "matches": 130089,
             "confidence": "alta"
           }
         ],
@@ -5651,7 +5662,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 44.4,
             "delta": -5.6,
-            "matches": 423446,
+            "matches": 435030,
             "confidence": "alta"
           },
           {
@@ -5660,46 +5671,46 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 44.8,
             "delta": -5.2,
-            "matches": 375552,
+            "matches": 386787,
             "confidence": "alta"
           },
           {
             "name": "Seven",
             "slug": "seven",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-            "wr": 45.6,
-            "delta": -4.4,
-            "matches": 324040,
+            "wr": 45.5,
+            "delta": -4.5,
+            "matches": 334412,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 59.2,
-          "delta": 4.9,
+          "wr": 59.3,
+          "delta": 5,
           "expected": 54.3,
-          "matches": 170845,
+          "matches": 175470,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 57.2,
+          "wr": 57.3,
           "delta": 3.9,
           "expected": 53.4,
-          "matches": 170072,
+          "matches": 175666,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
         },
         {
-          "wr": 57.2,
-          "delta": 3.4,
+          "wr": 57.4,
+          "delta": 3.6,
           "expected": 53.8,
-          "matches": 143904,
+          "matches": 147867,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -5721,61 +5732,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/mcginnis_bg.webp",
       "stats": {
         "d7": {
-          "matches": 227296,
-          "wins": 115709,
-          "losses": 111587,
-          "bans": 81492,
-          "decided": 227296,
-          "wr": 50.9,
-          "adjWr": 50.9,
-          "pickRate": 16.4,
-          "banRate": 8.1,
+          "matches": 219146,
+          "wins": 111349,
+          "losses": 107797,
+          "bans": 100096,
+          "decided": 219146,
+          "wr": 50.8,
+          "adjWr": 50.8,
+          "pickRate": 16.1,
+          "banRate": 8.4,
           "presence": 24.5,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1108480,
-          "wins": 561587,
-          "losses": 546893,
-          "bans": 342525,
-          "decided": 1108480,
+          "matches": 1108077,
+          "wins": 561444,
+          "losses": 546633,
+          "bans": 407639,
+          "decided": 1108077,
           "wr": 50.7,
           "adjWr": 50.7,
           "pickRate": 16,
-          "banRate": 6.7,
-          "presence": 22.7,
+          "banRate": 7,
+          "presence": 23,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2444502,
-          "wins": 1218302,
-          "losses": 1226200,
-          "bans": 633914,
-          "decided": 2444502,
-          "wr": 49.8,
-          "adjWr": 49.8,
+          "matches": 2500597,
+          "wins": 1246910,
+          "losses": 1253687,
+          "bans": 721980,
+          "decided": 2500597,
+          "wr": 49.9,
+          "adjWr": 49.9,
           "pickRate": 14.7,
-          "banRate": 6.5,
-          "presence": 21.2,
+          "banRate": 6.6,
+          "presence": 21.3,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 61910,
-          "wr": 49.4,
-          "adjWr": 49.4,
-          "pickRate": 16.9,
-          "banRate": 9,
-          "presence": 25.9,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 62573,
+          "matches": 62701,
           "wr": 49,
           "adjWr": 49,
           "pickRate": 16.5,
@@ -5786,7 +5786,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 95382,
+          "matches": 95676,
           "wr": 48,
           "adjWr": 48,
           "pickRate": 15.5,
@@ -5797,7 +5797,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 116959,
+          "matches": 117351,
           "wr": 46.7,
           "adjWr": 46.7,
           "pickRate": 12.7,
@@ -5808,7 +5808,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 154389,
+          "matches": 154832,
           "wr": 48.3,
           "adjWr": 48.3,
           "pickRate": 12.6,
@@ -5819,7 +5819,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 184330,
+          "matches": 184733,
           "wr": 48.4,
           "adjWr": 48.4,
           "pickRate": 11.9,
@@ -5830,7 +5830,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 209748,
+          "matches": 210140,
           "wr": 48.6,
           "adjWr": 48.6,
           "pickRate": 12.3,
@@ -5841,7 +5841,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 266325,
+          "matches": 266755,
           "wr": 50.7,
           "adjWr": 50.7,
           "pickRate": 15,
@@ -5852,7 +5852,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 275497,
+          "matches": 276043,
           "wr": 50.9,
           "adjWr": 50.9,
           "pickRate": 15.4,
@@ -5863,7 +5863,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 260687,
+          "matches": 261454,
           "wr": 50.4,
           "adjWr": 50.4,
           "pickRate": 15.5,
@@ -5874,7 +5874,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 264325,
+          "matches": 265551,
           "wr": 50.2,
           "adjWr": 50.2,
           "pickRate": 15.8,
@@ -5885,34 +5885,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 275766,
+          "matches": 279045,
           "wr": 51.1,
           "adjWr": 51.1,
           "pickRate": 16.4,
-          "banRate": 7,
-          "presence": 23.4,
+          "banRate": 7.1,
+          "presence": 23.5,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 227296,
+          "matches": 250075,
           "wr": 50.9,
           "adjWr": 50.9,
-          "pickRate": 16.4,
-          "banRate": 8.1,
-          "presence": 24.5,
+          "pickRate": 16.5,
+          "banRate": 8.2,
+          "presence": 24.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 41693,
+          "wr": 50.9,
+          "adjWr": 50.8,
+          "pickRate": 15.9,
+          "banRate": 8.8,
+          "presence": 24.7,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 2.5,
+        "presenceDelta": 2.7,
         "wrDelta": 0.3,
-        "presence": 24.5,
+        "presence": 24.7,
         "previousPresence": 22,
         "wr": 50.9,
-        "matches": 227296,
-        "weeks": 13,
+        "matches": 250075,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -5921,9 +5932,9 @@ const deadlockMetaData = {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 56.6,
-            "delta": 6.6,
-            "matches": 57812,
+            "wr": 56.7,
+            "delta": 6.7,
+            "matches": 59460,
             "confidence": "alta"
           },
           {
@@ -5932,16 +5943,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 56.3,
             "delta": 6.3,
-            "matches": 56431,
+            "matches": 57937,
             "confidence": "alta"
           },
           {
             "name": "Sinclair",
             "slug": "sinclair",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-            "wr": 56,
-            "delta": 6,
-            "matches": 46599,
+            "wr": 55.9,
+            "delta": 5.9,
+            "matches": 47979,
             "confidence": "alta"
           }
         ],
@@ -5952,7 +5963,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 42.7,
             "delta": -7.3,
-            "matches": 175735,
+            "matches": 180478,
+            "confidence": "alta"
+          },
+          {
+            "name": "Seven",
+            "slug": "seven",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
+            "wr": 42.9,
+            "delta": -7.1,
+            "matches": 171808,
             "confidence": "alta"
           },
           {
@@ -5961,26 +5981,17 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 42.9,
             "delta": -7.1,
-            "matches": 196592,
-            "confidence": "alta"
-          },
-          {
-            "name": "Seven",
-            "slug": "seven",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-            "wr": 43,
-            "delta": -7,
-            "matches": 166666,
+            "matches": 202539,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 59.1,
+          "wr": 59.2,
           "delta": 5.6,
           "expected": 53.6,
-          "matches": 7670,
+          "matches": 7832,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -5988,19 +5999,19 @@ const deadlockMetaData = {
         },
         {
           "wr": 57.1,
-          "delta": 4.1,
+          "delta": 4,
           "expected": 53.1,
-          "matches": 40611,
+          "matches": 41548,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
-          "wr": 54.3,
+          "wr": 54.4,
           "delta": 3.5,
-          "expected": 50.8,
-          "matches": 31401,
+          "expected": 50.9,
+          "matches": 32168,
           "confidence": "alta",
           "name": "Dynamo",
           "slug": "dynamo",
@@ -6022,61 +6033,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/mina_bg.webp",
       "stats": {
         "d7": {
-          "matches": 488488,
-          "wins": 217886,
-          "losses": 270602,
-          "bans": 22278,
-          "decided": 488488,
-          "wr": 44.6,
-          "adjWr": 44.6,
-          "pickRate": 35.3,
+          "matches": 473174,
+          "wins": 211517,
+          "losses": 261657,
+          "bans": 26634,
+          "decided": 473174,
+          "wr": 44.7,
+          "adjWr": 44.7,
+          "pickRate": 34.8,
           "banRate": 2.2,
-          "presence": 37.5,
+          "presence": 37,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2555227,
-          "wins": 1141368,
-          "losses": 1413859,
-          "bans": 116587,
-          "decided": 2555227,
+          "matches": 2532609,
+          "wins": 1131647,
+          "losses": 1400962,
+          "bans": 133526,
+          "decided": 2532609,
           "wr": 44.7,
           "adjWr": 44.7,
-          "pickRate": 36.9,
+          "pickRate": 36.6,
           "banRate": 2.3,
-          "presence": 39.2,
+          "presence": 38.9,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 6424772,
-          "wins": 2893207,
-          "losses": 3531565,
-          "bans": 270774,
-          "decided": 6424772,
+          "matches": 6545271,
+          "wins": 2947164,
+          "losses": 3598107,
+          "bans": 297488,
+          "decided": 6545271,
           "wr": 45,
           "adjWr": 45,
-          "pickRate": 38.5,
-          "banRate": 2.8,
-          "presence": 41.3,
+          "pickRate": 38.4,
+          "banRate": 2.7,
+          "presence": 41.1,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 146904,
-          "wr": 45.2,
-          "adjWr": 45.2,
-          "pickRate": 40.1,
-          "banRate": 3.1,
-          "presence": 43.2,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 150117,
+          "matches": 150476,
           "wr": 45.8,
           "adjWr": 45.8,
           "pickRate": 39.7,
@@ -6087,7 +6087,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 267962,
+          "matches": 268773,
           "wr": 46.2,
           "adjWr": 46.2,
           "pickRate": 43.6,
@@ -6098,7 +6098,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 405462,
+          "matches": 406695,
           "wr": 46.9,
           "adjWr": 46.9,
           "pickRate": 43.9,
@@ -6109,7 +6109,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 511898,
+          "matches": 513413,
           "wr": 46.2,
           "adjWr": 46.2,
           "pickRate": 41.6,
@@ -6120,7 +6120,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 617949,
+          "matches": 619198,
           "wr": 44.5,
           "adjWr": 44.5,
           "pickRate": 39.9,
@@ -6131,7 +6131,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 638328,
+          "matches": 639433,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 37.5,
@@ -6142,7 +6142,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 669442,
+          "matches": 670532,
           "wr": 44.7,
           "adjWr": 44.7,
           "pickRate": 37.8,
@@ -6153,7 +6153,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 682475,
+          "matches": 683738,
           "wr": 44.6,
           "adjWr": 44.6,
           "pickRate": 38.1,
@@ -6164,7 +6164,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 642263,
+          "matches": 644005,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 38.1,
@@ -6175,7 +6175,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 615941,
+          "matches": 618583,
           "wr": 44.9,
           "adjWr": 44.9,
           "pickRate": 36.9,
@@ -6186,34 +6186,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 612150,
-          "wr": 44.4,
-          "adjWr": 44.4,
+          "matches": 619014,
+          "wr": 44.5,
+          "adjWr": 44.5,
           "pickRate": 36.4,
-          "banRate": 2.2,
-          "presence": 38.6,
+          "banRate": 2.3,
+          "presence": 38.7,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 488488,
+          "matches": 536860,
           "wr": 44.6,
           "adjWr": 44.6,
           "pickRate": 35.3,
-          "banRate": 2.2,
-          "presence": 37.5,
+          "banRate": 2.3,
+          "presence": 37.6,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 90764,
+          "wr": 44.8,
+          "adjWr": 44.8,
+          "pickRate": 34.7,
+          "banRate": 2.3,
+          "presence": 37,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -2.2,
+        "presenceDelta": -2.1,
         "wrDelta": -0.1,
-        "presence": 37.5,
-        "previousPresence": 39.7,
+        "presence": 37.6,
+        "previousPresence": 39.8,
         "wr": 44.6,
-        "matches": 488488,
-        "weeks": 13,
+        "matches": 536860,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -6224,16 +6235,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 51.4,
             "delta": 1.4,
-            "matches": 138636,
+            "matches": 141893,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 51.1,
-            "delta": 1.1,
-            "matches": 256722,
+            "wr": 51,
+            "delta": 1,
+            "matches": 262168,
             "confidence": "alta"
           }
         ],
@@ -6244,7 +6255,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 37.8,
             "delta": -12.2,
-            "matches": 536665,
+            "matches": 548891,
             "confidence": "alta"
           },
           {
@@ -6253,7 +6264,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 38.2,
             "delta": -11.8,
-            "matches": 430341,
+            "matches": 440570,
             "confidence": "alta"
           },
           {
@@ -6262,17 +6273,17 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 38.5,
             "delta": -11.5,
-            "matches": 292336,
+            "matches": 298610,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 52.8,
+          "wr": 52.7,
           "delta": 1.6,
           "expected": 51.2,
-          "matches": 212690,
+          "matches": 217267,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -6282,17 +6293,17 @@ const deadlockMetaData = {
           "wr": 51.4,
           "delta": 0.8,
           "expected": 50.7,
-          "matches": 215660,
+          "matches": 220556,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
-          "wr": 50.1,
-          "delta": 0.7,
+          "wr": 50,
+          "delta": 0.6,
           "expected": 49.4,
-          "matches": 67875,
+          "matches": 69008,
           "confidence": "alta",
           "name": "Baba",
           "slug": "baba",
@@ -6314,37 +6325,37 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/mirage_bg.webp",
       "stats": {
         "d7": {
-          "matches": 182386,
-          "wins": 81871,
-          "losses": 100515,
-          "bans": 8259,
-          "decided": 182386,
-          "wr": 44.9,
-          "adjWr": 44.9,
-          "pickRate": 13.2,
-          "banRate": 0.8,
-          "presence": 14,
+          "matches": 182993,
+          "wins": 81738,
+          "losses": 101255,
+          "bans": 10106,
+          "decided": 182993,
+          "wr": 44.7,
+          "adjWr": 44.7,
+          "pickRate": 13.5,
+          "banRate": 0.9,
+          "presence": 14.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 851160,
-          "wins": 373890,
-          "losses": 477270,
-          "bans": 39623,
-          "decided": 851160,
-          "wr": 43.9,
-          "adjWr": 43.9,
-          "pickRate": 12.3,
+          "matches": 861700,
+          "wins": 379478,
+          "losses": 482222,
+          "bans": 45593,
+          "decided": 861700,
+          "wr": 44,
+          "adjWr": 44,
+          "pickRate": 12.5,
           "banRate": 0.8,
-          "presence": 13.1,
+          "presence": 13.3,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2072192,
-          "wins": 914094,
-          "losses": 1158098,
-          "bans": 94438,
-          "decided": 2072192,
+          "matches": 2118119,
+          "wins": 934741,
+          "losses": 1183378,
+          "bans": 103652,
+          "decided": 2118119,
           "wr": 44.1,
           "adjWr": 44.1,
           "pickRate": 12.4,
@@ -6355,20 +6366,9 @@ const deadlockMetaData = {
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 58532,
-          "wr": 43.9,
-          "adjWr": 43.9,
-          "pickRate": 16,
-          "banRate": 1.8,
-          "presence": 17.8,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 61115,
+          "matches": 61261,
           "wr": 44.2,
           "adjWr": 44.2,
           "pickRate": 16.1,
@@ -6379,7 +6379,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 95382,
+          "matches": 95691,
           "wr": 44.6,
           "adjWr": 44.6,
           "pickRate": 15.5,
@@ -6390,7 +6390,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 123424,
+          "matches": 123786,
           "wr": 44.9,
           "adjWr": 44.9,
           "pickRate": 13.4,
@@ -6401,7 +6401,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 137408,
+          "matches": 137753,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 11.2,
@@ -6412,7 +6412,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 160115,
+          "matches": 160411,
           "wr": 45,
           "adjWr": 45,
           "pickRate": 10.3,
@@ -6423,9 +6423,9 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 190666,
-          "wr": 44.2,
-          "adjWr": 44.2,
+          "matches": 191009,
+          "wr": 44.3,
+          "adjWr": 44.3,
           "pickRate": 11.2,
           "banRate": 1.2,
           "presence": 12.4,
@@ -6434,7 +6434,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 247519,
+          "matches": 247868,
           "wr": 43.7,
           "adjWr": 43.7,
           "pickRate": 14,
@@ -6445,7 +6445,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 213570,
+          "matches": 213881,
           "wr": 43.1,
           "adjWr": 43.1,
           "pickRate": 11.9,
@@ -6456,7 +6456,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 191563,
+          "matches": 192071,
           "wr": 42.8,
           "adjWr": 42.8,
           "pickRate": 11.4,
@@ -6467,7 +6467,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 202639,
+          "matches": 203434,
           "wr": 43.3,
           "adjWr": 43.3,
           "pickRate": 12.1,
@@ -6478,7 +6478,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 217559,
+          "matches": 219907,
           "wr": 45,
           "adjWr": 45,
           "pickRate": 12.9,
@@ -6489,13 +6489,24 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 182386,
+          "matches": 200292,
           "wr": 44.9,
           "adjWr": 44.9,
           "pickRate": 13.2,
           "banRate": 0.8,
           "presence": 14,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 37111,
+          "wr": 44.4,
+          "adjWr": 44.4,
+          "pickRate": 14.2,
+          "banRate": 0.9,
+          "presence": 15.1,
+          "partial": true
         }
       ],
       "movement": {
@@ -6504,8 +6515,8 @@ const deadlockMetaData = {
         "presence": 14,
         "previousPresence": 12.9,
         "wr": 44.9,
-        "matches": 182386,
-        "weeks": 13,
+        "matches": 200292,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -6515,9 +6526,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 36.6,
-            "delta": -13.4,
-            "matches": 142030,
+            "wr": 36.7,
+            "delta": -13.3,
+            "matches": 145758,
             "confidence": "alta"
           },
           {
@@ -6526,7 +6537,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 37.8,
             "delta": -12.2,
-            "matches": 122314,
+            "matches": 125635,
             "confidence": "alta"
           },
           {
@@ -6535,7 +6546,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 38.3,
             "delta": -11.7,
-            "matches": 139052,
+            "matches": 143282,
             "confidence": "alta"
           }
         ]
@@ -6545,7 +6556,7 @@ const deadlockMetaData = {
           "wr": 51.7,
           "delta": 1.5,
           "expected": 50.2,
-          "matches": 49749,
+          "matches": 50985,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -6555,17 +6566,17 @@ const deadlockMetaData = {
           "wr": 52,
           "delta": 1.3,
           "expected": 50.7,
-          "matches": 81810,
+          "matches": 84013,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 50.2,
-          "delta": 0.2,
+          "wr": 50.3,
+          "delta": 0.3,
           "expected": 50,
-          "matches": 94497,
+          "matches": 97248,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -6587,61 +6598,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/krill_bg.webp",
       "stats": {
         "d7": {
-          "matches": 214965,
-          "wins": 104772,
-          "losses": 110193,
-          "bans": 32522,
-          "decided": 214965,
-          "wr": 48.7,
-          "adjWr": 48.7,
-          "pickRate": 15.5,
-          "banRate": 3.2,
-          "presence": 18.7,
+          "matches": 212584,
+          "wins": 103643,
+          "losses": 108941,
+          "bans": 38635,
+          "decided": 212584,
+          "wr": 48.8,
+          "adjWr": 48.8,
+          "pickRate": 15.7,
+          "banRate": 3.3,
+          "presence": 19,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1067200,
-          "wins": 516502,
-          "losses": 550698,
-          "bans": 181205,
-          "decided": 1067200,
-          "wr": 48.4,
-          "adjWr": 48.4,
-          "pickRate": 15.4,
+          "matches": 1069673,
+          "wins": 518431,
+          "losses": 551242,
+          "bans": 201974,
+          "decided": 1069673,
+          "wr": 48.5,
+          "adjWr": 48.5,
+          "pickRate": 15.5,
           "banRate": 3.5,
-          "presence": 18.9,
+          "presence": 19,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3025347,
-          "wins": 1490762,
-          "losses": 1534585,
-          "bans": 506133,
-          "decided": 3025347,
-          "wr": 49.3,
-          "adjWr": 49.3,
-          "pickRate": 18.1,
-          "banRate": 5.2,
-          "presence": 23.3,
+          "matches": 3065167,
+          "wins": 1509051,
+          "losses": 1556116,
+          "bans": 543790,
+          "decided": 3065167,
+          "wr": 49.2,
+          "adjWr": 49.2,
+          "pickRate": 18,
+          "banRate": 5,
+          "presence": 23,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 119424,
-          "wr": 52.5,
-          "adjWr": 52.5,
-          "pickRate": 32.6,
-          "banRate": 10.4,
-          "presence": 43,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 121095,
+          "matches": 121341,
           "wr": 53.6,
           "adjWr": 53.6,
           "pickRate": 32,
@@ -6652,7 +6652,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 187014,
+          "matches": 187547,
           "wr": 51.3,
           "adjWr": 51.3,
           "pickRate": 30.4,
@@ -6663,7 +6663,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 196771,
+          "matches": 197296,
           "wr": 48.3,
           "adjWr": 48.3,
           "pickRate": 21.3,
@@ -6674,7 +6674,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 231182,
+          "matches": 231714,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 18.8,
@@ -6685,7 +6685,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 282229,
+          "matches": 282683,
           "wr": 51,
           "adjWr": 51,
           "pickRate": 18.2,
@@ -6696,7 +6696,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 356951,
+          "matches": 357460,
           "wr": 50.4,
           "adjWr": 50.4,
           "pickRate": 21,
@@ -6707,7 +6707,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 286082,
+          "matches": 286498,
           "wr": 47,
           "adjWr": 47,
           "pickRate": 16.1,
@@ -6718,29 +6718,29 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 272393,
+          "matches": 272863,
           "wr": 47.7,
           "adjWr": 47.7,
           "pickRate": 15.2,
-          "banRate": 4.7,
-          "presence": 19.9,
+          "banRate": 4.6,
+          "presence": 19.8,
           "partial": false
         },
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 255400,
+          "matches": 256038,
           "wr": 47.9,
           "adjWr": 47.9,
           "pickRate": 15.2,
-          "banRate": 3.8,
-          "presence": 19,
+          "banRate": 3.9,
+          "presence": 19.1,
           "partial": false
         },
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 262669,
+          "matches": 263694,
           "wr": 48.5,
           "adjWr": 48.5,
           "pickRate": 15.7,
@@ -6751,7 +6751,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 259272,
+          "matches": 262074,
           "wr": 48.7,
           "adjWr": 48.7,
           "pickRate": 15.4,
@@ -6762,23 +6762,34 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 214965,
-          "wr": 48.7,
-          "adjWr": 48.7,
+          "matches": 236146,
+          "wr": 48.8,
+          "adjWr": 48.8,
           "pickRate": 15.5,
           "banRate": 3.3,
           "presence": 18.8,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 41757,
+          "wr": 48.5,
+          "adjWr": 48.5,
+          "pickRate": 15.9,
+          "banRate": 3.3,
+          "presence": 19.2,
+          "partial": true
         }
       ],
       "movement": {
         "presenceDelta": -0.4,
-        "wrDelta": 0.5,
+        "wrDelta": 0.6,
         "presence": 18.8,
         "previousPresence": 19.2,
-        "wr": 48.7,
-        "matches": 214965,
-        "weeks": 13,
+        "wr": 48.8,
+        "matches": 236146,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -6789,25 +6800,25 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 55.7,
             "delta": 5.7,
-            "matches": 93263,
+            "matches": 94581,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 55,
-            "delta": 5,
-            "matches": 60332,
+            "wr": 54.9,
+            "delta": 4.9,
+            "matches": 61508,
             "confidence": "alta"
           },
           {
             "name": "Sinclair",
             "slug": "sinclair",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-            "wr": 54.9,
-            "delta": 4.9,
-            "matches": 63644,
+            "wr": 54.8,
+            "delta": 4.8,
+            "matches": 64565,
             "confidence": "alta"
           }
         ],
@@ -6816,9 +6827,9 @@ const deadlockMetaData = {
             "name": "Seven",
             "slug": "seven",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-            "wr": 43.2,
-            "delta": -6.8,
-            "matches": 178018,
+            "wr": 43.1,
+            "delta": -6.9,
+            "matches": 181901,
             "confidence": "alta"
           },
           {
@@ -6827,16 +6838,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 43.2,
             "delta": -6.8,
-            "matches": 235945,
+            "matches": 240188,
             "confidence": "alta"
           },
           {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 43.6,
-            "delta": -6.4,
-            "matches": 161803,
+            "wr": 43.5,
+            "delta": -6.5,
+            "matches": 164291,
             "confidence": "alta"
           }
         ]
@@ -6844,9 +6855,9 @@ const deadlockMetaData = {
       "synergies": [
         {
           "wr": 56.9,
-          "delta": 4.3,
+          "delta": 4.4,
           "expected": 52.6,
-          "matches": 76264,
+          "matches": 78032,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -6856,17 +6867,17 @@ const deadlockMetaData = {
           "wr": 56.3,
           "delta": 3.5,
           "expected": 52.8,
-          "matches": 60344,
+          "matches": 61224,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
-          "wr": 56.8,
+          "wr": 56.7,
           "delta": 3.5,
           "expected": 53.3,
-          "matches": 91446,
+          "matches": 92944,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -6888,42 +6899,42 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/nurse_bg.webp",
       "stats": {
         "d7": {
-          "matches": 298634,
-          "wins": 152681,
-          "losses": 145953,
-          "bans": 71560,
-          "decided": 298634,
-          "wr": 51.1,
-          "adjWr": 51.1,
-          "pickRate": 21.6,
-          "banRate": 7.2,
-          "presence": 28.8,
+          "matches": 288923,
+          "wins": 148157,
+          "losses": 140766,
+          "bans": 88177,
+          "decided": 288923,
+          "wr": 51.3,
+          "adjWr": 51.3,
+          "pickRate": 21.3,
+          "banRate": 7.4,
+          "presence": 28.7,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1578588,
-          "wins": 809455,
-          "losses": 769133,
-          "bans": 354007,
-          "decided": 1578588,
+          "matches": 1559538,
+          "wins": 800012,
+          "losses": 759526,
+          "bans": 413277,
+          "decided": 1559538,
           "wr": 51.3,
           "adjWr": 51.3,
-          "pickRate": 22.8,
-          "banRate": 6.9,
+          "pickRate": 22.6,
+          "banRate": 7.1,
           "presence": 29.7,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3866072,
-          "wins": 1979346,
-          "losses": 1886726,
-          "bans": 526852,
-          "decided": 3866072,
+          "matches": 3961012,
+          "wins": 2027974,
+          "losses": 1933038,
+          "bans": 614113,
+          "decided": 3961012,
           "wr": 51.2,
           "adjWr": 51.2,
           "pickRate": 23.2,
-          "banRate": 5.4,
-          "presence": 28.6,
+          "banRate": 5.6,
+          "presence": 28.8,
           "confidence": "alta"
         }
       },
@@ -6931,7 +6942,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 689994,
+          "matches": 691051,
           "wr": 51.3,
           "adjWr": 51.3,
           "pickRate": 44.6,
@@ -6942,7 +6953,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 778379,
+          "matches": 779434,
           "wr": 52,
           "adjWr": 52,
           "pickRate": 45.8,
@@ -6953,7 +6964,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 501632,
+          "matches": 502289,
           "wr": 49.9,
           "adjWr": 49.9,
           "pickRate": 28.3,
@@ -6964,7 +6975,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 441703,
+          "matches": 442455,
           "wr": 50.7,
           "adjWr": 50.7,
           "pickRate": 24.6,
@@ -6975,7 +6986,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 399863,
+          "matches": 400876,
           "wr": 51.6,
           "adjWr": 51.6,
           "pickRate": 23.7,
@@ -6986,44 +6997,55 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 383018,
+          "matches": 384486,
           "wr": 51.4,
           "adjWr": 51.4,
           "pickRate": 22.9,
-          "banRate": 6.6,
-          "presence": 29.5,
+          "banRate": 6.7,
+          "presence": 29.6,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 372849,
+          "matches": 376805,
           "wr": 51,
           "adjWr": 51,
           "pickRate": 22.2,
-          "banRate": 6.9,
-          "presence": 29.1,
+          "banRate": 7.2,
+          "presence": 29.4,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 298634,
+          "matches": 327287,
           "wr": 51.1,
           "adjWr": 51.1,
-          "pickRate": 21.6,
-          "banRate": 7.1,
-          "presence": 28.7,
+          "pickRate": 21.5,
+          "banRate": 7.3,
+          "presence": 28.8,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 56329,
+          "wr": 51.3,
+          "adjWr": 51.3,
+          "pickRate": 21.5,
+          "banRate": 7.6,
+          "presence": 29.1,
+          "partial": true
         }
       ],
       "movement": {
         "presenceDelta": -1.6,
         "wrDelta": -0.1,
-        "presence": 28.7,
-        "previousPresence": 30.3,
+        "presence": 28.8,
+        "previousPresence": 30.4,
         "wr": 51.1,
-        "matches": 298634,
+        "matches": 327287,
         "weeks": 8,
         "previousWeeks": 4
       },
@@ -7035,7 +7057,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 57.3,
             "delta": 7.3,
-            "matches": 219619,
+            "matches": 225588,
             "confidence": "alta"
           },
           {
@@ -7044,7 +7066,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 57.2,
             "delta": 7.2,
-            "matches": 73888,
+            "matches": 76220,
             "confidence": "alta"
           },
           {
@@ -7053,7 +7075,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 56.2,
             "delta": 6.2,
-            "matches": 128346,
+            "matches": 132050,
             "confidence": "alta"
           }
         ],
@@ -7064,7 +7086,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 44.7,
             "delta": -5.3,
-            "matches": 281811,
+            "matches": 289616,
             "confidence": "alta"
           },
           {
@@ -7073,7 +7095,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 45.5,
             "delta": -4.5,
-            "matches": 228348,
+            "matches": 234831,
             "confidence": "alta"
           },
           {
@@ -7082,7 +7104,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 45.7,
             "delta": -4.3,
-            "matches": 206097,
+            "matches": 213072,
             "confidence": "alta"
           }
         ]
@@ -7092,31 +7114,31 @@ const deadlockMetaData = {
           "wr": 56.8,
           "delta": 4.3,
           "expected": 52.5,
-          "matches": 52887,
+          "matches": 53808,
           "confidence": "alta",
           "name": "Baba",
           "slug": "baba",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
         },
         {
-          "wr": 56.3,
-          "delta": 3.6,
-          "expected": 52.7,
-          "matches": 17197,
-          "confidence": "alta",
-          "name": "Kelvin",
-          "slug": "kelvin",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
-        },
-        {
           "wr": 57.9,
           "delta": 3.6,
           "expected": 54.3,
-          "matches": 143448,
+          "matches": 147546,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
+        },
+        {
+          "wr": 56.1,
+          "delta": 3.4,
+          "expected": 52.7,
+          "matches": 17463,
+          "confidence": "alta",
+          "name": "Kelvin",
+          "slug": "kelvin",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
         }
       ]
     },
@@ -7134,24 +7156,24 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/patience_bg.webp",
       "stats": {
         "d7": {
-          "matches": 438084,
-          "wins": 247598,
-          "losses": 190486,
-          "bans": 19261,
-          "decided": 438084,
-          "wr": 56.5,
-          "adjWr": 56.5,
-          "pickRate": 31.7,
-          "banRate": 1.9,
-          "presence": 33.6,
+          "matches": 422090,
+          "wins": 238228,
+          "losses": 183862,
+          "bans": 23790,
+          "decided": 422090,
+          "wr": 56.4,
+          "adjWr": 56.4,
+          "pickRate": 31.1,
+          "banRate": 2,
+          "presence": 33.1,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2105586,
-          "wins": 1188592,
-          "losses": 916994,
-          "bans": 87024,
-          "decided": 2105586,
+          "matches": 2104668,
+          "wins": 1187997,
+          "losses": 916671,
+          "bans": 101470,
+          "decided": 2104668,
           "wr": 56.4,
           "adjWr": 56.4,
           "pickRate": 30.4,
@@ -7160,16 +7182,16 @@ const deadlockMetaData = {
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5182343,
-          "wins": 2918155,
-          "losses": 2264188,
-          "bans": 200251,
-          "decided": 5182343,
+          "matches": 5289152,
+          "wins": 2978955,
+          "losses": 2310197,
+          "bans": 221908,
+          "decided": 5289152,
           "wr": 56.3,
           "adjWr": 56.3,
-          "pickRate": 31.1,
-          "banRate": 2.1,
-          "presence": 33.2,
+          "pickRate": 31,
+          "banRate": 2,
+          "presence": 33,
           "confidence": "alta"
         }
       },
@@ -7177,7 +7199,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 149469,
+          "matches": 149804,
           "wr": 55.9,
           "adjWr": 55.9,
           "pickRate": 39.5,
@@ -7188,7 +7210,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 238403,
+          "matches": 239146,
           "wr": 56.7,
           "adjWr": 56.7,
           "pickRate": 38.8,
@@ -7199,7 +7221,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 340409,
+          "matches": 341455,
           "wr": 57,
           "adjWr": 57,
           "pickRate": 36.9,
@@ -7210,7 +7232,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 404578,
+          "matches": 405688,
           "wr": 56.7,
           "adjWr": 56.7,
           "pickRate": 32.9,
@@ -7221,7 +7243,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 450724,
+          "matches": 451577,
           "wr": 55.4,
           "adjWr": 55.4,
           "pickRate": 29.1,
@@ -7232,7 +7254,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 464432,
+          "matches": 465225,
           "wr": 55.4,
           "adjWr": 55.4,
           "pickRate": 27.3,
@@ -7243,7 +7265,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 522685,
+          "matches": 523520,
           "wr": 56.6,
           "adjWr": 56.6,
           "pickRate": 29.5,
@@ -7254,7 +7276,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 545841,
+          "matches": 546791,
           "wr": 56.5,
           "adjWr": 56.5,
           "pickRate": 30.4,
@@ -7265,7 +7287,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 501730,
+          "matches": 503015,
           "wr": 56.3,
           "adjWr": 56.3,
           "pickRate": 29.8,
@@ -7276,7 +7298,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 480396,
+          "matches": 482392,
           "wr": 56.3,
           "adjWr": 56.3,
           "pickRate": 28.8,
@@ -7287,7 +7309,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 531473,
+          "matches": 537474,
           "wr": 56.7,
           "adjWr": 56.7,
           "pickRate": 31.6,
@@ -7298,23 +7320,23 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 438084,
+          "matches": 479687,
           "wr": 56.5,
           "adjWr": 56.5,
-          "pickRate": 31.7,
-          "banRate": 1.9,
+          "pickRate": 31.6,
+          "banRate": 2,
           "presence": 33.6,
           "partial": false
         },
         {
           "week": "2026-12-13",
           "bucket": 1797120000,
-          "matches": 0,
-          "wr": null,
-          "adjWr": null,
-          "pickRate": null,
-          "banRate": 33.3,
-          "presence": 33.3,
+          "matches": 82262,
+          "wr": 56.1,
+          "adjWr": 56.1,
+          "pickRate": 31.4,
+          "banRate": 2,
+          "presence": 33.4,
           "partial": true
         }
       ],
@@ -7324,7 +7346,7 @@ const deadlockMetaData = {
         "presence": 33.6,
         "previousPresence": 31.9,
         "wr": 56.5,
-        "matches": 438084,
+        "matches": 479687,
         "weeks": 12,
         "previousWeeks": 4
       },
@@ -7336,7 +7358,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 62.2,
             "delta": 12.2,
-            "matches": 122314,
+            "matches": 125635,
             "confidence": "alta"
           },
           {
@@ -7345,16 +7367,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 61.5,
             "delta": 11.5,
-            "matches": 292336,
+            "matches": 298610,
             "confidence": "alta"
           },
           {
             "name": "Shiv",
             "slug": "shiv",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-            "wr": 61.4,
-            "delta": 11.4,
-            "matches": 279294,
+            "wr": 61.3,
+            "delta": 11.3,
+            "matches": 289292,
             "confidence": "alta"
           }
         ],
@@ -7365,7 +7387,7 @@ const deadlockMetaData = {
           "wr": 63.9,
           "delta": 7.1,
           "expected": 56.8,
-          "matches": 203085,
+          "matches": 208088,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -7373,23 +7395,23 @@ const deadlockMetaData = {
         },
         {
           "wr": 60,
-          "delta": 6,
+          "delta": 5.9,
           "expected": 54.1,
-          "matches": 34551,
+          "matches": 35276,
           "confidence": "alta",
           "name": "Dynamo",
           "slug": "dynamo",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
         },
         {
-          "wr": 61,
+          "wr": 60.9,
           "delta": 5.8,
-          "expected": 55.3,
-          "matches": 22656,
+          "expected": 55.2,
+          "matches": 236146,
           "confidence": "alta",
-          "name": "Kelvin",
-          "slug": "kelvin",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
+          "name": "Haze",
+          "slug": "haze",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
         }
       ]
     },
@@ -7407,61 +7429,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/paradox_bg.webp",
       "stats": {
         "d7": {
-          "matches": 376719,
-          "wins": 175831,
-          "losses": 200888,
-          "bans": 27871,
-          "decided": 376719,
+          "matches": 363466,
+          "wins": 169810,
+          "losses": 193656,
+          "bans": 33234,
+          "decided": 363466,
           "wr": 46.7,
           "adjWr": 46.7,
-          "pickRate": 27.2,
+          "pickRate": 26.8,
           "banRate": 2.8,
-          "presence": 30,
+          "presence": 29.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2182645,
-          "wins": 1021814,
-          "losses": 1160831,
-          "bans": 148662,
-          "decided": 2182645,
+          "matches": 2136942,
+          "wins": 999372,
+          "losses": 1137570,
+          "bans": 176344,
+          "decided": 2136942,
           "wr": 46.8,
           "adjWr": 46.8,
-          "pickRate": 31.5,
-          "banRate": 2.9,
-          "presence": 34.4,
+          "pickRate": 30.9,
+          "banRate": 3,
+          "presence": 33.9,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 4828638,
-          "wins": 2248216,
-          "losses": 2580422,
-          "bans": 226005,
-          "decided": 4828638,
+          "matches": 4913508,
+          "wins": 2287883,
+          "losses": 2625625,
+          "bans": 262165,
+          "decided": 4913508,
           "wr": 46.6,
           "adjWr": 46.6,
-          "pickRate": 28.9,
-          "banRate": 2.3,
+          "pickRate": 28.8,
+          "banRate": 2.4,
           "presence": 31.2,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 129163,
-          "wr": 46.3,
-          "adjWr": 46.3,
-          "pickRate": 35.3,
-          "banRate": 2.6,
-          "presence": 37.9,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 123010,
+          "matches": 123289,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 32.5,
@@ -7472,18 +7483,18 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 187299,
+          "matches": 187817,
           "wr": 45.8,
           "adjWr": 45.8,
-          "pickRate": 30.5,
+          "pickRate": 30.4,
           "banRate": 2.1,
-          "presence": 32.6,
+          "presence": 32.5,
           "partial": false
         },
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 237847,
+          "matches": 238549,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 25.8,
@@ -7494,7 +7505,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 287747,
+          "matches": 288522,
           "wr": 46.6,
           "adjWr": 46.6,
           "pickRate": 23.4,
@@ -7505,7 +7516,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 361660,
+          "matches": 362347,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 23.4,
@@ -7516,7 +7527,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 415944,
+          "matches": 416612,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 24.5,
@@ -7527,7 +7538,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 500850,
+          "matches": 501575,
           "wr": 46.9,
           "adjWr": 46.9,
           "pickRate": 28.3,
@@ -7538,7 +7549,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 603145,
+          "matches": 604161,
           "wr": 47.1,
           "adjWr": 47.1,
           "pickRate": 33.6,
@@ -7549,18 +7560,18 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 585732,
+          "matches": 587149,
           "wr": 47.2,
           "adjWr": 47.2,
-          "pickRate": 34.8,
+          "pickRate": 34.7,
           "banRate": 2.7,
-          "presence": 37.5,
+          "presence": 37.4,
           "partial": false
         },
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 557519,
+          "matches": 559723,
           "wr": 46.7,
           "adjWr": 46.7,
           "pickRate": 33.4,
@@ -7571,24 +7582,35 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 484453,
+          "matches": 489626,
           "wr": 46.4,
           "adjWr": 46.4,
           "pickRate": 28.8,
-          "banRate": 3.1,
-          "presence": 31.9,
+          "banRate": 3.2,
+          "presence": 32,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 376719,
+          "matches": 412407,
           "wr": 46.7,
           "adjWr": 46.7,
-          "pickRate": 27.2,
-          "banRate": 2.8,
+          "pickRate": 27.1,
+          "banRate": 2.9,
           "presence": 30,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 69733,
+          "wr": 46.6,
+          "adjWr": 46.6,
+          "pickRate": 26.6,
+          "banRate": 2.7,
+          "presence": 29.3,
+          "partial": true
         }
       ],
       "movement": {
@@ -7597,8 +7619,8 @@ const deadlockMetaData = {
         "presence": 30,
         "previousPresence": 35.4,
         "wr": 46.7,
-        "matches": 376719,
-        "weeks": 13,
+        "matches": 412407,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -7609,16 +7631,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 52.7,
             "delta": 2.7,
-            "matches": 80474,
+            "matches": 82199,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 52.1,
-            "delta": 2.1,
-            "matches": 217784,
+            "wr": 52.2,
+            "delta": 2.2,
+            "matches": 222015,
             "confidence": "alta"
           },
           {
@@ -7627,7 +7649,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 51.7,
             "delta": 1.7,
-            "matches": 361128,
+            "matches": 368024,
             "confidence": "alta"
           }
         ],
@@ -7638,7 +7660,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 38.8,
             "delta": -11.2,
-            "matches": 378079,
+            "matches": 385886,
             "confidence": "alta"
           },
           {
@@ -7647,7 +7669,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 40.4,
             "delta": -9.6,
-            "matches": 350607,
+            "matches": 359380,
             "confidence": "alta"
           },
           {
@@ -7656,7 +7678,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 40.4,
             "delta": -9.6,
-            "matches": 213453,
+            "matches": 217937,
             "confidence": "alta"
           }
         ]
@@ -7666,7 +7688,7 @@ const deadlockMetaData = {
           "wr": 54.2,
           "delta": 2.3,
           "expected": 52,
-          "matches": 157517,
+          "matches": 160953,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -7675,18 +7697,18 @@ const deadlockMetaData = {
         {
           "wr": 51.9,
           "delta": 0.9,
-          "expected": 51,
-          "matches": 158289,
+          "expected": 51.1,
+          "matches": 162549,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
         },
         {
-          "wr": 51.3,
-          "delta": 0.9,
+          "wr": 51.1,
+          "delta": 0.8,
           "expected": 50.4,
-          "matches": 71544,
+          "matches": 72278,
           "confidence": "alta",
           "name": "Kelvin",
           "slug": "kelvin",
@@ -7708,37 +7730,37 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/pocket_bg.webp",
       "stats": {
         "d7": {
-          "matches": 281183,
-          "wins": 125127,
-          "losses": 156056,
-          "bans": 10346,
-          "decided": 281183,
-          "wr": 44.5,
-          "adjWr": 44.5,
-          "pickRate": 20.3,
-          "banRate": 1,
-          "presence": 21.3,
+          "matches": 273585,
+          "wins": 121517,
+          "losses": 152068,
+          "bans": 12855,
+          "decided": 273585,
+          "wr": 44.4,
+          "adjWr": 44.4,
+          "pickRate": 20.1,
+          "banRate": 1.1,
+          "presence": 21.2,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1370238,
-          "wins": 608687,
-          "losses": 761551,
-          "bans": 48319,
-          "decided": 1370238,
+          "matches": 1367702,
+          "wins": 607755,
+          "losses": 759947,
+          "bans": 57094,
+          "decided": 1367702,
           "wr": 44.4,
           "adjWr": 44.4,
           "pickRate": 19.8,
-          "banRate": 0.9,
-          "presence": 20.7,
+          "banRate": 1,
+          "presence": 20.8,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3221475,
-          "wins": 1434931,
-          "losses": 1786544,
-          "bans": 104975,
-          "decided": 3221475,
+          "matches": 3285780,
+          "wins": 1463225,
+          "losses": 1822555,
+          "bans": 117503,
+          "decided": 3285780,
           "wr": 44.5,
           "adjWr": 44.5,
           "pickRate": 19.3,
@@ -7751,7 +7773,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 93491,
+          "matches": 93690,
           "wr": 46.2,
           "adjWr": 46.2,
           "pickRate": 24.7,
@@ -7762,7 +7784,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 153816,
+          "matches": 154238,
           "wr": 45.2,
           "adjWr": 45.2,
           "pickRate": 25,
@@ -7773,7 +7795,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 193116,
+          "matches": 193632,
           "wr": 44.5,
           "adjWr": 44.5,
           "pickRate": 20.9,
@@ -7784,7 +7806,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 216150,
+          "matches": 216690,
           "wr": 44.7,
           "adjWr": 44.7,
           "pickRate": 17.6,
@@ -7795,7 +7817,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 249999,
+          "matches": 250452,
           "wr": 44.4,
           "adjWr": 44.4,
           "pickRate": 16.2,
@@ -7806,9 +7828,9 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 279963,
-          "wr": 44.2,
-          "adjWr": 44.2,
+          "matches": 280450,
+          "wr": 44.3,
+          "adjWr": 44.3,
           "pickRate": 16.5,
           "banRate": 1.3,
           "presence": 17.8,
@@ -7817,7 +7839,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 338933,
+          "matches": 339385,
           "wr": 44.4,
           "adjWr": 44.4,
           "pickRate": 19.1,
@@ -7828,7 +7850,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 349816,
+          "matches": 350396,
           "wr": 44.3,
           "adjWr": 44.3,
           "pickRate": 19.5,
@@ -7839,7 +7861,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 333516,
+          "matches": 334307,
           "wr": 44.2,
           "adjWr": 44.2,
           "pickRate": 19.8,
@@ -7850,7 +7872,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 324176,
+          "matches": 325390,
           "wr": 44.4,
           "adjWr": 44.4,
           "pickRate": 19.4,
@@ -7861,7 +7883,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 332431,
+          "matches": 335998,
           "wr": 44.6,
           "adjWr": 44.6,
           "pickRate": 19.8,
@@ -7872,23 +7894,23 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 281183,
+          "matches": 307398,
           "wr": 44.5,
           "adjWr": 44.5,
-          "pickRate": 20.3,
-          "banRate": 1,
+          "pickRate": 20.2,
+          "banRate": 1.1,
           "presence": 21.3,
           "partial": false
         },
         {
           "week": "2026-12-13",
           "bucket": 1797120000,
-          "matches": 0,
-          "wr": null,
-          "adjWr": null,
-          "pickRate": null,
-          "banRate": 33.3,
-          "presence": 33.3,
+          "matches": 52278,
+          "wr": 44.1,
+          "adjWr": 44.1,
+          "pickRate": 20,
+          "banRate": 1.1,
+          "presence": 21.1,
           "partial": true
         }
       ],
@@ -7898,7 +7920,7 @@ const deadlockMetaData = {
         "presence": 21.3,
         "previousPresence": 20.6,
         "wr": 44.5,
-        "matches": 281183,
+        "matches": 307398,
         "weeks": 12,
         "previousWeeks": 4
       },
@@ -7911,7 +7933,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 37.5,
             "delta": -12.5,
-            "matches": 242879,
+            "matches": 248746,
             "confidence": "alta"
           },
           {
@@ -7920,7 +7942,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 38.5,
             "delta": -11.5,
-            "matches": 250537,
+            "matches": 257020,
             "confidence": "alta"
           },
           {
@@ -7929,7 +7951,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 38.7,
             "delta": -11.3,
-            "matches": 124111,
+            "matches": 127157,
             "confidence": "alta"
           }
         ]
@@ -7939,17 +7961,17 @@ const deadlockMetaData = {
           "wr": 51.8,
           "delta": 0.9,
           "expected": 50.9,
-          "matches": 124690,
+          "matches": 127566,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 49.6,
-          "delta": 0.3,
-          "expected": 49.4,
-          "matches": 37677,
+          "wr": 49.5,
+          "delta": 0.2,
+          "expected": 49.3,
+          "matches": 38133,
           "confidence": "alta",
           "name": "Kelvin",
           "slug": "kelvin",
@@ -7959,7 +7981,7 @@ const deadlockMetaData = {
           "wr": 50.1,
           "delta": 0.1,
           "expected": 50,
-          "matches": 92596,
+          "matches": 95301,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -7981,42 +8003,42 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/ratking_bg.webp",
       "stats": {
         "d7": {
-          "matches": 508945,
-          "wins": 284584,
-          "losses": 224361,
-          "bans": 20940,
-          "decided": 508945,
-          "wr": 55.9,
-          "adjWr": 55.9,
-          "pickRate": 36.8,
-          "banRate": 2.1,
-          "presence": 38.9,
+          "matches": 502473,
+          "wins": 281305,
+          "losses": 221168,
+          "bans": 24172,
+          "decided": 502473,
+          "wr": 56,
+          "adjWr": 56,
+          "pickRate": 37,
+          "banRate": 2,
+          "presence": 39,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2620682,
-          "wins": 1444708,
-          "losses": 1175974,
-          "bans": 113468,
-          "decided": 2620682,
-          "wr": 55.1,
-          "adjWr": 55.1,
-          "pickRate": 37.8,
+          "matches": 2606416,
+          "wins": 1439722,
+          "losses": 1166694,
+          "bans": 125812,
+          "decided": 2606416,
+          "wr": 55.2,
+          "adjWr": 55.2,
+          "pickRate": 37.7,
           "banRate": 2.2,
-          "presence": 40,
+          "presence": 39.9,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 7643982,
-          "wins": 4270952,
-          "losses": 3373030,
-          "bans": 173996,
-          "decided": 7643982,
+          "matches": 7818019,
+          "wins": 4368548,
+          "losses": 3449471,
+          "bans": 196692,
+          "decided": 7818019,
           "wr": 55.9,
           "adjWr": 55.9,
-          "pickRate": 45.8,
+          "pickRate": 45.9,
           "banRate": 1.8,
-          "presence": 47.6,
+          "presence": 47.7,
           "confidence": "alta"
         }
       },
@@ -8024,7 +8046,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 157132,
+          "matches": 157593,
           "wr": 60.5,
           "adjWr": 60.5,
           "pickRate": 25.5,
@@ -8035,7 +8057,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 834088,
+          "matches": 836486,
           "wr": 58.1,
           "adjWr": 58.1,
           "pickRate": 90.4,
@@ -8046,18 +8068,18 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 874834,
+          "matches": 877089,
           "wr": 56.9,
           "adjWr": 56.9,
-          "pickRate": 71.2,
+          "pickRate": 71.1,
           "banRate": 0,
-          "presence": 71.2,
+          "presence": 71.1,
           "partial": false
         },
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 881258,
+          "matches": 882816,
           "wr": 56.3,
           "adjWr": 56.3,
           "pickRate": 56.9,
@@ -8068,7 +8090,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 941222,
+          "matches": 942793,
           "wr": 55.6,
           "adjWr": 55.6,
           "pickRate": 55.3,
@@ -8079,7 +8101,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 791925,
+          "matches": 793279,
           "wr": 54.6,
           "adjWr": 54.6,
           "pickRate": 44.7,
@@ -8090,7 +8112,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 744208,
+          "matches": 745693,
           "wr": 54.6,
           "adjWr": 54.6,
           "pickRate": 41.5,
@@ -8101,7 +8123,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 643691,
+          "matches": 645652,
           "wr": 54.3,
           "adjWr": 54.3,
           "pickRate": 38.2,
@@ -8112,44 +8134,55 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 637183,
+          "matches": 640166,
           "wr": 54.9,
           "adjWr": 54.9,
-          "pickRate": 38.1,
+          "pickRate": 38.2,
           "banRate": 2.1,
-          "presence": 40.2,
+          "presence": 40.3,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 629496,
+          "matches": 637246,
           "wr": 55.9,
           "adjWr": 55.9,
-          "pickRate": 37.4,
+          "pickRate": 37.5,
           "banRate": 2.1,
-          "presence": 39.5,
+          "presence": 39.6,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 508945,
+          "matches": 563324,
+          "wr": 56,
+          "adjWr": 56,
+          "pickRate": 37.1,
+          "banRate": 2.1,
+          "presence": 39.2,
+          "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 95882,
           "wr": 55.9,
           "adjWr": 55.9,
-          "pickRate": 36.8,
-          "banRate": 2.1,
-          "presence": 38.9,
-          "partial": false
+          "pickRate": 36.6,
+          "banRate": 2,
+          "presence": 38.6,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -2.2,
-        "wrDelta": 1,
-        "presence": 38.9,
-        "previousPresence": 41.1,
-        "wr": 55.9,
-        "matches": 508945,
+        "presenceDelta": -1.9,
+        "wrDelta": 1.1,
+        "presence": 39.2,
+        "previousPresence": 41.2,
+        "wr": 56,
+        "matches": 563324,
         "weeks": 11,
         "previousWeeks": 4
       },
@@ -8161,7 +8194,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 61.8,
             "delta": 11.8,
-            "matches": 430341,
+            "matches": 440570,
             "confidence": "alta"
           },
           {
@@ -8170,7 +8203,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 61.7,
             "delta": 11.7,
-            "matches": 139052,
+            "matches": 143282,
             "confidence": "alta"
           },
           {
@@ -8179,7 +8212,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 61.5,
             "delta": 11.5,
-            "matches": 250537,
+            "matches": 257020,
             "confidence": "alta"
           }
         ],
@@ -8190,26 +8223,17 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 49.5,
             "delta": -0.5,
-            "matches": 373392,
-            "confidence": "alta"
-          },
-          {
-            "name": "Graves",
-            "slug": "graves",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 49.9,
-            "delta": -0.1,
-            "matches": 549743,
+            "matches": 383222,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 62.1,
-          "delta": 7.3,
+          "wr": 62,
+          "delta": 7.2,
           "expected": 54.9,
-          "matches": 117175,
+          "matches": 120172,
           "confidence": "alta",
           "name": "Victor",
           "slug": "victor",
@@ -8219,21 +8243,21 @@ const deadlockMetaData = {
           "wr": 63.2,
           "delta": 6.6,
           "expected": 56.6,
-          "matches": 355883,
+          "matches": 365444,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 60.2,
-          "delta": 5.2,
-          "expected": 55.1,
-          "matches": 87459,
+          "wr": 59.9,
+          "delta": 5.1,
+          "expected": 54.8,
+          "matches": 124162,
           "confidence": "alta",
-          "name": "Kelvin",
-          "slug": "kelvin",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
+          "name": "Lady Geist",
+          "slug": "lady-geist",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
         }
       ]
     },
@@ -8251,61 +8275,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/familiar_bg.webp",
       "stats": {
         "d7": {
-          "matches": 468103,
-          "wins": 219082,
-          "losses": 249021,
-          "bans": 19437,
-          "decided": 468103,
+          "matches": 466992,
+          "wins": 218497,
+          "losses": 248495,
+          "bans": 23936,
+          "decided": 466992,
           "wr": 46.8,
           "adjWr": 46.8,
-          "pickRate": 33.8,
-          "banRate": 1.9,
-          "presence": 35.7,
+          "pickRate": 34.4,
+          "banRate": 2,
+          "presence": 36.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2225596,
-          "wins": 1026483,
-          "losses": 1199113,
-          "bans": 97322,
-          "decided": 2225596,
-          "wr": 46.1,
-          "adjWr": 46.1,
-          "pickRate": 32.1,
+          "matches": 2241699,
+          "wins": 1035667,
+          "losses": 1206032,
+          "bans": 111640,
+          "decided": 2241699,
+          "wr": 46.2,
+          "adjWr": 46.2,
+          "pickRate": 32.4,
           "banRate": 1.9,
-          "presence": 34,
+          "presence": 34.3,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5571592,
-          "wins": 2559405,
-          "losses": 3012187,
-          "bans": 251133,
-          "decided": 5571592,
+          "matches": 5691042,
+          "wins": 2614614,
+          "losses": 3076428,
+          "bans": 273843,
+          "decided": 5691042,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 33.4,
-          "banRate": 2.6,
-          "presence": 36,
+          "banRate": 2.5,
+          "presence": 35.9,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 149426,
-          "wr": 47.4,
-          "adjWr": 47.4,
-          "pickRate": 40.8,
-          "banRate": 4,
-          "presence": 44.8,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 149849,
+          "matches": 150221,
           "wr": 47.5,
           "adjWr": 47.5,
           "pickRate": 39.6,
@@ -8316,7 +8329,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 274132,
+          "matches": 274997,
           "wr": 46.5,
           "adjWr": 46.5,
           "pickRate": 44.6,
@@ -8327,29 +8340,29 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 363111,
+          "matches": 364271,
           "wr": 46.5,
           "adjWr": 46.5,
-          "pickRate": 39.3,
+          "pickRate": 39.4,
           "banRate": 5,
-          "presence": 44.3,
+          "presence": 44.4,
           "partial": false
         },
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 430892,
+          "matches": 432169,
           "wr": 46.7,
           "adjWr": 46.7,
-          "pickRate": 35,
+          "pickRate": 35.1,
           "banRate": 4.7,
-          "presence": 39.7,
+          "presence": 39.8,
           "partial": false
         },
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 498542,
+          "matches": 499524,
           "wr": 45.1,
           "adjWr": 45.1,
           "pickRate": 32.2,
@@ -8360,7 +8373,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 523678,
+          "matches": 524590,
           "wr": 45,
           "adjWr": 45,
           "pickRate": 30.8,
@@ -8371,7 +8384,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 574071,
+          "matches": 575009,
           "wr": 45.3,
           "adjWr": 45.3,
           "pickRate": 32.4,
@@ -8382,7 +8395,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 564558,
+          "matches": 565618,
           "wr": 45.4,
           "adjWr": 45.4,
           "pickRate": 31.5,
@@ -8393,7 +8406,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 513776,
+          "matches": 515265,
           "wr": 45.4,
           "adjWr": 45.4,
           "pickRate": 30.5,
@@ -8404,7 +8417,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 521706,
+          "matches": 523975,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 31.2,
@@ -8415,7 +8428,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 564453,
+          "matches": 570936,
           "wr": 46.7,
           "adjWr": 46.7,
           "pickRate": 33.6,
@@ -8426,23 +8439,34 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 468103,
+          "matches": 517453,
           "wr": 46.8,
           "adjWr": 46.8,
-          "pickRate": 33.8,
-          "banRate": 1.9,
-          "presence": 35.7,
+          "pickRate": 34.1,
+          "banRate": 2,
+          "presence": 36.1,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 91350,
+          "wr": 47,
+          "adjWr": 47,
+          "pickRate": 34.9,
+          "banRate": 2.1,
+          "presence": 37,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 2,
+        "presenceDelta": 2.4,
         "wrDelta": 1,
-        "presence": 35.7,
+        "presence": 36.1,
         "previousPresence": 33.7,
         "wr": 46.8,
-        "matches": 468103,
-        "weeks": 13,
+        "matches": 517453,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -8453,7 +8477,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 52.4,
             "delta": 2.4,
-            "matches": 109269,
+            "matches": 112337,
+            "confidence": "alta"
+          },
+          {
+            "name": "Pocket",
+            "slug": "pocket",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
+            "wr": 51.5,
+            "delta": 1.5,
+            "matches": 196416,
             "confidence": "alta"
           },
           {
@@ -8462,16 +8495,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 51.5,
             "delta": 1.5,
-            "matches": 350775,
-            "confidence": "alta"
-          },
-          {
-            "name": "Pocket",
-            "slug": "pocket",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 51.4,
-            "delta": 1.4,
-            "matches": 191806,
+            "matches": 358652,
             "confidence": "alta"
           }
         ],
@@ -8482,7 +8506,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 38.7,
             "delta": -11.3,
-            "matches": 439674,
+            "matches": 450891,
             "confidence": "alta"
           },
           {
@@ -8491,7 +8515,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 39.6,
             "delta": -10.4,
-            "matches": 333002,
+            "matches": 342636,
             "confidence": "alta"
           },
           {
@@ -8500,7 +8524,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 40.6,
             "delta": -9.4,
-            "matches": 473456,
+            "matches": 486452,
             "confidence": "alta"
           }
         ]
@@ -8510,7 +8534,7 @@ const deadlockMetaData = {
           "wr": 52.8,
           "delta": 1.7,
           "expected": 51.1,
-          "matches": 36582,
+          "matches": 37331,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -8520,7 +8544,7 @@ const deadlockMetaData = {
           "wr": 52.6,
           "delta": 1.7,
           "expected": 50.9,
-          "matches": 236269,
+          "matches": 243021,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -8530,7 +8554,7 @@ const deadlockMetaData = {
           "wr": 53,
           "delta": 1.4,
           "expected": 51.6,
-          "matches": 224837,
+          "matches": 230554,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -8552,61 +8576,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/seven_bg.webp",
       "stats": {
         "d7": {
-          "matches": 542201,
-          "wins": 305078,
-          "losses": 237123,
-          "bans": 20278,
-          "decided": 542201,
-          "wr": 56.3,
-          "adjWr": 56.3,
-          "pickRate": 39.2,
-          "banRate": 2,
-          "presence": 41.2,
+          "matches": 535693,
+          "wins": 302164,
+          "losses": 233529,
+          "bans": 25663,
+          "decided": 535693,
+          "wr": 56.4,
+          "adjWr": 56.4,
+          "pickRate": 39.5,
+          "banRate": 2.2,
+          "presence": 41.7,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2550375,
-          "wins": 1424522,
-          "losses": 1125853,
-          "bans": 84269,
-          "decided": 2550375,
-          "wr": 55.9,
-          "adjWr": 55.9,
-          "pickRate": 36.8,
-          "banRate": 1.6,
-          "presence": 38.4,
+          "matches": 2565055,
+          "wins": 1435278,
+          "losses": 1129777,
+          "bans": 100657,
+          "decided": 2565055,
+          "wr": 56,
+          "adjWr": 56,
+          "pickRate": 37.1,
+          "banRate": 1.7,
+          "presence": 38.8,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5928857,
-          "wins": 3287362,
-          "losses": 2641495,
-          "bans": 179116,
-          "decided": 5928857,
-          "wr": 55.4,
-          "adjWr": 55.4,
-          "pickRate": 35.5,
-          "banRate": 1.8,
-          "presence": 37.3,
+          "matches": 6073928,
+          "wins": 3370334,
+          "losses": 2703594,
+          "bans": 201870,
+          "decided": 6073928,
+          "wr": 55.5,
+          "adjWr": 55.5,
+          "pickRate": 35.6,
+          "banRate": 1.9,
+          "presence": 37.5,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 129353,
-          "wr": 54.8,
-          "adjWr": 54.8,
-          "pickRate": 35.3,
-          "banRate": 1.8,
-          "presence": 37.1,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 134412,
+          "matches": 134740,
           "wr": 55,
           "adjWr": 55,
           "pickRate": 35.5,
@@ -8617,7 +8630,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 222365,
+          "matches": 223059,
           "wr": 55.2,
           "adjWr": 55.2,
           "pickRate": 36.2,
@@ -8628,7 +8641,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 334942,
+          "matches": 336051,
           "wr": 56,
           "adjWr": 56,
           "pickRate": 36.3,
@@ -8639,7 +8652,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 421367,
+          "matches": 422594,
           "wr": 55.3,
           "adjWr": 55.3,
           "pickRate": 34.3,
@@ -8650,7 +8663,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 534188,
+          "matches": 535259,
           "wr": 54.3,
           "adjWr": 54.3,
           "pickRate": 34.5,
@@ -8661,7 +8674,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 555673,
+          "matches": 556665,
           "wr": 54.6,
           "adjWr": 54.6,
           "pickRate": 32.7,
@@ -8672,7 +8685,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 607684,
+          "matches": 608758,
           "wr": 55.7,
           "adjWr": 55.7,
           "pickRate": 34.3,
@@ -8683,7 +8696,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 641721,
+          "matches": 642998,
           "wr": 55.4,
           "adjWr": 55.4,
           "pickRate": 35.8,
@@ -8694,7 +8707,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 601030,
+          "matches": 602730,
           "wr": 55.3,
           "adjWr": 55.3,
           "pickRate": 35.7,
@@ -8705,7 +8718,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 588104,
+          "matches": 590669,
           "wr": 55.6,
           "adjWr": 55.6,
           "pickRate": 35.2,
@@ -8716,7 +8729,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 637597,
+          "matches": 645007,
           "wr": 56.4,
           "adjWr": 56.4,
           "pickRate": 37.9,
@@ -8727,23 +8740,34 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 542201,
+          "matches": 597139,
           "wr": 56.3,
           "adjWr": 56.3,
-          "pickRate": 39.2,
-          "banRate": 2,
-          "presence": 41.2,
+          "pickRate": 39.3,
+          "banRate": 2.1,
+          "presence": 41.4,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 104291,
+          "wr": 56.7,
+          "adjWr": 56.7,
+          "pickRate": 39.8,
+          "banRate": 2.2,
+          "presence": 42,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 3.5,
+        "presenceDelta": 3.7,
         "wrDelta": 0.6,
-        "presence": 41.2,
+        "presence": 41.4,
         "previousPresence": 37.7,
         "wr": 56.3,
-        "matches": 542201,
-        "weeks": 13,
+        "matches": 597139,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -8752,27 +8776,27 @@ const deadlockMetaData = {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 61.1,
-            "delta": 11.1,
-            "matches": 173200,
+            "wr": 61.2,
+            "delta": 11.2,
+            "matches": 178250,
             "confidence": "alta"
           },
           {
             "name": "Rem",
             "slug": "rem",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
-            "wr": 60.3,
-            "delta": 10.3,
-            "matches": 333002,
+            "wr": 60.4,
+            "delta": 10.4,
+            "matches": 342636,
             "confidence": "alta"
           },
           {
-            "name": "Shiv",
-            "slug": "shiv",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+            "name": "Mirage",
+            "slug": "mirage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 60.3,
             "delta": 10.3,
-            "matches": 290359,
+            "matches": 136481,
             "confidence": "alta"
           }
         ],
@@ -8781,9 +8805,9 @@ const deadlockMetaData = {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 48.9,
-            "delta": -1.1,
-            "matches": 367325,
+            "wr": 49,
+            "delta": -1,
+            "matches": 377698,
             "confidence": "alta"
           },
           {
@@ -8792,7 +8816,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 49.4,
             "delta": -0.6,
-            "matches": 446873,
+            "matches": 459139,
             "confidence": "alta"
           },
           {
@@ -8801,27 +8825,27 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 49.9,
             "delta": -0.1,
-            "matches": 407671,
+            "matches": 419857,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 62.7,
+          "wr": 62.8,
           "delta": 6.4,
           "expected": 56.4,
-          "matches": 242790,
+          "matches": 249895,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 60.7,
+          "wr": 60.8,
           "delta": 6,
-          "expected": 54.7,
-          "matches": 141125,
+          "expected": 54.8,
+          "matches": 144818,
           "confidence": "alta",
           "name": "Haze",
           "slug": "haze",
@@ -8830,8 +8854,8 @@ const deadlockMetaData = {
         {
           "wr": 60,
           "delta": 5.4,
-          "expected": 54.6,
-          "matches": 138905,
+          "expected": 54.7,
+          "matches": 142226,
           "confidence": "alta",
           "name": "Victor",
           "slug": "victor",
@@ -8853,61 +8877,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/shiv_bg.webp",
       "stats": {
         "d7": {
-          "matches": 638606,
-          "wins": 299779,
-          "losses": 338827,
-          "bans": 42744,
-          "decided": 638606,
-          "wr": 46.9,
-          "adjWr": 46.9,
-          "pickRate": 46.2,
-          "banRate": 4.3,
-          "presence": 50.5,
+          "matches": 646877,
+          "wins": 303809,
+          "losses": 343068,
+          "bans": 53500,
+          "decided": 646877,
+          "wr": 47,
+          "adjWr": 47,
+          "pickRate": 47.6,
+          "banRate": 4.5,
+          "presence": 52.1,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2595210,
-          "wins": 1198392,
-          "losses": 1396818,
-          "bans": 174114,
-          "decided": 2595210,
-          "wr": 46.2,
-          "adjWr": 46.2,
-          "pickRate": 37.5,
-          "banRate": 3.4,
-          "presence": 40.9,
+          "matches": 2668866,
+          "wins": 1236207,
+          "losses": 1432659,
+          "bans": 209103,
+          "decided": 2668866,
+          "wr": 46.3,
+          "adjWr": 46.3,
+          "pickRate": 38.6,
+          "banRate": 3.6,
+          "presence": 42.2,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5237173,
-          "wins": 2382505,
-          "losses": 2854668,
-          "bans": 396432,
-          "decided": 5237173,
+          "matches": 5406576,
+          "wins": 2461822,
+          "losses": 2944754,
+          "bans": 444164,
+          "decided": 5406576,
           "wr": 45.5,
           "adjWr": 45.5,
-          "pickRate": 31.4,
+          "pickRate": 31.7,
           "banRate": 4.1,
-          "presence": 35.5,
+          "presence": 35.8,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 133416,
-          "wr": 47.3,
-          "adjWr": 47.3,
-          "pickRate": 36.4,
-          "banRate": 5,
-          "presence": 41.4,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 167789,
+          "matches": 168154,
           "wr": 45.3,
           "adjWr": 45.3,
           "pickRate": 44.3,
@@ -8918,7 +8931,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 188241,
+          "matches": 188747,
           "wr": 44.9,
           "adjWr": 44.9,
           "pickRate": 30.6,
@@ -8929,7 +8942,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 206837,
+          "matches": 207378,
           "wr": 42.9,
           "adjWr": 42.9,
           "pickRate": 22.4,
@@ -8940,7 +8953,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 269852,
+          "matches": 270515,
           "wr": 44.3,
           "adjWr": 44.3,
           "pickRate": 21.9,
@@ -8951,7 +8964,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 349217,
+          "matches": 349731,
           "wr": 45.1,
           "adjWr": 45.1,
           "pickRate": 22.6,
@@ -8962,7 +8975,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 465367,
+          "matches": 465977,
           "wr": 44.9,
           "adjWr": 44.9,
           "pickRate": 27.4,
@@ -8973,7 +8986,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 501073,
+          "matches": 501738,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 28.3,
@@ -8984,7 +8997,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 531444,
+          "matches": 532217,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 29.6,
@@ -8995,7 +9008,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 528341,
+          "matches": 529552,
           "wr": 45,
           "adjWr": 45,
           "pickRate": 31.3,
@@ -9006,7 +9019,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 582911,
+          "matches": 585097,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 34.9,
@@ -9017,24 +9030,35 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 694066,
+          "matches": 700972,
           "wr": 46.9,
           "adjWr": 46.9,
-          "pickRate": 41.3,
-          "banRate": 3.5,
-          "presence": 44.8,
+          "pickRate": 41.2,
+          "banRate": 3.7,
+          "presence": 44.9,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 638606,
+          "matches": 699767,
           "wr": 46.9,
           "adjWr": 46.9,
-          "pickRate": 46.2,
-          "banRate": 4.3,
+          "pickRate": 46.1,
+          "banRate": 4.4,
           "presence": 50.5,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 125255,
+          "wr": 47.1,
+          "adjWr": 47.1,
+          "pickRate": 47.8,
+          "banRate": 4.7,
+          "presence": 52.5,
+          "partial": true
         }
       ],
       "movement": {
@@ -9043,8 +9067,8 @@ const deadlockMetaData = {
         "presence": 50.5,
         "previousPresence": 37.5,
         "wr": 46.9,
-        "matches": 638606,
-        "weeks": 13,
+        "matches": 699767,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -9053,9 +9077,9 @@ const deadlockMetaData = {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 51.3,
-            "delta": 1.3,
-            "matches": 124643,
+            "wr": 51.4,
+            "delta": 1.4,
+            "matches": 129985,
             "confidence": "alta"
           },
           {
@@ -9064,7 +9088,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 51.2,
             "delta": 1.2,
-            "matches": 160597,
+            "matches": 166382,
             "confidence": "alta"
           },
           {
@@ -9073,7 +9097,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
             "wr": 50.6,
             "delta": 0.6,
-            "matches": 112320,
+            "matches": 116445,
             "confidence": "alta"
           }
         ],
@@ -9082,27 +9106,27 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 37.7,
-            "delta": -12.3,
-            "matches": 339753,
+            "wr": 37.8,
+            "delta": -12.2,
+            "matches": 352748,
             "confidence": "alta"
           },
           {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 38.6,
-            "delta": -11.4,
-            "matches": 279294,
+            "wr": 38.7,
+            "delta": -11.3,
+            "matches": 289292,
             "confidence": "alta"
           },
           {
             "name": "Seven",
             "slug": "seven",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-            "wr": 39.7,
-            "delta": -10.3,
-            "matches": 290359,
+            "wr": 39.8,
+            "delta": -10.2,
+            "matches": 303196,
             "confidence": "alta"
           }
         ]
@@ -9112,7 +9136,7 @@ const deadlockMetaData = {
           "wr": 52.7,
           "delta": 2,
           "expected": 50.7,
-          "matches": 88909,
+          "matches": 92503,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -9122,7 +9146,7 @@ const deadlockMetaData = {
           "wr": 52.4,
           "delta": 1.5,
           "expected": 50.9,
-          "matches": 170703,
+          "matches": 177216,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -9132,7 +9156,7 @@ const deadlockMetaData = {
           "wr": 52.4,
           "delta": 1,
           "expected": 51.4,
-          "matches": 200748,
+          "matches": 208495,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -9154,61 +9178,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/werewolf_bg.webp",
       "stats": {
         "d7": {
-          "matches": 457516,
-          "wins": 216929,
-          "losses": 240587,
-          "bans": 33121,
-          "decided": 457516,
+          "matches": 456016,
+          "wins": 216309,
+          "losses": 239707,
+          "bans": 39890,
+          "decided": 456016,
           "wr": 47.4,
           "adjWr": 47.4,
-          "pickRate": 33.1,
-          "banRate": 3.3,
-          "presence": 36.4,
+          "pickRate": 33.6,
+          "banRate": 3.4,
+          "presence": 37,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2177654,
-          "wins": 1019728,
-          "losses": 1157926,
-          "bans": 153057,
-          "decided": 2177654,
-          "wr": 46.8,
-          "adjWr": 46.8,
-          "pickRate": 31.4,
+          "matches": 2190237,
+          "wins": 1027777,
+          "losses": 1162460,
+          "bans": 177395,
+          "decided": 2190237,
+          "wr": 46.9,
+          "adjWr": 46.9,
+          "pickRate": 31.7,
           "banRate": 3,
-          "presence": 34.4,
+          "presence": 34.7,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5264919,
-          "wins": 2439546,
-          "losses": 2825373,
-          "bans": 299604,
-          "decided": 5264919,
-          "wr": 46.3,
-          "adjWr": 46.3,
-          "pickRate": 31.6,
+          "matches": 5396449,
+          "wins": 2502652,
+          "losses": 2893797,
+          "bans": 335492,
+          "decided": 5396449,
+          "wr": 46.4,
+          "adjWr": 46.4,
+          "pickRate": 31.7,
           "banRate": 3.1,
-          "presence": 34.7,
+          "presence": 34.8,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 108448,
-          "wr": 45.7,
-          "adjWr": 45.7,
-          "pickRate": 29.6,
-          "banRate": 2.1,
-          "presence": 31.7,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 122518,
+          "matches": 122820,
           "wr": 47.1,
           "adjWr": 47.1,
           "pickRate": 32.4,
@@ -9219,7 +9232,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 201586,
+          "matches": 202222,
           "wr": 46.5,
           "adjWr": 46.5,
           "pickRate": 32.8,
@@ -9230,7 +9243,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 284107,
+          "matches": 285021,
           "wr": 44.7,
           "adjWr": 44.7,
           "pickRate": 30.8,
@@ -9241,7 +9254,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 380199,
+          "matches": 381371,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 30.9,
@@ -9252,7 +9265,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 461692,
+          "matches": 462706,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 29.8,
@@ -9263,7 +9276,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 544358,
+          "matches": 545351,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 32,
@@ -9274,18 +9287,18 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 594654,
+          "matches": 595640,
           "wr": 46.5,
           "adjWr": 46.5,
-          "pickRate": 33.5,
+          "pickRate": 33.6,
           "banRate": 3,
-          "presence": 36.5,
+          "presence": 36.6,
           "partial": false
         },
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 557532,
+          "matches": 558619,
           "wr": 46.1,
           "adjWr": 46.1,
           "pickRate": 31.1,
@@ -9296,7 +9309,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 508786,
+          "matches": 510324,
           "wr": 46.2,
           "adjWr": 46.2,
           "pickRate": 30.2,
@@ -9307,9 +9320,9 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 518345,
-          "wr": 46.5,
-          "adjWr": 46.5,
+          "matches": 520652,
+          "wr": 46.6,
+          "adjWr": 46.6,
           "pickRate": 31,
           "banRate": 2.8,
           "presence": 33.8,
@@ -9318,34 +9331,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 538559,
-          "wr": 47.4,
-          "adjWr": 47.4,
-          "pickRate": 32,
-          "banRate": 3,
-          "presence": 35,
+          "matches": 544886,
+          "wr": 47.3,
+          "adjWr": 47.3,
+          "pickRate": 32.1,
+          "banRate": 3.1,
+          "presence": 35.2,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 457516,
+          "matches": 504190,
           "wr": 47.4,
           "adjWr": 47.4,
-          "pickRate": 33.1,
+          "pickRate": 33.2,
           "banRate": 3.3,
-          "presence": 36.4,
+          "presence": 36.5,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 88458,
+          "wr": 47.9,
+          "adjWr": 47.9,
+          "pickRate": 33.8,
+          "banRate": 3.4,
+          "presence": 37.2,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 2.4,
-        "wrDelta": 0.8,
-        "presence": 36.4,
-        "previousPresence": 34,
+        "presenceDelta": 2.5,
+        "wrDelta": 0.9,
+        "presence": 36.5,
+        "previousPresence": 34.1,
         "wr": 47.4,
-        "matches": 457516,
-        "weeks": 13,
+        "matches": 504190,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -9356,7 +9380,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 52.5,
             "delta": 2.5,
-            "matches": 108010,
+            "matches": 111554,
             "confidence": "alta"
           },
           {
@@ -9365,16 +9389,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 51.6,
             "delta": 1.6,
-            "matches": 169419,
+            "matches": 174370,
             "confidence": "alta"
           },
           {
             "name": "Mina",
             "slug": "mina",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-            "wr": 51.3,
-            "delta": 1.3,
-            "matches": 364426,
+            "wr": 51.4,
+            "delta": 1.4,
+            "matches": 373526,
             "confidence": "alta"
           }
         ],
@@ -9383,9 +9407,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 37.3,
-            "delta": -12.7,
-            "matches": 378164,
+            "wr": 37.4,
+            "delta": -12.6,
+            "matches": 388943,
             "confidence": "alta"
           },
           {
@@ -9394,7 +9418,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 39.7,
             "delta": -10.3,
-            "matches": 272192,
+            "matches": 279939,
             "confidence": "alta"
           },
           {
@@ -9403,7 +9427,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 40.3,
             "delta": -9.7,
-            "matches": 319014,
+            "matches": 329539,
             "confidence": "alta"
           }
         ]
@@ -9412,8 +9436,8 @@ const deadlockMetaData = {
         {
           "wr": 53.9,
           "delta": 2.6,
-          "expected": 51.3,
-          "matches": 170707,
+          "expected": 51.4,
+          "matches": 175455,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -9422,18 +9446,18 @@ const deadlockMetaData = {
         {
           "wr": 53.4,
           "delta": 2.3,
-          "expected": 51.1,
-          "matches": 172105,
+          "expected": 51.2,
+          "matches": 177041,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
         },
         {
-          "wr": 52.9,
-          "delta": 2.1,
-          "expected": 50.8,
-          "matches": 168504,
+          "wr": 53,
+          "delta": 2,
+          "expected": 51,
+          "matches": 173966,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -9455,39 +9479,39 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/magician_bg.webp",
       "stats": {
         "d7": {
-          "matches": 193737,
-          "wins": 89185,
-          "losses": 104552,
-          "bans": 16465,
-          "decided": 193737,
+          "matches": 185795,
+          "wins": 85382,
+          "losses": 100413,
+          "bans": 19820,
+          "decided": 185795,
           "wr": 46,
           "adjWr": 46,
-          "pickRate": 14,
-          "banRate": 1.6,
-          "presence": 15.6,
+          "pickRate": 13.7,
+          "banRate": 1.7,
+          "presence": 15.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 918319,
-          "wins": 419292,
-          "losses": 499027,
-          "bans": 77549,
-          "decided": 918319,
+          "matches": 929232,
+          "wins": 424861,
+          "losses": 504371,
+          "bans": 90437,
+          "decided": 929232,
           "wr": 45.7,
           "adjWr": 45.7,
-          "pickRate": 13.3,
+          "pickRate": 13.4,
           "banRate": 1.5,
-          "presence": 14.8,
+          "presence": 14.9,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2084881,
-          "wins": 945301,
-          "losses": 1139580,
-          "bans": 207261,
-          "decided": 2084881,
-          "wr": 45.3,
-          "adjWr": 45.3,
+          "matches": 2129231,
+          "wins": 965732,
+          "losses": 1163499,
+          "bans": 226576,
+          "decided": 2129231,
+          "wr": 45.4,
+          "adjWr": 45.4,
           "pickRate": 12.5,
           "banRate": 2.1,
           "presence": 14.6,
@@ -9496,20 +9520,9 @@ const deadlockMetaData = {
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 63619,
-          "wr": 44.3,
-          "adjWr": 44.3,
-          "pickRate": 17.4,
-          "banRate": 2.5,
-          "presence": 19.9,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 69871,
+          "matches": 70022,
           "wr": 43.9,
           "adjWr": 43.9,
           "pickRate": 18.5,
@@ -9520,7 +9533,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 111434,
+          "matches": 111770,
           "wr": 46.3,
           "adjWr": 46.3,
           "pickRate": 18.1,
@@ -9531,7 +9544,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 155010,
+          "matches": 155412,
           "wr": 46.8,
           "adjWr": 46.8,
           "pickRate": 16.8,
@@ -9542,7 +9555,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 125798,
+          "matches": 126178,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 10.2,
@@ -9553,7 +9566,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 147748,
+          "matches": 148052,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 9.5,
@@ -9564,7 +9577,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 171090,
+          "matches": 171390,
           "wr": 44.6,
           "adjWr": 44.6,
           "pickRate": 10.1,
@@ -9575,7 +9588,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 187646,
+          "matches": 187935,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 10.6,
@@ -9586,7 +9599,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 199928,
+          "matches": 200267,
           "wr": 44.8,
           "adjWr": 44.8,
           "pickRate": 11.2,
@@ -9597,7 +9610,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 200628,
+          "matches": 201146,
           "wr": 45,
           "adjWr": 45,
           "pickRate": 11.9,
@@ -9608,7 +9621,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 218377,
+          "matches": 219248,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 13.1,
@@ -9619,34 +9632,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 250449,
+          "matches": 253097,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 14.9,
-          "banRate": 1.5,
-          "presence": 16.4,
+          "banRate": 1.6,
+          "presence": 16.5,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 193737,
+          "matches": 212455,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 14,
-          "banRate": 1.6,
-          "presence": 15.6,
+          "banRate": 1.7,
+          "presence": 15.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 34974,
+          "wr": 46,
+          "adjWr": 46,
+          "pickRate": 13.4,
+          "banRate": 1.7,
+          "presence": 15.1,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 1.3,
+        "presenceDelta": 1.4,
         "wrDelta": 0.6,
-        "presence": 15.6,
+        "presence": 15.7,
         "previousPresence": 14.3,
         "wr": 46,
-        "matches": 193737,
-        "weeks": 13,
+        "matches": 212455,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -9657,7 +9681,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 51.5,
             "delta": 1.5,
-            "matches": 71141,
+            "matches": 72834,
             "confidence": "alta"
           },
           {
@@ -9666,7 +9690,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 50.9,
             "delta": 0.9,
-            "matches": 136798,
+            "matches": 139727,
             "confidence": "alta"
           },
           {
@@ -9675,7 +9699,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 50.5,
             "delta": 0.5,
-            "matches": 44770,
+            "matches": 45916,
             "confidence": "alta"
           }
         ],
@@ -9686,7 +9710,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 39.2,
             "delta": -10.8,
-            "matches": 157168,
+            "matches": 161269,
             "confidence": "alta"
           },
           {
@@ -9695,7 +9719,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 40.5,
             "delta": -9.5,
-            "matches": 116859,
+            "matches": 119677,
             "confidence": "alta"
           },
           {
@@ -9704,7 +9728,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 40.7,
             "delta": -9.3,
-            "matches": 151259,
+            "matches": 155515,
             "confidence": "alta"
           }
         ]
@@ -9713,32 +9737,32 @@ const deadlockMetaData = {
         {
           "wr": 53.8,
           "delta": 2.5,
-          "expected": 51.3,
-          "matches": 60250,
+          "expected": 51.4,
+          "matches": 61653,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 51.8,
-          "delta": 1.2,
-          "expected": 50.6,
-          "matches": 89097,
-          "confidence": "alta",
-          "name": "Rat King",
-          "slug": "rat-king",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
-        },
-        {
           "wr": 51.9,
           "delta": 1.1,
           "expected": 50.8,
-          "matches": 26058,
+          "matches": 26640,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
+        },
+        {
+          "wr": 51.7,
+          "delta": 1.1,
+          "expected": 50.7,
+          "matches": 91782,
+          "confidence": "alta",
+          "name": "Rat King",
+          "slug": "rat-king",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
         }
       ]
     },
@@ -9756,42 +9780,42 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/chessmaster_bg.webp",
       "stats": {
         "d7": {
-          "matches": 178748,
-          "wins": 86549,
-          "losses": 92199,
-          "bans": 72937,
-          "decided": 178748,
+          "matches": 173705,
+          "wins": 84000,
+          "losses": 89705,
+          "bans": 92369,
+          "decided": 173705,
           "wr": 48.4,
           "adjWr": 48.4,
-          "pickRate": 12.9,
-          "banRate": 7.3,
-          "presence": 20.2,
+          "pickRate": 12.8,
+          "banRate": 7.8,
+          "presence": 20.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 873769,
-          "wins": 420872,
-          "losses": 452897,
-          "bans": 264244,
-          "decided": 873769,
+          "matches": 875776,
+          "wins": 422150,
+          "losses": 453626,
+          "bans": 326378,
+          "decided": 875776,
           "wr": 48.2,
           "adjWr": 48.2,
-          "pickRate": 12.6,
-          "banRate": 5.2,
-          "presence": 17.8,
+          "pickRate": 12.7,
+          "banRate": 5.6,
+          "presence": 18.3,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2625902,
-          "wins": 1234098,
-          "losses": 1391804,
-          "bans": 334522,
-          "decided": 2625902,
+          "matches": 2684437,
+          "wins": 1262258,
+          "losses": 1422179,
+          "bans": 411486,
+          "decided": 2684437,
           "wr": 47,
           "adjWr": 47,
-          "pickRate": 15.7,
-          "banRate": 3.4,
-          "presence": 19.1,
+          "pickRate": 15.8,
+          "banRate": 3.8,
+          "presence": 19.6,
           "confidence": "alta"
         }
       },
@@ -9799,7 +9823,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 162297,
+          "matches": 162761,
           "wr": 43.9,
           "adjWr": 43.9,
           "pickRate": 17.6,
@@ -9810,7 +9834,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 610749,
+          "matches": 612252,
           "wr": 46.5,
           "adjWr": 46.5,
           "pickRate": 49.7,
@@ -9821,7 +9845,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 330549,
+          "matches": 331084,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 21.4,
@@ -9832,7 +9856,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 250583,
+          "matches": 250974,
           "wr": 46.2,
           "adjWr": 46.2,
           "pickRate": 14.7,
@@ -9843,7 +9867,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 238119,
+          "matches": 238500,
           "wr": 47.7,
           "adjWr": 47.7,
           "pickRate": 13.4,
@@ -9854,7 +9878,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 220772,
+          "matches": 221175,
           "wr": 47.8,
           "adjWr": 47.8,
           "pickRate": 12.3,
@@ -9865,7 +9889,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 202071,
+          "matches": 202632,
           "wr": 47.8,
           "adjWr": 47.8,
           "pickRate": 12,
@@ -9876,7 +9900,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 209978,
+          "matches": 210839,
           "wr": 48.2,
           "adjWr": 48.2,
           "pickRate": 12.6,
@@ -9887,44 +9911,44 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 222036,
+          "matches": 224501,
           "wr": 48.4,
           "adjWr": 48.4,
           "pickRate": 13.2,
-          "banRate": 5.7,
-          "presence": 18.9,
+          "banRate": 5.8,
+          "presence": 19,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 178748,
+          "matches": 196550,
           "wr": 48.4,
           "adjWr": 48.4,
           "pickRate": 12.9,
-          "banRate": 7.3,
-          "presence": 20.2,
+          "banRate": 7.4,
+          "presence": 20.3,
           "partial": false
         },
         {
           "week": "2026-12-13",
           "bucket": 1797120000,
-          "matches": 0,
-          "wr": null,
-          "adjWr": null,
-          "pickRate": null,
-          "banRate": 33.3,
-          "presence": 33.3,
+          "matches": 33169,
+          "wr": 48.2,
+          "adjWr": 48.2,
+          "pickRate": 12.7,
+          "banRate": 8.5,
+          "presence": 21.2,
           "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 3.2,
+        "presenceDelta": 3.3,
         "wrDelta": 0.3,
-        "presence": 20.2,
+        "presence": 20.3,
         "previousPresence": 17,
         "wr": 48.4,
-        "matches": 178748,
+        "matches": 196550,
         "weeks": 10,
         "previousWeeks": 4
       },
@@ -9936,7 +9960,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 53.3,
             "delta": 3.3,
-            "matches": 82877,
+            "matches": 85174,
             "confidence": "alta"
           },
           {
@@ -9945,7 +9969,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 53.2,
             "delta": 3.2,
-            "matches": 52477,
+            "matches": 53988,
             "confidence": "alta"
           },
           {
@@ -9954,7 +9978,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
             "wr": 52.1,
             "delta": 2.1,
-            "matches": 131402,
+            "matches": 136400,
             "confidence": "alta"
           }
         ],
@@ -9963,9 +9987,9 @@ const deadlockMetaData = {
             "name": "Rat King",
             "slug": "rat-king",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-            "wr": 39.6,
-            "delta": -10.4,
-            "matches": 238816,
+            "wr": 39.7,
+            "delta": -10.3,
+            "matches": 243197,
             "confidence": "alta"
           },
           {
@@ -9974,16 +9998,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 40.4,
             "delta": -9.6,
-            "matches": 190283,
+            "matches": 195231,
             "confidence": "alta"
           },
           {
             "name": "Baba",
             "slug": "baba",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-            "wr": 40.5,
-            "delta": -9.5,
-            "matches": 107391,
+            "wr": 40.6,
+            "delta": -9.4,
+            "matches": 108535,
             "confidence": "alta"
           }
         ]
@@ -9993,7 +10017,7 @@ const deadlockMetaData = {
           "wr": 55.4,
           "delta": 3.3,
           "expected": 52.2,
-          "matches": 91868,
+          "matches": 94242,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -10003,21 +10027,21 @@ const deadlockMetaData = {
           "wr": 51.8,
           "delta": 1.4,
           "expected": 50.4,
-          "matches": 65913,
+          "matches": 66490,
           "confidence": "alta",
           "name": "Baba",
           "slug": "baba",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
         },
         {
-          "wr": 49.3,
+          "wr": 52.1,
           "delta": 0.9,
-          "expected": 48.4,
-          "matches": 30559,
+          "expected": 51.3,
+          "matches": 69243,
           "confidence": "alta",
-          "name": "McGinnis",
-          "slug": "mcginnis",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp"
+          "name": "Seven",
+          "slug": "seven",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
         }
       ]
     },
@@ -10035,61 +10059,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/doorman_bg.webp",
       "stats": {
         "d7": {
-          "matches": 288265,
-          "wins": 131285,
-          "losses": 156980,
-          "bans": 86021,
-          "decided": 288265,
+          "matches": 283327,
+          "wins": 128860,
+          "losses": 154467,
+          "bans": 104317,
+          "decided": 283327,
           "wr": 45.5,
           "adjWr": 45.5,
-          "pickRate": 20.8,
-          "banRate": 8.6,
-          "presence": 29.4,
+          "pickRate": 20.9,
+          "banRate": 8.8,
+          "presence": 29.7,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1373748,
-          "wins": 630856,
-          "losses": 742892,
-          "bans": 427774,
-          "decided": 1373748,
+          "matches": 1380820,
+          "wins": 633754,
+          "losses": 747066,
+          "bans": 493919,
+          "decided": 1380820,
           "wr": 45.9,
           "adjWr": 45.9,
-          "pickRate": 19.8,
-          "banRate": 8.3,
-          "presence": 28.1,
+          "pickRate": 20,
+          "banRate": 8.4,
+          "presence": 28.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3047242,
-          "wins": 1398885,
-          "losses": 1648357,
-          "bans": 953816,
-          "decided": 3047242,
+          "matches": 3121446,
+          "wins": 1432807,
+          "losses": 1688639,
+          "bans": 1053996,
+          "decided": 3121446,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 18.3,
-          "banRate": 9.8,
-          "presence": 28.1,
+          "banRate": 9.7,
+          "presence": 28,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 71015,
-          "wr": 46.2,
-          "adjWr": 46.2,
-          "pickRate": 19.4,
-          "banRate": 19.5,
-          "presence": 38.9,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 72282,
+          "matches": 72426,
           "wr": 45.8,
           "adjWr": 45.8,
           "pickRate": 19.1,
@@ -10100,7 +10113,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 122872,
+          "matches": 123242,
           "wr": 45.3,
           "adjWr": 45.3,
           "pickRate": 20,
@@ -10111,7 +10124,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 185378,
+          "matches": 185937,
           "wr": 46.2,
           "adjWr": 46.2,
           "pickRate": 20.1,
@@ -10122,7 +10135,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 207671,
+          "matches": 208243,
           "wr": 46.6,
           "adjWr": 46.6,
           "pickRate": 16.9,
@@ -10133,7 +10146,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 229387,
+          "matches": 229841,
           "wr": 45.4,
           "adjWr": 45.4,
           "pickRate": 14.8,
@@ -10144,7 +10157,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 253894,
+          "matches": 254346,
           "wr": 45.6,
           "adjWr": 45.6,
           "pickRate": 14.9,
@@ -10155,9 +10168,9 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 303489,
+          "matches": 303952,
           "wr": 46,
-          "adjWr": 46,
+          "adjWr": 46.1,
           "pickRate": 17.1,
           "banRate": 9.5,
           "presence": 26.6,
@@ -10166,7 +10179,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 334294,
+          "matches": 334882,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 18.6,
@@ -10177,9 +10190,9 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 319711,
-          "wr": 46,
-          "adjWr": 46,
+          "matches": 320510,
+          "wr": 45.9,
+          "adjWr": 45.9,
           "pickRate": 19,
           "banRate": 8.4,
           "presence": 27.4,
@@ -10188,45 +10201,56 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 324102,
+          "matches": 325419,
           "wr": 46.1,
           "adjWr": 46.1,
           "pickRate": 19.4,
-          "banRate": 8,
-          "presence": 27.4,
+          "banRate": 8.1,
+          "presence": 27.5,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 346545,
-          "wr": 46,
-          "adjWr": 46,
+          "matches": 350268,
+          "wr": 46.1,
+          "adjWr": 46.1,
           "pickRate": 20.6,
-          "banRate": 8.2,
-          "presence": 28.8,
+          "banRate": 8.4,
+          "presence": 29,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 288265,
-          "wr": 45.5,
-          "adjWr": 45.5,
-          "pickRate": 20.8,
-          "banRate": 8.6,
-          "presence": 29.4,
+          "matches": 317139,
+          "wr": 45.6,
+          "adjWr": 45.6,
+          "pickRate": 20.9,
+          "banRate": 8.7,
+          "presence": 29.6,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 54287,
+          "wr": 45.7,
+          "adjWr": 45.7,
+          "pickRate": 20.7,
+          "banRate": 8.9,
+          "presence": 29.6,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 1.6,
-        "wrDelta": -0.5,
-        "presence": 29.4,
-        "previousPresence": 27.8,
-        "wr": 45.5,
-        "matches": 288265,
-        "weeks": 13,
+        "presenceDelta": 1.8,
+        "wrDelta": -0.4,
+        "presence": 29.6,
+        "previousPresence": 27.9,
+        "wr": 45.6,
+        "matches": 317139,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -10237,25 +10261,25 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 52.1,
             "delta": 2.1,
-            "matches": 59058,
+            "matches": 60998,
             "confidence": "alta"
           },
           {
             "name": "Mina",
             "slug": "mina",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-            "wr": 51.4,
-            "delta": 1.4,
-            "matches": 203616,
+            "wr": 51.5,
+            "delta": 1.5,
+            "matches": 208877,
             "confidence": "alta"
           },
           {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 51.2,
-            "delta": 1.2,
-            "matches": 111471,
+            "wr": 51.3,
+            "delta": 1.3,
+            "matches": 114468,
             "confidence": "alta"
           }
         ],
@@ -10266,7 +10290,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 38.5,
             "delta": -11.5,
-            "matches": 236098,
+            "matches": 242923,
             "confidence": "alta"
           },
           {
@@ -10275,16 +10299,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 39,
             "delta": -11,
-            "matches": 214042,
+            "matches": 220422,
             "confidence": "alta"
           },
           {
-            "name": "Paige",
-            "slug": "paige",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
+            "name": "Seven",
+            "slug": "seven",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 40.7,
             "delta": -9.3,
-            "matches": 145808,
+            "matches": 184029,
             "confidence": "alta"
           }
         ]
@@ -10294,17 +10318,17 @@ const deadlockMetaData = {
           "wr": 54.4,
           "delta": 2.8,
           "expected": 51.6,
-          "matches": 97888,
+          "matches": 100485,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 52.7,
+          "wr": 52.8,
           "delta": 2.1,
           "expected": 50.7,
-          "matches": 96127,
+          "matches": 99130,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -10314,7 +10338,7 @@ const deadlockMetaData = {
           "wr": 51.3,
           "delta": 1.5,
           "expected": 49.8,
-          "matches": 40910,
+          "matches": 41787,
           "confidence": "alta",
           "name": "Baba",
           "slug": "baba",
@@ -10336,61 +10360,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/priest_bg.webp",
       "stats": {
         "d7": {
-          "matches": 580585,
-          "wins": 263438,
-          "losses": 317147,
-          "bans": 10820,
-          "decided": 580585,
-          "wr": 45.4,
-          "adjWr": 45.4,
-          "pickRate": 42,
+          "matches": 574410,
+          "wins": 260056,
+          "losses": 314354,
+          "bans": 13165,
+          "decided": 574410,
+          "wr": 45.3,
+          "adjWr": 45.3,
+          "pickRate": 42.3,
           "banRate": 1.1,
-          "presence": 43.1,
+          "presence": 43.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2888901,
-          "wins": 1318458,
-          "losses": 1570443,
-          "bans": 52429,
-          "decided": 2888901,
+          "matches": 2892526,
+          "wins": 1318908,
+          "losses": 1573618,
+          "bans": 61132,
+          "decided": 2892526,
           "wr": 45.6,
           "adjWr": 45.6,
-          "pickRate": 41.7,
+          "pickRate": 41.8,
           "banRate": 1,
-          "presence": 42.7,
+          "presence": 42.8,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 7002423,
-          "wins": 3240980,
-          "losses": 3761443,
-          "bans": 112104,
-          "decided": 7002423,
+          "matches": 7158611,
+          "wins": 3311928,
+          "losses": 3846683,
+          "bans": 125128,
+          "decided": 7158611,
           "wr": 46.3,
           "adjWr": 46.3,
           "pickRate": 42,
-          "banRate": 1.1,
-          "presence": 43.1,
+          "banRate": 1.2,
+          "presence": 43.2,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 165213,
-          "wr": 45,
-          "adjWr": 45,
-          "pickRate": 45.1,
-          "banRate": 2,
-          "presence": 47.1,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 170032,
+          "matches": 170437,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 44.9,
@@ -10401,7 +10414,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 286832,
+          "matches": 287710,
           "wr": 46.9,
           "adjWr": 46.9,
           "pickRate": 46.6,
@@ -10412,7 +10425,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 399585,
+          "matches": 400803,
           "wr": 47.3,
           "adjWr": 47.3,
           "pickRate": 43.3,
@@ -10423,7 +10436,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 494107,
+          "matches": 495498,
           "wr": 47.5,
           "adjWr": 47.5,
           "pickRate": 40.2,
@@ -10434,7 +10447,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 607237,
+          "matches": 608345,
           "wr": 47.2,
           "adjWr": 47.2,
           "pickRate": 39.2,
@@ -10445,7 +10458,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 702535,
+          "matches": 703695,
           "wr": 46.8,
           "adjWr": 46.8,
           "pickRate": 41.3,
@@ -10456,7 +10469,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 770920,
+          "matches": 772064,
           "wr": 46.3,
           "adjWr": 46.3,
           "pickRate": 43.5,
@@ -10467,7 +10480,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 747374,
+          "matches": 748746,
           "wr": 46.1,
           "adjWr": 46.1,
           "pickRate": 41.7,
@@ -10478,7 +10491,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 683213,
+          "matches": 685113,
           "wr": 45.4,
           "adjWr": 45.4,
           "pickRate": 40.5,
@@ -10489,7 +10502,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 696736,
+          "matches": 699751,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 41.7,
@@ -10500,34 +10513,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 720941,
+          "matches": 728943,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 42.9,
-          "banRate": 1,
-          "presence": 43.9,
+          "banRate": 1.1,
+          "presence": 44,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 580585,
+          "matches": 639003,
           "wr": 45.4,
           "adjWr": 45.4,
-          "pickRate": 42,
+          "pickRate": 42.1,
           "banRate": 1.1,
-          "presence": 43.1,
+          "presence": 43.2,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 112155,
+          "wr": 45.1,
+          "adjWr": 45.1,
+          "pickRate": 42.8,
+          "banRate": 1.1,
+          "presence": 43.9,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 0.4,
+        "presenceDelta": 0.5,
         "wrDelta": -0.4,
-        "presence": 43.1,
-        "previousPresence": 42.7,
+        "presence": 43.2,
+        "previousPresence": 42.8,
         "wr": 45.4,
-        "matches": 580585,
-        "weeks": 13,
+        "matches": 639003,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -10538,7 +10562,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 51.8,
             "delta": 1.8,
-            "matches": 236608,
+            "matches": 242565,
             "confidence": "alta"
           },
           {
@@ -10547,7 +10571,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 51.8,
             "delta": 1.8,
-            "matches": 475181,
+            "matches": 486486,
             "confidence": "alta"
           },
           {
@@ -10556,7 +10580,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 51.6,
             "delta": 1.6,
-            "matches": 147776,
+            "matches": 151892,
             "confidence": "alta"
           }
         ],
@@ -10565,9 +10589,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 39.2,
-            "delta": -10.8,
-            "matches": 532074,
+            "wr": 39.1,
+            "delta": -10.9,
+            "matches": 545979,
             "confidence": "alta"
           },
           {
@@ -10576,7 +10600,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 39.3,
             "delta": -10.7,
-            "matches": 334679,
+            "matches": 343483,
             "confidence": "alta"
           },
           {
@@ -10585,41 +10609,41 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 39.5,
             "delta": -10.5,
-            "matches": 505804,
+            "matches": 520018,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 52.7,
+          "wr": 53.7,
           "delta": 1.9,
-          "expected": 50.8,
-          "matches": 135381,
+          "expected": 51.8,
+          "matches": 280275,
+          "confidence": "alta",
+          "name": "Graves",
+          "slug": "graves",
+          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
+        },
+        {
+          "wr": 52.7,
+          "delta": 1.8,
+          "expected": 50.9,
+          "matches": 139372,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
         },
         {
-          "wr": 53.2,
-          "delta": 1.9,
+          "wr": 53.1,
+          "delta": 1.8,
           "expected": 51.3,
-          "matches": 258747,
+          "matches": 265361,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
-        },
-        {
-          "wr": 53.7,
-          "delta": 1.9,
-          "expected": 51.8,
-          "matches": 273401,
-          "confidence": "alta",
-          "name": "Graves",
-          "slug": "graves",
-          "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         }
       ]
     },
@@ -10637,61 +10661,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/victor_bg.webp",
       "stats": {
         "d7": {
-          "matches": 387880,
-          "wins": 205674,
-          "losses": 182206,
-          "bans": 89759,
-          "decided": 387880,
+          "matches": 380919,
+          "wins": 201833,
+          "losses": 179086,
+          "bans": 105538,
+          "decided": 380919,
           "wr": 53,
           "adjWr": 53,
-          "pickRate": 28,
-          "banRate": 9,
+          "pickRate": 28.1,
+          "banRate": 8.9,
           "presence": 37,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2060879,
-          "wins": 1094896,
-          "losses": 965983,
-          "bans": 472438,
-          "decided": 2060879,
+          "matches": 2043266,
+          "wins": 1085272,
+          "losses": 957994,
+          "bans": 535164,
+          "decided": 2043266,
           "wr": 53.1,
           "adjWr": 53.1,
-          "pickRate": 29.7,
-          "banRate": 9.2,
-          "presence": 38.9,
+          "pickRate": 29.6,
+          "banRate": 9.1,
+          "presence": 38.7,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5136874,
-          "wins": 2764500,
-          "losses": 2372374,
-          "bans": 971916,
-          "decided": 5136874,
+          "matches": 5231541,
+          "wins": 2813635,
+          "losses": 2417906,
+          "bans": 1073032,
+          "decided": 5231541,
           "wr": 53.8,
           "adjWr": 53.8,
-          "pickRate": 30.8,
-          "banRate": 10,
-          "presence": 40.8,
+          "pickRate": 30.7,
+          "banRate": 9.9,
+          "presence": 40.6,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 123845,
-          "wr": 56.3,
-          "adjWr": 56.3,
-          "pickRate": 33.8,
-          "banRate": 10.3,
-          "presence": 44.1,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 123964,
+          "matches": 124245,
           "wr": 56.6,
           "adjWr": 56.6,
           "pickRate": 32.8,
@@ -10702,7 +10715,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 202191,
+          "matches": 202805,
           "wr": 55.5,
           "adjWr": 55.5,
           "pickRate": 32.9,
@@ -10713,7 +10726,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 257218,
+          "matches": 258028,
           "wr": 52.2,
           "adjWr": 52.2,
           "pickRate": 27.9,
@@ -10724,7 +10737,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 356787,
+          "matches": 357775,
           "wr": 54.1,
           "adjWr": 54.1,
           "pickRate": 29,
@@ -10735,7 +10748,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 475786,
+          "matches": 476673,
           "wr": 54.9,
           "adjWr": 54.9,
           "pickRate": 30.7,
@@ -10746,7 +10759,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 569470,
+          "matches": 570409,
           "wr": 54.2,
           "adjWr": 54.2,
           "pickRate": 33.5,
@@ -10757,7 +10770,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 579772,
+          "matches": 580668,
           "wr": 54.1,
           "adjWr": 54.1,
           "pickRate": 32.7,
@@ -10768,8 +10781,8 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 565244,
-          "wr": 53.5,
+          "matches": 566244,
+          "wr": 53.4,
           "adjWr": 53.4,
           "pickRate": 31.5,
           "banRate": 10.1,
@@ -10779,7 +10792,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 522352,
+          "matches": 523784,
           "wr": 53.5,
           "adjWr": 53.5,
           "pickRate": 31,
@@ -10790,7 +10803,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 515532,
+          "matches": 517668,
           "wr": 53.2,
           "adjWr": 53.2,
           "pickRate": 30.9,
@@ -10801,34 +10814,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 477776,
-          "wr": 52.7,
-          "adjWr": 52.7,
+          "matches": 483170,
+          "wr": 52.8,
+          "adjWr": 52.8,
           "pickRate": 28.4,
-          "banRate": 9.1,
-          "presence": 37.5,
+          "banRate": 9.2,
+          "presence": 37.6,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 387880,
+          "matches": 427585,
           "wr": 53,
           "adjWr": 53,
-          "pickRate": 28,
+          "pickRate": 28.1,
           "banRate": 9,
-          "presence": 37,
+          "presence": 37.1,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 72751,
+          "wr": 53,
+          "adjWr": 53,
+          "pickRate": 27.8,
+          "banRate": 8.8,
+          "presence": 36.6,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -2.9,
+        "presenceDelta": -2.8,
         "wrDelta": -0.2,
-        "presence": 37,
+        "presence": 37.1,
         "previousPresence": 39.9,
         "wr": 53,
-        "matches": 387880,
-        "weeks": 13,
+        "matches": 427585,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -10839,7 +10863,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 60,
             "delta": 10,
-            "matches": 137127,
+            "matches": 139937,
             "confidence": "alta"
           },
           {
@@ -10848,7 +10872,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 59.7,
             "delta": 9.7,
-            "matches": 115750,
+            "matches": 118473,
             "confidence": "alta"
           },
           {
@@ -10857,7 +10881,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 59.4,
             "delta": 9.4,
-            "matches": 306146,
+            "matches": 312016,
             "confidence": "alta"
           }
         ],
@@ -10868,16 +10892,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 46.8,
             "delta": -3.2,
-            "matches": 350801,
+            "matches": 358522,
             "confidence": "alta"
           },
           {
             "name": "Paige",
             "slug": "paige",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-            "wr": 47.7,
-            "delta": -2.3,
-            "matches": 296592,
+            "wr": 47.6,
+            "delta": -2.4,
+            "matches": 302848,
             "confidence": "alta"
           },
           {
@@ -10886,17 +10910,17 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
             "wr": 48.4,
             "delta": -1.6,
-            "matches": 123594,
+            "matches": 124985,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 62.1,
-          "delta": 7.3,
+          "wr": 62,
+          "delta": 7.2,
           "expected": 54.9,
-          "matches": 117175,
+          "matches": 120172,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -10905,8 +10929,8 @@ const deadlockMetaData = {
         {
           "wr": 60,
           "delta": 5.4,
-          "expected": 54.6,
-          "matches": 138905,
+          "expected": 54.7,
+          "matches": 142226,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -10916,7 +10940,7 @@ const deadlockMetaData = {
           "wr": 60.4,
           "delta": 5.4,
           "expected": 55.1,
-          "matches": 178147,
+          "matches": 181943,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -10938,37 +10962,37 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/vindicta_bg.webp",
       "stats": {
         "d7": {
-          "matches": 408583,
-          "wins": 200889,
-          "losses": 207694,
-          "bans": 80709,
-          "decided": 408583,
-          "wr": 49.2,
-          "adjWr": 49.2,
-          "pickRate": 29.5,
-          "banRate": 8.1,
+          "matches": 398015,
+          "wins": 194974,
+          "losses": 203041,
+          "bans": 97924,
+          "decided": 398015,
+          "wr": 49,
+          "adjWr": 49,
+          "pickRate": 29.3,
+          "banRate": 8.3,
           "presence": 37.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 2037151,
-          "wins": 1004405,
-          "losses": 1032746,
-          "bans": 399520,
-          "decided": 2037151,
+          "matches": 2032811,
+          "wins": 1002085,
+          "losses": 1030726,
+          "bans": 460660,
+          "decided": 2032811,
           "wr": 49.3,
           "adjWr": 49.3,
           "pickRate": 29.4,
-          "banRate": 7.8,
-          "presence": 37.2,
+          "banRate": 7.9,
+          "presence": 37.3,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5108630,
-          "wins": 2520066,
-          "losses": 2588564,
-          "bans": 851253,
-          "decided": 5108630,
+          "matches": 5210086,
+          "wins": 2569015,
+          "losses": 2641071,
+          "bans": 945069,
+          "decided": 5210086,
           "wr": 49.3,
           "adjWr": 49.3,
           "pickRate": 30.6,
@@ -10979,20 +11003,9 @@ const deadlockMetaData = {
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 117671,
-          "wr": 50.8,
-          "adjWr": 50.8,
-          "pickRate": 32.1,
-          "banRate": 10.5,
-          "presence": 42.6,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 117460,
+          "matches": 117732,
           "wr": 50.1,
           "adjWr": 50.1,
           "pickRate": 31,
@@ -11003,7 +11016,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 198125,
+          "matches": 198727,
           "wr": 50.3,
           "adjWr": 50.3,
           "pickRate": 32.2,
@@ -11014,18 +11027,18 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 313307,
+          "matches": 314315,
           "wr": 49.4,
           "adjWr": 49.4,
-          "pickRate": 33.9,
+          "pickRate": 34,
           "banRate": 8.8,
-          "presence": 42.7,
+          "presence": 42.8,
           "partial": false
         },
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 418835,
+          "matches": 420061,
           "wr": 49.5,
           "adjWr": 49.5,
           "pickRate": 34.1,
@@ -11036,7 +11049,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 475388,
+          "matches": 476327,
           "wr": 48.4,
           "adjWr": 48.4,
           "pickRate": 30.7,
@@ -11047,7 +11060,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 508922,
+          "matches": 509836,
           "wr": 49.1,
           "adjWr": 49.1,
           "pickRate": 29.9,
@@ -11058,7 +11071,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 552532,
+          "matches": 553430,
           "wr": 49.5,
           "adjWr": 49.5,
           "pickRate": 31.2,
@@ -11069,7 +11082,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 538352,
+          "matches": 539391,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 30,
@@ -11080,7 +11093,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 495296,
+          "matches": 496753,
           "wr": 49.2,
           "adjWr": 49.2,
           "pickRate": 29.4,
@@ -11091,7 +11104,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 475705,
+          "matches": 477775,
           "wr": 49.4,
           "adjWr": 49.4,
           "pickRate": 28.5,
@@ -11102,34 +11115,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 508416,
+          "matches": 514109,
           "wr": 49.5,
           "adjWr": 49.5,
           "pickRate": 30.2,
-          "banRate": 7.7,
-          "presence": 37.9,
+          "banRate": 7.9,
+          "presence": 38.1,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 408583,
-          "wr": 49.2,
-          "adjWr": 49.2,
+          "matches": 448284,
+          "wr": 49.1,
+          "adjWr": 49.1,
           "pickRate": 29.5,
-          "banRate": 8.1,
-          "presence": 37.6,
+          "banRate": 8.2,
+          "presence": 37.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 76546,
+          "wr": 48.9,
+          "adjWr": 48.9,
+          "pickRate": 29.2,
+          "banRate": 8.2,
+          "presence": 37.4,
+          "partial": true
         }
       ],
       "movement": {
         "presenceDelta": 0.2,
-        "wrDelta": -0.1,
-        "presence": 37.6,
-        "previousPresence": 37.4,
-        "wr": 49.2,
-        "matches": 408583,
-        "weeks": 13,
+        "wrDelta": -0.2,
+        "presence": 37.7,
+        "previousPresence": 37.5,
+        "wr": 49.1,
+        "matches": 448284,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -11138,27 +11162,27 @@ const deadlockMetaData = {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 55.6,
-            "delta": 5.6,
-            "matches": 216387,
+            "wr": 55.5,
+            "delta": 5.5,
+            "matches": 221349,
             "confidence": "alta"
           },
           {
             "name": "Shiv",
             "slug": "shiv",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-            "wr": 54.3,
-            "delta": 4.3,
-            "matches": 223699,
+            "wr": 54.2,
+            "delta": 4.2,
+            "matches": 231842,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 54.3,
-            "delta": 4.3,
-            "matches": 83358,
+            "wr": 54.2,
+            "delta": 4.2,
+            "matches": 85536,
             "confidence": "alta"
           }
         ],
@@ -11167,9 +11191,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 42,
-            "delta": -8,
-            "matches": 421446,
+            "wr": 41.9,
+            "delta": -8.1,
+            "matches": 431519,
             "confidence": "alta"
           },
           {
@@ -11178,16 +11202,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 43.3,
             "delta": -6.7,
-            "matches": 234935,
+            "matches": 240332,
             "confidence": "alta"
           },
           {
             "name": "Rat King",
             "slug": "rat-king",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-            "wr": 44.1,
-            "delta": -5.9,
-            "matches": 456112,
+            "wr": 44,
+            "delta": -6,
+            "matches": 467325,
             "confidence": "alta"
           }
         ]
@@ -11197,17 +11221,17 @@ const deadlockMetaData = {
           "wr": 56.6,
           "delta": 3.3,
           "expected": 53.3,
-          "matches": 178278,
+          "matches": 182401,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 54.6,
-          "delta": 3.1,
+          "wr": 54.5,
+          "delta": 3,
           "expected": 51.6,
-          "matches": 146550,
+          "matches": 149640,
           "confidence": "alta",
           "name": "Victor",
           "slug": "victor",
@@ -11217,7 +11241,7 @@ const deadlockMetaData = {
           "wr": 55.6,
           "delta": 3,
           "expected": 52.6,
-          "matches": 177277,
+          "matches": 181867,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -11239,37 +11263,37 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/artist_bg.webp",
       "stats": {
         "d7": {
-          "matches": 278286,
-          "wins": 136367,
-          "losses": 141919,
-          "bans": 35720,
-          "decided": 278286,
-          "wr": 49,
-          "adjWr": 49,
-          "pickRate": 20.1,
-          "banRate": 3.6,
-          "presence": 23.7,
+          "matches": 270568,
+          "wins": 133206,
+          "losses": 137362,
+          "bans": 44011,
+          "decided": 270568,
+          "wr": 49.2,
+          "adjWr": 49.2,
+          "pickRate": 19.9,
+          "banRate": 3.7,
+          "presence": 23.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1334101,
-          "wins": 642764,
-          "losses": 691337,
-          "bans": 177796,
-          "decided": 1334101,
-          "wr": 48.2,
-          "adjWr": 48.2,
+          "matches": 1336645,
+          "wins": 646330,
+          "losses": 690315,
+          "bans": 202039,
+          "decided": 1336645,
+          "wr": 48.4,
+          "adjWr": 48.4,
           "pickRate": 19.3,
           "banRate": 3.5,
           "presence": 22.8,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 3713162,
-          "wins": 1833123,
-          "losses": 1880039,
-          "bans": 311313,
-          "decided": 3713162,
+          "matches": 3803062,
+          "wins": 1877559,
+          "losses": 1925503,
+          "bans": 352666,
+          "decided": 3803062,
           "wr": 49.4,
           "adjWr": 49.4,
           "pickRate": 22.3,
@@ -11282,7 +11306,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 224818,
+          "matches": 225284,
           "wr": 49.5,
           "adjWr": 49.5,
           "pickRate": 18.3,
@@ -11293,7 +11317,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 886256,
+          "matches": 887642,
           "wr": 51.3,
           "adjWr": 51.3,
           "pickRate": 57.3,
@@ -11304,18 +11328,18 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 611519,
+          "matches": 612385,
           "wr": 51.8,
           "adjWr": 51.8,
-          "pickRate": 36,
+          "pickRate": 35.9,
           "banRate": 1.2,
-          "presence": 37.2,
+          "presence": 37.1,
           "partial": false
         },
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 403979,
+          "matches": 404543,
           "wr": 46.9,
           "adjWr": 46.9,
           "pickRate": 22.8,
@@ -11326,7 +11350,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 348564,
+          "matches": 349199,
           "wr": 46.9,
           "adjWr": 46.9,
           "pickRate": 19.4,
@@ -11337,7 +11361,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 312323,
+          "matches": 313153,
           "wr": 47.1,
           "adjWr": 47.1,
           "pickRate": 18.5,
@@ -11348,7 +11372,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 306226,
+          "matches": 307493,
           "wr": 48,
           "adjWr": 48,
           "pickRate": 18.3,
@@ -11359,24 +11383,35 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 341191,
+          "matches": 344943,
           "wr": 49,
           "adjWr": 49,
           "pickRate": 20.3,
-          "banRate": 3.2,
-          "presence": 23.5,
+          "banRate": 3.3,
+          "presence": 23.6,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 278286,
+          "matches": 305521,
           "wr": 49,
           "adjWr": 49,
           "pickRate": 20.1,
           "banRate": 3.6,
           "presence": 23.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 52899,
+          "wr": 49.6,
+          "adjWr": 49.6,
+          "pickRate": 20.2,
+          "banRate": 3.9,
+          "presence": 24.1,
+          "partial": true
         }
       ],
       "movement": {
@@ -11385,7 +11420,7 @@ const deadlockMetaData = {
         "presence": 23.7,
         "previousPresence": 22.9,
         "wr": 49,
-        "matches": 278286,
+        "matches": 305521,
         "weeks": 9,
         "previousWeeks": 4
       },
@@ -11397,7 +11432,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 55.1,
             "delta": 5.1,
-            "matches": 77434,
+            "matches": 79880,
             "confidence": "alta"
           },
           {
@@ -11406,7 +11441,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 54.7,
             "delta": 4.7,
-            "matches": 124260,
+            "matches": 127854,
             "confidence": "alta"
           },
           {
@@ -11415,7 +11450,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 54.6,
             "delta": 4.6,
-            "matches": 256843,
+            "matches": 263512,
             "confidence": "alta"
           }
         ],
@@ -11426,7 +11461,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 42.5,
             "delta": -7.5,
-            "matches": 288430,
+            "matches": 296321,
             "confidence": "alta"
           },
           {
@@ -11435,7 +11470,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 43.2,
             "delta": -6.8,
-            "matches": 194995,
+            "matches": 200509,
             "confidence": "alta"
           },
           {
@@ -11444,7 +11479,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 43.4,
             "delta": -6.6,
-            "matches": 293836,
+            "matches": 300195,
             "confidence": "alta"
           }
         ]
@@ -11454,7 +11489,7 @@ const deadlockMetaData = {
           "wr": 57.4,
           "delta": 4.1,
           "expected": 53.4,
-          "matches": 129770,
+          "matches": 133214,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -11464,17 +11499,17 @@ const deadlockMetaData = {
           "wr": 55.7,
           "delta": 2.9,
           "expected": 52.9,
-          "matches": 89274,
+          "matches": 91744,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
-          "wr": 54.1,
-          "delta": 2.5,
+          "wr": 54,
+          "delta": 2.4,
           "expected": 51.6,
-          "matches": 41631,
+          "matches": 42234,
           "confidence": "alta",
           "name": "Baba",
           "slug": "baba",
@@ -11496,61 +11531,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/viscous_bg.webp",
       "stats": {
         "d7": {
-          "matches": 210303,
-          "wins": 98024,
-          "losses": 112279,
-          "bans": 15975,
-          "decided": 210303,
-          "wr": 46.6,
-          "adjWr": 46.6,
-          "pickRate": 15.2,
+          "matches": 209290,
+          "wins": 97403,
+          "losses": 111887,
+          "bans": 18968,
+          "decided": 209290,
+          "wr": 46.5,
+          "adjWr": 46.5,
+          "pickRate": 15.4,
           "banRate": 1.6,
-          "presence": 16.8,
+          "presence": 17,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1021408,
-          "wins": 470556,
-          "losses": 550852,
-          "bans": 81333,
-          "decided": 1021408,
+          "matches": 1024168,
+          "wins": 472171,
+          "losses": 551997,
+          "bans": 92927,
+          "decided": 1024168,
           "wr": 46.1,
           "adjWr": 46.1,
-          "pickRate": 14.7,
+          "pickRate": 14.8,
           "banRate": 1.6,
-          "presence": 16.3,
+          "presence": 16.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2406368,
-          "wins": 1107446,
-          "losses": 1298922,
-          "bans": 192661,
-          "decided": 2406368,
+          "matches": 2453561,
+          "wins": 1128778,
+          "losses": 1324783,
+          "bans": 210943,
+          "decided": 2453561,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 14.4,
-          "banRate": 2,
-          "presence": 16.4,
+          "banRate": 1.9,
+          "presence": 16.3,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 80804,
-          "wr": 47.3,
-          "adjWr": 47.3,
-          "pickRate": 22.1,
-          "banRate": 5.2,
-          "presence": 27.3,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 73178,
+          "matches": 73354,
           "wr": 46,
           "adjWr": 46,
           "pickRate": 19.3,
@@ -11561,7 +11585,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 109449,
+          "matches": 109790,
           "wr": 46.1,
           "adjWr": 46.1,
           "pickRate": 17.8,
@@ -11572,7 +11596,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 127431,
+          "matches": 127795,
           "wr": 45.2,
           "adjWr": 45.2,
           "pickRate": 13.8,
@@ -11583,7 +11607,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 160707,
+          "matches": 161166,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 13.1,
@@ -11594,7 +11618,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 184410,
+          "matches": 184756,
           "wr": 45.8,
           "adjWr": 45.8,
           "pickRate": 11.9,
@@ -11605,7 +11629,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 215965,
+          "matches": 216355,
           "wr": 45.5,
           "adjWr": 45.5,
           "pickRate": 12.7,
@@ -11616,7 +11640,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 258572,
+          "matches": 258945,
           "wr": 46.6,
           "adjWr": 46.6,
           "pickRate": 14.6,
@@ -11627,7 +11651,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 262314,
+          "matches": 262768,
           "wr": 46.1,
           "adjWr": 46.1,
           "pickRate": 14.6,
@@ -11638,7 +11662,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 241574,
+          "matches": 242205,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 14.3,
@@ -11649,7 +11673,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 242677,
+          "matches": 243683,
           "wr": 45.6,
           "adjWr": 45.6,
           "pickRate": 14.5,
@@ -11660,7 +11684,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 253175,
+          "matches": 255977,
           "wr": 46.5,
           "adjWr": 46.5,
           "pickRate": 15.1,
@@ -11671,13 +11695,24 @@ const deadlockMetaData = {
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 210303,
+          "matches": 231007,
           "wr": 46.6,
           "adjWr": 46.6,
           "pickRate": 15.2,
           "banRate": 1.6,
           "presence": 16.8,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 41248,
+          "wr": 46.5,
+          "adjWr": 46.5,
+          "pickRate": 15.8,
+          "banRate": 1.6,
+          "presence": 17.4,
+          "partial": true
         }
       ],
       "movement": {
@@ -11686,8 +11721,8 @@ const deadlockMetaData = {
         "presence": 16.8,
         "previousPresence": 16.3,
         "wr": 46.6,
-        "matches": 210303,
-        "weeks": 13,
+        "matches": 231007,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -11696,9 +11731,9 @@ const deadlockMetaData = {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 51.5,
-            "delta": 1.5,
-            "matches": 50753,
+            "wr": 51.4,
+            "delta": 1.4,
+            "matches": 51951,
             "confidence": "alta"
           },
           {
@@ -11707,16 +11742,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
             "wr": 51.3,
             "delta": 1.3,
-            "matches": 144232,
+            "matches": 147202,
             "confidence": "alta"
           },
           {
-            "name": "Sinclair",
-            "slug": "sinclair",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-            "wr": 51.2,
-            "delta": 1.2,
-            "matches": 57065,
+            "name": "Pocket",
+            "slug": "pocket",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
+            "wr": 51.1,
+            "delta": 1.1,
+            "matches": 87496,
             "confidence": "alta"
           }
         ],
@@ -11727,7 +11762,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
             "wr": 38.3,
             "delta": -11.7,
-            "matches": 170305,
+            "matches": 174359,
             "confidence": "alta"
           },
           {
@@ -11736,7 +11771,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 39.8,
             "delta": -10.2,
-            "matches": 188731,
+            "matches": 194124,
             "confidence": "alta"
           },
           {
@@ -11745,37 +11780,37 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 40.5,
             "delta": -9.5,
-            "matches": 132744,
+            "matches": 136468,
             "confidence": "alta"
           }
         ]
       },
       "synergies": [
         {
-          "wr": 54,
-          "delta": 2.4,
+          "wr": 54.1,
+          "delta": 2.5,
           "expected": 51.7,
-          "matches": 94536,
+          "matches": 96860,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 52.4,
-          "delta": 2.3,
+          "wr": 52.2,
+          "delta": 2.2,
           "expected": 50.1,
-          "matches": 13009,
+          "matches": 13092,
           "confidence": "alta",
           "name": "Kelvin",
           "slug": "kelvin",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
         },
         {
-          "wr": 53.4,
-          "delta": 2.3,
+          "wr": 53.3,
+          "delta": 2.1,
           "expected": 51.2,
-          "matches": 21026,
+          "matches": 21393,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -11797,37 +11832,37 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/vyper_bg.webp",
       "stats": {
         "d7": {
-          "matches": 227689,
-          "wins": 108376,
-          "losses": 119313,
-          "bans": 20773,
-          "decided": 227689,
-          "wr": 47.6,
-          "adjWr": 47.6,
-          "pickRate": 16.5,
-          "banRate": 2.1,
-          "presence": 18.6,
+          "matches": 228025,
+          "wins": 109152,
+          "losses": 118873,
+          "bans": 26679,
+          "decided": 228025,
+          "wr": 47.9,
+          "adjWr": 47.9,
+          "pickRate": 16.8,
+          "banRate": 2.2,
+          "presence": 19,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1068114,
-          "wins": 499877,
-          "losses": 568237,
-          "bans": 86063,
-          "decided": 1068114,
-          "wr": 46.8,
-          "adjWr": 46.8,
-          "pickRate": 15.4,
-          "banRate": 1.7,
-          "presence": 17.1,
+          "matches": 1077535,
+          "wins": 505858,
+          "losses": 571677,
+          "bans": 105432,
+          "decided": 1077535,
+          "wr": 46.9,
+          "adjWr": 46.9,
+          "pickRate": 15.6,
+          "banRate": 1.8,
+          "presence": 17.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2541236,
-          "wins": 1183135,
-          "losses": 1358101,
-          "bans": 181550,
-          "decided": 2541236,
+          "matches": 2598317,
+          "wins": 1209657,
+          "losses": 1388660,
+          "bans": 207031,
+          "decided": 2598317,
           "wr": 46.6,
           "adjWr": 46.6,
           "pickRate": 15.2,
@@ -11838,20 +11873,9 @@ const deadlockMetaData = {
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 69149,
-          "wr": 49.8,
-          "adjWr": 49.8,
-          "pickRate": 18.9,
-          "banRate": 4.9,
-          "presence": 23.8,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 69361,
+          "matches": 69536,
           "wr": 48.6,
           "adjWr": 48.6,
           "pickRate": 18.3,
@@ -11862,7 +11886,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 124369,
+          "matches": 124773,
           "wr": 47.9,
           "adjWr": 47.9,
           "pickRate": 20.2,
@@ -11873,9 +11897,9 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 144070,
-          "wr": 47,
-          "adjWr": 47,
+          "matches": 144524,
+          "wr": 46.9,
+          "adjWr": 46.9,
           "pickRate": 15.6,
           "banRate": 2.9,
           "presence": 18.5,
@@ -11884,7 +11908,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 177446,
+          "matches": 177954,
           "wr": 46.1,
           "adjWr": 46.1,
           "pickRate": 14.4,
@@ -11895,7 +11919,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 213284,
+          "matches": 213709,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 13.8,
@@ -11906,7 +11930,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 244701,
+          "matches": 245112,
           "wr": 45.8,
           "adjWr": 45.8,
           "pickRate": 14.4,
@@ -11917,7 +11941,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 254560,
+          "matches": 254928,
           "wr": 45.8,
           "adjWr": 45.8,
           "pickRate": 14.4,
@@ -11928,7 +11952,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 261902,
+          "matches": 262405,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 14.6,
@@ -11939,7 +11963,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 240484,
+          "matches": 241155,
           "wr": 45.9,
           "adjWr": 45.9,
           "pickRate": 14.3,
@@ -11950,7 +11974,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 254573,
+          "matches": 255636,
           "wr": 46.5,
           "adjWr": 46.5,
           "pickRate": 15.2,
@@ -11961,34 +11985,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 271859,
-          "wr": 47.5,
-          "adjWr": 47.5,
+          "matches": 274901,
+          "wr": 47.4,
+          "adjWr": 47.4,
           "pickRate": 16.2,
-          "banRate": 1.8,
-          "presence": 18,
+          "banRate": 2,
+          "presence": 18.2,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 227689,
+          "matches": 250905,
           "wr": 47.6,
           "adjWr": 47.6,
           "pickRate": 16.5,
-          "banRate": 2.1,
-          "presence": 18.6,
+          "banRate": 2.2,
+          "presence": 18.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 44420,
+          "wr": 48.1,
+          "adjWr": 48.1,
+          "pickRate": 17,
+          "banRate": 2.4,
+          "presence": 19.4,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 1.9,
+        "presenceDelta": 2,
         "wrDelta": 1.2,
-        "presence": 18.6,
+        "presence": 18.7,
         "previousPresence": 16.7,
         "wr": 47.6,
-        "matches": 227689,
-        "weeks": 13,
+        "matches": 250905,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -11997,9 +12032,9 @@ const deadlockMetaData = {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 52.5,
-            "delta": 2.5,
-            "matches": 64183,
+            "wr": 52.6,
+            "delta": 2.6,
+            "matches": 65799,
             "confidence": "alta"
           },
           {
@@ -12008,16 +12043,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 52.2,
             "delta": 2.2,
-            "matches": 56252,
+            "matches": 57879,
             "confidence": "alta"
           },
           {
             "name": "Shiv",
             "slug": "shiv",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-            "wr": 52,
-            "delta": 2,
-            "matches": 139513,
+            "wr": 51.9,
+            "delta": 1.9,
+            "matches": 145397,
             "confidence": "alta"
           }
         ],
@@ -12026,9 +12061,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 38.6,
-            "delta": -11.4,
-            "matches": 179086,
+            "wr": 38.5,
+            "delta": -11.5,
+            "matches": 183820,
             "confidence": "alta"
           },
           {
@@ -12037,7 +12072,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 40.4,
             "delta": -9.6,
-            "matches": 150630,
+            "matches": 154430,
             "confidence": "alta"
           },
           {
@@ -12046,7 +12081,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 41.5,
             "delta": -8.5,
-            "matches": 191529,
+            "matches": 197314,
             "confidence": "alta"
           }
         ]
@@ -12056,7 +12091,7 @@ const deadlockMetaData = {
           "wr": 53.9,
           "delta": 2.4,
           "expected": 51.5,
-          "matches": 75294,
+          "matches": 77214,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -12065,18 +12100,18 @@ const deadlockMetaData = {
         {
           "wr": 53,
           "delta": 2,
-          "expected": 51,
-          "matches": 61571,
+          "expected": 51.1,
+          "matches": 63429,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
         },
         {
-          "wr": 53.7,
-          "delta": 1.8,
+          "wr": 53.6,
+          "delta": 1.6,
           "expected": 52,
-          "matches": 101184,
+          "matches": 103930,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
@@ -12098,61 +12133,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/warden_bg.webp",
       "stats": {
         "d7": {
-          "matches": 335586,
-          "wins": 173448,
-          "losses": 162138,
-          "bans": 37450,
-          "decided": 335586,
-          "wr": 51.7,
-          "adjWr": 51.7,
-          "pickRate": 24.3,
-          "banRate": 3.7,
-          "presence": 28,
+          "matches": 322520,
+          "wins": 165484,
+          "losses": 157036,
+          "bans": 44992,
+          "decided": 322520,
+          "wr": 51.3,
+          "adjWr": 51.3,
+          "pickRate": 23.8,
+          "banRate": 3.8,
+          "presence": 27.6,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1467581,
-          "wins": 759906,
-          "losses": 707675,
-          "bans": 117404,
-          "decided": 1467581,
+          "matches": 1499859,
+          "wins": 776708,
+          "losses": 723151,
+          "bans": 155537,
+          "decided": 1499859,
           "wr": 51.8,
           "adjWr": 51.8,
-          "pickRate": 21.2,
-          "banRate": 2.3,
-          "presence": 23.5,
+          "pickRate": 21.7,
+          "banRate": 2.7,
+          "presence": 24.4,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 2887830,
-          "wins": 1454216,
-          "losses": 1433614,
-          "bans": 198319,
-          "decided": 2887830,
-          "wr": 50.4,
-          "adjWr": 50.4,
+          "matches": 2953797,
+          "wins": 1486888,
+          "losses": 1466909,
+          "bans": 240994,
+          "decided": 2953797,
+          "wr": 50.3,
+          "adjWr": 50.3,
           "pickRate": 17.3,
-          "banRate": 2,
-          "presence": 19.3,
+          "banRate": 2.2,
+          "presence": 19.5,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 112960,
-          "wr": 51.6,
-          "adjWr": 51.6,
-          "pickRate": 30.9,
-          "banRate": 14.6,
-          "presence": 45.5,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 68649,
+          "matches": 68835,
           "wr": 48,
           "adjWr": 48,
           "pickRate": 18.1,
@@ -12163,7 +12187,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 95348,
+          "matches": 95651,
           "wr": 46.3,
           "adjWr": 46.3,
           "pickRate": 15.5,
@@ -12174,7 +12198,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 103650,
+          "matches": 103966,
           "wr": 45.7,
           "adjWr": 45.7,
           "pickRate": 11.2,
@@ -12185,7 +12209,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 122515,
+          "matches": 122888,
           "wr": 46.6,
           "adjWr": 46.6,
           "pickRate": 10,
@@ -12196,7 +12220,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 170055,
+          "matches": 170435,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 11,
@@ -12207,18 +12231,18 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 232139,
+          "matches": 232527,
           "wr": 48.4,
           "adjWr": 48.4,
-          "pickRate": 13.6,
+          "pickRate": 13.7,
           "banRate": 1.7,
-          "presence": 15.3,
+          "presence": 15.4,
           "partial": false
         },
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 322856,
+          "matches": 323305,
           "wr": 50.9,
           "adjWr": 50.9,
           "pickRate": 18.2,
@@ -12229,7 +12253,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 297334,
+          "matches": 297828,
           "wr": 50.9,
           "adjWr": 50.9,
           "pickRate": 16.6,
@@ -12240,7 +12264,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 267828,
+          "matches": 268514,
           "wr": 50.5,
           "adjWr": 50.5,
           "pickRate": 15.9,
@@ -12251,45 +12275,56 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 335430,
+          "matches": 336760,
           "wr": 51.9,
           "adjWr": 51.9,
           "pickRate": 20.1,
-          "banRate": 1.4,
-          "presence": 21.5,
+          "banRate": 1.5,
+          "presence": 21.6,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 447151,
+          "matches": 451707,
           "wr": 52.7,
           "adjWr": 52.7,
           "pickRate": 26.6,
-          "banRate": 3.6,
-          "presence": 30.2,
+          "banRate": 3.8,
+          "presence": 30.4,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 335586,
-          "wr": 51.7,
-          "adjWr": 51.7,
-          "pickRate": 24.3,
-          "banRate": 3.7,
-          "presence": 28,
+          "matches": 366654,
+          "wr": 51.6,
+          "adjWr": 51.6,
+          "pickRate": 24.1,
+          "banRate": 3.8,
+          "presence": 27.9,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 62642,
+          "wr": 51,
+          "adjWr": 51,
+          "pickRate": 23.9,
+          "banRate": 3.6,
+          "presence": 27.5,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": 6.4,
-        "wrDelta": 0.2,
-        "presence": 28,
+        "presenceDelta": 6.2,
+        "wrDelta": 0.1,
+        "presence": 27.9,
         "previousPresence": 21.7,
-        "wr": 51.7,
-        "matches": 335586,
-        "weeks": 13,
+        "wr": 51.6,
+        "matches": 366654,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -12298,27 +12333,27 @@ const deadlockMetaData = {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 56.3,
-            "delta": 6.3,
-            "matches": 114942,
+            "wr": 56.4,
+            "delta": 6.4,
+            "matches": 117703,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 55.7,
-            "delta": 5.7,
-            "matches": 58961,
+            "wr": 55.6,
+            "delta": 5.6,
+            "matches": 60481,
             "confidence": "alta"
           },
           {
             "name": "Sinclair",
             "slug": "sinclair",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-            "wr": 55.2,
-            "delta": 5.2,
-            "matches": 57093,
+            "wr": 55.1,
+            "delta": 5.1,
+            "matches": 58484,
             "confidence": "alta"
           }
         ],
@@ -12327,9 +12362,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 43.3,
-            "delta": -6.7,
-            "matches": 202404,
+            "wr": 43.4,
+            "delta": -6.6,
+            "matches": 208149,
             "confidence": "alta"
           },
           {
@@ -12338,7 +12373,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
             "wr": 43.9,
             "delta": -6.1,
-            "matches": 218676,
+            "matches": 226398,
             "confidence": "alta"
           },
           {
@@ -12347,7 +12382,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 44.3,
             "delta": -5.7,
-            "matches": 112707,
+            "matches": 115805,
             "confidence": "alta"
           }
         ]
@@ -12357,7 +12392,7 @@ const deadlockMetaData = {
           "wr": 57.4,
           "delta": 4.5,
           "expected": 52.9,
-          "matches": 72540,
+          "matches": 74795,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",
@@ -12366,18 +12401,18 @@ const deadlockMetaData = {
         {
           "wr": 56.8,
           "delta": 3.5,
-          "expected": 53.4,
-          "matches": 101917,
+          "expected": 53.3,
+          "matches": 104646,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
         },
         {
-          "wr": 56.5,
-          "delta": 3.4,
-          "expected": 53.2,
-          "matches": 96320,
+          "wr": 56.6,
+          "delta": 3.5,
+          "expected": 53.1,
+          "matches": 100052,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -12399,61 +12434,50 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/wraith_bg.webp",
       "stats": {
         "d7": {
-          "matches": 307719,
-          "wins": 143767,
-          "losses": 163952,
-          "bans": 75052,
-          "decided": 307719,
-          "wr": 46.7,
-          "adjWr": 46.7,
-          "pickRate": 22.3,
+          "matches": 296833,
+          "wins": 138355,
+          "losses": 158478,
+          "bans": 88697,
+          "decided": 296833,
+          "wr": 46.6,
+          "adjWr": 46.6,
+          "pickRate": 21.9,
           "banRate": 7.5,
-          "presence": 29.8,
+          "presence": 29.4,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1977041,
-          "wins": 955280,
-          "losses": 1021761,
-          "bans": 479091,
-          "decided": 1977041,
-          "wr": 48.3,
-          "adjWr": 48.3,
-          "pickRate": 28.5,
-          "banRate": 9.3,
-          "presence": 37.8,
+          "matches": 1906699,
+          "wins": 916378,
+          "losses": 990321,
+          "bans": 548357,
+          "decided": 1906699,
+          "wr": 48.1,
+          "adjWr": 48.1,
+          "pickRate": 27.6,
+          "banRate": 9.4,
+          "presence": 37,
           "confidence": "alta"
         },
         "d90": {
-          "matches": 5289020,
-          "wins": 2620369,
-          "losses": 2668651,
-          "bans": 780520,
-          "decided": 5289020,
+          "matches": 5353786,
+          "wins": 2649164,
+          "losses": 2704622,
+          "bans": 884326,
+          "decided": 5353786,
           "wr": 49.5,
           "adjWr": 49.5,
-          "pickRate": 31.7,
-          "banRate": 8,
-          "presence": 39.7,
+          "pickRate": 31.4,
+          "banRate": 8.1,
+          "presence": 39.5,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 128805,
-          "wr": 49.9,
-          "adjWr": 49.9,
-          "pickRate": 35.2,
-          "banRate": 9.5,
-          "presence": 44.7,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 124695,
+          "matches": 124964,
           "wr": 48.6,
           "adjWr": 48.6,
           "pickRate": 32.9,
@@ -12464,7 +12488,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 194911,
+          "matches": 195470,
           "wr": 49.7,
           "adjWr": 49.7,
           "pickRate": 31.7,
@@ -12475,7 +12499,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 297573,
+          "matches": 298370,
           "wr": 51.2,
           "adjWr": 51.2,
           "pickRate": 32.2,
@@ -12486,7 +12510,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 386262,
+          "matches": 387315,
           "wr": 50.9,
           "adjWr": 50.9,
           "pickRate": 31.4,
@@ -12497,7 +12521,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 512575,
+          "matches": 513511,
           "wr": 50.5,
           "adjWr": 50.5,
           "pickRate": 33.1,
@@ -12508,7 +12532,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 606033,
+          "matches": 606987,
           "wr": 50.5,
           "adjWr": 50.5,
           "pickRate": 35.6,
@@ -12519,7 +12543,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 621748,
+          "matches": 622636,
           "wr": 49.9,
           "adjWr": 49.9,
           "pickRate": 35.1,
@@ -12530,7 +12554,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 642396,
+          "matches": 643471,
           "wr": 49.8,
           "adjWr": 49.8,
           "pickRate": 35.8,
@@ -12541,7 +12565,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 585960,
+          "matches": 587567,
           "wr": 49.8,
           "adjWr": 49.8,
           "pickRate": 34.8,
@@ -12552,45 +12576,56 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 515005,
+          "matches": 517069,
           "wr": 48.5,
           "adjWr": 48.5,
           "pickRate": 30.8,
-          "banRate": 10.8,
-          "presence": 41.6,
+          "banRate": 11,
+          "presence": 41.8,
           "partial": false
         },
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 387816,
+          "matches": 392235,
           "wr": 46.3,
           "adjWr": 46.3,
           "pickRate": 23.1,
-          "banRate": 8.7,
-          "presence": 31.8,
+          "banRate": 9.2,
+          "presence": 32.3,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 307719,
-          "wr": 46.7,
-          "adjWr": 46.7,
-          "pickRate": 22.3,
-          "banRate": 7.5,
-          "presence": 29.8,
+          "matches": 337440,
+          "wr": 46.6,
+          "adjWr": 46.6,
+          "pickRate": 22.2,
+          "banRate": 7.8,
+          "presence": 30,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 56229,
+          "wr": 46.5,
+          "adjWr": 46.5,
+          "pickRate": 21.5,
+          "banRate": 7,
+          "presence": 28.5,
+          "partial": true
         }
       ],
       "movement": {
         "presenceDelta": -10.8,
-        "wrDelta": -1.9,
-        "presence": 29.8,
-        "previousPresence": 40.6,
-        "wr": 46.7,
-        "matches": 307719,
-        "weeks": 13,
+        "wrDelta": -2,
+        "presence": 30,
+        "previousPresence": 40.8,
+        "wr": 46.6,
+        "matches": 337440,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -12599,27 +12634,27 @@ const deadlockMetaData = {
             "name": "Pocket",
             "slug": "pocket",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-            "wr": 55.4,
-            "delta": 5.4,
-            "matches": 137715,
+            "wr": 55.3,
+            "delta": 5.3,
+            "matches": 139433,
             "confidence": "alta"
           },
           {
             "name": "Mirage",
             "slug": "mirage",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-            "wr": 55.3,
-            "delta": 5.3,
-            "matches": 119210,
+            "wr": 55.2,
+            "delta": 5.2,
+            "matches": 120859,
             "confidence": "alta"
           },
           {
             "name": "Shiv",
             "slug": "shiv",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-            "wr": 54.9,
-            "delta": 4.9,
-            "matches": 274936,
+            "wr": 54.8,
+            "delta": 4.8,
+            "matches": 281467,
             "confidence": "alta"
           }
         ],
@@ -12628,9 +12663,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 43.2,
-            "delta": -6.8,
-            "matches": 377793,
+            "wr": 43.1,
+            "delta": -6.9,
+            "matches": 383431,
             "confidence": "alta"
           },
           {
@@ -12639,16 +12674,16 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 43.2,
             "delta": -6.8,
-            "matches": 311471,
+            "matches": 316052,
             "confidence": "alta"
           },
           {
             "name": "Rat King",
             "slug": "rat-king",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-            "wr": 44.8,
-            "delta": -5.2,
-            "matches": 388196,
+            "wr": 44.7,
+            "delta": -5.3,
+            "matches": 395582,
             "confidence": "alta"
           }
         ]
@@ -12658,7 +12693,7 @@ const deadlockMetaData = {
           "wr": 56.2,
           "delta": 3.3,
           "expected": 52.9,
-          "matches": 146765,
+          "matches": 149022,
           "confidence": "alta",
           "name": "Paige",
           "slug": "paige",
@@ -12668,17 +12703,17 @@ const deadlockMetaData = {
           "wr": 56.2,
           "delta": 2.8,
           "expected": 53.4,
-          "matches": 209109,
+          "matches": 212326,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 55.4,
-          "delta": 2.7,
+          "wr": 55.3,
+          "delta": 2.6,
           "expected": 52.7,
-          "matches": 244784,
+          "matches": 249589,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -12700,24 +12735,24 @@ const deadlockMetaData = {
       "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/yamato_bg.webp",
       "stats": {
         "d7": {
-          "matches": 353345,
-          "wins": 168300,
-          "losses": 185045,
-          "bans": 31746,
-          "decided": 353345,
-          "wr": 47.6,
-          "adjWr": 47.6,
-          "pickRate": 25.6,
+          "matches": 343027,
+          "wins": 163870,
+          "losses": 179157,
+          "bans": 38217,
+          "decided": 343027,
+          "wr": 47.8,
+          "adjWr": 47.8,
+          "pickRate": 25.3,
           "banRate": 3.2,
-          "presence": 28.8,
+          "presence": 28.5,
           "confidence": "alta"
         },
         "d30": {
-          "matches": 1794231,
-          "wins": 850021,
-          "losses": 944210,
-          "bans": 164278,
-          "decided": 1794231,
+          "matches": 1787450,
+          "wins": 847704,
+          "losses": 939746,
+          "bans": 187023,
+          "decided": 1787450,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 25.9,
@@ -12726,35 +12761,24 @@ const deadlockMetaData = {
           "confidence": "alta"
         },
         "d90": {
-          "matches": 4448537,
-          "wins": 2111450,
-          "losses": 2337087,
-          "bans": 373674,
-          "decided": 4448537,
+          "matches": 4540129,
+          "wins": 2155162,
+          "losses": 2384967,
+          "bans": 410588,
+          "decided": 4540129,
           "wr": 47.5,
           "adjWr": 47.5,
-          "pickRate": 26.7,
+          "pickRate": 26.6,
           "banRate": 3.8,
-          "presence": 30.5,
+          "presence": 30.4,
           "confidence": "alta"
         }
       },
       "weekly": [
         {
-          "week": "2026-09-13",
-          "bucket": 1789257600,
-          "matches": 93701,
-          "wr": 48.8,
-          "adjWr": 48.8,
-          "pickRate": 25.6,
-          "banRate": 2,
-          "presence": 27.6,
-          "partial": false
-        },
-        {
           "week": "2026-09-20",
           "bucket": 1789862400,
-          "matches": 111350,
+          "matches": 111605,
           "wr": 50.4,
           "adjWr": 50.4,
           "pickRate": 29.4,
@@ -12765,7 +12789,7 @@ const deadlockMetaData = {
         {
           "week": "2026-09-27",
           "bucket": 1790467200,
-          "matches": 176048,
+          "matches": 176562,
           "wr": 48.7,
           "adjWr": 48.7,
           "pickRate": 28.6,
@@ -12776,7 +12800,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-04",
           "bucket": 1791072000,
-          "matches": 240159,
+          "matches": 240863,
           "wr": 46.4,
           "adjWr": 46.4,
           "pickRate": 26,
@@ -12787,7 +12811,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-11",
           "bucket": 1791676800,
-          "matches": 325083,
+          "matches": 326009,
           "wr": 47.5,
           "adjWr": 47.5,
           "pickRate": 26.4,
@@ -12798,7 +12822,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-18",
           "bucket": 1792281600,
-          "matches": 402401,
+          "matches": 403208,
           "wr": 47.5,
           "adjWr": 47.5,
           "pickRate": 26,
@@ -12809,7 +12833,7 @@ const deadlockMetaData = {
         {
           "week": "2026-10-25",
           "bucket": 1792886400,
-          "matches": 484903,
+          "matches": 485738,
           "wr": 47,
           "adjWr": 47,
           "pickRate": 28.5,
@@ -12820,7 +12844,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-01",
           "bucket": 1793491200,
-          "matches": 493739,
+          "matches": 494578,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 27.9,
@@ -12831,7 +12855,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-08",
           "bucket": 1794096000,
-          "matches": 472164,
+          "matches": 473030,
           "wr": 47.4,
           "adjWr": 47.4,
           "pickRate": 26.3,
@@ -12842,7 +12866,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-15",
           "bucket": 1794700800,
-          "matches": 432074,
+          "matches": 433335,
           "wr": 47.2,
           "adjWr": 47.2,
           "pickRate": 25.6,
@@ -12853,7 +12877,7 @@ const deadlockMetaData = {
         {
           "week": "2026-11-22",
           "bucket": 1795305600,
-          "matches": 429913,
+          "matches": 431801,
           "wr": 47.3,
           "adjWr": 47.3,
           "pickRate": 25.7,
@@ -12864,34 +12888,45 @@ const deadlockMetaData = {
         {
           "week": "2026-11-29",
           "bucket": 1795910400,
-          "matches": 447737,
+          "matches": 452841,
           "wr": 47.5,
           "adjWr": 47.5,
           "pickRate": 26.6,
-          "banRate": 3.1,
-          "presence": 29.7,
+          "banRate": 3.2,
+          "presence": 29.8,
           "partial": false
         },
         {
           "week": "2026-12-06",
           "bucket": 1796515200,
-          "matches": 353345,
+          "matches": 388122,
           "wr": 47.6,
           "adjWr": 47.6,
-          "pickRate": 25.6,
+          "pickRate": 25.5,
           "banRate": 3.2,
-          "presence": 28.8,
+          "presence": 28.7,
           "partial": false
+        },
+        {
+          "week": "2026-12-13",
+          "bucket": 1797120000,
+          "matches": 64937,
+          "wr": 47.8,
+          "adjWr": 47.8,
+          "pickRate": 24.8,
+          "banRate": 3.2,
+          "presence": 28,
+          "partial": true
         }
       ],
       "movement": {
-        "presenceDelta": -0.6,
+        "presenceDelta": -0.7,
         "wrDelta": 0.3,
-        "presence": 28.8,
+        "presence": 28.7,
         "previousPresence": 29.4,
         "wr": 47.6,
-        "matches": 353345,
-        "weeks": 13,
+        "matches": 388122,
+        "weeks": 12,
         "previousWeeks": 4
       },
       "counters": {
@@ -12902,7 +12937,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
             "wr": 53.5,
             "delta": 3.5,
-            "matches": 85502,
+            "matches": 87813,
             "confidence": "alta"
           },
           {
@@ -12911,7 +12946,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
             "wr": 52.8,
             "delta": 2.8,
-            "matches": 168505,
+            "matches": 172445,
             "confidence": "alta"
           },
           {
@@ -12920,7 +12955,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
             "wr": 52.2,
             "delta": 2.2,
-            "matches": 89167,
+            "matches": 91385,
             "confidence": "alta"
           }
         ],
@@ -12929,9 +12964,9 @@ const deadlockMetaData = {
             "name": "Graves",
             "slug": "graves",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-            "wr": 39.6,
-            "delta": -10.4,
-            "matches": 325047,
+            "wr": 39.7,
+            "delta": -10.3,
+            "matches": 332900,
             "confidence": "alta"
           },
           {
@@ -12940,7 +12975,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
             "wr": 40.4,
             "delta": -9.6,
-            "matches": 197321,
+            "matches": 202177,
             "confidence": "alta"
           },
           {
@@ -12949,7 +12984,7 @@ const deadlockMetaData = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
             "wr": 41.6,
             "delta": -8.4,
-            "matches": 245369,
+            "matches": 252266,
             "confidence": "alta"
           }
         ]
@@ -12959,7 +12994,7 @@ const deadlockMetaData = {
           "wr": 54.7,
           "delta": 3,
           "expected": 51.7,
-          "matches": 108478,
+          "matches": 111254,
           "confidence": "alta",
           "name": "Rat King",
           "slug": "rat-king",
@@ -12969,17 +13004,17 @@ const deadlockMetaData = {
           "wr": 54.5,
           "delta": 2.1,
           "expected": 52.4,
-          "matches": 180142,
+          "matches": 184406,
           "confidence": "alta",
           "name": "Graves",
           "slug": "graves",
           "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
         },
         {
-          "wr": 53.3,
-          "delta": 1.8,
+          "wr": 53.4,
+          "delta": 1.9,
           "expected": 51.5,
-          "matches": 169151,
+          "matches": 173835,
           "confidence": "alta",
           "name": "Seven",
           "slug": "seven",

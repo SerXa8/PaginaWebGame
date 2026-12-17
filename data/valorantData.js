@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-17T06:25:44.481Z",
+  "updatedAt": "2026-12-17T13:36:11.625Z",
   "players": [
     {
       "name": "SerXa08",
@@ -733,26 +733,82 @@ const gameData = {
       "tierName": "Gold",
       "rankTier": "1",
       "absoluteRR": 900,
-      "win": 3,
+      "win": 4,
       "loss": 6,
-      "draws": 1,
-      "wr": "33%",
-      "gain": -24,
+      "draws": 0,
+      "wr": "40%",
+      "gain": -23,
       "lossLp": null,
-      "kd": "0.80",
-      "spark": "M0.0,4.4 L8.3,25.6 L16.7,28.0 L25.0,28.0 L33.3,2.0 L41.7,28.0 L50.0,10.3 L58.3,28.0 L66.7,28.0 L75.0,28.0",
+      "kd": "0.79",
+      "spark": "M0.0,2.0 L8.3,28.0 L16.7,10.3 L25.0,28.0 L33.3,28.0 L41.7,28.0 L50.0,12.6 L58.3,28.0 L66.7,5.5 L75.0,28.0",
       "performanceMetrics": {
-        "kd": 0.8,
-        "headshotPct": "10.9%",
-        "acs": 199,
-        "adr": 132,
-        "firstBloods": 19,
+        "kd": 0.79,
+        "headshotPct": "9.4%",
+        "acs": 181,
+        "adr": 121.5,
+        "firstBloods": 22,
         "sampleSize": 10,
-        "wins": 3,
+        "wins": 4,
         "losses": 6,
-        "draws": 1
+        "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Bind",
+          "kills": 12,
+          "deaths": 17,
+          "assists": 4,
+          "acs": 178,
+          "hsPct": "12.3%",
+          "adr": 126.2,
+          "firstBloods": 6,
+          "gameDurationMinutes": 37
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Bind",
+          "kills": 5,
+          "deaths": 2,
+          "assists": 2,
+          "acs": 116,
+          "hsPct": "31.3%",
+          "adr": 90.2,
+          "firstBloods": 2,
+          "gameDurationMinutes": 9
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Skye",
+          "map": "Haven",
+          "kills": 10,
+          "deaths": 17,
+          "assists": 9,
+          "acs": 120,
+          "hsPct": "7.1%",
+          "adr": 75.8,
+          "firstBloods": 3,
+          "gameDurationMinutes": 42
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Corrode",
+          "kills": 12,
+          "deaths": 10,
+          "assists": 4,
+          "acs": 153,
+          "hsPct": "3.8%",
+          "adr": 109.5,
+          "firstBloods": 0,
+          "gameDurationMinutes": 29
+        },
         {
           "win": false,
           "draw": false,
@@ -836,81 +892,25 @@ const gameData = {
           "adr": 157.6,
           "firstBloods": 3,
           "gameDurationMinutes": 38
-        },
-        {
-          "win": false,
-          "draw": true,
-          "agentName": "Hush",
-          "map": "Summit",
-          "kills": 12,
-          "deaths": 19,
-          "assists": 11,
-          "acs": 147,
-          "hsPct": "10.2%",
-          "adr": 101.2,
-          "firstBloods": 0,
-          "gameDurationMinutes": 42
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Reyna",
-          "map": "Bind",
-          "kills": 17,
-          "deaths": 20,
-          "assists": 8,
-          "acs": 194,
-          "hsPct": "14.5%",
-          "adr": 130.6,
-          "firstBloods": 2,
-          "gameDurationMinutes": 38
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Corrode",
-          "kills": 20,
-          "deaths": 26,
-          "assists": 9,
-          "acs": 220,
-          "hsPct": "17.5%",
-          "adr": 145.8,
-          "firstBloods": 5,
-          "gameDurationMinutes": 47
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Abyss",
-          "kills": 19,
-          "deaths": 16,
-          "assists": 4,
-          "acs": 215,
-          "hsPct": "10.8%",
-          "adr": 143.7,
-          "firstBloods": 1,
-          "gameDurationMinutes": 41
         }
       ],
       "topAgents": [
         {
           "agentName": "Hush",
           "games": 8,
-          "kd": "0.82",
-          "winrate": "38%"
+          "kd": "0.85",
+          "winrate": "50%"
+        },
+        {
+          "agentName": "Skye",
+          "games": 1,
+          "kd": "0.59",
+          "winrate": "0%"
         },
         {
           "agentName": "Clove",
           "games": 1,
           "kd": "0.60",
-          "winrate": "0%"
-        },
-        {
-          "agentName": "Reyna",
-          "games": 1,
-          "kd": "0.85",
           "winrate": "0%"
         }
       ]

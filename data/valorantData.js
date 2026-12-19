@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-18T22:58:31.136Z",
+  "updatedAt": "2026-12-19T01:48:51.885Z",
   "players": [
     {
       "name": "SerXa08",
@@ -341,30 +341,44 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 3,
-      "elo": 23,
+      "elo": 6,
       "tierName": "Platinum",
       "rankTier": "2",
-      "absoluteRR": 1323,
+      "absoluteRR": 1306,
       "win": 5,
       "loss": 5,
       "draws": 0,
       "wr": "50%",
-      "gain": 16,
+      "gain": -17,
       "lossLp": null,
-      "kd": "0.67",
-      "spark": "M0.0,21.3 L8.3,17.3 L16.7,13.6 L25.0,8.1 L33.3,2.0 L41.7,7.5 L50.0,13.9 L58.3,21.0 L66.7,28.0 L75.0,23.1",
+      "kd": "0.74",
+      "spark": "M0.0,17.1 L8.3,13.5 L16.7,8.0 L25.0,2.0 L33.3,7.4 L41.7,13.8 L50.0,20.7 L58.3,27.7 L66.7,22.9 L75.0,28.0",
       "performanceMetrics": {
-        "kd": 0.67,
-        "headshotPct": "15.9%",
-        "acs": 164,
-        "adr": 114.9,
-        "firstBloods": 21,
+        "kd": 0.74,
+        "headshotPct": "17.3%",
+        "acs": 174,
+        "adr": 119.6,
+        "firstBloods": 26,
         "sampleSize": 10,
         "wins": 5,
         "losses": 5,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Jett",
+          "map": "Bind",
+          "kills": 17,
+          "deaths": 23,
+          "assists": 5,
+          "acs": 177,
+          "hsPct": "22.0%",
+          "adr": 118.5,
+          "firstBloods": 5,
+          "gameDurationMinutes": 50
+        },
         {
           "win": true,
           "draw": false,
@@ -490,20 +504,6 @@ const gameData = {
           "adr": 122.4,
           "firstBloods": 2,
           "gameDurationMinutes": 42
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Raze",
-          "map": "Haven",
-          "kills": 1,
-          "deaths": 18,
-          "assists": 4,
-          "acs": 68,
-          "hsPct": "6.1%",
-          "adr": 63.8,
-          "firstBloods": 0,
-          "gameDurationMinutes": 29
         }
       ],
       "topAgents": [
@@ -514,10 +514,10 @@ const gameData = {
           "winrate": "50%"
         },
         {
-          "agentName": "Raze",
-          "games": 3,
-          "kd": "0.49",
-          "winrate": "33%"
+          "agentName": "Jett",
+          "games": 2,
+          "kd": "0.87",
+          "winrate": "50%"
         },
         {
           "agentName": "Skye",
@@ -535,30 +535,44 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 4,
-      "elo": 10,
+      "elo": 0,
       "tierName": "Gold",
       "rankTier": "2",
-      "absoluteRR": 1010,
+      "absoluteRR": 1000,
       "win": 5,
       "loss": 5,
       "draws": 0,
       "wr": "50%",
-      "gain": 20,
+      "gain": -27,
       "lossLp": null,
-      "kd": "0.86",
-      "spark": "M0.0,15.0 L8.3,18.8 L16.7,23.5 L25.0,26.8 L33.3,28.0 L41.7,23.3 L50.0,18.3 L58.3,14.3 L66.7,9.1 L75.0,2.0",
+      "kd": "0.85",
+      "spark": "M0.0,18.8 L8.3,23.5 L16.7,26.8 L25.0,28.0 L33.3,23.3 L41.7,18.3 L50.0,14.3 L58.3,9.1 L66.7,2.0 L75.0,4.4",
       "performanceMetrics": {
-        "kd": 0.86,
-        "headshotPct": "27.1%",
-        "acs": 184,
-        "adr": 120.4,
-        "firstBloods": 19,
+        "kd": 0.85,
+        "headshotPct": "27.2%",
+        "acs": 187,
+        "adr": 121.6,
+        "firstBloods": 17,
         "sampleSize": 10,
         "wins": 5,
         "losses": 5,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Raze",
+          "map": "Bind",
+          "kills": 8,
+          "deaths": 14,
+          "assists": 1,
+          "acs": 188,
+          "hsPct": "18.9%",
+          "adr": 112.5,
+          "firstBloods": 1,
+          "gameDurationMinutes": 23
+        },
         {
           "win": true,
           "draw": false,
@@ -684,23 +698,15 @@ const gameData = {
           "adr": 105.4,
           "firstBloods": 1,
           "gameDurationMinutes": 42
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Skye",
-          "map": "Bind",
-          "kills": 9,
-          "deaths": 14,
-          "assists": 6,
-          "acs": 159,
-          "hsPct": "17.9%",
-          "adr": 100.4,
-          "firstBloods": 3,
-          "gameDurationMinutes": 28
         }
       ],
       "topAgents": [
+        {
+          "agentName": "Raze",
+          "games": 2,
+          "kd": "0.68",
+          "winrate": "50%"
+        },
         {
           "agentName": "Hush",
           "games": 2,
@@ -711,12 +717,6 @@ const gameData = {
           "agentName": "Chamber",
           "games": 1,
           "kd": "1.64",
-          "winrate": "100%"
-        },
-        {
-          "agentName": "Raze",
-          "games": 1,
-          "kd": "0.75",
           "winrate": "100%"
         }
       ]
@@ -729,30 +729,44 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 5,
-      "elo": 17,
+      "elo": 0,
       "tierName": "Gold",
       "rankTier": "1",
-      "absoluteRR": 917,
+      "absoluteRR": 900,
       "win": 5,
       "loss": 5,
       "draws": 0,
       "wr": "50%",
-      "gain": 17,
+      "gain": -30,
       "lossLp": null,
-      "kd": "0.81",
-      "spark": "M0.0,28.0 L8.3,13.0 L16.7,28.0 L25.0,16.2 L33.3,2.0 L41.7,24.8 L50.0,28.0 L58.3,18.5 L66.7,28.0 L75.0,14.6",
+      "kd": "0.77",
+      "spark": "M0.0,13.0 L8.3,28.0 L16.7,16.2 L25.0,2.0 L33.3,24.8 L41.7,28.0 L50.0,18.5 L58.3,28.0 L66.7,14.6 L75.0,28.0",
       "performanceMetrics": {
-        "kd": 0.81,
-        "headshotPct": "13.6%",
-        "acs": 179,
-        "adr": 122.8,
-        "firstBloods": 24,
+        "kd": 0.77,
+        "headshotPct": "14.1%",
+        "acs": 175,
+        "adr": 121.1,
+        "firstBloods": 22,
         "sampleSize": 10,
         "wins": 5,
         "losses": 5,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Bind",
+          "kills": 1,
+          "deaths": 14,
+          "assists": 2,
+          "acs": 35,
+          "hsPct": "10.0%",
+          "adr": 24.9,
+          "firstBloods": 1,
+          "gameDurationMinutes": 23
+        },
         {
           "win": true,
           "draw": false,
@@ -878,33 +892,19 @@ const gameData = {
           "adr": 90.2,
           "firstBloods": 2,
           "gameDurationMinutes": 9
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Skye",
-          "map": "Haven",
-          "kills": 10,
-          "deaths": 17,
-          "assists": 9,
-          "acs": 120,
-          "hsPct": "7.1%",
-          "adr": 75.8,
-          "firstBloods": 3,
-          "gameDurationMinutes": 42
         }
       ],
       "topAgents": [
         {
           "agentName": "Hush",
-          "games": 7,
-          "kd": "0.92",
-          "winrate": "71%"
+          "games": 8,
+          "kd": "0.81",
+          "winrate": "63%"
         },
         {
           "agentName": "Skye",
-          "games": 3,
-          "kd": "0.64",
+          "games": 2,
+          "kd": "0.66",
           "winrate": "0%"
         }
       ]
@@ -917,23 +917,23 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 6,
-      "elo": 13,
+      "elo": 0,
       "tierName": "Silver",
       "rankTier": "2",
-      "absoluteRR": 713,
+      "absoluteRR": 700,
       "win": 6,
       "loss": 4,
       "draws": 0,
       "wr": "60%",
-      "gain": -11,
+      "gain": -30,
       "lossLp": null,
-      "kd": "0.48",
-      "spark": "M0.0,22.3 L8.3,19.3 L16.7,22.0 L25.0,28.0 L33.3,23.8 L41.7,16.6 L50.0,10.4 L58.3,6.2 L66.7,2.0 L75.0,5.3",
+      "kd": "0.43",
+      "spark": "M0.0,19.3 L8.3,22.0 L16.7,28.0 L25.0,23.8 L33.3,16.6 L41.7,10.4 L50.0,6.2 L58.3,2.0 L66.7,5.3 L75.0,9.2",
       "performanceMetrics": {
-        "kd": 0.48,
-        "headshotPct": "10.5%",
-        "acs": 119,
-        "adr": 81.6,
+        "kd": 0.43,
+        "headshotPct": "11.0%",
+        "acs": 110,
+        "adr": 76.7,
         "firstBloods": 7,
         "sampleSize": 10,
         "wins": 6,
@@ -941,6 +941,20 @@ const gameData = {
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Skye",
+          "map": "Bind",
+          "kills": 3,
+          "deaths": 14,
+          "assists": 2,
+          "acs": 86,
+          "hsPct": "8.7%",
+          "adr": 61.7,
+          "firstBloods": 0,
+          "gameDurationMinutes": 23
+        },
         {
           "win": false,
           "draw": false,
@@ -1066,28 +1080,14 @@ const gameData = {
           "adr": 105.1,
           "firstBloods": 2,
           "gameDurationMinutes": 48
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Vyse",
-          "map": "Abyss",
-          "kills": 12,
-          "deaths": 18,
-          "assists": 3,
-          "acs": 186,
-          "hsPct": "7.5%",
-          "adr": 114.8,
-          "firstBloods": 0,
-          "gameDurationMinutes": 40
         }
       ],
       "topAgents": [
         {
           "agentName": "Skye",
-          "games": 5,
-          "kd": "0.44",
-          "winrate": "60%"
+          "games": 6,
+          "kd": "0.41",
+          "winrate": "50%"
         },
         {
           "agentName": "Sage",

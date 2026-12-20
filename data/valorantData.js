@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-20T14:58:22.560Z",
+  "updatedAt": "2026-12-20T19:00:05.860Z",
   "players": [
     {
       "name": "SerXa08",
@@ -147,30 +147,72 @@ const gameData = {
       "twitch": "fakeedanii",
       "isLive": false,
       "rank": 2,
-      "elo": 12,
+      "elo": 1,
       "tierName": "Platinum",
       "rankTier": "2",
-      "absoluteRR": 1312,
-      "win": 5,
-      "loss": 5,
+      "absoluteRR": 1301,
+      "win": 4,
+      "loss": 6,
       "draws": 0,
-      "wr": "50%",
-      "gain": -17,
+      "wr": "40%",
+      "gain": -19,
       "lossLp": null,
-      "kd": "1.17",
-      "spark": "M0.0,28.0 L8.3,19.5 L16.7,14.5 L25.0,20.2 L33.3,14.8 L41.7,8.0 L50.0,2.0 L58.3,7.6 L66.7,13.6 L75.0,18.9",
+      "kd": "1.07",
+      "spark": "M0.0,24.8 L8.3,18.2 L16.7,9.5 L25.0,2.0 L33.3,9.1 L41.7,16.6 L50.0,23.3 L58.3,28.0 L66.7,20.1 L75.0,27.6",
       "performanceMetrics": {
-        "kd": 1.17,
-        "headshotPct": "22.0%",
-        "acs": 229,
-        "adr": 153.6,
-        "firstBloods": 18,
+        "kd": 1.07,
+        "headshotPct": "18.5%",
+        "acs": 208,
+        "adr": 139.3,
+        "firstBloods": 20,
         "sampleSize": 10,
-        "wins": 5,
-        "losses": 5,
+        "wins": 4,
+        "losses": 6,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Haven",
+          "kills": 12,
+          "deaths": 16,
+          "assists": 7,
+          "acs": 192,
+          "hsPct": "13.3%",
+          "adr": 112.2,
+          "firstBloods": 3,
+          "gameDurationMinutes": 28
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Chamber",
+          "map": "Abyss",
+          "kills": 17,
+          "deaths": 14,
+          "assists": 4,
+          "acs": 211,
+          "hsPct": "10.6%",
+          "adr": 132.1,
+          "firstBloods": 4,
+          "gameDurationMinutes": 36
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Tejo",
+          "map": "Corrode",
+          "kills": 10,
+          "deaths": 14,
+          "assists": 7,
+          "acs": 144,
+          "hsPct": "11.6%",
+          "adr": 105.6,
+          "firstBloods": 1,
+          "gameDurationMinutes": 35
+        },
         {
           "win": false,
           "draw": false,
@@ -268,68 +310,26 @@ const gameData = {
           "adr": 131.5,
           "firstBloods": 2,
           "gameDurationMinutes": 37
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Tejo",
-          "map": "Sunset",
-          "kills": 24,
-          "deaths": 15,
-          "assists": 9,
-          "acs": 281,
-          "hsPct": "23.0%",
-          "adr": 178.4,
-          "firstBloods": 0,
-          "gameDurationMinutes": 35
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Chamber",
-          "map": "Lotus",
-          "kills": 24,
-          "deaths": 17,
-          "assists": 4,
-          "acs": 289,
-          "hsPct": "25.0%",
-          "adr": 183.3,
-          "firstBloods": 3,
-          "gameDurationMinutes": 37
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Skye",
-          "map": "Summit",
-          "kills": 13,
-          "deaths": 18,
-          "assists": 7,
-          "acs": 183,
-          "hsPct": "26.7%",
-          "adr": 130.8,
-          "firstBloods": 3,
-          "gameDurationMinutes": 38
         }
       ],
       "topAgents": [
         {
           "agentName": "Chamber",
           "games": 4,
-          "kd": "1.24",
+          "kd": "1.19",
           "winrate": "50%"
         },
         {
           "agentName": "Hush",
-          "games": 3,
-          "kd": "1.07",
-          "winrate": "33%"
+          "games": 4,
+          "kd": "0.98",
+          "winrate": "25%"
         },
         {
           "agentName": "Tejo",
           "games": 2,
-          "kd": "1.46",
-          "winrate": "100%"
+          "kd": "0.96",
+          "winrate": "50%"
         }
       ]
     },

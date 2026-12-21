@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-21T07:29:51.372Z",
+  "updatedAt": "2026-12-21T17:03:39.282Z",
   "players": [
     {
       "name": "SerXa08",
@@ -729,23 +729,23 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 5,
-      "elo": 23,
+      "elo": 5,
       "tierName": "Gold",
       "rankTier": "1",
-      "absoluteRR": 923,
+      "absoluteRR": 905,
       "win": 6,
       "loss": 4,
       "draws": 0,
       "wr": "60%",
-      "gain": -23,
+      "gain": -18,
       "lossLp": null,
-      "kd": "0.72",
-      "spark": "M0.0,28.0 L8.3,18.4 L16.7,28.0 L25.0,20.1 L33.3,13.9 L41.7,7.1 L50.0,24.0 L58.3,12.2 L66.7,2.0 L75.0,15.0",
+      "kd": "0.71",
+      "spark": "M0.0,18.4 L8.3,28.0 L16.7,20.1 L25.0,13.9 L33.3,7.1 L41.7,24.0 L50.0,12.2 L58.3,2.0 L66.7,15.0 L75.0,25.2",
       "performanceMetrics": {
-        "kd": 0.72,
-        "headshotPct": "13.4%",
+        "kd": 0.71,
+        "headshotPct": "13.3%",
         "acs": 174,
-        "adr": 114.9,
+        "adr": 114.5,
         "firstBloods": 28,
         "sampleSize": 10,
         "wins": 6,
@@ -753,6 +753,20 @@ const gameData = {
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Summit",
+          "kills": 13,
+          "deaths": 20,
+          "assists": 7,
+          "acs": 188,
+          "hsPct": "10.3%",
+          "adr": 117.8,
+          "firstBloods": 2,
+          "gameDurationMinutes": 39
+        },
         {
           "win": false,
           "draw": false,
@@ -878,27 +892,13 @@ const gameData = {
           "adr": 114,
           "firstBloods": 2,
           "gameDurationMinutes": 35
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Sunset",
-          "kills": 11,
-          "deaths": 15,
-          "assists": 1,
-          "acs": 190,
-          "hsPct": "10.9%",
-          "adr": 123.6,
-          "firstBloods": 2,
-          "gameDurationMinutes": 30
         }
       ],
       "topAgents": [
         {
           "agentName": "Hush",
           "games": 9,
-          "kd": "0.76",
+          "kd": "0.75",
           "winrate": "67%"
         },
         {

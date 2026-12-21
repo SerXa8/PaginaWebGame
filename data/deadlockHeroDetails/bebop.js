@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 15,
@@ -14,61 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/bebop_bg.webp",
   "stats": {
     "d7": {
-      "matches": 622878,
-      "wins": 299968,
-      "losses": 322910,
-      "bans": 149401,
-      "decided": 622878,
+      "matches": 611031,
+      "wins": 294785,
+      "losses": 316246,
+      "bans": 153546,
+      "decided": 611031,
       "wr": 48.2,
       "adjWr": 48.2,
       "pickRate": 45.9,
-      "banRate": 12.6,
-      "presence": 58.5,
+      "banRate": 13.4,
+      "presence": 59.3,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 2950042,
-      "wins": 1423997,
-      "losses": 1526045,
-      "bans": 664776,
-      "decided": 2950042,
+      "matches": 3030647,
+      "wins": 1462817,
+      "losses": 1567830,
+      "bans": 725940,
+      "decided": 3030647,
       "wr": 48.3,
       "adjWr": 48.3,
-      "pickRate": 42.7,
-      "banRate": 11.4,
-      "presence": 54.1,
+      "pickRate": 43.8,
+      "banRate": 11.9,
+      "presence": 55.7,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 6826908,
-      "wins": 3292938,
-      "losses": 3533970,
-      "bans": 1249116,
-      "decided": 6826908,
-      "wr": 48.2,
-      "adjWr": 48.2,
-      "pickRate": 40.1,
-      "banRate": 11.5,
-      "presence": 51.6,
+      "matches": 7431284,
+      "wins": 3587198,
+      "losses": 3844086,
+      "bans": 1437643,
+      "decided": 7431284,
+      "wr": 48.3,
+      "adjWr": 48.3,
+      "pickRate": 40.4,
+      "banRate": 11.7,
+      "presence": 52.1,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 179366,
-      "wr": 46.7,
-      "adjWr": 46.7,
-      "pickRate": 47.3,
-      "banRate": 13.5,
-      "presence": 60.8,
-      "partial": false
-    },
-    {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 265822,
+      "matches": 268390,
       "wr": 47.6,
       "adjWr": 47.6,
       "pickRate": 43.1,
@@ -79,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 342448,
+      "matches": 345667,
       "wr": 47.6,
       "adjWr": 47.6,
       "pickRate": 37,
@@ -90,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 424183,
+      "matches": 427809,
       "wr": 48.3,
       "adjWr": 48.3,
       "pickRate": 34.4,
@@ -101,8 +90,8 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 531358,
-      "wr": 48.6,
+      "matches": 534594,
+      "wr": 48.5,
       "adjWr": 48.6,
       "pickRate": 34.3,
       "banRate": 12.5,
@@ -112,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 629679,
+      "matches": 632855,
       "wr": 48.4,
       "adjWr": 48.4,
       "pickRate": 37,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 717502,
+      "matches": 720760,
       "wr": 48.5,
       "adjWr": 48.5,
       "pickRate": 40.4,
@@ -134,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 715207,
+      "matches": 718997,
       "wr": 48.5,
       "adjWr": 48.5,
       "pickRate": 39.8,
@@ -145,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 691716,
+      "matches": 696726,
       "wr": 48.3,
       "adjWr": 48.3,
       "pickRate": 40.9,
@@ -156,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 699783,
+      "matches": 706650,
       "wr": 48.4,
       "adjWr": 48.4,
       "pickRate": 41.7,
@@ -167,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 725783,
+      "matches": 741287,
       "wr": 48.2,
       "adjWr": 48.2,
       "pickRate": 42.7,
@@ -178,33 +167,44 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 682011,
-      "wr": 48.2,
-      "adjWr": 48.2,
+      "matches": 742487,
+      "wr": 48.3,
+      "adjWr": 48.3,
       "pickRate": 44.9,
-      "banRate": 12.4,
-      "presence": 57.3,
+      "banRate": 12.3,
+      "presence": 57.2,
       "partial": false
     },
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 121736,
-      "wr": 47.9,
-      "adjWr": 47.9,
-      "pickRate": 46.5,
-      "banRate": 12.9,
-      "presence": 59.4,
+      "matches": 677318,
+      "wr": 48.2,
+      "adjWr": 48.2,
+      "pickRate": 45.8,
+      "banRate": 13.2,
+      "presence": 59,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 100920,
+      "wr": 48.2,
+      "adjWr": 48.2,
+      "pickRate": 46.2,
+      "banRate": 13.7,
+      "presence": 59.9,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 5.1,
+    "presenceDelta": 5.2,
     "wrDelta": -0.1,
-    "presence": 57.3,
-    "previousPresence": 52.2,
+    "presence": 59,
+    "previousPresence": 53.8,
     "wr": 48.2,
-    "matches": 682011,
+    "matches": 677318,
     "weeks": 12,
     "previousWeeks": 4
   },
@@ -214,36 +214,36 @@ window.DL_HERO_DETAIL = {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 53.5,
-        "delta": 3.5,
-        "matches": 127951,
+        "wr": 53.6,
+        "delta": 3.6,
+        "matches": 139367,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 53.1,
-        "delta": 3.1,
-        "matches": 488676,
+        "wr": 53.2,
+        "delta": 3.2,
+        "matches": 526990,
         "confidence": "alta"
       },
       {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 53,
-        "delta": 3,
-        "matches": 238148,
+        "wr": 53.1,
+        "delta": 3.1,
+        "matches": 256258,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 52.5,
-        "delta": 2.5,
-        "matches": 243998,
+        "wr": 52.6,
+        "delta": 2.6,
+        "matches": 269003,
         "confidence": "alta"
       },
       {
@@ -252,34 +252,34 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
         "wr": 52.2,
         "delta": 2.2,
-        "matches": 388267,
+        "matches": 422588,
         "confidence": "alta"
       },
       {
         "name": "Sinclair",
         "slug": "sinclair",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-        "wr": 52.2,
-        "delta": 2.2,
-        "matches": 161571,
-        "confidence": "alta"
-      },
-      {
-        "name": "Shiv",
-        "slug": "shiv",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-        "wr": 51.9,
-        "delta": 1.9,
-        "matches": 351661,
+        "wr": 52.1,
+        "delta": 2.1,
+        "matches": 173762,
         "confidence": "alta"
       },
       {
         "name": "Venator",
         "slug": "venator",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
+        "wr": 51.9,
+        "delta": 1.9,
+        "matches": 545029,
+        "confidence": "alta"
+      },
+      {
+        "name": "Shiv",
+        "slug": "shiv",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
         "wr": 51.8,
         "delta": 1.8,
-        "matches": 504496,
+        "matches": 403816,
         "confidence": "alta"
       }
     ],
@@ -290,7 +290,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
         "wr": 41.6,
         "delta": -8.4,
-        "matches": 321610,
+        "matches": 347783,
         "confidence": "alta"
       },
       {
@@ -299,7 +299,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
         "wr": 42.2,
         "delta": -7.8,
-        "matches": 539171,
+        "matches": 583603,
         "confidence": "alta"
       },
       {
@@ -308,16 +308,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 42.5,
         "delta": -7.5,
-        "matches": 521856,
+        "matches": 570039,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 43,
-        "delta": -7,
-        "matches": 378479,
+        "wr": 42.8,
+        "delta": -7.2,
+        "matches": 414931,
         "confidence": "alta"
       },
       {
@@ -326,7 +326,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
         "wr": 43.9,
         "delta": -6.1,
-        "matches": 152916,
+        "matches": 162670,
         "confidence": "alta"
       },
       {
@@ -335,16 +335,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
         "wr": 44,
         "delta": -6,
-        "matches": 579647,
-        "confidence": "alta"
-      },
-      {
-        "name": "Kelvin",
-        "slug": "kelvin",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 44,
-        "delta": -6,
-        "matches": 179362,
+        "matches": 625466,
         "confidence": "alta"
       },
       {
@@ -353,47 +344,46 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
         "wr": 44.3,
         "delta": -5.7,
-        "matches": 313152,
+        "matches": 335216,
+        "confidence": "alta"
+      },
+      {
+        "name": "Kelvin",
+        "slug": "kelvin",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+        "wr": 44.4,
+        "delta": -5.6,
+        "matches": 185440,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 56.3,
-      "delta": 3.5,
+      "wr": 56.4,
+      "delta": 3.6,
       "expected": 52.8,
-      "matches": 218857,
+      "matches": 236025,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 53.7,
-      "delta": 1.9,
-      "expected": 51.9,
-      "matches": 239463,
+      "wr": 53.8,
+      "delta": 1.8,
+      "expected": 52,
+      "matches": 263121,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 53.4,
+      "wr": 52.5,
       "delta": 1.4,
-      "expected": 52.1,
-      "matches": 247829,
-      "confidence": "alta",
-      "name": "Rat King",
-      "slug": "rat-king",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
-    },
-    {
-      "wr": 52.4,
-      "delta": 1.3,
-      "expected": 51.1,
-      "matches": 312380,
+      "expected": 51.2,
+      "matches": 335809,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
@@ -401,9 +391,19 @@ window.DL_HERO_DETAIL = {
     },
     {
       "wr": 53.5,
+      "delta": 1.4,
+      "expected": 52.1,
+      "matches": 269136,
+      "confidence": "alta",
+      "name": "Rat King",
+      "slug": "rat-king",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
+    },
+    {
+      "wr": 53.6,
       "delta": 1.3,
-      "expected": 52.3,
-      "matches": 170434,
+      "expected": 52.4,
+      "matches": 183735,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
@@ -413,17 +413,17 @@ window.DL_HERO_DETAIL = {
       "wr": 52.1,
       "delta": 1.1,
       "expected": 51,
-      "matches": 214557,
+      "matches": 229077,
       "confidence": "alta",
       "name": "Victor",
       "slug": "victor",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
     },
     {
-      "wr": 52.1,
+      "wr": 51.9,
       "delta": 0.9,
-      "expected": 51.2,
-      "matches": 93795,
+      "expected": 51.1,
+      "matches": 97528,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
@@ -432,23 +432,23 @@ window.DL_HERO_DETAIL = {
     {
       "wr": 51.7,
       "delta": 0.8,
-      "expected": 50.9,
-      "matches": 214678,
+      "expected": 51,
+      "matches": 229656,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     }
   ],
-  "updatedAt": "2026-12-14T23:38:22.323Z",
+  "updatedAt": "2026-12-21T13:39:44.553Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 108186,
-        "losses": 100671,
-        "matches": 208857,
-        "players": 71138,
+        "wins": 115483,
+        "losses": 107429,
+        "matches": 222912,
+        "players": 73163,
         "wr": 51.8,
         "adjWr": 51.8,
         "confidence": "alta",
@@ -561,10 +561,10 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 86947,
-        "losses": 48945,
-        "matches": 135892,
-        "players": 53141,
+        "wins": 92005,
+        "losses": 51681,
+        "matches": 143686,
+        "players": 54690,
         "wr": 64,
         "adjWr": 64,
         "confidence": "alta",
@@ -686,134 +686,11 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 176,
-        "losses": 67,
-        "matches": 243,
-        "players": 128,
-        "wr": 72.4,
-        "adjWr": 68.6,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 2521902222,
-            "name": "Sticky Bomb",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
-            "slot": 2,
-            "level": 1
-          },
-          {
-            "id": 2521902222,
-            "name": "Sticky Bomb",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
-            "slot": 2,
-            "level": 2
-          },
-          {
-            "id": 1928108461,
-            "name": "Grapple Arm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
-            "slot": 3,
-            "level": 3
-          },
-          {
-            "id": 3089858203,
-            "name": "Exploding Uppercut",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
-            "slot": 1,
-            "level": 4
-          },
-          {
-            "id": 2521902222,
-            "name": "Sticky Bomb",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
-            "slot": 2,
-            "level": 5
-          },
-          {
-            "id": 3089858203,
-            "name": "Exploding Uppercut",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
-            "slot": 1,
-            "level": 6
-          },
-          {
-            "id": 3832675871,
-            "name": "Hyper Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 3089858203,
-            "name": "Exploding Uppercut",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
-            "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 3089858203,
-            "name": "Exploding Uppercut",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
-            "slot": 1,
-            "level": 9
-          },
-          {
-            "id": 2521902222,
-            "name": "Sticky Bomb",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
-            "slot": 2,
-            "level": 10
-          },
-          {
-            "id": 3832675871,
-            "name": "Hyper Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
-            "slot": 4,
-            "level": 11
-          },
-          {
-            "id": 3832675871,
-            "name": "Hyper Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 1928108461,
-            "name": "Grapple Arm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
-            "slot": 3,
-            "level": 13
-          },
-          {
-            "id": 1928108461,
-            "name": "Grapple Arm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
-            "slot": 3,
-            "level": 14
-          },
-          {
-            "id": 1928108461,
-            "name": "Grapple Arm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
-            "slot": 3,
-            "level": 15
-          },
-          {
-            "id": 3832675871,
-            "name": "Hyper Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
-            "slot": 4,
-            "level": 16
-          }
-        ]
-      },
-      {
-        "wins": 209,
-        "losses": 83,
-        "matches": 292,
-        "players": 189,
-        "wr": 71.6,
+        "wins": 226,
+        "losses": 91,
+        "matches": 317,
+        "players": 282,
+        "wr": 71.3,
         "adjWr": 68.4,
         "confidence": "alta",
         "sequence": [
@@ -846,17 +723,17 @@ window.DL_HERO_DETAIL = {
             "level": 4
           },
           {
+            "id": 1928108461,
+            "name": "Grapple Arm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
+            "slot": 3,
+            "level": 5
+          },
+          {
             "id": 2521902222,
             "name": "Sticky Bomb",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
             "slot": 2,
-            "level": 5
-          },
-          {
-            "id": 3089858203,
-            "name": "Exploding Uppercut",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
-            "slot": 1,
             "level": 6
           },
           {
@@ -867,24 +744,24 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 3089858203,
-            "name": "Exploding Uppercut",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
-            "slot": 1,
+            "id": 2521902222,
+            "name": "Sticky Bomb",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
+            "slot": 2,
             "level": 8
           },
           {
-            "id": 3089858203,
-            "name": "Exploding Uppercut",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
-            "slot": 1,
+            "id": 3832675871,
+            "name": "Hyper Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
+            "slot": 4,
             "level": 9
           },
           {
-            "id": 1928108461,
-            "name": "Grapple Arm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
-            "slot": 3,
+            "id": 3832675871,
+            "name": "Hyper Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
+            "slot": 4,
             "level": 10
           },
           {
@@ -895,17 +772,140 @@ window.DL_HERO_DETAIL = {
             "level": 11
           },
           {
+            "id": 3832675871,
+            "name": "Hyper Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 3089858203,
+            "name": "Exploding Uppercut",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
+            "slot": 1,
+            "level": 13
+          },
+          {
+            "id": 3089858203,
+            "name": "Exploding Uppercut",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
+            "slot": 1,
+            "level": 14
+          },
+          {
+            "id": 3089858203,
+            "name": "Exploding Uppercut",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
+            "slot": 1,
+            "level": 15
+          },
+          {
             "id": 1928108461,
             "name": "Grapple Arm",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
             "slot": 3,
-            "level": 12
+            "level": 16
+          }
+        ]
+      },
+      {
+        "wins": 156,
+        "losses": 60,
+        "matches": 216,
+        "players": 151,
+        "wr": 72.2,
+        "adjWr": 68,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 2521902222,
+            "name": "Sticky Bomb",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
+            "slot": 2,
+            "level": 1
+          },
+          {
+            "id": 2521902222,
+            "name": "Sticky Bomb",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
+            "slot": 2,
+            "level": 2
+          },
+          {
+            "id": 1928108461,
+            "name": "Grapple Arm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
+            "slot": 3,
+            "level": 3
+          },
+          {
+            "id": 3089858203,
+            "name": "Exploding Uppercut",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
+            "slot": 1,
+            "level": 4
+          },
+          {
+            "id": 3089858203,
+            "name": "Exploding Uppercut",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
+            "slot": 1,
+            "level": 5
+          },
+          {
+            "id": 2521902222,
+            "name": "Sticky Bomb",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
+            "slot": 2,
+            "level": 6
           },
           {
             "id": 3832675871,
             "name": "Hyper Beam",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
             "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 1928108461,
+            "name": "Grapple Arm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
+            "slot": 3,
+            "level": 8
+          },
+          {
+            "id": 1928108461,
+            "name": "Grapple Arm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
+            "slot": 3,
+            "level": 9
+          },
+          {
+            "id": 3089858203,
+            "name": "Exploding Uppercut",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
+            "slot": 1,
+            "level": 10
+          },
+          {
+            "id": 3089858203,
+            "name": "Exploding Uppercut",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_uppercut.webp",
+            "slot": 1,
+            "level": 11
+          },
+          {
+            "id": 2521902222,
+            "name": "Sticky Bomb",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
+            "slot": 2,
+            "level": 12
+          },
+          {
+            "id": 1928108461,
+            "name": "Grapple Arm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hook.webp",
+            "slot": 3,
             "level": 13
           },
           {
@@ -916,10 +916,10 @@ window.DL_HERO_DETAIL = {
             "level": 14
           },
           {
-            "id": 2521902222,
-            "name": "Sticky Bomb",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_sticky_bomb.webp",
-            "slot": 2,
+            "id": 3832675871,
+            "name": "Hyper Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bebop/bebop_hyper_beam.webp",
+            "slot": 4,
             "level": 15
           },
           {

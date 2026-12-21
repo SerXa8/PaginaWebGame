@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 52,
@@ -14,63 +14,52 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/mirage_bg.webp",
   "stats": {
     "d7": {
-      "matches": 182993,
-      "wins": 81738,
-      "losses": 101255,
-      "bans": 10106,
-      "decided": 182993,
-      "wr": 44.7,
-      "adjWr": 44.7,
-      "pickRate": 13.5,
+      "matches": 195355,
+      "wins": 86141,
+      "losses": 109214,
+      "bans": 10551,
+      "decided": 195355,
+      "wr": 44.1,
+      "adjWr": 44.1,
+      "pickRate": 14.7,
       "banRate": 0.9,
-      "presence": 14.4,
+      "presence": 15.6,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 861700,
-      "wins": 379478,
-      "losses": 482222,
-      "bans": 45593,
-      "decided": 861700,
-      "wr": 44,
-      "adjWr": 44,
-      "pickRate": 12.5,
+      "matches": 912522,
+      "wins": 404522,
+      "losses": 508000,
+      "bans": 49299,
+      "decided": 912522,
+      "wr": 44.3,
+      "adjWr": 44.3,
+      "pickRate": 13.2,
       "banRate": 0.8,
-      "presence": 13.3,
+      "presence": 14,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 2118119,
-      "wins": 934741,
-      "losses": 1183378,
-      "bans": 103652,
-      "decided": 2118119,
+      "matches": 2306020,
+      "wins": 1018042,
+      "losses": 1287978,
+      "bans": 116640,
+      "decided": 2306020,
       "wr": 44.1,
       "adjWr": 44.1,
-      "pickRate": 12.4,
-      "banRate": 1,
+      "pickRate": 12.5,
+      "banRate": 0.9,
       "presence": 13.4,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 61261,
-      "wr": 44.2,
-      "adjWr": 44.2,
-      "pickRate": 16.1,
-      "banRate": 2.2,
-      "presence": 18.3,
-      "partial": false
-    },
-    {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 95691,
-      "wr": 44.6,
-      "adjWr": 44.6,
+      "matches": 96646,
+      "wr": 44.7,
+      "adjWr": 44.7,
       "pickRate": 15.5,
       "banRate": 2.1,
       "presence": 17.6,
@@ -79,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 123786,
+      "matches": 124927,
       "wr": 44.9,
       "adjWr": 44.9,
       "pickRate": 13.4,
@@ -90,9 +79,9 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 137753,
-      "wr": 44.8,
-      "adjWr": 44.8,
+      "matches": 139005,
+      "wr": 44.9,
+      "adjWr": 44.9,
       "pickRate": 11.2,
       "banRate": 1.6,
       "presence": 12.8,
@@ -101,7 +90,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 160411,
+      "matches": 161351,
       "wr": 45,
       "adjWr": 45,
       "pickRate": 10.3,
@@ -112,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 191009,
+      "matches": 191952,
       "wr": 44.3,
       "adjWr": 44.3,
       "pickRate": 11.2,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 247868,
+      "matches": 248913,
       "wr": 43.7,
       "adjWr": 43.7,
       "pickRate": 14,
@@ -134,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 213881,
+      "matches": 214956,
       "wr": 43.1,
       "adjWr": 43.1,
       "pickRate": 11.9,
@@ -145,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 192071,
+      "matches": 193451,
       "wr": 42.8,
       "adjWr": 42.8,
       "pickRate": 11.4,
@@ -156,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 203434,
+      "matches": 205350,
       "wr": 43.3,
       "adjWr": 43.3,
       "pickRate": 12.1,
@@ -167,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 219907,
+      "matches": 224466,
       "wr": 45,
       "adjWr": 45,
       "pickRate": 12.9,
@@ -178,7 +167,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 200292,
+      "matches": 218168,
       "wr": 44.9,
       "adjWr": 44.9,
       "pickRate": 13.2,
@@ -189,27 +178,48 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 37111,
-      "wr": 44.4,
-      "adjWr": 44.4,
-      "pickRate": 14.2,
+      "matches": 216240,
+      "wr": 44.2,
+      "adjWr": 44.2,
+      "pickRate": 14.6,
       "banRate": 0.9,
-      "presence": 15.1,
+      "presence": 15.5,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 31043,
+      "wr": 44.2,
+      "adjWr": 44.2,
+      "pickRate": 14.2,
+      "banRate": 1,
+      "presence": 15.2,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 1.1,
-    "wrDelta": 1.4,
-    "presence": 14,
-    "previousPresence": 12.9,
-    "wr": 44.9,
-    "matches": 200292,
+    "presenceDelta": 2.3,
+    "wrDelta": 0.2,
+    "presence": 15.5,
+    "previousPresence": 13.2,
+    "wr": 44.2,
+    "matches": 216240,
     "weeks": 12,
     "previousWeeks": 4
   },
   "counters": {
-    "strong": [],
+    "strong": [
+      {
+        "name": "Pocket",
+        "slug": "pocket",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
+        "wr": 50.1,
+        "delta": 0.1,
+        "matches": 76369,
+        "confidence": "alta"
+      }
+    ],
     "weak": [
       {
         "name": "Graves",
@@ -217,7 +227,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
         "wr": 36.7,
         "delta": -13.3,
-        "matches": 145758,
+        "matches": 157526,
         "confidence": "alta"
       },
       {
@@ -226,7 +236,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
         "wr": 37.8,
         "delta": -12.2,
-        "matches": 125635,
+        "matches": 135464,
         "confidence": "alta"
       },
       {
@@ -235,25 +245,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 38.3,
         "delta": -11.7,
-        "matches": 143282,
+        "matches": 157032,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 39.7,
-        "delta": -10.3,
-        "matches": 136481,
-        "confidence": "alta"
-      },
-      {
-        "name": "Victor",
-        "slug": "victor",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 40.3,
-        "delta": -9.7,
-        "matches": 118473,
+        "wr": 39.6,
+        "delta": -10.4,
+        "matches": 150031,
         "confidence": "alta"
       },
       {
@@ -262,16 +263,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
         "wr": 40.4,
         "delta": -9.6,
-        "matches": 115961,
+        "matches": 123800,
         "confidence": "alta"
       },
       {
-        "name": "Kelvin",
-        "slug": "kelvin",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+        "name": "Victor",
+        "slug": "victor",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
         "wr": 40.5,
         "delta": -9.5,
-        "matches": 54427,
+        "matches": 126816,
         "confidence": "alta"
       },
       {
@@ -280,27 +281,36 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
         "wr": 40.6,
         "delta": -9.4,
-        "matches": 167809,
+        "matches": 181177,
+        "confidence": "alta"
+      },
+      {
+        "name": "Baba",
+        "slug": "baba",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
+        "wr": 40.6,
+        "delta": -9.4,
+        "matches": 57580,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 51.7,
-      "delta": 1.5,
-      "expected": 50.2,
-      "matches": 50985,
+      "wr": 51.6,
+      "delta": 1.4,
+      "expected": 50.3,
+      "matches": 54601,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 52,
-      "delta": 1.3,
+      "wr": 51.9,
+      "delta": 1.2,
       "expected": 50.7,
-      "matches": 84013,
+      "matches": 90964,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
@@ -308,29 +318,29 @@ window.DL_HERO_DETAIL = {
     },
     {
       "wr": 50.3,
-      "delta": 0.3,
-      "expected": 50,
-      "matches": 97248,
-      "confidence": "alta",
-      "name": "Rat King",
-      "slug": "rat-king",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
-    },
-    {
-      "wr": 50,
-      "delta": 0.2,
-      "expected": 49.8,
-      "matches": 49217,
+      "delta": 0.4,
+      "expected": 49.9,
+      "matches": 53914,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 47.7,
-      "delta": -0.3,
+      "wr": 50.4,
+      "delta": 0.4,
+      "expected": 50,
+      "matches": 106009,
+      "confidence": "alta",
+      "name": "Rat King",
+      "slug": "rat-king",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
+    },
+    {
+      "wr": 47.8,
+      "delta": -0.2,
       "expected": 48,
-      "matches": 29216,
+      "matches": 31800,
       "confidence": "alta",
       "name": "Dynamo",
       "slug": "dynamo",
@@ -340,17 +350,17 @@ window.DL_HERO_DETAIL = {
       "wr": 48.4,
       "delta": -0.6,
       "expected": 49,
-      "matches": 18189,
+      "matches": 19319,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     },
     {
-      "wr": 48.2,
+      "wr": 48.1,
       "delta": -0.9,
-      "expected": 49.1,
-      "matches": 24175,
+      "expected": 49,
+      "matches": 24874,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
@@ -360,24 +370,24 @@ window.DL_HERO_DETAIL = {
       "wr": 48.1,
       "delta": -0.9,
       "expected": 49.1,
-      "matches": 65823,
+      "matches": 70722,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     }
   ],
-  "updatedAt": "2026-12-14T23:38:22.323Z",
+  "updatedAt": "2026-12-21T13:39:44.553Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 22191,
-        "losses": 25741,
-        "matches": 47932,
-        "players": 25721,
-        "wr": 46.3,
-        "adjWr": 46.3,
+        "wins": 29224,
+        "losses": 33566,
+        "matches": 62790,
+        "players": 32567,
+        "wr": 46.5,
+        "adjWr": 46.5,
         "confidence": "alta",
         "sequence": [
           {
@@ -488,10 +498,10 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 21331,
-        "losses": 23364,
-        "matches": 44695,
-        "players": 23202,
+        "wins": 22278,
+        "losses": 24398,
+        "matches": 46676,
+        "players": 23838,
         "wr": 47.7,
         "adjWr": 47.7,
         "confidence": "alta",
@@ -606,47 +616,47 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 108,
-        "losses": 40,
-        "matches": 148,
-        "players": 104,
-        "wr": 73,
-        "adjWr": 67.2,
+        "wins": 82,
+        "losses": 18,
+        "matches": 100,
+        "players": 52,
+        "wr": 82,
+        "adjWr": 71.3,
         "confidence": "media",
         "sequence": [
           {
-            "id": 2221949202,
-            "name": "Djinn's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_sand_phantom.webp",
-            "slot": 3,
+            "id": 3733594387,
+            "name": "Fire Scarabs",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
+            "slot": 1,
             "level": 1
           },
           {
-            "id": 2221949202,
-            "name": "Djinn's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_sand_phantom.webp",
-            "slot": 3,
+            "id": 3733594387,
+            "name": "Fire Scarabs",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
+            "slot": 1,
             "level": 2
-          },
-          {
-            "id": 3733594387,
-            "name": "Fire Scarabs",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
-            "id": 3733594387,
-            "name": "Fire Scarabs",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
-            "slot": 1,
-            "level": 4
           },
           {
             "id": 1336069669,
             "name": "Dust Devil",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
             "slot": 2,
+            "level": 3
+          },
+          {
+            "id": 1336069669,
+            "name": "Dust Devil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
+            "slot": 2,
+            "level": 4
+          },
+          {
+            "id": 2221949202,
+            "name": "Djinn's Mark",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_sand_phantom.webp",
+            "slot": 3,
             "level": 5
           },
           {
@@ -664,77 +674,28 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 2221949202,
-            "name": "Djinn's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_sand_phantom.webp",
-            "slot": 3,
+            "id": 2604653402,
+            "name": "Traveler",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
+            "slot": 4,
             "level": 8
           },
           {
-            "id": 1336069669,
-            "name": "Dust Devil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
-            "slot": 2,
+            "id": 3733594387,
+            "name": "Fire Scarabs",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
+            "slot": 1,
             "level": 9
-          },
-          {
-            "id": 1336069669,
-            "name": "Dust Devil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
-            "slot": 2,
-            "level": 10
-          },
-          {
-            "id": 1336069669,
-            "name": "Dust Devil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
-            "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 2604653402,
-            "name": "Traveler",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 2604653402,
-            "name": "Traveler",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 3733594387,
-            "name": "Fire Scarabs",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
-            "slot": 1,
-            "level": 14
-          },
-          {
-            "id": 2604653402,
-            "name": "Traveler",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
-            "slot": 4,
-            "level": 15
-          },
-          {
-            "id": 3733594387,
-            "name": "Fire Scarabs",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
-            "slot": 1,
-            "level": 16
           }
         ]
       },
       {
-        "wins": 88,
-        "losses": 35,
-        "matches": 123,
-        "players": 105,
-        "wr": 71.5,
-        "adjWr": 65.3,
+        "wins": 117,
+        "losses": 44,
+        "matches": 161,
+        "players": 110,
+        "wr": 72.7,
+        "adjWr": 67.3,
         "confidence": "media",
         "sequence": [
           {
@@ -759,59 +720,59 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
+            "id": 3733594387,
+            "name": "Fire Scarabs",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
+            "slot": 1,
+            "level": 4
+          },
+          {
             "id": 1336069669,
             "name": "Dust Devil",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
             "slot": 2,
-            "level": 4
-          },
-          {
-            "id": 2221949202,
-            "name": "Djinn's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_sand_phantom.webp",
-            "slot": 3,
             "level": 5
           },
           {
+            "id": 2221949202,
+            "name": "Djinn's Mark",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_sand_phantom.webp",
+            "slot": 3,
+            "level": 6
+          },
+          {
             "id": 2604653402,
             "name": "Traveler",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
             "slot": 4,
-            "level": 6
+            "level": 7
           },
           {
             "id": 2221949202,
             "name": "Djinn's Mark",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_sand_phantom.webp",
             "slot": 3,
-            "level": 7
-          },
-          {
-            "id": 3733594387,
-            "name": "Fire Scarabs",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
-            "slot": 1,
             "level": 8
           },
           {
-            "id": 3733594387,
-            "name": "Fire Scarabs",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
-            "slot": 1,
+            "id": 1336069669,
+            "name": "Dust Devil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
+            "slot": 2,
             "level": 9
           },
           {
-            "id": 2604653402,
-            "name": "Traveler",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
-            "slot": 4,
+            "id": 1336069669,
+            "name": "Dust Devil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
+            "slot": 2,
             "level": 10
           },
           {
-            "id": 2604653402,
-            "name": "Traveler",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
-            "slot": 4,
+            "id": 1336069669,
+            "name": "Dust Devil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
+            "slot": 2,
             "level": 11
           },
           {
@@ -822,31 +783,31 @@ window.DL_HERO_DETAIL = {
             "level": 12
           },
           {
+            "id": 2604653402,
+            "name": "Traveler",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
+            "slot": 4,
+            "level": 13
+          },
+          {
             "id": 3733594387,
             "name": "Fire Scarabs",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
             "slot": 1,
-            "level": 13
-          },
-          {
-            "id": 1336069669,
-            "name": "Dust Devil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
-            "slot": 2,
             "level": 14
           },
           {
-            "id": 1336069669,
-            "name": "Dust Devil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
-            "slot": 2,
+            "id": 2604653402,
+            "name": "Traveler",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_teleport.webp",
+            "slot": 4,
             "level": 15
           },
           {
-            "id": 1336069669,
-            "name": "Dust Devil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_tornado.webp",
-            "slot": 2,
+            "id": 3733594387,
+            "name": "Fire Scarabs",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/mirage/mirage_fire_beetles.webp",
+            "slot": 1,
             "level": 16
           }
         ]

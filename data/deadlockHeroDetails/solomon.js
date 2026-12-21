@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 85,
@@ -14,42 +14,42 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/chessmaster_bg.webp",
   "stats": {
     "d7": {
-      "matches": 173705,
-      "wins": 84000,
-      "losses": 89705,
-      "bans": 92369,
-      "decided": 173705,
-      "wr": 48.4,
-      "adjWr": 48.4,
-      "pickRate": 12.8,
-      "banRate": 7.8,
-      "presence": 20.6,
+      "matches": 167158,
+      "wins": 81425,
+      "losses": 85733,
+      "bans": 105896,
+      "decided": 167158,
+      "wr": 48.7,
+      "adjWr": 48.7,
+      "pickRate": 12.5,
+      "banRate": 9.2,
+      "presence": 21.7,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 875776,
-      "wins": 422150,
-      "losses": 453626,
-      "bans": 326378,
-      "decided": 875776,
-      "wr": 48.2,
-      "adjWr": 48.2,
-      "pickRate": 12.7,
-      "banRate": 5.6,
-      "presence": 18.3,
+      "matches": 888017,
+      "wins": 429837,
+      "losses": 458180,
+      "bans": 406590,
+      "decided": 888017,
+      "wr": 48.4,
+      "adjWr": 48.4,
+      "pickRate": 12.8,
+      "banRate": 6.7,
+      "presence": 19.5,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 2684437,
-      "wins": 1262258,
-      "losses": 1422179,
-      "bans": 411486,
-      "decided": 2684437,
-      "wr": 47,
-      "adjWr": 47,
+      "matches": 2903278,
+      "wins": 1368525,
+      "losses": 1534753,
+      "bans": 539745,
+      "decided": 2903278,
+      "wr": 47.1,
+      "adjWr": 47.1,
       "pickRate": 15.8,
-      "banRate": 3.8,
-      "presence": 19.6,
+      "banRate": 4.4,
+      "presence": 20.2,
       "confidence": "alta"
     }
   },
@@ -57,7 +57,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 162761,
+      "matches": 164125,
       "wr": 43.9,
       "adjWr": 43.9,
       "pickRate": 17.6,
@@ -68,29 +68,29 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 612252,
+      "matches": 617142,
       "wr": 46.5,
       "adjWr": 46.5,
-      "pickRate": 49.7,
+      "pickRate": 49.6,
       "banRate": 0,
-      "presence": 49.7,
+      "presence": 49.6,
       "partial": false
     },
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 331084,
+      "matches": 333004,
       "wr": 46,
       "adjWr": 46,
-      "pickRate": 21.4,
+      "pickRate": 21.3,
       "banRate": 0,
-      "presence": 21.4,
+      "presence": 21.3,
       "partial": false
     },
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 250974,
+      "matches": 252306,
       "wr": 46.2,
       "adjWr": 46.2,
       "pickRate": 14.7,
@@ -101,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 238500,
+      "matches": 239638,
       "wr": 47.7,
       "adjWr": 47.7,
       "pickRate": 13.4,
@@ -112,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 221175,
+      "matches": 222418,
       "wr": 47.8,
       "adjWr": 47.8,
       "pickRate": 12.3,
@@ -123,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 202632,
+      "matches": 204167,
       "wr": 47.8,
       "adjWr": 47.8,
       "pickRate": 12,
@@ -134,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 210839,
+      "matches": 212968,
       "wr": 48.2,
       "adjWr": 48.2,
       "pickRate": 12.6,
@@ -145,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 224501,
+      "matches": 229508,
       "wr": 48.4,
       "adjWr": 48.4,
       "pickRate": 13.2,
@@ -156,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 196550,
+      "matches": 214293,
       "wr": 48.4,
       "adjWr": 48.4,
       "pickRate": 12.9,
@@ -167,23 +167,34 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 33169,
-      "wr": 48.2,
-      "adjWr": 48.2,
+      "matches": 187266,
+      "wr": 48.6,
+      "adjWr": 48.6,
       "pickRate": 12.7,
-      "banRate": 8.5,
-      "presence": 21.2,
+      "banRate": 8.9,
+      "presence": 21.6,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 26443,
+      "wr": 48.4,
+      "adjWr": 48.4,
+      "pickRate": 12.1,
+      "banRate": 10.1,
+      "presence": 22.2,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 3.3,
-    "wrDelta": 0.3,
-    "presence": 20.3,
-    "previousPresence": 17,
-    "wr": 48.4,
-    "matches": 196550,
-    "weeks": 10,
+    "presenceDelta": 3.5,
+    "wrDelta": 0.4,
+    "presence": 21.6,
+    "previousPresence": 18.1,
+    "wr": 48.6,
+    "matches": 187266,
+    "weeks": 11,
     "previousWeeks": 4
   },
   "counters": {
@@ -192,18 +203,18 @@ window.DL_HERO_DETAIL = {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 53.3,
-        "delta": 3.3,
-        "matches": 85174,
+        "wr": 53.4,
+        "delta": 3.4,
+        "matches": 92007,
         "confidence": "alta"
       },
       {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 53.2,
-        "delta": 3.2,
-        "matches": 53988,
+        "wr": 53.4,
+        "delta": 3.4,
+        "matches": 59080,
         "confidence": "alta"
       },
       {
@@ -212,7 +223,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
         "wr": 52.1,
         "delta": 2.1,
-        "matches": 136400,
+        "matches": 153934,
         "confidence": "alta"
       },
       {
@@ -221,34 +232,34 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
         "wr": 52.1,
         "delta": 2.1,
-        "matches": 48224,
+        "matches": 52504,
         "confidence": "alta"
       },
       {
         "name": "Viscous",
         "slug": "viscous",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
-        "wr": 51.5,
-        "delta": 1.5,
-        "matches": 66500,
+        "wr": 51.6,
+        "delta": 1.6,
+        "matches": 72225,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 51.5,
-        "delta": 1.5,
-        "matches": 170747,
+        "wr": 51.6,
+        "delta": 1.6,
+        "matches": 182712,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 51.4,
-        "delta": 1.4,
-        "matches": 82722,
+        "wr": 51.5,
+        "delta": 1.5,
+        "matches": 90030,
         "confidence": "alta"
       },
       {
@@ -257,7 +268,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
         "wr": 51,
         "delta": 1,
-        "matches": 139488,
+        "matches": 152009,
         "confidence": "alta"
       }
     ],
@@ -268,25 +279,25 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 39.7,
         "delta": -10.3,
-        "matches": 243197,
+        "matches": 256652,
         "confidence": "alta"
       },
       {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 40.4,
-        "delta": -9.6,
-        "matches": 195231,
+        "wr": 40.6,
+        "delta": -9.4,
+        "matches": 210638,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 40.6,
-        "delta": -9.4,
-        "matches": 108535,
+        "wr": 40.7,
+        "delta": -9.3,
+        "matches": 112028,
         "confidence": "alta"
       },
       {
@@ -295,43 +306,43 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
         "wr": 41.9,
         "delta": -8.1,
-        "matches": 153994,
+        "matches": 165496,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 42.1,
-        "delta": -7.9,
-        "matches": 161362,
+        "wr": 42,
+        "delta": -8,
+        "matches": 175907,
         "confidence": "alta"
       },
       {
         "name": "Kelvin",
         "slug": "kelvin",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 42.6,
-        "delta": -7.4,
-        "matches": 67008,
+        "wr": 42.9,
+        "delta": -7.1,
+        "matches": 70253,
         "confidence": "alta"
       },
       {
         "name": "Haze",
         "slug": "haze",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
-        "wr": 43.3,
-        "delta": -6.7,
-        "matches": 208417,
+        "wr": 43.4,
+        "delta": -6.6,
+        "matches": 224055,
         "confidence": "alta"
       },
       {
         "name": "Victor",
         "slug": "victor",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 43.3,
-        "delta": -6.7,
-        "matches": 134335,
+        "wr": 43.5,
+        "delta": -6.5,
+        "matches": 143975,
         "confidence": "alta"
       }
     ]
@@ -339,9 +350,9 @@ window.DL_HERO_DETAIL = {
   "synergies": [
     {
       "wr": 55.4,
-      "delta": 3.3,
+      "delta": 3.2,
       "expected": 52.2,
-      "matches": 94242,
+      "matches": 101531,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
@@ -349,85 +360,85 @@ window.DL_HERO_DETAIL = {
     },
     {
       "wr": 51.8,
-      "delta": 1.4,
-      "expected": 50.4,
-      "matches": 66490,
+      "delta": 1.3,
+      "expected": 50.5,
+      "matches": 68424,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     },
     {
-      "wr": 52.1,
-      "delta": 0.9,
-      "expected": 51.3,
-      "matches": 69243,
-      "confidence": "alta",
-      "name": "Seven",
-      "slug": "seven",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
-    },
-    {
-      "wr": 51.4,
-      "delta": 0.9,
-      "expected": 50.5,
-      "matches": 88685,
-      "confidence": "alta",
-      "name": "Haze",
-      "slug": "haze",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
-    },
-    {
-      "wr": 49.3,
-      "delta": 0.8,
-      "expected": 48.5,
-      "matches": 31541,
+      "wr": 49.6,
+      "delta": 1.1,
+      "expected": 48.6,
+      "matches": 34564,
       "confidence": "alta",
       "name": "McGinnis",
       "slug": "mcginnis",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp"
     },
     {
-      "wr": 51.1,
-      "delta": 0.6,
+      "wr": 51.6,
+      "delta": 1.1,
       "expected": 50.6,
-      "matches": 19945,
+      "matches": 95557,
+      "confidence": "alta",
+      "name": "Haze",
+      "slug": "haze",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
+    },
+    {
+      "wr": 52.3,
+      "delta": 0.9,
+      "expected": 51.4,
+      "matches": 75476,
+      "confidence": "alta",
+      "name": "Seven",
+      "slug": "seven",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
+    },
+    {
+      "wr": 51,
+      "delta": 0.5,
+      "expected": 50.5,
+      "matches": 20905,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
     },
     {
-      "wr": 50.7,
-      "delta": 0.3,
+      "wr": 50.8,
+      "delta": 0.4,
       "expected": 50.4,
-      "matches": 81523,
+      "matches": 87577,
       "confidence": "alta",
       "name": "Victor",
       "slug": "victor",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
     },
     {
-      "wr": 51.8,
-      "delta": 0.3,
+      "wr": 51.9,
+      "delta": 0.4,
       "expected": 51.5,
-      "matches": 182748,
+      "matches": 192655,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     }
   ],
-  "updatedAt": "2026-12-14T23:38:22.323Z",
+  "updatedAt": "2026-12-21T13:39:44.553Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 30726,
-        "losses": 28762,
-        "matches": 59488,
-        "players": 39479,
-        "wr": 51.7,
+        "wins": 31625,
+        "losses": 29661,
+        "matches": 61286,
+        "players": 40338,
+        "wr": 51.6,
         "adjWr": 51.6,
         "confidence": "alta",
         "sequence": [
@@ -539,10 +550,10 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 25797,
-        "losses": 23881,
-        "matches": 49678,
-        "players": 27262,
+        "wins": 26121,
+        "losses": 24185,
+        "matches": 50306,
+        "players": 27501,
         "wr": 51.9,
         "adjWr": 51.9,
         "confidence": "alta",
@@ -657,12 +668,12 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 94,
-        "losses": 40,
-        "matches": 134,
-        "players": 134,
-        "wr": 70.1,
-        "adjWr": 64.7,
+        "wins": 83,
+        "losses": 28,
+        "matches": 111,
+        "players": 71,
+        "wr": 74.8,
+        "adjWr": 67.1,
         "confidence": "media",
         "sequence": [
           {
@@ -673,52 +684,52 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
+            "id": 4011110259,
+            "name": "Setup Bishop",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_bishop.webp",
+            "slot": 1,
+            "level": 2
+          },
+          {
             "id": 4180486641,
             "name": "Kingside Knight",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
             "slot": 2,
-            "level": 2
+            "level": 3
+          },
+          {
+            "id": 4180486641,
+            "name": "Kingside Knight",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
+            "slot": 2,
+            "level": 4
           },
           {
             "id": 2424652896,
             "name": "Rook Battery",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
             "slot": 3,
-            "level": 3
+            "level": 5
           },
           {
             "id": 4011110259,
             "name": "Setup Bishop",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_bishop.webp",
             "slot": 1,
-            "level": 4
-          },
-          {
-            "id": 4180486641,
-            "name": "Kingside Knight",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
-            "slot": 2,
-            "level": 5
+            "level": 6
           },
           {
             "id": 1389230689,
             "name": "Develop Queen",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
             "slot": 4,
-            "level": 6
-          },
-          {
-            "id": 4011110259,
-            "name": "Setup Bishop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_bishop.webp",
-            "slot": 1,
             "level": 7
           },
           {
-            "id": 4180486641,
-            "name": "Kingside Knight",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
-            "slot": 2,
+            "id": 1389230689,
+            "name": "Develop Queen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
+            "slot": 4,
             "level": 8
           },
           {
@@ -736,24 +747,24 @@ window.DL_HERO_DETAIL = {
             "level": 10
           },
           {
+            "id": 4011110259,
+            "name": "Setup Bishop",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_bishop.webp",
+            "slot": 1,
+            "level": 11
+          },
+          {
             "id": 4180486641,
             "name": "Kingside Knight",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
             "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 1389230689,
-            "name": "Develop Queen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
-            "slot": 4,
             "level": 12
           },
           {
-            "id": 2424652896,
-            "name": "Rook Battery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
-            "slot": 3,
+            "id": 4180486641,
+            "name": "Kingside Knight",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
+            "slot": 2,
             "level": 13
           },
           {
@@ -769,16 +780,23 @@ window.DL_HERO_DETAIL = {
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
             "slot": 3,
             "level": 15
+          },
+          {
+            "id": 2424652896,
+            "name": "Rook Battery",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
+            "slot": 3,
+            "level": 16
           }
         ]
       },
       {
-        "wins": 163,
-        "losses": 78,
-        "matches": 241,
-        "players": 140,
-        "wr": 67.6,
-        "adjWr": 64.6,
+        "wins": 316,
+        "losses": 164,
+        "matches": 480,
+        "players": 261,
+        "wr": 65.8,
+        "adjWr": 64.3,
         "confidence": "alta",
         "sequence": [
           {
@@ -831,31 +849,31 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 1389230689,
-            "name": "Develop Queen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
-            "slot": 4,
+            "id": 4180486641,
+            "name": "Kingside Knight",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
+            "slot": 2,
             "level": 8
           },
           {
-            "id": 1389230689,
-            "name": "Develop Queen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
-            "slot": 4,
+            "id": 2424652896,
+            "name": "Rook Battery",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
+            "slot": 3,
             "level": 9
           },
           {
-            "id": 1389230689,
-            "name": "Develop Queen",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
-            "slot": 4,
+            "id": 2424652896,
+            "name": "Rook Battery",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
+            "slot": 3,
             "level": 10
           },
           {
-            "id": 4011110259,
-            "name": "Setup Bishop",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_bishop.webp",
-            "slot": 1,
+            "id": 2424652896,
+            "name": "Rook Battery",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
+            "slot": 3,
             "level": 11
           },
           {
@@ -866,31 +884,31 @@ window.DL_HERO_DETAIL = {
             "level": 12
           },
           {
-            "id": 4180486641,
-            "name": "Kingside Knight",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_knight.webp",
-            "slot": 2,
+            "id": 4011110259,
+            "name": "Setup Bishop",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_bishop.webp",
+            "slot": 1,
             "level": 13
           },
           {
-            "id": 2424652896,
-            "name": "Rook Battery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
-            "slot": 3,
+            "id": 1389230689,
+            "name": "Develop Queen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
+            "slot": 4,
             "level": 14
           },
           {
-            "id": 2424652896,
-            "name": "Rook Battery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
-            "slot": 3,
+            "id": 1389230689,
+            "name": "Develop Queen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
+            "slot": 4,
             "level": 15
           },
           {
-            "id": 2424652896,
-            "name": "Rook Battery",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_rook.webp",
-            "slot": 3,
+            "id": 1389230689,
+            "name": "Develop Queen",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/chess/chessmaster_queen.webp",
+            "slot": 4,
             "level": 16
           }
         ]

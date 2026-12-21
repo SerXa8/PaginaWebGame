@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 67,
@@ -14,61 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/patience_bg.webp",
   "stats": {
     "d7": {
-      "matches": 422090,
-      "wins": 238228,
-      "losses": 183862,
-      "bans": 23790,
-      "decided": 422090,
-      "wr": 56.4,
-      "adjWr": 56.4,
-      "pickRate": 31.1,
+      "matches": 417859,
+      "wins": 235230,
+      "losses": 182629,
+      "bans": 22951,
+      "decided": 417859,
+      "wr": 56.3,
+      "adjWr": 56.3,
+      "pickRate": 31.4,
       "banRate": 2,
-      "presence": 33.1,
+      "presence": 33.4,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 2104668,
-      "wins": 1187997,
-      "losses": 916671,
-      "bans": 101470,
-      "decided": 2104668,
-      "wr": 56.4,
-      "adjWr": 56.4,
-      "pickRate": 30.4,
-      "banRate": 1.7,
-      "presence": 32.1,
+      "matches": 2130040,
+      "wins": 1202738,
+      "losses": 927302,
+      "bans": 109320,
+      "decided": 2130040,
+      "wr": 56.5,
+      "adjWr": 56.5,
+      "pickRate": 30.7,
+      "banRate": 1.8,
+      "presence": 32.5,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 5289152,
-      "wins": 2978955,
-      "losses": 2310197,
-      "bans": 221908,
-      "decided": 5289152,
-      "wr": 56.3,
-      "adjWr": 56.3,
-      "pickRate": 31,
+      "matches": 5685708,
+      "wins": 3203907,
+      "losses": 2481801,
+      "bans": 250237,
+      "decided": 5685708,
+      "wr": 56.4,
+      "adjWr": 56.4,
+      "pickRate": 30.9,
       "banRate": 2,
-      "presence": 33,
+      "presence": 32.9,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 149804,
-      "wr": 55.9,
-      "adjWr": 55.9,
-      "pickRate": 39.5,
-      "banRate": 1.8,
-      "presence": 41.3,
-      "partial": false
-    },
-    {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 239146,
+      "matches": 241532,
       "wr": 56.7,
       "adjWr": 56.7,
       "pickRate": 38.8,
@@ -79,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 341455,
+      "matches": 344611,
       "wr": 57,
       "adjWr": 57,
       "pickRate": 36.9,
@@ -90,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 405688,
+      "matches": 409183,
       "wr": 56.7,
       "adjWr": 56.7,
       "pickRate": 32.9,
@@ -101,9 +90,9 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 451577,
-      "wr": 55.4,
-      "adjWr": 55.4,
+      "matches": 454436,
+      "wr": 55.5,
+      "adjWr": 55.5,
       "pickRate": 29.1,
       "banRate": 3.1,
       "presence": 32.2,
@@ -112,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 465225,
+      "matches": 467619,
       "wr": 55.4,
       "adjWr": 55.4,
       "pickRate": 27.3,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 523520,
+      "matches": 525961,
       "wr": 56.6,
       "adjWr": 56.6,
       "pickRate": 29.5,
@@ -134,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 546791,
+      "matches": 549728,
       "wr": 56.5,
       "adjWr": 56.5,
       "pickRate": 30.4,
@@ -145,9 +134,9 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 503015,
-      "wr": 56.3,
-      "adjWr": 56.3,
+      "matches": 506579,
+      "wr": 56.4,
+      "adjWr": 56.4,
       "pickRate": 29.8,
       "banRate": 1.7,
       "presence": 31.5,
@@ -156,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 482392,
+      "matches": 487223,
       "wr": 56.3,
       "adjWr": 56.3,
       "pickRate": 28.8,
@@ -167,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 537474,
+      "matches": 549015,
       "wr": 56.7,
       "adjWr": 56.7,
       "pickRate": 31.6,
@@ -178,33 +167,44 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 479687,
-      "wr": 56.5,
-      "adjWr": 56.5,
-      "pickRate": 31.6,
+      "matches": 521077,
+      "wr": 56.6,
+      "adjWr": 56.6,
+      "pickRate": 31.5,
       "banRate": 2,
-      "presence": 33.6,
+      "presence": 33.5,
       "partial": false
     },
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 82262,
-      "wr": 56.1,
-      "adjWr": 56.1,
-      "pickRate": 31.4,
+      "matches": 461367,
+      "wr": 56.3,
+      "adjWr": 56.3,
+      "pickRate": 31.2,
       "banRate": 2,
-      "presence": 33.4,
+      "presence": 33.2,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 69862,
+      "wr": 56.2,
+      "adjWr": 56.2,
+      "pickRate": 32,
+      "banRate": 2,
+      "presence": 34,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 1.8,
-    "wrDelta": 0,
-    "presence": 33.6,
-    "previousPresence": 31.9,
-    "wr": 56.5,
-    "matches": 479687,
+    "presenceDelta": 1.1,
+    "wrDelta": -0.2,
+    "presence": 33.2,
+    "previousPresence": 32.2,
+    "wr": 56.3,
+    "matches": 461367,
     "weeks": 12,
     "previousWeeks": 4
   },
@@ -216,70 +216,70 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
         "wr": 62.2,
         "delta": 12.2,
-        "matches": 125635,
+        "matches": 135464,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 61.5,
-        "delta": 11.5,
-        "matches": 298610,
-        "confidence": "alta"
-      },
-      {
-        "name": "Shiv",
-        "slug": "shiv",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-        "wr": 61.3,
-        "delta": 11.3,
-        "matches": 289292,
+        "wr": 61.6,
+        "delta": 11.6,
+        "matches": 316376,
         "confidence": "alta"
       },
       {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 61.3,
-        "delta": 11.3,
-        "matches": 127157,
+        "wr": 61.4,
+        "delta": 11.4,
+        "matches": 135423,
+        "confidence": "alta"
+      },
+      {
+        "name": "Shiv",
+        "slug": "shiv",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+        "wr": 61.2,
+        "delta": 11.2,
+        "matches": 323433,
         "confidence": "alta"
       },
       {
         "name": "Venator",
         "slug": "venator",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
-        "wr": 60.7,
-        "delta": 10.7,
-        "matches": 343483,
+        "wr": 60.8,
+        "delta": 10.8,
+        "matches": 368588,
         "confidence": "alta"
       },
       {
         "name": "Silver",
         "slug": "silver",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
-        "wr": 60.3,
-        "delta": 10.3,
-        "matches": 279939,
+        "wr": 60.2,
+        "delta": 10.2,
+        "matches": 301324,
         "confidence": "alta"
       },
       {
         "name": "Yamato",
         "slug": "yamato",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/yamato_card.webp",
-        "wr": 59.6,
-        "delta": 9.6,
-        "matches": 202177,
+        "wr": 59.7,
+        "delta": 9.7,
+        "matches": 215358,
         "confidence": "alta"
       },
       {
-        "name": "Vyper",
-        "slug": "vyper",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_card.webp",
+        "name": "Paradox",
+        "slug": "paradox",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
         "wr": 59.6,
         "delta": 9.6,
-        "matches": 154430,
+        "matches": 231563,
         "confidence": "alta"
       }
     ],
@@ -290,92 +290,92 @@ window.DL_HERO_DETAIL = {
       "wr": 63.9,
       "delta": 7.1,
       "expected": 56.8,
-      "matches": 208088,
+      "matches": 222463,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 60,
-      "delta": 5.9,
-      "expected": 54.1,
-      "matches": 35276,
-      "confidence": "alta",
-      "name": "Dynamo",
-      "slug": "dynamo",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
-    },
-    {
-      "wr": 60.9,
+      "wr": 61,
       "delta": 5.8,
       "expected": 55.2,
-      "matches": 236146,
+      "matches": 252756,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     },
     {
-      "wr": 60.9,
-      "delta": 5.7,
-      "expected": 55.2,
-      "matches": 22813,
+      "wr": 59.8,
+      "delta": 5.6,
+      "expected": 54.2,
+      "matches": 37407,
+      "confidence": "alta",
+      "name": "Dynamo",
+      "slug": "dynamo",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
+    },
+    {
+      "wr": 60.7,
+      "delta": 5.6,
+      "expected": 55.1,
+      "matches": 23135,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
     },
     {
-      "wr": 60.5,
-      "delta": 5.5,
-      "expected": 55.1,
-      "matches": 66510,
-      "confidence": "alta",
-      "name": "Baba",
-      "slug": "baba",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
-    },
-    {
-      "wr": 60.4,
+      "wr": 61.4,
       "delta": 5.4,
-      "expected": 55.1,
-      "matches": 181943,
-      "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
-    },
-    {
-      "wr": 61.2,
-      "delta": 5.3,
-      "expected": 55.9,
-      "matches": 156947,
+      "expected": 56,
+      "matches": 170406,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
+      "wr": 60.5,
+      "delta": 5.4,
+      "expected": 55.1,
+      "matches": 70282,
+      "confidence": "alta",
+      "name": "Baba",
+      "slug": "baba",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
+    },
+    {
+      "wr": 60.2,
+      "delta": 5.2,
+      "expected": 55.1,
+      "matches": 192639,
+      "confidence": "alta",
+      "name": "Victor",
+      "slug": "victor",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
+    },
+    {
       "wr": 59.3,
       "delta": 5.1,
       "expected": 54.2,
-      "matches": 34297,
+      "matches": 35741,
       "confidence": "alta",
       "name": "Ivy",
       "slug": "ivy",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp"
     }
   ],
-  "updatedAt": "2026-12-14T23:38:22.323Z",
+  "updatedAt": "2026-12-21T13:39:44.553Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 179938,
-        "losses": 118025,
-        "matches": 297963,
-        "players": 98871,
+        "wins": 191021,
+        "losses": 125029,
+        "matches": 316050,
+        "players": 101504,
         "wr": 60.4,
         "adjWr": 60.4,
         "confidence": "alta",
@@ -488,12 +488,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 120229,
-        "losses": 61957,
-        "matches": 182186,
-        "players": 71226,
-        "wr": 66,
-        "adjWr": 66,
+        "wins": 126236,
+        "losses": 64857,
+        "matches": 191093,
+        "players": 72877,
+        "wr": 66.1,
+        "adjWr": 66.1,
         "confidence": "alta",
         "sequence": [
           {
@@ -613,12 +613,12 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 118,
-        "losses": 34,
-        "matches": 152,
-        "players": 125,
-        "wr": 77.6,
-        "adjWr": 70.8,
+        "wins": 112,
+        "losses": 30,
+        "matches": 142,
+        "players": 117,
+        "wr": 78.9,
+        "adjWr": 71.4,
         "confidence": "media",
         "sequence": [
           {
@@ -736,26 +736,26 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 337,
-        "losses": 127,
-        "matches": 464,
-        "players": 276,
-        "wr": 72.6,
+        "wins": 866,
+        "losses": 350,
+        "matches": 1216,
+        "players": 1030,
+        "wr": 71.2,
         "adjWr": 70.4,
         "confidence": "alta",
         "sequence": [
           {
-            "id": 3553292912,
-            "name": "Plot Armor",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_defendandfight.webp",
-            "slot": 2,
+            "id": 604448162,
+            "name": "Bookwyrm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
+            "slot": 1,
             "level": 1
           },
           {
-            "id": 3553292912,
-            "name": "Plot Armor",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_defendandfight.webp",
-            "slot": 2,
+            "id": 604448162,
+            "name": "Bookwyrm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
+            "slot": 1,
             "level": 2
           },
           {
@@ -766,87 +766,87 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
-            "id": 604448162,
-            "name": "Bookwyrm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
-            "slot": 1,
+            "id": 3553292912,
+            "name": "Plot Armor",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_defendandfight.webp",
+            "slot": 2,
             "level": 4
           },
           {
-            "id": 3553292912,
-            "name": "Plot Armor",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_defendandfight.webp",
-            "slot": 2,
+            "id": 604448162,
+            "name": "Bookwyrm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
+            "slot": 1,
             "level": 5
           },
           {
-            "id": 3054993162,
-            "name": "Captivating Read",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_blindinglight.webp",
-            "slot": 3,
+            "id": 1841901343,
+            "name": "Rallying Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_charge.webp",
+            "slot": 4,
             "level": 6
-          },
-          {
-            "id": 1841901343,
-            "name": "Rallying Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_charge.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 1841901343,
-            "name": "Rallying Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_charge.webp",
-            "slot": 4,
-            "level": 8
           },
           {
             "id": 3553292912,
             "name": "Plot Armor",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_defendandfight.webp",
             "slot": 2,
-            "level": 9
+            "level": 7
+          },
+          {
+            "id": 3054993162,
+            "name": "Captivating Read",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_blindinglight.webp",
+            "slot": 3,
+            "level": 8
           },
           {
             "id": 1841901343,
             "name": "Rallying Charge",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_charge.webp",
             "slot": 4,
+            "level": 9
+          },
+          {
+            "id": 604448162,
+            "name": "Bookwyrm",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
+            "slot": 1,
             "level": 10
           },
           {
-            "id": 3054993162,
-            "name": "Captivating Read",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_blindinglight.webp",
-            "slot": 3,
+            "id": 3553292912,
+            "name": "Plot Armor",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_defendandfight.webp",
+            "slot": 2,
             "level": 11
           },
           {
-            "id": 604448162,
-            "name": "Bookwyrm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
-            "slot": 1,
+            "id": 3054993162,
+            "name": "Captivating Read",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_blindinglight.webp",
+            "slot": 3,
             "level": 12
           },
           {
-            "id": 604448162,
-            "name": "Bookwyrm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
-            "slot": 1,
+            "id": 1841901343,
+            "name": "Rallying Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_charge.webp",
+            "slot": 4,
             "level": 13
-          },
-          {
-            "id": 604448162,
-            "name": "Bookwyrm",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_dragon.webp",
-            "slot": 1,
-            "level": 14
           },
           {
             "id": 3054993162,
             "name": "Captivating Read",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_blindinglight.webp",
             "slot": 3,
+            "level": 14
+          },
+          {
+            "id": 3553292912,
+            "name": "Plot Armor",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bookworm/bookworm_defendandfight.webp",
+            "slot": 2,
             "level": 15
           },
           {

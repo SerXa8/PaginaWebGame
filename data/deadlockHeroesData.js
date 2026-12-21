@@ -1,7 +1,7 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 const deadlockHeroesData = {
-  "updatedAt": "2026-12-14T23:38:22.323Z",
+  "updatedAt": "2026-12-21T13:39:44.553Z",
   "source": "https://deadlock-api.com",
   "heroCount": 44,
   "heroes": [
@@ -312,8 +312,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 52,
-      "pickrate": 32.2,
-      "matches": 5508183
+      "pickrate": 32.3,
+      "matches": 5961304
     },
     {
       "id": 77,
@@ -629,8 +629,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 27.9,
-      "matches": 4769227
+      "pickrate": 27.8,
+      "matches": 5126656
     },
     {
       "id": 88,
@@ -947,8 +947,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 54,
-      "pickrate": 14.5,
-      "matches": 2469134
+      "pickrate": 14.2,
+      "matches": 2615987
     },
     {
       "id": 15,
@@ -1253,8 +1253,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 48,
-      "pickrate": 40.1,
-      "matches": 6850646
+      "pickrate": 40.4,
+      "matches": 7455754
     },
     {
       "id": 72,
@@ -1575,8 +1575,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 35.7,
-      "matches": 6104458
+      "pickrate": 35.9,
+      "matches": 6618299
     },
     {
       "id": 16,
@@ -1889,8 +1889,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 17.4,
-      "matches": 2979668
+      "pickrate": 17.5,
+      "matches": 3224378
     },
     {
       "id": 81,
@@ -2202,8 +2202,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 48,
-      "pickrate": 32.5,
-      "matches": 5558941
+      "pickrate": 32.6,
+      "matches": 6005666
     },
     {
       "id": 78,
@@ -2524,8 +2524,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 51,
-      "pickrate": 26.2,
-      "matches": 4462902
+      "pickrate": 26,
+      "matches": 4778944
     },
     {
       "id": 64,
@@ -2842,8 +2842,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 51,
-      "pickrate": 41.9,
-      "matches": 7164871
+      "pickrate": 42.4,
+      "matches": 7822526
     },
     {
       "id": 11,
@@ -3155,8 +3155,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 52,
-      "pickrate": 25,
-      "matches": 4279536
+      "pickrate": 25.3,
+      "matches": 4663913
     },
     {
       "id": 76,
@@ -3477,8 +3477,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 57,
-      "pickrate": 43.4,
-      "matches": 7406945
+      "pickrate": 43.3,
+      "matches": 7978989
     },
     {
       "id": 17,
@@ -3792,7 +3792,7 @@ const deadlockHeroesData = {
       },
       "winrate": 48,
       "pickrate": 18.3,
-      "matches": 3120116
+      "matches": 3373116
     },
     {
       "id": 13,
@@ -4117,8 +4117,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 54,
-      "pickrate": 45,
-      "matches": 7696458
+      "pickrate": 44.8,
+      "matches": 8273453
     },
     {
       "id": 14,
@@ -4430,8 +4430,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 48,
-      "pickrate": 21.5,
-      "matches": 3666032
+      "pickrate": 21.3,
+      "matches": 3935854
     },
     {
       "id": 1,
@@ -4748,8 +4748,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 37.2,
-      "matches": 6360484
+      "pickrate": 37,
+      "matches": 6824319
     },
     {
       "id": 20,
@@ -5066,8 +5066,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 52,
-      "pickrate": 21.3,
-      "matches": 3648254
+      "pickrate": 21,
+      "matches": 3881869
     },
     {
       "id": 12,
@@ -5392,8 +5392,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 54,
-      "pickrate": 14.7,
-      "matches": 2517520
+      "pickrate": 14.1,
+      "matches": 2607189
     },
     {
       "id": 4,
@@ -5706,8 +5706,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 54,
-      "pickrate": 29.7,
-      "matches": 5071928
+      "pickrate": 29.3,
+      "matches": 5412010
     },
     {
       "id": 31,
@@ -6024,8 +6024,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 51,
-      "pickrate": 34.1,
-      "matches": 5826093
+      "pickrate": 34.3,
+      "matches": 6324260
     },
     {
       "id": 8,
@@ -6354,8 +6354,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 50,
-      "pickrate": 14.7,
-      "matches": 2509145
+      "pickrate": 14.8,
+      "matches": 2722922
     },
     {
       "id": 63,
@@ -6672,8 +6672,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 45,
-      "pickrate": 38.4,
-      "matches": 6564981
+      "pickrate": 38.1,
+      "matches": 7030300
     },
     {
       "id": 52,
@@ -6998,8 +6998,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 44,
-      "pickrate": 12.4,
-      "matches": 2125852
+      "pickrate": 12.5,
+      "matches": 2314262
     },
     {
       "id": 18,
@@ -7328,8 +7328,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 18,
-      "matches": 3081216
+      "pickrate": 17.5,
+      "matches": 3240707
     },
     {
       "id": 87,
@@ -7658,8 +7658,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 51,
-      "pickrate": 23.2,
-      "matches": 3961012
+      "pickrate": 23.5,
+      "matches": 4319904
     },
     {
       "id": 67,
@@ -7980,8 +7980,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 56,
-      "pickrate": 31,
-      "matches": 5305966
+      "pickrate": 30.9,
+      "matches": 5705901
     },
     {
       "id": 10,
@@ -8306,8 +8306,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 47,
-      "pickrate": 28.8,
-      "matches": 4931192
+      "pickrate": 28.6,
+      "matches": 5273561
     },
     {
       "id": 50,
@@ -8615,9 +8615,9 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 45,
-      "pickrate": 19.3,
-      "matches": 3297766
+      "winrate": 44,
+      "pickrate": 19.2,
+      "matches": 3537997
     },
     {
       "id": 84,
@@ -8934,8 +8934,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 56,
-      "pickrate": 45.9,
-      "matches": 7818019
+      "pickrate": 46,
+      "matches": 8463120
     },
     {
       "id": 79,
@@ -9260,8 +9260,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 46,
-      "pickrate": 33.4,
-      "matches": 5711217
+      "pickrate": 33.5,
+      "matches": 6181502
     },
     {
       "id": 2,
@@ -9581,9 +9581,9 @@ const deadlockHeroesData = {
           }
         ]
       },
-      "winrate": 55,
-      "pickrate": 35.6,
-      "matches": 6091059
+      "winrate": 56,
+      "pickrate": 36,
+      "matches": 6646815
     },
     {
       "id": 19,
@@ -9895,8 +9895,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 46,
-      "pickrate": 31.7,
-      "matches": 5422859
+      "pickrate": 33.3,
+      "matches": 6154471
     },
     {
       "id": 80,
@@ -10209,8 +10209,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 46,
-      "pickrate": 31.7,
-      "matches": 5407250
+      "pickrate": 31.9,
+      "matches": 5879878
     },
     {
       "id": 60,
@@ -10527,8 +10527,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 45,
-      "pickrate": 12.5,
-      "matches": 2137397
+      "pickrate": 12.4,
+      "matches": 2293624
     },
     {
       "id": 85,
@@ -10854,7 +10854,7 @@ const deadlockHeroesData = {
       },
       "winrate": 47,
       "pickrate": 15.8,
-      "matches": 2684437
+      "matches": 2903278
     },
     {
       "id": 69,
@@ -11179,8 +11179,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 46,
-      "pickrate": 18.3,
-      "matches": 3130921
+      "pickrate": 18.6,
+      "matches": 3422769
     },
     {
       "id": 65,
@@ -11498,7 +11498,7 @@ const deadlockHeroesData = {
       },
       "winrate": 46,
       "pickrate": 42,
-      "matches": 7176957
+      "matches": 7751244
     },
     {
       "id": 66,
@@ -11819,8 +11819,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 54,
-      "pickrate": 30.7,
-      "matches": 5248707
+      "pickrate": 30.4,
+      "matches": 5604069
     },
     {
       "id": 3,
@@ -12128,8 +12128,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 30.6,
-      "matches": 5225813
+      "pickrate": 30.5,
+      "matches": 5629056
     },
     {
       "id": 86,
@@ -12458,8 +12458,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 22.3,
-      "matches": 3803062
+      "pickrate": 22.5,
+      "matches": 4142371
     },
     {
       "id": 35,
@@ -12785,7 +12785,7 @@ const deadlockHeroesData = {
       },
       "winrate": 46,
       "pickrate": 14.4,
-      "matches": 2464854
+      "matches": 2650022
     },
     {
       "id": 58,
@@ -13094,8 +13094,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 47,
-      "pickrate": 15.2,
-      "matches": 2607901
+      "pickrate": 15.3,
+      "matches": 2826273
     },
     {
       "id": 25,
@@ -13424,8 +13424,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 50,
-      "pickrate": 17.3,
-      "matches": 2972802
+      "pickrate": 17.7,
+      "matches": 3256562
     },
     {
       "id": 7,
@@ -13734,8 +13734,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 49,
-      "pickrate": 31.4,
-      "matches": 5372082
+      "pickrate": 30.5,
+      "matches": 5625749
     },
     {
       "id": 27,
@@ -14060,8 +14060,8 @@ const deadlockHeroesData = {
         ]
       },
       "winrate": 47,
-      "pickrate": 26.6,
-      "matches": 4551474
+      "pickrate": 26.5,
+      "matches": 4881710
     }
   ]
 };

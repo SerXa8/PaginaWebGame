@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-14T23:38:22.323Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 6,
@@ -14,61 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/abrams_bg.webp",
   "stats": {
     "d7": {
-      "matches": 473845,
-      "wins": 244208,
-      "losses": 229637,
-      "bans": 36563,
-      "decided": 473845,
+      "matches": 446050,
+      "wins": 229831,
+      "losses": 216219,
+      "bans": 34939,
+      "decided": 446050,
       "wr": 51.5,
       "adjWr": 51.5,
-      "pickRate": 34.9,
-      "banRate": 3.1,
-      "presence": 38,
+      "pickRate": 33.5,
+      "banRate": 3,
+      "presence": 36.5,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 2383335,
-      "wins": 1229922,
-      "losses": 1153413,
-      "bans": 184859,
-      "decided": 2383335,
-      "wr": 51.6,
-      "adjWr": 51.6,
-      "pickRate": 34.5,
-      "banRate": 3.2,
-      "presence": 37.7,
+      "matches": 2369061,
+      "wins": 1220994,
+      "losses": 1148067,
+      "bans": 190024,
+      "decided": 2369061,
+      "wr": 51.5,
+      "adjWr": 51.5,
+      "pickRate": 34.2,
+      "banRate": 3.1,
+      "presence": 37.3,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 5492663,
-      "wins": 2837361,
-      "losses": 2655302,
-      "bans": 356179,
-      "decided": 5492663,
-      "wr": 51.7,
-      "adjWr": 51.7,
-      "pickRate": 32.2,
-      "banRate": 3.3,
+      "matches": 5944412,
+      "wins": 3069382,
+      "losses": 2875030,
+      "bans": 400439,
+      "decided": 5944412,
+      "wr": 51.6,
+      "adjWr": 51.6,
+      "pickRate": 32.3,
+      "banRate": 3.2,
       "presence": 35.5,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 123900,
-      "wr": 52.4,
-      "adjWr": 52.4,
-      "pickRate": 32.7,
-      "banRate": 1.7,
-      "presence": 34.4,
-      "partial": false
-    },
-    {
       "week": "2026-09-27",
       "bucket": 1790467200,
-      "matches": 198098,
+      "matches": 200026,
       "wr": 51.7,
       "adjWr": 51.7,
       "pickRate": 32.1,
@@ -79,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 246046,
+      "matches": 248454,
       "wr": 49.8,
       "adjWr": 49.8,
       "pickRate": 26.6,
@@ -90,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 326933,
+      "matches": 329789,
       "wr": 50.4,
       "adjWr": 50.4,
       "pickRate": 26.5,
@@ -101,7 +90,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 415351,
+      "matches": 417887,
       "wr": 51.9,
       "adjWr": 51.9,
       "pickRate": 26.8,
@@ -112,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 527447,
+      "matches": 530101,
       "wr": 52,
       "adjWr": 52,
       "pickRate": 31,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 615080,
+      "matches": 617767,
       "wr": 52.4,
       "adjWr": 52.4,
       "pickRate": 34.6,
@@ -134,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 608323,
+      "matches": 611368,
       "wr": 51.8,
       "adjWr": 51.8,
       "pickRate": 33.9,
@@ -145,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 586189,
+      "matches": 590296,
       "wr": 51.8,
       "adjWr": 51.8,
       "pickRate": 34.7,
@@ -156,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 569810,
+      "matches": 575222,
       "wr": 51.3,
       "adjWr": 51.3,
       "pickRate": 34,
@@ -167,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 586954,
+      "matches": 599185,
       "wr": 51.7,
       "adjWr": 51.7,
       "pickRate": 34.5,
@@ -178,33 +167,44 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 528196,
+      "matches": 573886,
       "wr": 51.6,
       "adjWr": 51.6,
-      "pickRate": 34.8,
+      "pickRate": 34.7,
       "banRate": 3.1,
-      "presence": 37.9,
+      "presence": 37.8,
       "partial": false
     },
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 90298,
-      "wr": 51.6,
-      "adjWr": 51.6,
-      "pickRate": 34.5,
+      "matches": 497172,
+      "wr": 51.5,
+      "adjWr": 51.5,
+      "pickRate": 33.6,
       "banRate": 3.1,
-      "presence": 37.6,
+      "presence": 36.7,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 73323,
+      "wr": 51.7,
+      "adjWr": 51.7,
+      "pickRate": 33.5,
+      "banRate": 3,
+      "presence": 36.5,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 0.4,
-    "wrDelta": 0,
-    "presence": 37.9,
-    "previousPresence": 37.5,
-    "wr": 51.6,
-    "matches": 528196,
+    "presenceDelta": -0.9,
+    "wrDelta": -0.1,
+    "presence": 36.7,
+    "previousPresence": 37.7,
+    "wr": 51.5,
+    "matches": 497172,
     "weeks": 12,
     "previousWeeks": 4
   },
@@ -214,9 +214,9 @@ window.DL_HERO_DETAIL = {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 57.6,
-        "delta": 7.6,
-        "matches": 117246,
+        "wr": 57.5,
+        "delta": 7.5,
+        "matches": 127485,
         "confidence": "alta"
       },
       {
@@ -225,25 +225,25 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
         "wr": 57,
         "delta": 7,
-        "matches": 160727,
+        "matches": 172203,
         "confidence": "alta"
       },
       {
         "name": "Sinclair",
         "slug": "sinclair",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-        "wr": 56.6,
-        "delta": 6.6,
-        "matches": 117371,
+        "wr": 56.5,
+        "delta": 6.5,
+        "matches": 125709,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 56.3,
-        "delta": 6.3,
-        "matches": 334556,
+        "wr": 56.4,
+        "delta": 6.4,
+        "matches": 357210,
         "confidence": "alta"
       },
       {
@@ -252,7 +252,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
         "wr": 56.2,
         "delta": 6.2,
-        "matches": 279643,
+        "matches": 301364,
         "confidence": "alta"
       },
       {
@@ -261,25 +261,25 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
         "wr": 56,
         "delta": 6,
-        "matches": 180299,
+        "matches": 196537,
         "confidence": "alta"
       },
       {
         "name": "Viscous",
         "slug": "viscous",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
-        "wr": 55.9,
-        "delta": 5.9,
-        "matches": 131512,
+        "wr": 56,
+        "delta": 6,
+        "matches": 141730,
         "confidence": "alta"
       },
       {
         "name": "Venator",
         "slug": "venator",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
-        "wr": 55.5,
-        "delta": 5.5,
-        "matches": 383247,
+        "wr": 55.6,
+        "delta": 5.6,
+        "matches": 414078,
         "confidence": "alta"
       }
     ],
@@ -290,25 +290,25 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
         "wr": 44.2,
         "delta": -5.8,
-        "matches": 401583,
+        "matches": 432204,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 45.5,
-        "delta": -4.5,
-        "matches": 303467,
+        "wr": 45.4,
+        "delta": -4.6,
+        "matches": 325598,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 45.7,
-        "delta": -4.3,
-        "matches": 329835,
+        "wr": 45.5,
+        "delta": -4.5,
+        "matches": 359732,
         "confidence": "alta"
       },
       {
@@ -317,7 +317,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
         "wr": 47.1,
         "delta": -2.9,
-        "matches": 126520,
+        "matches": 134211,
         "confidence": "alta"
       },
       {
@@ -326,16 +326,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 47.2,
         "delta": -2.8,
-        "matches": 488929,
-        "confidence": "alta"
-      },
-      {
-        "name": "Kelvin",
-        "slug": "kelvin",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 47.6,
-        "delta": -2.4,
-        "matches": 142601,
+        "matches": 525687,
         "confidence": "alta"
       },
       {
@@ -344,7 +335,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
         "wr": 47.6,
         "delta": -2.4,
-        "matches": 314178,
+        "matches": 333220,
+        "confidence": "alta"
+      },
+      {
+        "name": "Kelvin",
+        "slug": "kelvin",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
+        "wr": 47.9,
+        "delta": -2.1,
+        "matches": 147840,
         "confidence": "alta"
       },
       {
@@ -353,67 +353,67 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
         "wr": 48.3,
         "delta": -1.7,
-        "matches": 282361,
+        "matches": 299258,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 58.8,
-      "delta": 5,
+      "wr": 58.9,
+      "delta": 5.1,
       "expected": 53.8,
-      "matches": 126769,
+      "matches": 137912,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 58.4,
+      "wr": 58.8,
       "delta": 4.4,
-      "expected": 54,
-      "matches": 164354,
-      "confidence": "alta",
-      "name": "Paige",
-      "slug": "paige",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
-    },
-    {
-      "wr": 58.9,
-      "delta": 4.4,
-      "expected": 54.5,
-      "matches": 194210,
+      "expected": 54.4,
+      "matches": 208451,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 57.4,
-      "delta": 3.8,
+      "wr": 58.3,
+      "delta": 4.3,
+      "expected": 54,
+      "matches": 176693,
+      "confidence": "alta",
+      "name": "Paige",
+      "slug": "paige",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
+    },
+    {
+      "wr": 57.5,
+      "delta": 3.9,
       "expected": 53.6,
-      "matches": 211046,
+      "matches": 229865,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 56.2,
+      "wr": 56.1,
       "delta": 3.5,
-      "expected": 52.7,
-      "matches": 151124,
+      "expected": 52.6,
+      "matches": 161054,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     },
     {
-      "wr": 55.7,
-      "delta": 2.8,
-      "expected": 52.9,
-      "matches": 68191,
+      "wr": 55.4,
+      "delta": 2.7,
+      "expected": 52.7,
+      "matches": 70356,
       "confidence": "alta",
       "name": "Kelvin",
       "slug": "kelvin",
@@ -421,34 +421,150 @@ window.DL_HERO_DETAIL = {
     },
     {
       "wr": 55.5,
-      "delta": 2.8,
+      "delta": 2.7,
       "expected": 52.8,
-      "matches": 100578,
-      "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
-    },
-    {
-      "wr": 55.4,
-      "delta": 2.5,
-      "expected": 52.9,
-      "matches": 279188,
+      "matches": 300423,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
+    },
+    {
+      "wr": 55.3,
+      "delta": 2.6,
+      "expected": 52.7,
+      "matches": 108068,
+      "confidence": "alta",
+      "name": "Victor",
+      "slug": "victor",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
     }
   ],
-  "updatedAt": "2026-12-14T23:38:22.323Z",
+  "updatedAt": "2026-12-21T13:39:44.553Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 251795,
-        "losses": 183025,
-        "matches": 434820,
-        "players": 135244,
+        "wins": 269185,
+        "losses": 201636,
+        "matches": 470821,
+        "players": 167294,
+        "wr": 57.2,
+        "adjWr": 57.2,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 715762406,
+            "name": "Infernal Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
+            "slot": 3,
+            "level": 1
+          },
+          {
+            "id": 715762406,
+            "name": "Infernal Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 2824119765,
+            "name": "Shoulder Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
+            "slot": 2,
+            "level": 3
+          },
+          {
+            "id": 2824119765,
+            "name": "Shoulder Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
+            "slot": 2,
+            "level": 4
+          },
+          {
+            "id": 4072270083,
+            "name": "Siphon Life",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
+            "slot": 1,
+            "level": 5
+          },
+          {
+            "id": 2824119765,
+            "name": "Shoulder Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
+            "slot": 2,
+            "level": 6
+          },
+          {
+            "id": 509856396,
+            "name": "Seismic Impact",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
+            "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 2824119765,
+            "name": "Shoulder Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
+            "slot": 2,
+            "level": 8
+          },
+          {
+            "id": 509856396,
+            "name": "Seismic Impact",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
+            "slot": 4,
+            "level": 9
+          },
+          {
+            "id": 509856396,
+            "name": "Seismic Impact",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
+            "slot": 4,
+            "level": 10
+          },
+          {
+            "id": 509856396,
+            "name": "Seismic Impact",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 715762406,
+            "name": "Infernal Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
+            "slot": 3,
+            "level": 12
+          },
+          {
+            "id": 715762406,
+            "name": "Infernal Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
+            "slot": 3,
+            "level": 13
+          },
+          {
+            "id": 4072270083,
+            "name": "Siphon Life",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
+            "slot": 1,
+            "level": 14
+          },
+          {
+            "id": 4072270083,
+            "name": "Siphon Life",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
+            "slot": 1,
+            "level": 15
+          }
+        ]
+      },
+      {
+        "wins": 271729,
+        "losses": 197752,
+        "matches": 469481,
+        "players": 143036,
         "wr": 57.9,
         "adjWr": 57.9,
         "confidence": "alta",
@@ -559,132 +675,16 @@ window.DL_HERO_DETAIL = {
             "level": 15
           }
         ]
-      },
-      {
-        "wins": 240195,
-        "losses": 180457,
-        "matches": 420652,
-        "players": 154135,
-        "wr": 57.1,
-        "adjWr": 57.1,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 715762406,
-            "name": "Infernal Resilience",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
-            "slot": 3,
-            "level": 1
-          },
-          {
-            "id": 715762406,
-            "name": "Infernal Resilience",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
-            "slot": 3,
-            "level": 2
-          },
-          {
-            "id": 2824119765,
-            "name": "Shoulder Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
-            "slot": 2,
-            "level": 3
-          },
-          {
-            "id": 2824119765,
-            "name": "Shoulder Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
-            "slot": 2,
-            "level": 4
-          },
-          {
-            "id": 4072270083,
-            "name": "Siphon Life",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
-            "slot": 1,
-            "level": 5
-          },
-          {
-            "id": 2824119765,
-            "name": "Shoulder Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
-            "slot": 2,
-            "level": 6
-          },
-          {
-            "id": 509856396,
-            "name": "Seismic Impact",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 2824119765,
-            "name": "Shoulder Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
-            "slot": 2,
-            "level": 8
-          },
-          {
-            "id": 509856396,
-            "name": "Seismic Impact",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
-            "slot": 4,
-            "level": 9
-          },
-          {
-            "id": 509856396,
-            "name": "Seismic Impact",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
-            "slot": 4,
-            "level": 10
-          },
-          {
-            "id": 509856396,
-            "name": "Seismic Impact",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
-            "slot": 4,
-            "level": 11
-          },
-          {
-            "id": 715762406,
-            "name": "Infernal Resilience",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
-            "slot": 3,
-            "level": 12
-          },
-          {
-            "id": 715762406,
-            "name": "Infernal Resilience",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
-            "slot": 3,
-            "level": 13
-          },
-          {
-            "id": 4072270083,
-            "name": "Siphon Life",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
-            "slot": 1,
-            "level": 14
-          },
-          {
-            "id": 4072270083,
-            "name": "Siphon Life",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
-            "slot": 1,
-            "level": 15
-          }
-        ]
       }
     ],
     "best": [
       {
-        "wins": 105,
+        "wins": 104,
         "losses": 20,
-        "matches": 125,
-        "players": 114,
-        "wr": 84,
-        "adjWr": 74.3,
+        "matches": 124,
+        "players": 113,
+        "wr": 83.9,
+        "adjWr": 74.1,
         "confidence": "media",
         "sequence": [
           {
@@ -802,12 +802,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 242,
-        "losses": 81,
-        "matches": 323,
-        "players": 290,
-        "wr": 74.9,
-        "adjWr": 71.6,
+        "wins": 4051,
+        "losses": 1632,
+        "matches": 5683,
+        "players": 2874,
+        "wr": 71.3,
+        "adjWr": 71.1,
         "confidence": "alta",
         "sequence": [
           {
@@ -818,17 +818,17 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
-            "id": 715762406,
-            "name": "Infernal Resilience",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
-            "slot": 3,
+            "id": 2824119765,
+            "name": "Shoulder Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
+            "slot": 2,
             "level": 2
           },
           {
-            "id": 4072270083,
-            "name": "Siphon Life",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
-            "slot": 1,
+            "id": 2824119765,
+            "name": "Shoulder Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
+            "slot": 2,
             "level": 3
           },
           {
@@ -846,31 +846,31 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
-            "id": 4072270083,
-            "name": "Siphon Life",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
-            "slot": 1,
-            "level": 6
-          },
-          {
             "id": 509856396,
             "name": "Seismic Impact",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
             "slot": 4,
+            "level": 6
+          },
+          {
+            "id": 2824119765,
+            "name": "Shoulder Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
+            "slot": 2,
             "level": 7
           },
           {
-            "id": 2824119765,
-            "name": "Shoulder Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
-            "slot": 2,
+            "id": 715762406,
+            "name": "Infernal Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
+            "slot": 3,
             "level": 8
           },
           {
-            "id": 2824119765,
-            "name": "Shoulder Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
-            "slot": 2,
+            "id": 4072270083,
+            "name": "Siphon Life",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
+            "slot": 1,
             "level": 9
           },
           {
@@ -881,24 +881,24 @@ window.DL_HERO_DETAIL = {
             "level": 10
           },
           {
-            "id": 2824119765,
-            "name": "Shoulder Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_charge.webp",
-            "slot": 2,
+            "id": 4072270083,
+            "name": "Siphon Life",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_drain.webp",
+            "slot": 1,
             "level": 11
           },
           {
-            "id": 715762406,
-            "name": "Infernal Resilience",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
-            "slot": 3,
+            "id": 509856396,
+            "name": "Seismic Impact",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
+            "slot": 4,
             "level": 12
           },
           {
-            "id": 715762406,
-            "name": "Infernal Resilience",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
-            "slot": 3,
+            "id": 509856396,
+            "name": "Seismic Impact",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
+            "slot": 4,
             "level": 13
           },
           {
@@ -909,17 +909,17 @@ window.DL_HERO_DETAIL = {
             "level": 14
           },
           {
-            "id": 509856396,
-            "name": "Seismic Impact",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
-            "slot": 4,
+            "id": 715762406,
+            "name": "Infernal Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
+            "slot": 3,
             "level": 15
           },
           {
-            "id": 509856396,
-            "name": "Seismic Impact",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_jump.webp",
-            "slot": 4,
+            "id": 715762406,
+            "name": "Infernal Resilience",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/bull_beef.webp",
+            "slot": 3,
             "level": 16
           }
         ]

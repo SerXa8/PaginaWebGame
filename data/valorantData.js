@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-21T17:03:39.282Z",
+  "updatedAt": "2026-12-21T23:43:56.393Z",
   "players": [
     {
       "name": "SerXa08",
@@ -140,231 +140,51 @@ const gameData = {
       ]
     },
     {
-      "name": "FakeeDanii",
-      "riotName": "FakeeDanii",
-      "tag": "#LCLM",
-      "role": "",
-      "twitch": "fakeedanii",
-      "isLive": false,
-      "rank": 2,
-      "elo": 38,
-      "tierName": "Platinum",
-      "rankTier": "2",
-      "absoluteRR": 1338,
-      "win": 5,
-      "loss": 5,
-      "draws": 0,
-      "wr": "50%",
-      "gain": 15,
-      "lossLp": null,
-      "kd": "1.05",
-      "spark": "M0.0,9.5 L8.3,2.0 L16.7,9.1 L25.0,16.6 L33.3,23.3 L41.7,28.0 L50.0,20.1 L58.3,27.6 L66.7,18.9 L75.0,13.0",
-      "performanceMetrics": {
-        "kd": 1.05,
-        "headshotPct": "18.5%",
-        "acs": 212,
-        "adr": 139.8,
-        "firstBloods": 23,
-        "sampleSize": 10,
-        "wins": 5,
-        "losses": 5,
-        "draws": 0
-      },
-      "recentMatches": [
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Yoru",
-          "map": "Lotus",
-          "kills": 10,
-          "deaths": 19,
-          "assists": 9,
-          "acs": 141,
-          "hsPct": "13.0%",
-          "adr": 99.3,
-          "firstBloods": 2,
-          "gameDurationMinutes": 38
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Yoru",
-          "map": "Bind",
-          "kills": 17,
-          "deaths": 10,
-          "assists": 7,
-          "acs": 286,
-          "hsPct": "23.1%",
-          "adr": 178.9,
-          "firstBloods": 3,
-          "gameDurationMinutes": 28
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Haven",
-          "kills": 12,
-          "deaths": 16,
-          "assists": 7,
-          "acs": 192,
-          "hsPct": "13.3%",
-          "adr": 112.2,
-          "firstBloods": 3,
-          "gameDurationMinutes": 28
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Chamber",
-          "map": "Abyss",
-          "kills": 17,
-          "deaths": 14,
-          "assists": 4,
-          "acs": 211,
-          "hsPct": "10.6%",
-          "adr": 132.1,
-          "firstBloods": 4,
-          "gameDurationMinutes": 36
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Tejo",
-          "map": "Corrode",
-          "kills": 10,
-          "deaths": 14,
-          "assists": 7,
-          "acs": 144,
-          "hsPct": "11.6%",
-          "adr": 105.6,
-          "firstBloods": 1,
-          "gameDurationMinutes": 35
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Summit",
-          "kills": 18,
-          "deaths": 16,
-          "assists": 6,
-          "acs": 243,
-          "hsPct": "31.1%",
-          "adr": 162.2,
-          "firstBloods": 3,
-          "gameDurationMinutes": 38
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Abyss",
-          "kills": 13,
-          "deaths": 17,
-          "assists": 8,
-          "acs": 201,
-          "hsPct": "17.5%",
-          "adr": 141.2,
-          "firstBloods": 3,
-          "gameDurationMinutes": 31
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Chamber",
-          "map": "Summit",
-          "kills": 15,
-          "deaths": 14,
-          "assists": 3,
-          "acs": 209,
-          "hsPct": "22.2%",
-          "adr": 131.9,
-          "firstBloods": 0,
-          "gameDurationMinutes": 34
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Chamber",
-          "map": "Corrode",
-          "kills": 27,
-          "deaths": 17,
-          "assists": 9,
-          "acs": 259,
-          "hsPct": "19.1%",
-          "adr": 180.5,
-          "firstBloods": 3,
-          "gameDurationMinutes": 49
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Hush",
-          "map": "Bind",
-          "kills": 12,
-          "deaths": 7,
-          "assists": 4,
-          "acs": 227,
-          "hsPct": "18.0%",
-          "adr": 143.5,
-          "firstBloods": 1,
-          "gameDurationMinutes": 23
-        }
-      ],
-      "topAgents": [
-        {
-          "agentName": "Hush",
-          "games": 4,
-          "kd": "0.98",
-          "winrate": "25%"
-        },
-        {
-          "agentName": "Chamber",
-          "games": 3,
-          "kd": "1.31",
-          "winrate": "67%"
-        },
-        {
-          "agentName": "Yoru",
-          "games": 2,
-          "kd": "0.93",
-          "winrate": "100%"
-        }
-      ]
-    },
-    {
       "name": "TH Chici",
       "riotName": "TH Chici",
       "tag": "#MMVGA",
       "role": "",
       "twitch": "",
       "isLive": false,
-      "rank": 3,
-      "elo": 31,
+      "rank": 2,
+      "elo": 10,
       "tierName": "Platinum",
       "rankTier": "2",
-      "absoluteRR": 1331,
+      "absoluteRR": 1310,
       "win": 3,
       "loss": 7,
       "draws": 0,
       "wr": "30%",
-      "gain": 21,
+      "gain": -21,
       "lossLp": null,
-      "kd": "0.82",
-      "spark": "M0.0,2.0 L8.3,7.9 L16.7,14.4 L25.0,20.9 L33.3,16.4 L41.7,21.2 L50.0,22.9 L58.3,28.0 L66.7,20.1 L75.0,14.2",
+      "kd": "0.78",
+      "spark": "M0.0,2.0 L8.3,10.4 L16.7,18.8 L25.0,13.0 L33.3,19.2 L41.7,21.4 L50.0,28.0 L58.3,17.7 L66.7,10.1 L75.0,17.7",
       "performanceMetrics": {
-        "kd": 0.82,
-        "headshotPct": "21.9%",
-        "acs": 197,
-        "adr": 131.1,
-        "firstBloods": 30,
+        "kd": 0.78,
+        "headshotPct": "22.0%",
+        "acs": 187,
+        "adr": 125.7,
+        "firstBloods": 26,
         "sampleSize": 10,
         "wins": 3,
         "losses": 7,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Gekko",
+          "map": "Lotus",
+          "kills": 8,
+          "deaths": 18,
+          "assists": 5,
+          "acs": 108,
+          "hsPct": "17.9%",
+          "adr": 79.7,
+          "firstBloods": 0,
+          "gameDurationMinutes": 37
+        },
         {
           "win": true,
           "draw": false,
@@ -490,28 +310,14 @@ const gameData = {
           "adr": 138.1,
           "firstBloods": 5,
           "gameDurationMinutes": 51
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Chamber",
-          "map": "Sunset",
-          "kills": 16,
-          "deaths": 18,
-          "assists": 4,
-          "acs": 211,
-          "hsPct": "17.6%",
-          "adr": 133,
-          "firstBloods": 4,
-          "gameDurationMinutes": 39
         }
       ],
       "topAgents": [
         {
-          "agentName": "Chamber",
-          "games": 3,
-          "kd": "0.77",
-          "winrate": "0%"
+          "agentName": "Gekko",
+          "games": 2,
+          "kd": "0.91",
+          "winrate": "50%"
         },
         {
           "agentName": "Skye",
@@ -520,9 +326,203 @@ const gameData = {
           "winrate": "50%"
         },
         {
-          "agentName": "Gekko",
-          "games": 1,
-          "kd": "1.50",
+          "agentName": "Chamber",
+          "games": 2,
+          "kd": "0.71",
+          "winrate": "0%"
+        }
+      ]
+    },
+    {
+      "name": "FakeeDanii",
+      "riotName": "FakeeDanii",
+      "tag": "#LCLM",
+      "role": "",
+      "twitch": "fakeedanii",
+      "isLive": false,
+      "rank": 3,
+      "elo": 4,
+      "tierName": "Platinum",
+      "rankTier": "2",
+      "absoluteRR": 1304,
+      "win": 3,
+      "loss": 7,
+      "draws": 0,
+      "wr": "30%",
+      "gain": -14,
+      "lossLp": null,
+      "kd": "0.97",
+      "spark": "M0.0,2.0 L8.3,12.3 L16.7,21.5 L25.0,28.0 L33.3,17.2 L41.7,27.5 L50.0,15.5 L58.3,7.4 L66.7,18.3 L75.0,25.8",
+      "performanceMetrics": {
+        "kd": 0.97,
+        "headshotPct": "19.6%",
+        "acs": 206,
+        "adr": 133.2,
+        "firstBloods": 21,
+        "sampleSize": 10,
+        "wins": 3,
+        "losses": 7,
+        "draws": 0
+      },
+      "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Chamber",
+          "map": "Corrode",
+          "kills": 20,
+          "deaths": 14,
+          "assists": 0,
+          "acs": 256,
+          "hsPct": "27.9%",
+          "adr": 161.2,
+          "firstBloods": 2,
+          "gameDurationMinutes": 33
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Lotus",
+          "kills": 15,
+          "deaths": 18,
+          "assists": 3,
+          "acs": 195,
+          "hsPct": "22.2%",
+          "adr": 117.8,
+          "firstBloods": 0,
+          "gameDurationMinutes": 37
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Yoru",
+          "map": "Lotus",
+          "kills": 10,
+          "deaths": 19,
+          "assists": 9,
+          "acs": 141,
+          "hsPct": "13.0%",
+          "adr": 99.3,
+          "firstBloods": 2,
+          "gameDurationMinutes": 38
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Yoru",
+          "map": "Bind",
+          "kills": 17,
+          "deaths": 10,
+          "assists": 7,
+          "acs": 286,
+          "hsPct": "23.1%",
+          "adr": 178.9,
+          "firstBloods": 3,
+          "gameDurationMinutes": 28
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Haven",
+          "kills": 12,
+          "deaths": 16,
+          "assists": 7,
+          "acs": 192,
+          "hsPct": "13.3%",
+          "adr": 112.2,
+          "firstBloods": 3,
+          "gameDurationMinutes": 28
+        },
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Chamber",
+          "map": "Abyss",
+          "kills": 17,
+          "deaths": 14,
+          "assists": 4,
+          "acs": 211,
+          "hsPct": "10.6%",
+          "adr": 132.1,
+          "firstBloods": 4,
+          "gameDurationMinutes": 36
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Tejo",
+          "map": "Corrode",
+          "kills": 10,
+          "deaths": 14,
+          "assists": 7,
+          "acs": 144,
+          "hsPct": "11.6%",
+          "adr": 105.6,
+          "firstBloods": 1,
+          "gameDurationMinutes": 35
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Summit",
+          "kills": 18,
+          "deaths": 16,
+          "assists": 6,
+          "acs": 243,
+          "hsPct": "31.1%",
+          "adr": 162.2,
+          "firstBloods": 3,
+          "gameDurationMinutes": 38
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Abyss",
+          "kills": 13,
+          "deaths": 17,
+          "assists": 8,
+          "acs": 201,
+          "hsPct": "17.5%",
+          "adr": 141.2,
+          "firstBloods": 3,
+          "gameDurationMinutes": 31
+        },
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Chamber",
+          "map": "Summit",
+          "kills": 15,
+          "deaths": 14,
+          "assists": 3,
+          "acs": 209,
+          "hsPct": "22.2%",
+          "adr": 131.9,
+          "firstBloods": 0,
+          "gameDurationMinutes": 34
+        }
+      ],
+      "topAgents": [
+        {
+          "agentName": "Hush",
+          "games": 4,
+          "kd": "0.87",
+          "winrate": "0%"
+        },
+        {
+          "agentName": "Chamber",
+          "games": 3,
+          "kd": "1.24",
+          "winrate": "33%"
+        },
+        {
+          "agentName": "Yoru",
+          "games": 2,
+          "kd": "0.93",
           "winrate": "100%"
         }
       ]
@@ -535,30 +535,44 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 4,
-      "elo": 61,
+      "elo": 50,
       "tierName": "Gold",
       "rankTier": "2",
-      "absoluteRR": 1061,
-      "win": 8,
-      "loss": 2,
+      "absoluteRR": 1050,
+      "win": 7,
+      "loss": 3,
       "draws": 0,
-      "wr": "80%",
-      "gain": 22,
+      "wr": "70%",
+      "gain": -11,
       "lossLp": null,
-      "kd": "1.02",
-      "spark": "M0.0,28.0 L8.3,24.3 L16.7,19.5 L25.0,13.1 L33.3,15.2 L41.7,12.8 L50.0,8.5 L58.3,12.6 L66.7,6.8 L75.0,2.0",
+      "kd": "0.98",
+      "spark": "M0.0,28.0 L8.3,22.4 L16.7,14.9 L25.0,17.4 L33.3,14.6 L41.7,9.6 L50.0,14.4 L58.3,7.6 L66.7,2.0 L75.0,4.8",
       "performanceMetrics": {
-        "kd": 1.02,
-        "headshotPct": "24.2%",
-        "acs": 226,
-        "adr": 151.6,
+        "kd": 0.98,
+        "headshotPct": "24.1%",
+        "acs": 223,
+        "adr": 148.9,
         "firstBloods": 23,
         "sampleSize": 10,
-        "wins": 8,
-        "losses": 2,
+        "wins": 7,
+        "losses": 3,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "Hush",
+          "map": "Corrode",
+          "kills": 13,
+          "deaths": 17,
+          "assists": 4,
+          "acs": 193,
+          "hsPct": "36.7%",
+          "adr": 114.8,
+          "firstBloods": 3,
+          "gameDurationMinutes": 33
+        },
         {
           "win": true,
           "draw": false,
@@ -684,20 +698,6 @@ const gameData = {
           "adr": 139.9,
           "firstBloods": 1,
           "gameDurationMinutes": 37
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Omen",
-          "map": "Sunset",
-          "kills": 15,
-          "deaths": 13,
-          "assists": 7,
-          "acs": 222,
-          "hsPct": "38.7%",
-          "adr": 143.4,
-          "firstBloods": 3,
-          "gameDurationMinutes": 29
         }
       ],
       "topAgents": [
@@ -708,16 +708,16 @@ const gameData = {
           "winrate": "100%"
         },
         {
+          "agentName": "Hush",
+          "games": 2,
+          "kd": "0.85",
+          "winrate": "50%"
+        },
+        {
           "agentName": "Raze",
           "games": 2,
           "kd": "0.68",
           "winrate": "50%"
-        },
-        {
-          "agentName": "Killjoy",
-          "games": 1,
-          "kd": "1.40",
-          "winrate": "100%"
         }
       ]
     },
@@ -917,30 +917,44 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 6,
-      "elo": 0,
+      "elo": 83,
       "tierName": "Silver",
-      "rankTier": "2",
-      "absoluteRR": 700,
-      "win": 6,
-      "loss": 4,
+      "rankTier": "1",
+      "absoluteRR": 683,
+      "win": 5,
+      "loss": 5,
       "draws": 0,
-      "wr": "60%",
-      "gain": -30,
+      "wr": "50%",
+      "gain": -17,
       "lossLp": null,
-      "kd": "0.43",
-      "spark": "M0.0,19.3 L8.3,22.0 L16.7,28.0 L25.0,23.8 L33.3,16.6 L41.7,10.4 L50.0,6.2 L58.3,2.0 L66.7,5.3 L75.0,9.2",
+      "kd": "0.39",
+      "spark": "M0.0,22.0 L8.3,28.0 L16.7,23.8 L25.0,16.6 L33.3,10.4 L41.7,6.2 L50.0,2.0 L58.3,5.3 L66.7,9.2 L75.0,14.3",
       "performanceMetrics": {
-        "kd": 0.43,
-        "headshotPct": "11.0%",
-        "acs": 110,
-        "adr": 76.7,
-        "firstBloods": 7,
+        "kd": 0.39,
+        "headshotPct": "10.8%",
+        "acs": 104,
+        "adr": 72.7,
+        "firstBloods": 5,
         "sampleSize": 10,
-        "wins": 6,
-        "losses": 4,
+        "wins": 5,
+        "losses": 5,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": false,
+          "agentName": "KAY/O",
+          "map": "Corrode",
+          "kills": 5,
+          "deaths": 14,
+          "assists": 6,
+          "acs": 100,
+          "hsPct": "11.4%",
+          "adr": 80.7,
+          "firstBloods": 0,
+          "gameDurationMinutes": 33
+        },
         {
           "win": false,
           "draw": false,
@@ -1066,27 +1080,19 @@ const gameData = {
           "adr": 73.5,
           "firstBloods": 1,
           "gameDurationMinutes": 39
-        },
-        {
-          "win": true,
-          "draw": false,
-          "agentName": "Skye",
-          "map": "Haven",
-          "kills": 14,
-          "deaths": 21,
-          "assists": 7,
-          "acs": 143,
-          "hsPct": "12.1%",
-          "adr": 105.1,
-          "firstBloods": 2,
-          "gameDurationMinutes": 48
         }
       ],
       "topAgents": [
         {
           "agentName": "Skye",
-          "games": 6,
-          "kd": "0.41",
+          "games": 5,
+          "kd": "0.35",
+          "winrate": "40%"
+        },
+        {
+          "agentName": "KAY/O",
+          "games": 2,
+          "kd": "0.63",
           "winrate": "50%"
         },
         {
@@ -1094,12 +1100,6 @@ const gameData = {
           "games": 2,
           "kd": "0.44",
           "winrate": "50%"
-        },
-        {
-          "agentName": "Fade",
-          "games": 1,
-          "kd": "0.22",
-          "winrate": "100%"
         }
       ]
     }

@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-22T04:39:48.152Z",
+  "updatedAt": "2026-12-22T12:16:53.945Z",
   "players": [
     {
       "name": "SerXa08",

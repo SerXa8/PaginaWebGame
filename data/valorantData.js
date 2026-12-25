@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2026-12-25T15:55:17.432Z",
+  "updatedAt": "2026-12-25T21:00:10.452Z",
   "players": [
     {
       "name": "SerXa08",
@@ -729,15 +729,15 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 5,
-      "elo": 14,
+      "elo": 19,
       "tierName": "Gold",
       "rankTier": "1",
-      "absoluteRR": 914,
+      "absoluteRR": 919,
       "win": 6,
       "loss": 4,
       "draws": 0,
       "wr": "60%",
-      "gain": 13,
+      "gain": -15,
       "lossLp": null,
       "kd": "0.71",
       "spark": "M0.0,18.4 L8.3,28.0 L16.7,20.1 L25.0,13.9 L33.3,7.1 L41.7,24.0 L50.0,12.2 L58.3,2.0 L66.7,15.0 L75.0,25.2",

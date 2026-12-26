@@ -16,8 +16,8 @@
   <meta name="twitter:title" content="Héroes de Deadlock: builds y tierlist | SoloQ Challenge">
   <meta name="twitter:description" content="Base de datos de héroes de Deadlock con builds, objetos recomendados, tierlist y guías en español. Aprende a jugar cada héroe y sube de rango.">
   <meta name="twitter:image" content="https://serxa8.github.io/PaginaWebGame/assets/og-default.jpg">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="assets/app.css">
+  <script src="assets/lucide.min.js"></script>
   <link rel="stylesheet" href="data/deadlockUI.css">
   <style>
     :root {
@@ -37,6 +37,11 @@
     .border-accent { border-color: var(--accent-border); }
     .tab-btn.active { background-color: var(--accent); color: #161006; }
     .filter-btn.active { background-color: var(--accent); color: #161006; border-color: var(--accent); }
+
+    /* Día 13: objetivos táctiles de 44 px en móvil/tablet */
+    @media (max-width: 1023px) {
+      .tab-btn { min-height: 44px; }
+    }
     .tier-S { background-color: rgba(212, 162, 76, 0.16); color: #f0c674; border-color: rgba(212, 162, 76, 0.45); }
     .tier-A { background-color: rgba(34, 197, 94, 0.12); color: #4ade80; border-color: rgba(34, 197, 94, 0.38); }
     .tier-B { background-color: rgba(59, 130, 246, 0.12); color: #60a5fa; border-color: rgba(59, 130, 246, 0.38); }
@@ -284,8 +289,8 @@
 
   <!-- Modal de héroe -->
   <div id="hero-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
-    <div class="bg-card border border-custom rounded-2xl max-w-4xl w-full max-h-[92vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
-      <button data-close="hero-modal" class="absolute top-3 right-3 z-20 bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar ficha">
+    <div class="bg-card border border-custom rounded-2xl max-w-4xl w-full min-w-0 max-h-[92vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
+      <button data-close="hero-modal" class="absolute top-3 right-3 z-20 w-11 h-11 flex items-center justify-center bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar ficha">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
       <div id="hero-modal-bg" class="h-44 md:h-56 bg-cover bg-center relative">
@@ -310,8 +315,8 @@
 
   <!-- Modal de objeto -->
   <div id="item-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
-    <div class="bg-card border border-custom rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
-      <button data-close="item-modal" class="absolute top-3 right-3 z-10 bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar objeto">
+    <div class="bg-card border border-custom rounded-2xl max-w-2xl w-full min-w-0 max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
+      <button data-close="item-modal" class="absolute top-3 right-3 z-10 w-11 h-11 flex items-center justify-center bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar objeto">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
       <div id="item-modal-content" class="p-5 md:p-6"></div>
@@ -320,8 +325,8 @@
 
   <!-- Modal de guía -->
   <div id="guide-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
-    <div class="bg-card border border-custom rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
-      <button data-close="guide-modal" class="absolute top-3 right-3 z-10 bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar guía">
+    <div class="bg-card border border-custom rounded-2xl max-w-3xl w-full min-w-0 max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
+      <button data-close="guide-modal" class="absolute top-3 right-3 z-10 w-11 h-11 flex items-center justify-center bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar guía">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
       <div id="guide-modal-content" class="p-5 md:p-6"></div>

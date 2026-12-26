@@ -1,0 +1,6 @@
+/* Tailwind CSS · entrada del build (Día 15)
+   Salida: assets/app.css
+   Comando: npm run build:css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

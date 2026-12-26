@@ -1,0 +1,12 @@
+{
+  "name": "paginawebgame",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SoloQ Challenge: rankings y estadisticas de LoL, Valorant y Deadlock (sitio estatico)",
+  "scripts": {
+    "build:css": "tailwindcss -i ./input.css -o ./assets/app.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.19"
+  }
+}

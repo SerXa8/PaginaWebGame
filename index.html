@@ -16,7 +16,7 @@
   <meta name="twitter:title" content="Rankings de LoL, Valorant y Deadlock | SoloQ Challenge">
   <meta name="twitter:description" content="Rankings, estadísticas y directos de League of Legends, Valorant y Deadlock en tiempo real. Compara a los mejores jugadores de SoloQ en una sola web.">
   <meta name="twitter:image" content="https://serxa8.github.io/PaginaWebGame/assets/og-default.jpg">
-  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/app.css">
   <script src="https://unpkg.com/lucide@latest"></script>
   <style>
     body { 
@@ -54,15 +54,15 @@
 <body class="min-h-screen flex flex-col justify-between">
 
   <header class="border-b border-custom bg-[#080a0e]/80 backdrop-blur sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-2">
       <div class="flex items-center gap-3">
         <div class="w-10 h-10 rounded-xl bg-yellow-500/20 border border-yellow-500/50 flex items-center justify-center font-black text-yellow-400 text-lg">
           SQ
         </div>
-        <span class="font-extrabold text-2xl tracking-wider text-white uppercase">SoloQ<span class="text-yellow-500">Challenge</span></span>
+        <span class="font-extrabold text-xl sm:text-2xl tracking-wider text-white uppercase whitespace-nowrap">SoloQ<span class="text-yellow-500 hidden sm:inline">Challenge</span></span>
       </div>
 
-      <div id="live-badge" class="flex items-center gap-2 bg-red-500/10 text-red-400 px-4 py-1.5 rounded-full border border-red-500/20 text-xs font-bold">
+      <div id="live-badge" class="flex items-center gap-2 bg-red-500/10 text-red-400 px-3 sm:px-4 py-1.5 rounded-full border border-red-500/20 text-xs font-bold whitespace-nowrap shrink-0">
         <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> <span id="live-badge-text">CARGANDO DIRECTOS...</span>
       </div>
     </div>
@@ -188,7 +188,7 @@
         if (streams.length > 0) {
           text.textContent = `${streams.length} DIRECTOS ACTIVOS`;
         } else {
-          badge.className = 'flex items-center gap-2 bg-slate-800/60 text-slate-400 px-4 py-1.5 rounded-full border border-slate-700 text-xs font-bold';
+          badge.className = 'flex items-center gap-2 bg-slate-800/60 text-slate-400 px-3 sm:px-4 py-1.5 rounded-full border border-slate-700 text-xs font-bold whitespace-nowrap shrink-0';
           badge.querySelector('span').className = 'w-2 h-2 rounded-full bg-slate-500';
           text.textContent = 'SIN DIRECTOS AHORA';
         }

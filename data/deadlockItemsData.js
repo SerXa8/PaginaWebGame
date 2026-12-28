@@ -1,9 +1,9 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 const deadlockItemsData = {
-  "updatedAt": "2026-12-21T13:39:44.553Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://deadlock-api.com",
-  "itemCount": 156,
+  "itemCount": 225,
   "items": [
     {
       "id": 3776945997,
@@ -205,6 +205,190 @@ const deadlockItemsData = {
         {
           "label": "Resistencia espiritual",
           "value": "-6%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 3071536463,
+      "name": "upgrade_jack_in_the_box",
+      "className": "upgrade_jack_in_the_box",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/jack_in_the_box.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Poder espiritual",
+          "value": "+10"
+        },
+        {
+          "label": "Tiempo para armar",
+          "value": "+3  s"
+        },
+        {
+          "label": "Duración",
+          "value": "80  s"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "15m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "15  s"
+        },
+        {
+          "label": "Daño",
+          "value": "+120"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 3165371247,
+      "name": "upgrade_peppermint",
+      "className": "upgrade_peppermint",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/peppermint.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Aguante",
+          "value": "+1"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "8  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2506409938,
+      "name": "upgrade_snow_day",
+      "className": "upgrade_snow_day",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_day.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Duración de las habilidades",
+          "value": "9%"
+        },
+        {
+          "label": "Duración de la congelación",
+          "value": "7  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "120  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 1883017096,
+      "name": "upgrade_sugar_cookie",
+      "className": "upgrade_sugar_cookie",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/sugar_cookie.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Duración",
+          "value": "8  s"
+        },
+        {
+          "label": "Poder espiritual",
+          "value": "-30"
+        },
+        {
+          "label": "Duración del bajón",
+          "value": "7  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "22  s"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+30"
+        },
+        {
+          "label": "Recuperación del aguante",
+          "value": "+250%"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 4022609210,
+      "name": "upgrade_white_elephant_gift",
+      "className": "upgrade_white_elephant_gift",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/white_elephant.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Duración",
+          "value": "12  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "20  s"
+        },
+        {
+          "label": "Poder espiritual",
+          "value": "+2"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 2581589262,
+      "name": "upgrade_wind_up_toy",
+      "className": "upgrade_wind_up_toy",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/wind_up_toy.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad de esprint",
+          "value": "2m  m"
+        },
+        {
+          "label": "Vida adicional",
+          "value": "+75"
+        },
+        {
+          "label": "Poder espiritual",
+          "value": "+20"
+        },
+        {
+          "label": "Alcance de las habilidades",
+          "value": "25%"
+        },
+        {
+          "label": "Duración de las habilidades",
+          "value": "10%"
         }
       ],
       "active": false
@@ -557,6 +741,178 @@ const deadlockItemsData = {
         {
           "label": "Duración",
           "value": "4.5  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 3339604099,
+      "name": "upgrade_advent_calendar",
+      "className": "upgrade_advent_calendar",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/advent_calendar.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia espiritual",
+          "value": "+6%"
+        },
+        {
+          "label": "Duración de las habilidades",
+          "value": "6%"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "4  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 528063619,
+      "name": "upgrade_icicle_drop",
+      "className": "upgrade_icicle_drop",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/icicle_drop.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Poder espiritual",
+          "value": "+10"
+        },
+        {
+          "label": "Vida adicional",
+          "value": "+100"
+        },
+        {
+          "label": "Radio",
+          "value": "6m  m"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "3  s"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "40m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "13  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 4236831017,
+      "name": "upgrade_santas_workshop",
+      "className": "upgrade_santas_workshop",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/santas_workshop.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Reducción del t. de recarga de objetos",
+          "value": "25%"
+        },
+        {
+          "label": "Duración",
+          "value": "10  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 1708849286,
+      "name": "upgrade_six_geese_a_laying",
+      "className": "upgrade_six_geese_a_laying",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/six_geese_a_laying.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad de esprint",
+          "value": "1m  m"
+        },
+        {
+          "label": "Regeneración fuera de combate",
+          "value": "+1"
+        },
+        {
+          "label": "Penalización de daño",
+          "value": "-12%"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 3644184391,
+      "name": "upgrade_six_geese_a_laying_hatched",
+      "className": "upgrade_six_geese_a_laying_hatched",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/six_geese_a_laying.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad de esprint",
+          "value": "1m  m"
+        },
+        {
+          "label": "Regeneración fuera de combate",
+          "value": "+1"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 401807582,
+      "name": "upgrade_wish_you_were_here",
+      "className": "upgrade_wish_you_were_here",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/wish_you_were_here.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Regeneración fuera de combate",
+          "value": "+5"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "1m  m"
+        },
+        {
+          "label": "Alcance mínimo",
+          "value": "18m  m"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "3  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "4  s"
+        },
+        {
+          "label": "Cadencia de tiro",
+          "value": "+35%"
         }
       ],
       "active": false
@@ -962,6 +1318,182 @@ const deadlockItemsData = {
         }
       ],
       "active": false
+    },
+    {
+      "id": 1897522810,
+      "name": "upgrade_christmas_snare",
+      "className": "upgrade_christmas_snare",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_snare.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Alcance de las habilidades",
+          "value": "10%"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "30  s"
+        },
+        {
+          "label": "Escala de gravedad",
+          "value": "+50%"
+        },
+        {
+          "label": "Daño",
+          "value": "+150"
+        },
+        {
+          "label": "Duración",
+          "value": "3.5  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 984486224,
+      "name": "upgrade_north_wind",
+      "className": "upgrade_north_wind",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/north_wind.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Duración de las habilidades",
+          "value": "10%"
+        },
+        {
+          "label": "Vida adicional",
+          "value": "+175"
+        },
+        {
+          "label": "Duración",
+          "value": "12  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "25  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 71008798,
+      "name": "upgrade_not_a_snowman",
+      "className": "upgrade_not_a_snowman",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/not_a_snowman.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+15%"
+        },
+        {
+          "label": "Reducción del t. de recarga de las habilidades",
+          "value": "6%"
+        },
+        {
+          "label": "Duración",
+          "value": "15  s"
+        },
+        {
+          "label": "Duración de la mejora",
+          "value": "10  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "50  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 2731697713,
+      "name": "upgrade_rolling_snowball",
+      "className": "upgrade_rolling_snowball",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/rolling_snowball.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia espiritual",
+          "value": "+10%"
+        },
+        {
+          "label": "Distancia de impulso",
+          "value": "-30%"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "4  s"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "100m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "13  s"
+        },
+        {
+          "label": "Daño máximo",
+          "value": "+300"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 143512191,
+      "name": "upgrade_stroke_of_midnight",
+      "className": "upgrade_stroke_of_midnight",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/stroke_of_midnight.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Alcance de las habilidades",
+          "value": "6%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 155791679,
+      "name": "upgrade_white_elephant",
+      "className": "upgrade_white_elephant",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/white_elephant.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "20m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "80  s"
+        }
+      ],
+      "active": true
     },
     {
       "id": 3812615317,
@@ -1462,6 +1994,177 @@ const deadlockItemsData = {
       "active": false
     },
     {
+      "id": 2547577593,
+      "name": "upgrade_ghost_of_christmas_present",
+      "className": "upgrade_ghost_of_christmas_present",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ghost_of_christmas_present.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+200"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "22  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 4054195768,
+      "name": "upgrade_krampusnacht",
+      "className": "upgrade_krampusnacht",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/krampusnacht.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+8%"
+        },
+        {
+          "label": "Radio",
+          "value": "11m  m"
+        },
+        {
+          "label": "Reducción de resistencia",
+          "value": "+7  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "45  s"
+        },
+        {
+          "label": "Duración del miedo",
+          "value": "1.4  s"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "-20%"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 2873104323,
+      "name": "upgrade_letter_to_santa",
+      "className": "upgrade_letter_to_santa",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/letter_to_santa.webp",
+      "description": "",
+      "stats": [],
+      "active": false
+    },
+    {
+      "id": 829663967,
+      "name": "upgrade_second_helpings",
+      "className": "upgrade_second_helpings",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/second_helpings.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Curación otorgada",
+          "value": "+25%"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "45  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2090559952,
+      "name": "upgrade_shake_the_globe",
+      "className": "upgrade_shake_the_globe",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/shake_the_globe.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Alcance de las habilidades",
+          "value": "20%"
+        },
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+20%"
+        },
+        {
+          "label": "Distancia de impulso",
+          "value": "-40%"
+        },
+        {
+          "label": "Duración",
+          "value": "3  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "95  s"
+        },
+        {
+          "label": "Daño",
+          "value": "+200"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 3923763717,
+      "name": "upgrade_star_of_wonder",
+      "className": "upgrade_star_of_wonder",
+      "slot": "spirit",
+      "slotLabel": "Espíritu",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/star_of_wonder.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Poder espiritual",
+          "value": "+15"
+        },
+        {
+          "label": "Resistencia espiritual",
+          "value": "+12%"
+        },
+        {
+          "label": "Duración",
+          "value": "10  s"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "30m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "22  s"
+        },
+        {
+          "label": "Daño por segundo",
+          "value": "+100"
+        }
+      ],
+      "active": true
+    },
+    {
       "id": 1152158042,
       "name": "Vortex Web",
       "className": "upgrade_aoe_root",
@@ -1707,6 +2410,110 @@ const deadlockItemsData = {
         {
           "label": "Velocidad de esprint",
           "value": "2.0m  m"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 1868703531,
+      "name": "upgrade_charity_kettle",
+      "className": "upgrade_charity_kettle",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/charity_kettle.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+125"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+3"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2238059955,
+      "name": "upgrade_gingerbread_man",
+      "className": "upgrade_gingerbread_man",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/gingerbread_man.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+6%"
+        },
+        {
+          "label": "Duración de la velocidad de movimiento",
+          "value": "3  s"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "3m  m"
+        },
+        {
+          "label": "Recuperación del aguante",
+          "value": "+50%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2102154635,
+      "name": "upgrade_no_peeking",
+      "className": "upgrade_no_peeking",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/no_peeking.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad de esprint",
+          "value": "2m  m"
+        },
+        {
+          "label": "Regeneración fuera de combate",
+          "value": "+4"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "100  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2278225876,
+      "name": "upgrade_snow_boots",
+      "className": "upgrade_snow_boots",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_boots.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+15%"
+        },
+        {
+          "label": "Resistencia a la ralentización",
+          "value": "+60%"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+3"
         }
       ],
       "active": false
@@ -2134,6 +2941,164 @@ const deadlockItemsData = {
         }
       ],
       "active": false
+    },
+    {
+      "id": 2350313356,
+      "name": "upgrade_christmas_morning",
+      "className": "upgrade_christmas_morning",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_morning.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad de esprint",
+          "value": "4m  m"
+        },
+        {
+          "label": "Duración de la velocidad de movimiento",
+          "value": "4  s"
+        },
+        {
+          "label": "Curación",
+          "value": "+40"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "3m  m"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2414127321,
+      "name": "upgrade_dash_away_all",
+      "className": "upgrade_dash_away_all",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/dash_away_all.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia espiritual",
+          "value": "+10%"
+        },
+        {
+          "label": "Radio",
+          "value": "15m  m"
+        },
+        {
+          "label": "Duración",
+          "value": "5  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "35  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 2970038317,
+      "name": "upgrade_gift_exchange",
+      "className": "upgrade_gift_exchange",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/gift_exchange.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Duración de la barrera",
+          "value": "10  s"
+        },
+        {
+          "label": "Duración de la velocidad de movimiento",
+          "value": "3  s"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "25m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "30  s"
+        },
+        {
+          "label": "Barrera",
+          "value": "+400"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "3m  m"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 3850116880,
+      "name": "upgrade_return_to_sender",
+      "className": "upgrade_return_to_sender",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/return_to_sender.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+175"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+4"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 4278293532,
+      "name": "upgrade_spiked_eggnog",
+      "className": "upgrade_spiked_eggnog",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/spiked_eggnog.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+150"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "2m  m"
+        },
+        {
+          "label": "Duración",
+          "value": "10  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "20  s"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+35%"
+        },
+        {
+          "label": "Resistencia espiritual",
+          "value": "+35%"
+        }
+      ],
+      "active": true
     },
     {
       "id": 805079544,
@@ -2565,6 +3530,240 @@ const deadlockItemsData = {
         {
           "label": "Distancia de salto/impulso en el aire",
           "value": "+23%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 3254119279,
+      "name": "upgrade_christmas_miracle",
+      "className": "upgrade_christmas_miracle",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_miracle.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Tiempo de recarga",
+          "value": "90  s"
+        },
+        {
+          "label": "Duración de la inmortalidad",
+          "value": "2  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 463867210,
+      "name": "upgrade_home_for_christmas",
+      "className": "upgrade_home_for_christmas",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/home_for_christmas.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad en la vía rápida",
+          "value": "+30%"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+8%"
+        },
+        {
+          "label": "Resistencia espiritual",
+          "value": "+8%"
+        },
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+8%"
+        },
+        {
+          "label": "Duración de la canalización",
+          "value": "4  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "50  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 743563447,
+      "name": "upgrade_jolly_old_elf",
+      "className": "upgrade_jolly_old_elf",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/jolly_old_elf.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+300"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+7"
+        },
+        {
+          "label": "Radio",
+          "value": "25m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "6  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 732324797,
+      "name": "upgrade_santas_sleigh",
+      "className": "upgrade_santas_sleigh",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/santas_sleigh.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+150"
+        },
+        {
+          "label": "Duración de la barrera",
+          "value": "15  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "75  s"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "140m  m"
+        },
+        {
+          "label": "Barrera",
+          "value": "+500"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 2397995982,
+      "name": "upgrade_snow_angel",
+      "className": "upgrade_snow_angel",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_angel.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Tiempo de reaparición",
+          "value": "-15%"
+        },
+        {
+          "label": "Resistencia espiritual",
+          "value": "+18%"
+        },
+        {
+          "label": "Radio",
+          "value": "30m  m"
+        },
+        {
+          "label": "Duración",
+          "value": "16  s"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+100"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 350509971,
+      "name": "upgrade_static_sweater",
+      "className": "upgrade_static_sweater",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/static_sweater.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+175"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+14"
+        },
+        {
+          "label": "Umbral de daño",
+          "value": "+350"
+        },
+        {
+          "label": "Intervalo de tiempo",
+          "value": "+2.5  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "12  s"
+        },
+        {
+          "label": "Daño espiritual",
+          "value": "+200"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 1162400897,
+      "name": "upgrade_warm_mittens",
+      "className": "upgrade_warm_mittens",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/warm_mittens.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Distancia de cuerpo a cuerpo pesado",
+          "value": "+40%"
+        },
+        {
+          "label": "Daño cuerpo a cuerpo",
+          "value": "+10%"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+20%"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+10"
+        },
+        {
+          "label": "Duración de la mejora",
+          "value": "12  s"
+        },
+        {
+          "label": "Barrera",
+          "value": "+400"
         }
       ],
       "active": false
@@ -3180,6 +4379,216 @@ const deadlockItemsData = {
       "active": true
     },
     {
+      "id": 4134140617,
+      "name": "upgrade_christmas_truce",
+      "className": "upgrade_christmas_truce",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_truce.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia a balas",
+          "value": "+10%"
+        },
+        {
+          "label": "Resistencia espiritual",
+          "value": "+10%"
+        },
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+10%"
+        },
+        {
+          "label": "Duración",
+          "value": "5  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "150  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 1084122747,
+      "name": "upgrade_eight_maids_a_milking",
+      "className": "upgrade_eight_maids_a_milking",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/eight_maids_a_milking.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Robo de vida balístico",
+          "value": "+30%"
+        },
+        {
+          "label": "Robo de vida espiritual",
+          "value": "+30%"
+        },
+        {
+          "label": "Duración de la barrera",
+          "value": "180  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 4100490041,
+      "name": "upgrade_ghost_of_christmas_past",
+      "className": "upgrade_ghost_of_christmas_past",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ghost_of_christmas_past.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+200"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "60  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 380694629,
+      "name": "upgrade_long_winters_nap",
+      "className": "upgrade_long_winters_nap",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/long_winters_nap.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+450"
+        },
+        {
+          "label": "Duración",
+          "value": "3  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "60  s"
+        },
+        {
+          "label": "Reducción del daño",
+          "value": "+65%"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 1234648014,
+      "name": "upgrade_mistletoe",
+      "className": "upgrade_mistletoe",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/mistletoe.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+250"
+        },
+        {
+          "label": "Regeneración de vida",
+          "value": "+8"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "20m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "85  s"
+        },
+        {
+          "label": "Duración",
+          "value": "13  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 2606535388,
+      "name": "upgrade_santas_suit",
+      "className": "upgrade_santas_suit",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/santas_suit.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+375"
+        },
+        {
+          "label": "Escala de gravedad",
+          "value": "+80%"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "25  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 4064595550,
+      "name": "upgrade_ugly_sweater",
+      "className": "upgrade_ugly_sweater",
+      "slot": "vitality",
+      "slotLabel": "Vitalidad",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ugly_sweater.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+500"
+        },
+        {
+          "label": "Radio",
+          "value": "15m  m"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "2m  m/s"
+        },
+        {
+          "label": "Duración",
+          "value": "2.4  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "70  s"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+65%"
+        }
+      ],
+      "active": true
+    },
+    {
       "id": 1055679805,
       "name": "Vampiric Burst",
       "className": "upgrade_surging_power",
@@ -3417,6 +4826,147 @@ const deadlockItemsData = {
         {
           "label": "Curación por PNJ y orbes",
           "value": "+20"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 382309054,
+      "name": "upgrade_christmas_cracker",
+      "className": "upgrade_christmas_cracker",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/christmas_cracker.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Duración de la mejora",
+          "value": "4  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "12  s"
+        },
+        {
+          "label": "Daño espiritual",
+          "value": "+125"
+        },
+        {
+          "label": "Cadencia de tiro",
+          "value": "+25%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 3600916897,
+      "name": "upgrade_hand_warmers",
+      "className": "upgrade_hand_warmers",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/hand_warmers.webp",
+      "description": "",
+      "stats": [],
+      "active": false
+    },
+    {
+      "id": 547493558,
+      "name": "upgrade_icicle_rounds",
+      "className": "upgrade_icicle_rounds",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/icicle_rounds.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Daño del arma",
+          "value": "+12%"
+        },
+        {
+          "label": "Velocidad de las balas",
+          "value": "+50%"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "2  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "5  s"
+        },
+        {
+          "label": "Daño espiritual",
+          "value": "+75"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "+25%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 1761002877,
+      "name": "upgrade_lump_of_coal",
+      "className": "upgrade_lump_of_coal",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/lump_of_coal.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Munición máxima",
+          "value": "+20%"
+        },
+        {
+          "label": "Daño del arma",
+          "value": "+10%"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "-10%"
+        },
+        {
+          "label": "Duración de la desventaja",
+          "value": "10  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "18  s"
+        },
+        {
+          "label": "Daño",
+          "value": "+50"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 1941450526,
+      "name": "upgrade_stocking_stuffer",
+      "className": "upgrade_stocking_stuffer",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 1,
+      "cost": 800,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/stocking_stuffer.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+100"
+        },
+        {
+          "label": "Munición máxima",
+          "value": "+40%"
         }
       ],
       "active": false
@@ -3882,6 +5432,190 @@ const deadlockItemsData = {
         }
       ],
       "active": false
+    },
+    {
+      "id": 3218191344,
+      "name": "upgrade_boxing_day",
+      "className": "upgrade_boxing_day",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/boxing_day.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia cuerpo a cuerpo",
+          "value": "+30%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 3091091464,
+      "name": "upgrade_gift_of_the_magi",
+      "className": "upgrade_gift_of_the_magi",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/gift_of_the_magi.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Cadencia de tiro",
+          "value": "+10%"
+        },
+        {
+          "label": "Daño del arma",
+          "value": "+10%"
+        },
+        {
+          "label": "Munición máxima",
+          "value": "+10%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2579383466,
+      "name": "upgrade_sleigh_bell",
+      "className": "upgrade_sleigh_bell",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/sleigh_bell.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad de las balas",
+          "value": "+50%"
+        },
+        {
+          "label": "Alcance efectivo del arma",
+          "value": "5%"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+10%"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "8  s"
+        },
+        {
+          "label": "Duración de la marca",
+          "value": "8  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 2868007498,
+      "name": "upgrade_snow_shovel",
+      "className": "upgrade_snow_shovel",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snow_shovel.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Daño cuerpo a cuerpo",
+          "value": "+10%"
+        },
+        {
+          "label": "Resistencia cuerpo a cuerpo",
+          "value": "+25%"
+        },
+        {
+          "label": "Distancia de impulso",
+          "value": "-20%"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "2.5  s"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "+30%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 1621939436,
+      "name": "upgrade_snowblind",
+      "className": "upgrade_snowblind",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/snowblind.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+100"
+        },
+        {
+          "label": "Distancia de impulso",
+          "value": "-30%"
+        },
+        {
+          "label": "Duración de la inmunidad",
+          "value": "14  s"
+        },
+        {
+          "label": "Daño espiritual",
+          "value": "+100"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "+30%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 3083953864,
+      "name": "upgrade_yule_log",
+      "className": "upgrade_yule_log",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 2,
+      "cost": 1600,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/yule_log.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Daño del arma",
+          "value": "+15%"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+6%"
+        },
+        {
+          "label": "Radio",
+          "value": "20m  m"
+        },
+        {
+          "label": "Duración",
+          "value": "18  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "30  s"
+        },
+        {
+          "label": "Cadencia de tiro",
+          "value": "+25%"
+        }
+      ],
+      "active": true
     },
     {
       "id": 1770441818,
@@ -4558,6 +6292,148 @@ const deadlockItemsData = {
       "active": false
     },
     {
+      "id": 323884032,
+      "name": "upgrade_naughty_list",
+      "className": "upgrade_naughty_list",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/naughty_list.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+150"
+        },
+        {
+          "label": "Radio",
+          "value": "40m  m"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 1248317188,
+      "name": "upgrade_new_years_countdown",
+      "className": "upgrade_new_years_countdown",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/new_years_countdown.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Vida adicional",
+          "value": "+175"
+        },
+        {
+          "label": "Daño del arma",
+          "value": "+18%"
+        },
+        {
+          "label": "Velocidad de las balas",
+          "value": "+50%"
+        },
+        {
+          "label": "Duración del aturdimiento",
+          "value": "1.5  s"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "1  s"
+        },
+        {
+          "label": "Frecuencia máxima",
+          "value": "+1  s"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 4163013390,
+      "name": "upgrade_nutcracker",
+      "className": "upgrade_nutcracker",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/nutcracker.webp",
+      "description": "",
+      "stats": [],
+      "active": false
+    },
+    {
+      "id": 4279740251,
+      "name": "upgrade_scrooges_ledger",
+      "className": "upgrade_scrooges_ledger",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/scrooges_ledger.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Munición máxima",
+          "value": "+50%"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+11%"
+        },
+        {
+          "label": "Acumulación por impacto",
+          "value": "+3%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 471745408,
+      "name": "upgrade_secret_santa",
+      "className": "upgrade_secret_santa",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/secret_santa.webp",
+      "description": "",
+      "stats": [],
+      "active": false
+    },
+    {
+      "id": 1395618134,
+      "name": "upgrade_two_turtle_doves",
+      "className": "upgrade_two_turtle_doves",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 3,
+      "cost": 3200,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/two_turtle_doves.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Alcance efectivo del arma",
+          "value": "5%"
+        },
+        {
+          "label": "Munición máxima",
+          "value": "+25%"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "2  s"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "+25%"
+        }
+      ],
+      "active": false
+    },
+    {
       "id": 3791587546,
       "name": "Weighted Shots",
       "className": "upgrade_weighted_shots",
@@ -4956,6 +6832,184 @@ const deadlockItemsData = {
         }
       ],
       "active": false
+    },
+    {
+      "id": 2096857420,
+      "name": "upgrade_candy_cane_hook",
+      "className": "upgrade_candy_cane_hook",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/candy_cane_hook.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Daño del arma",
+          "value": "+15%"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "+8%"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "45m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "20  s"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 3387869212,
+      "name": "upgrade_deep_freeze_rounds",
+      "className": "upgrade_deep_freeze_rounds",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/deep_freeze_rounds.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Cadencia de tiro",
+          "value": "+15%"
+        },
+        {
+          "label": "Resistencia a desventajas",
+          "value": "+7%"
+        },
+        {
+          "label": "Daño del arma",
+          "value": "+25%"
+        },
+        {
+          "label": "Duración de la ralentización",
+          "value": "3  s"
+        },
+        {
+          "label": "Duración de la inmunidad",
+          "value": "14  s"
+        },
+        {
+          "label": "Acumulación por impacto",
+          "value": "+1.82%"
+        }
+      ],
+      "active": false
+    },
+    {
+      "id": 3842681306,
+      "name": "upgrade_ghost_of_christmas_yet_to_come",
+      "className": "upgrade_ghost_of_christmas_yet_to_come",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/ghost_of_christmas_yet_to_come.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Velocidad de esprint",
+          "value": "4m  m"
+        },
+        {
+          "label": "Vida adicional",
+          "value": "+200"
+        },
+        {
+          "label": "Alcance de lanzamiento",
+          "value": "35m  m"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "120  s"
+        },
+        {
+          "label": "Resistencia a balas",
+          "value": "-20%"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 1941842657,
+      "name": "upgrade_popgun",
+      "className": "upgrade_popgun",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/popgun.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia a balas",
+          "value": "+14%"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "1m  m"
+        },
+        {
+          "label": "Escala de gravedad",
+          "value": "-25%"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "4  s"
+        },
+        {
+          "label": "Control aéreo",
+          "value": "+100%"
+        },
+        {
+          "label": "Aceleración aérea",
+          "value": "+100%"
+        }
+      ],
+      "active": true
+    },
+    {
+      "id": 40510815,
+      "name": "upgrade_to_all_a_good_night",
+      "className": "upgrade_to_all_a_good_night",
+      "slot": "weapon",
+      "slotLabel": "Arma",
+      "tier": 4,
+      "cost": 6400,
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/items/seasonal/christmas/to_all_a_good_night.webp",
+      "description": "",
+      "stats": [
+        {
+          "label": "Resistencia a balas",
+          "value": "+10%"
+        },
+        {
+          "label": "Radio",
+          "value": "30m  m"
+        },
+        {
+          "label": "Duración",
+          "value": "7  s"
+        },
+        {
+          "label": "Tiempo de recarga",
+          "value": "75  s"
+        },
+        {
+          "label": "Cadencia de tiro",
+          "value": "+60%"
+        },
+        {
+          "label": "Velocidad de movimiento",
+          "value": "5m  m"
+        }
+      ],
+      "active": true
     }
   ]
 };

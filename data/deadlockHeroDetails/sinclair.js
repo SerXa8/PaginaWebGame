@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 60,
@@ -14,61 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/magician_bg.webp",
   "stats": {
     "d7": {
-      "matches": 168595,
-      "wins": 77731,
-      "losses": 90864,
-      "bans": 19395,
-      "decided": 168595,
-      "wr": 46.1,
-      "adjWr": 46.1,
-      "pickRate": 12.7,
-      "banRate": 1.7,
-      "presence": 14.4,
+      "matches": 163210,
+      "wins": 76069,
+      "losses": 87141,
+      "bans": 19471,
+      "decided": 163210,
+      "wr": 46.6,
+      "adjWr": 46.6,
+      "pickRate": 12.3,
+      "banRate": 1.6,
+      "presence": 13.9,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 945544,
-      "wins": 434573,
-      "losses": 510971,
-      "bans": 96310,
-      "decided": 945544,
-      "wr": 46,
-      "adjWr": 46,
-      "pickRate": 13.6,
+      "matches": 934703,
+      "wins": 431058,
+      "losses": 503645,
+      "bans": 105732,
+      "decided": 934703,
+      "wr": 46.1,
+      "adjWr": 46.1,
+      "pickRate": 13.5,
       "banRate": 1.6,
-      "presence": 15.2,
+      "presence": 15.1,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 2284105,
-      "wins": 1038422,
-      "losses": 1245683,
-      "bans": 250438,
-      "decided": 2284105,
-      "wr": 45.5,
-      "adjWr": 45.5,
-      "pickRate": 12.4,
+      "matches": 2428475,
+      "wins": 1107228,
+      "losses": 1321247,
+      "bans": 278594,
+      "decided": 2428475,
+      "wr": 45.6,
+      "adjWr": 45.6,
+      "pickRate": 12.3,
       "banRate": 2,
-      "presence": 14.4,
+      "presence": 14.3,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-27",
-      "bucket": 1790467200,
-      "matches": 112852,
-      "wr": 46.3,
-      "adjWr": 46.3,
-      "pickRate": 18.1,
-      "banRate": 3.1,
-      "presence": 21.2,
-      "partial": false
-    },
-    {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 156760,
+      "matches": 157947,
       "wr": 46.8,
       "adjWr": 46.8,
       "pickRate": 16.8,
@@ -79,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 127317,
+      "matches": 128301,
       "wr": 44.8,
       "adjWr": 44.8,
       "pickRate": 10.2,
@@ -90,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 148991,
+      "matches": 149796,
       "wr": 44.8,
       "adjWr": 44.8,
       "pickRate": 9.6,
@@ -101,7 +90,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 172274,
+      "matches": 173083,
       "wr": 44.6,
       "adjWr": 44.6,
       "pickRate": 10.1,
@@ -112,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 188820,
+      "matches": 189520,
       "wr": 44.8,
       "adjWr": 44.8,
       "pickRate": 10.6,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 201380,
+      "matches": 202152,
       "wr": 44.8,
       "adjWr": 44.8,
       "pickRate": 11.2,
@@ -134,8 +123,8 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 202577,
-      "wr": 44.9,
+      "matches": 203540,
+      "wr": 45,
       "adjWr": 45,
       "pickRate": 11.9,
       "banRate": 1.5,
@@ -145,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 221376,
+      "matches": 222652,
       "wr": 45.7,
       "adjWr": 45.7,
       "pickRate": 13.1,
@@ -156,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 258618,
+      "matches": 261081,
       "wr": 46,
       "adjWr": 46,
       "pickRate": 14.9,
@@ -167,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 230795,
+      "matches": 236413,
       "wr": 46,
       "adjWr": 46,
       "pickRate": 13.9,
@@ -178,9 +167,9 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 190714,
-      "wr": 46.2,
-      "adjWr": 46.2,
+      "matches": 211057,
+      "wr": 46.1,
+      "adjWr": 46.1,
       "pickRate": 12.9,
       "banRate": 1.7,
       "presence": 14.6,
@@ -189,22 +178,33 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-20",
       "bucket": 1797724800,
-      "matches": 26520,
-      "wr": 45.8,
-      "adjWr": 45.8,
-      "pickRate": 12.1,
+      "matches": 178715,
+      "wr": 46.3,
+      "adjWr": 46.3,
+      "pickRate": 12.3,
+      "banRate": 1.6,
+      "presence": 13.9,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 27452,
+      "wr": 46.6,
+      "adjWr": 46.6,
+      "pickRate": 12.3,
       "banRate": 1.7,
-      "presence": 13.8,
+      "presence": 14,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": -0.4,
-    "wrDelta": 0.5,
-    "presence": 14.6,
-    "previousPresence": 15,
-    "wr": 46.2,
-    "matches": 190714,
+    "presenceDelta": -1.4,
+    "wrDelta": 0.4,
+    "presence": 13.9,
+    "previousPresence": 15.3,
+    "wr": 46.3,
+    "matches": 178715,
     "weeks": 12,
     "previousWeeks": 4
   },
@@ -214,36 +214,36 @@ window.DL_HERO_DETAIL = {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 51.6,
-        "delta": 1.6,
-        "matches": 76844,
+        "wr": 51.9,
+        "delta": 1.9,
+        "matches": 80752,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 51,
-        "delta": 1,
-        "matches": 148067,
+        "wr": 51.2,
+        "delta": 1.2,
+        "matches": 156019,
         "confidence": "alta"
       },
       {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 50.7,
-        "delta": 0.7,
-        "matches": 49451,
+        "wr": 50.9,
+        "delta": 0.9,
+        "matches": 52713,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 50.1,
-        "delta": 0.1,
-        "matches": 74548,
+        "wr": 50.2,
+        "delta": 0.2,
+        "matches": 79583,
         "confidence": "alta"
       }
     ],
@@ -252,18 +252,9 @@ window.DL_HERO_DETAIL = {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 39.3,
-        "delta": -10.7,
-        "matches": 171927,
-        "confidence": "alta"
-      },
-      {
-        "name": "Paige",
-        "slug": "paige",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 40.6,
-        "delta": -9.4,
-        "matches": 126624,
+        "wr": 39.5,
+        "delta": -10.5,
+        "matches": 182374,
         "confidence": "alta"
       },
       {
@@ -272,72 +263,81 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 40.7,
         "delta": -9.3,
-        "matches": 168243,
+        "matches": 181199,
+        "confidence": "alta"
+      },
+      {
+        "name": "Paige",
+        "slug": "paige",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
+        "wr": 40.7,
+        "delta": -9.3,
+        "matches": 133558,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 40.8,
-        "delta": -9.2,
-        "matches": 47552,
+        "wr": 40.9,
+        "delta": -9.1,
+        "matches": 50522,
         "confidence": "alta"
       },
       {
         "name": "Haze",
         "slug": "haze",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
-        "wr": 40.9,
-        "delta": -9.1,
-        "matches": 166107,
+        "wr": 41,
+        "delta": -9,
+        "matches": 175663,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 41.1,
-        "delta": -8.9,
-        "matches": 148134,
+        "wr": 41.2,
+        "delta": -8.8,
+        "matches": 159030,
         "confidence": "alta"
       },
       {
         "name": "Kelvin",
         "slug": "kelvin",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 41.2,
-        "delta": -8.8,
-        "matches": 56818,
+        "wr": 41.4,
+        "delta": -8.6,
+        "matches": 57686,
         "confidence": "alta"
       },
       {
         "name": "Lady Geist",
         "slug": "lady-geist",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
-        "wr": 41.6,
-        "delta": -8.4,
-        "matches": 108337,
+        "wr": 41.8,
+        "delta": -8.2,
+        "matches": 113791,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 53.8,
-      "delta": 2.4,
+      "wr": 53.9,
+      "delta": 2.5,
       "expected": 51.4,
-      "matches": 65612,
+      "matches": 69274,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 51.9,
-      "delta": 1.2,
-      "expected": 50.7,
-      "matches": 99496,
+      "wr": 52,
+      "delta": 1.3,
+      "expected": 50.8,
+      "matches": 107476,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
@@ -347,72 +347,188 @@ window.DL_HERO_DETAIL = {
       "wr": 52.1,
       "delta": 1.1,
       "expected": 51,
-      "matches": 28179,
+      "matches": 29414,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 50.9,
+      "wr": 51.1,
       "delta": 0.4,
-      "expected": 50.6,
-      "matches": 70413,
+      "expected": 50.7,
+      "matches": 75395,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 49.6,
+      "wr": 47.7,
       "delta": -0.1,
-      "expected": 49.8,
-      "matches": 91977,
-      "confidence": "alta",
-      "name": "Haze",
-      "slug": "haze",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
-    },
-    {
-      "wr": 47.4,
-      "delta": -0.4,
-      "expected": 47.8,
-      "matches": 32213,
+      "expected": 47.9,
+      "matches": 34744,
       "confidence": "alta",
       "name": "McGinnis",
       "slug": "mcginnis",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/engineer_card.webp"
     },
     {
+      "wr": 49.8,
+      "delta": -0.1,
+      "expected": 49.9,
+      "matches": 97239,
+      "confidence": "alta",
+      "name": "Haze",
+      "slug": "haze",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
+    },
+    {
       "wr": 49,
       "delta": -0.6,
       "expected": 49.6,
-      "matches": 95160,
+      "matches": 100425,
       "confidence": "alta",
       "name": "Victor",
       "slug": "victor",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
     },
     {
-      "wr": 48.6,
-      "delta": -0.9,
+      "wr": 48.8,
+      "delta": -0.8,
       "expected": 49.6,
-      "matches": 70201,
+      "matches": 22846,
       "confidence": "alta",
-      "name": "Lady Geist",
-      "slug": "lady-geist",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
+      "name": "Kelvin",
+      "slug": "kelvin",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
     }
   ],
-  "updatedAt": "2026-12-21T13:39:44.553Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 23375,
-        "losses": 20855,
-        "matches": 44230,
-        "players": 17372,
+        "wins": 24014,
+        "losses": 23768,
+        "matches": 47782,
+        "players": 17820,
+        "wr": 50.3,
+        "adjWr": 50.3,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 12456023,
+            "name": "Spectral Assistant",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
+            "slot": 2,
+            "level": 1
+          },
+          {
+            "id": 3156905386,
+            "name": "Vexing Bolt",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
+            "slot": 1,
+            "level": 2
+          },
+          {
+            "id": 3156905386,
+            "name": "Vexing Bolt",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
+            "slot": 1,
+            "level": 3
+          },
+          {
+            "id": 2142213586,
+            "name": "Rabbit Hex",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
+            "slot": 3,
+            "level": 4
+          },
+          {
+            "id": 3156905386,
+            "name": "Vexing Bolt",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
+            "slot": 1,
+            "level": 5
+          },
+          {
+            "id": 12456023,
+            "name": "Spectral Assistant",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
+            "slot": 2,
+            "level": 6
+          },
+          {
+            "id": 191022746,
+            "name": "Audience Participation",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
+            "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 3156905386,
+            "name": "Vexing Bolt",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
+            "slot": 1,
+            "level": 8
+          },
+          {
+            "id": 12456023,
+            "name": "Spectral Assistant",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
+            "slot": 2,
+            "level": 9
+          },
+          {
+            "id": 191022746,
+            "name": "Audience Participation",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
+            "slot": 4,
+            "level": 10
+          },
+          {
+            "id": 191022746,
+            "name": "Audience Participation",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 191022746,
+            "name": "Audience Participation",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 2142213586,
+            "name": "Rabbit Hex",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
+            "slot": 3,
+            "level": 13
+          },
+          {
+            "id": 2142213586,
+            "name": "Rabbit Hex",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
+            "slot": 3,
+            "level": 14
+          },
+          {
+            "id": 2142213586,
+            "name": "Rabbit Hex",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
+            "slot": 3,
+            "level": 15
+          }
+        ]
+      },
+      {
+        "wins": 22512,
+        "losses": 20136,
+        "matches": 42648,
+        "players": 16841,
         "wr": 52.8,
         "adjWr": 52.8,
         "confidence": "alta",
@@ -523,132 +639,16 @@ window.DL_HERO_DETAIL = {
             "level": 15
           }
         ]
-      },
-      {
-        "wins": 19797,
-        "losses": 19836,
-        "matches": 39633,
-        "players": 15531,
-        "wr": 50,
-        "adjWr": 50,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 12456023,
-            "name": "Spectral Assistant",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
-            "slot": 2,
-            "level": 1
-          },
-          {
-            "id": 3156905386,
-            "name": "Vexing Bolt",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
-            "slot": 1,
-            "level": 2
-          },
-          {
-            "id": 3156905386,
-            "name": "Vexing Bolt",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
-            "id": 2142213586,
-            "name": "Rabbit Hex",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
-            "slot": 3,
-            "level": 4
-          },
-          {
-            "id": 3156905386,
-            "name": "Vexing Bolt",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
-            "slot": 1,
-            "level": 5
-          },
-          {
-            "id": 12456023,
-            "name": "Spectral Assistant",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
-            "slot": 2,
-            "level": 6
-          },
-          {
-            "id": 191022746,
-            "name": "Audience Participation",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 3156905386,
-            "name": "Vexing Bolt",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
-            "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 12456023,
-            "name": "Spectral Assistant",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
-            "slot": 2,
-            "level": 9
-          },
-          {
-            "id": 191022746,
-            "name": "Audience Participation",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
-            "slot": 4,
-            "level": 10
-          },
-          {
-            "id": 191022746,
-            "name": "Audience Participation",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
-            "slot": 4,
-            "level": 11
-          },
-          {
-            "id": 191022746,
-            "name": "Audience Participation",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 2142213586,
-            "name": "Rabbit Hex",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
-            "slot": 3,
-            "level": 13
-          },
-          {
-            "id": 2142213586,
-            "name": "Rabbit Hex",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
-            "slot": 3,
-            "level": 14
-          },
-          {
-            "id": 2142213586,
-            "name": "Rabbit Hex",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
-            "slot": 3,
-            "level": 15
-          }
-        ]
       }
     ],
     "best": [
       {
         "wins": 85,
-        "losses": 22,
-        "matches": 107,
-        "players": 62,
-        "wr": 79.4,
-        "adjWr": 70.1,
+        "losses": 23,
+        "matches": 108,
+        "players": 63,
+        "wr": 78.7,
+        "adjWr": 69.6,
         "confidence": "media",
         "sequence": [
           {
@@ -724,12 +724,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 220,
-        "losses": 97,
-        "matches": 317,
-        "players": 291,
-        "wr": 69.4,
-        "adjWr": 66.8,
+        "wins": 157,
+        "losses": 65,
+        "matches": 222,
+        "players": 105,
+        "wr": 70.7,
+        "adjWr": 66.9,
         "confidence": "alta",
         "sequence": [
           {
@@ -768,10 +768,10 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
-            "id": 3156905386,
-            "name": "Vexing Bolt",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
-            "slot": 1,
+            "id": 12456023,
+            "name": "Spectral Assistant",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
+            "slot": 2,
             "level": 6
           },
           {
@@ -782,31 +782,31 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 3156905386,
-            "name": "Vexing Bolt",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
-            "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 191022746,
-            "name": "Audience Participation",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
-            "slot": 4,
-            "level": 9
-          },
-          {
             "id": 12456023,
             "name": "Spectral Assistant",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
             "slot": 2,
-            "level": 10
+            "level": 8
+          },
+          {
+            "id": 3156905386,
+            "name": "Vexing Bolt",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
+            "slot": 1,
+            "level": 9
           },
           {
             "id": 191022746,
             "name": "Audience Participation",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
             "slot": 4,
+            "level": 10
+          },
+          {
+            "id": 3156905386,
+            "name": "Vexing Bolt",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_magicbolt.webp",
+            "slot": 1,
             "level": 11
           },
           {
@@ -824,10 +824,10 @@ window.DL_HERO_DETAIL = {
             "level": 13
           },
           {
-            "id": 2142213586,
-            "name": "Rabbit Hex",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
-            "slot": 3,
+            "id": 191022746,
+            "name": "Audience Participation",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_copyult.webp",
+            "slot": 4,
             "level": 14
           },
           {
@@ -838,10 +838,10 @@ window.DL_HERO_DETAIL = {
             "level": 15
           },
           {
-            "id": 12456023,
-            "name": "Spectral Assistant",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_cloneturret.webp",
-            "slot": 2,
+            "id": 2142213586,
+            "name": "Rabbit Hex",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/magician/magician_animalcurse.webp",
+            "slot": 3,
             "level": 16
           }
         ]

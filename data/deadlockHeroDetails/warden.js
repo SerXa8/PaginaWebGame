@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 25,
@@ -14,61 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/warden_bg.webp",
   "stats": {
     "d7": {
-      "matches": 293817,
-      "wins": 150623,
-      "losses": 143194,
-      "bans": 39639,
-      "decided": 293817,
-      "wr": 51.3,
-      "adjWr": 51.3,
-      "pickRate": 22.1,
-      "banRate": 3.5,
-      "presence": 25.6,
+      "matches": 285391,
+      "wins": 144918,
+      "losses": 140473,
+      "bans": 36166,
+      "decided": 285391,
+      "wr": 50.8,
+      "adjWr": 50.8,
+      "pickRate": 21.6,
+      "banRate": 3,
+      "presence": 24.6,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 1601289,
-      "wins": 830686,
-      "losses": 770603,
-      "bans": 191599,
-      "decided": 1601289,
-      "wr": 51.9,
-      "adjWr": 51.9,
-      "pickRate": 23.1,
-      "banRate": 3.1,
-      "presence": 26.2,
+      "matches": 1642352,
+      "wins": 849622,
+      "losses": 792730,
+      "bans": 226890,
+      "decided": 1642352,
+      "wr": 51.7,
+      "adjWr": 51.7,
+      "pickRate": 23.8,
+      "banRate": 3.5,
+      "presence": 27.3,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 3246811,
-      "wins": 1638771,
-      "losses": 1608040,
-      "bans": 289712,
-      "decided": 3246811,
-      "wr": 50.5,
-      "adjWr": 50.5,
-      "pickRate": 17.7,
+      "matches": 3552043,
+      "wins": 1796171,
+      "losses": 1755872,
+      "bans": 343204,
+      "decided": 3552043,
+      "wr": 50.6,
+      "adjWr": 50.6,
+      "pickRate": 18,
       "banRate": 2.4,
-      "presence": 20.1,
+      "presence": 20.4,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-27",
-      "bucket": 1790467200,
-      "matches": 96721,
-      "wr": 46.3,
-      "adjWr": 46.3,
-      "pickRate": 15.5,
-      "banRate": 4.7,
-      "presence": 20.2,
-      "partial": false
-    },
-    {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 105057,
+      "matches": 105959,
       "wr": 45.7,
       "adjWr": 45.7,
       "pickRate": 11.2,
@@ -79,9 +68,9 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 124076,
-      "wr": 46.6,
-      "adjWr": 46.6,
+      "matches": 125095,
+      "wr": 46.5,
+      "adjWr": 46.5,
       "pickRate": 10,
       "banRate": 2.4,
       "presence": 12.4,
@@ -90,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 171537,
+      "matches": 172494,
       "wr": 47.3,
       "adjWr": 47.3,
       "pickRate": 11,
@@ -101,18 +90,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 233733,
+      "matches": 234715,
       "wr": 48.4,
       "adjWr": 48.4,
-      "pickRate": 13.7,
+      "pickRate": 13.6,
       "banRate": 1.7,
-      "presence": 15.4,
+      "presence": 15.3,
       "partial": false
     },
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 324690,
+      "matches": 325775,
       "wr": 50.9,
       "adjWr": 50.9,
       "pickRate": 18.2,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 299364,
+      "matches": 300540,
       "wr": 50.9,
       "adjWr": 50.9,
       "pickRate": 16.6,
@@ -134,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 270406,
+      "matches": 271650,
       "wr": 50.5,
       "adjWr": 50.5,
       "pickRate": 15.9,
@@ -145,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 339971,
+      "matches": 341894,
       "wr": 51.9,
       "adjWr": 51.9,
       "pickRate": 20.1,
@@ -156,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 460922,
+      "matches": 465192,
       "wr": 52.6,
       "adjWr": 52.6,
       "pickRate": 26.5,
@@ -167,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 397503,
+      "matches": 406857,
       "wr": 51.6,
       "adjWr": 51.6,
       "pickRate": 24,
@@ -178,33 +167,44 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 331678,
-      "wr": 51.2,
-      "adjWr": 51.2,
-      "pickRate": 22.4,
-      "banRate": 3.5,
-      "presence": 25.9,
+      "matches": 366939,
+      "wr": 51.3,
+      "adjWr": 51.3,
+      "pickRate": 22.3,
+      "banRate": 3.4,
+      "presence": 25.7,
       "partial": false
     },
     {
       "week": "2026-12-20",
       "bucket": 1797724800,
-      "matches": 48112,
-      "wr": 51.6,
-      "adjWr": 51.6,
-      "pickRate": 22,
-      "banRate": 3.4,
-      "presence": 25.4,
+      "matches": 311904,
+      "wr": 50.9,
+      "adjWr": 50.9,
+      "pickRate": 21.4,
+      "banRate": 3.1,
+      "presence": 24.5,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 50172,
+      "wr": 51.4,
+      "adjWr": 51.4,
+      "pickRate": 22.5,
+      "banRate": 3.1,
+      "presence": 25.6,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 1.7,
-    "wrDelta": -0.4,
-    "presence": 25.9,
-    "previousPresence": 24.2,
-    "wr": 51.2,
-    "matches": 331678,
+    "presenceDelta": -1.9,
+    "wrDelta": -0.9,
+    "presence": 24.5,
+    "previousPresence": 26.4,
+    "wr": 50.9,
+    "matches": 311904,
     "weeks": 12,
     "previousWeeks": 4
   },
@@ -214,27 +214,27 @@ window.DL_HERO_DETAIL = {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 56.6,
-        "delta": 6.6,
-        "matches": 127815,
+        "wr": 56.7,
+        "delta": 6.7,
+        "matches": 138532,
         "confidence": "alta"
       },
       {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 55.6,
-        "delta": 5.6,
-        "matches": 66722,
+        "wr": 55.7,
+        "delta": 5.7,
+        "matches": 73817,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 55.3,
-        "delta": 5.3,
-        "matches": 228506,
+        "wr": 55.4,
+        "delta": 5.4,
+        "matches": 247736,
         "confidence": "alta"
       },
       {
@@ -243,25 +243,34 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
         "wr": 55.1,
         "delta": 5.1,
-        "matches": 63342,
+        "matches": 68561,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 54.8,
-        "delta": 4.8,
-        "matches": 110427,
+        "wr": 54.9,
+        "delta": 4.9,
+        "matches": 121684,
         "confidence": "alta"
       },
       {
         "name": "Shiv",
         "slug": "shiv",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-        "wr": 54.7,
-        "delta": 4.7,
-        "matches": 192359,
+        "wr": 54.6,
+        "delta": 4.6,
+        "matches": 221527,
+        "confidence": "alta"
+      },
+      {
+        "name": "Viscous",
+        "slug": "viscous",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
+        "wr": 54.6,
+        "delta": 4.6,
+        "matches": 90223,
         "confidence": "alta"
       },
       {
@@ -270,16 +279,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
         "wr": 54.5,
         "delta": 4.5,
-        "matches": 174464,
-        "confidence": "alta"
-      },
-      {
-        "name": "Viscous",
-        "slug": "viscous",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
-        "wr": 54.5,
-        "delta": 4.5,
-        "matches": 83212,
+        "matches": 191921,
         "confidence": "alta"
       }
     ],
@@ -288,9 +288,9 @@ window.DL_HERO_DETAIL = {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 43.6,
-        "delta": -6.4,
-        "matches": 227208,
+        "wr": 43.7,
+        "delta": -6.3,
+        "matches": 247496,
         "confidence": "alta"
       },
       {
@@ -299,16 +299,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 44,
         "delta": -6,
-        "matches": 249514,
+        "matches": 273494,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 44.4,
-        "delta": -5.6,
-        "matches": 126238,
+        "wr": 44.5,
+        "delta": -5.5,
+        "matches": 137682,
         "confidence": "alta"
       },
       {
@@ -317,83 +317,83 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
         "wr": 44.7,
         "delta": -5.3,
-        "matches": 193147,
+        "matches": 213735,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 45.4,
-        "delta": -4.6,
-        "matches": 63459,
+        "wr": 45.6,
+        "delta": -4.4,
+        "matches": 68860,
         "confidence": "alta"
       },
       {
         "name": "Haze",
         "slug": "haze",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
-        "wr": 45.8,
-        "delta": -4.2,
-        "matches": 306260,
+        "wr": 45.9,
+        "delta": -4.1,
+        "matches": 334898,
         "confidence": "alta"
       },
       {
         "name": "Lady Geist",
         "slug": "lady-geist",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
-        "wr": 47.2,
-        "delta": -2.8,
-        "matches": 132124,
+        "wr": 47.3,
+        "delta": -2.7,
+        "matches": 142170,
         "confidence": "alta"
       },
       {
         "name": "Victor",
         "slug": "victor",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 47.3,
-        "delta": -2.7,
-        "matches": 153075,
+        "wr": 47.5,
+        "delta": -2.5,
+        "matches": 164922,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 57.7,
-      "delta": 4.7,
-      "expected": 53.1,
-      "matches": 82281,
+      "wr": 57.8,
+      "delta": 4.6,
+      "expected": 53.2,
+      "matches": 90667,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 56.8,
+      "wr": 57.1,
       "delta": 3.6,
-      "expected": 53.2,
-      "matches": 110794,
-      "confidence": "alta",
-      "name": "Rat King",
-      "slug": "rat-king",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
-    },
-    {
-      "wr": 57,
-      "delta": 3.5,
       "expected": 53.5,
-      "matches": 113965,
+      "matches": 124460,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
+      "wr": 56.9,
+      "delta": 3.6,
+      "expected": 53.3,
+      "matches": 121612,
+      "confidence": "alta",
+      "name": "Rat King",
+      "slug": "rat-king",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
+    },
+    {
       "wr": 55.5,
-      "delta": 3.3,
-      "expected": 52.3,
-      "matches": 90042,
+      "delta": 3.1,
+      "expected": 52.4,
+      "matches": 98363,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
@@ -403,52 +403,52 @@ window.DL_HERO_DETAIL = {
       "wr": 56.9,
       "delta": 3,
       "expected": 53.9,
-      "matches": 140960,
+      "matches": 154114,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 54.3,
-      "delta": 2.2,
-      "expected": 52.1,
-      "matches": 55505,
-      "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
-    },
-    {
       "wr": 54.1,
       "delta": 2.1,
       "expected": 52.1,
-      "matches": 74820,
+      "matches": 80561,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     },
     {
-      "wr": 53.9,
-      "delta": 1.8,
-      "expected": 52.2,
-      "matches": 41969,
+      "wr": 54.2,
+      "delta": 2.1,
+      "expected": 52.1,
+      "matches": 59614,
       "confidence": "alta",
-      "name": "Kelvin",
-      "slug": "kelvin",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
+      "name": "Victor",
+      "slug": "victor",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
+    },
+    {
+      "wr": 52.5,
+      "delta": 1.8,
+      "expected": 50.8,
+      "matches": 139583,
+      "confidence": "alta",
+      "name": "Drifter",
+      "slug": "drifter",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp"
     }
   ],
-  "updatedAt": "2026-12-21T13:39:44.553Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 127843,
-        "losses": 112638,
-        "matches": 240481,
-        "players": 101491,
+        "wins": 129511,
+        "losses": 113936,
+        "matches": 243447,
+        "players": 101044,
         "wr": 53.2,
         "adjWr": 53.2,
         "confidence": "alta",
@@ -561,12 +561,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 97574,
-        "losses": 50929,
-        "matches": 148503,
-        "players": 71221,
-        "wr": 65.7,
-        "adjWr": 65.7,
+        "wins": 86745,
+        "losses": 71845,
+        "matches": 158590,
+        "players": 66289,
+        "wr": 54.7,
+        "adjWr": 54.7,
         "confidence": "alta",
         "sequence": [
           {
@@ -619,79 +619,72 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 1656913918,
-            "name": "Binding Word",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_lock_down.webp",
-            "slot": 3,
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
             "level": 8
           },
           {
-            "id": 1656913918,
-            "name": "Binding Word",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_lock_down.webp",
-            "slot": 3,
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
             "level": 9
           },
           {
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
+            "level": 10
+          },
+          {
+            "id": 2702908623,
+            "name": "Last Stand",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 2702908623,
+            "name": "Last Stand",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 2702908623,
+            "name": "Last Stand",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
+            "slot": 4,
+            "level": 13
+          },
+          {
             "id": 1656913918,
             "name": "Binding Word",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_lock_down.webp",
             "slot": 3,
-            "level": 10
-          },
-          {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
-            "level": 12
-          },
-          {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
-            "level": 13
-          },
-          {
-            "id": 2702908623,
-            "name": "Last Stand",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
-            "slot": 4,
             "level": 14
           },
           {
-            "id": 2702908623,
-            "name": "Last Stand",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
-            "slot": 4,
+            "id": 1656913918,
+            "name": "Binding Word",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_lock_down.webp",
+            "slot": 3,
             "level": 15
-          },
-          {
-            "id": 2702908623,
-            "name": "Last Stand",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
-            "slot": 4,
-            "level": 16
           }
         ]
       }
     ],
     "best": [
       {
-        "wins": 764,
-        "losses": 316,
-        "matches": 1080,
-        "players": 1020,
-        "wr": 70.7,
-        "adjWr": 69.8,
+        "wins": 930,
+        "losses": 372,
+        "matches": 1302,
+        "players": 922,
+        "wr": 71.4,
+        "adjWr": 70.6,
         "confidence": "alta",
         "sequence": [
           {
@@ -702,17 +695,17 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
-            "level": 2
-          },
-          {
             "id": 2656490109,
             "name": "Alchemical Flask",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_crowd_control.webp",
             "slot": 1,
+            "level": 2
+          },
+          {
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
             "level": 3
           },
           {
@@ -730,24 +723,24 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
+            "level": 6
+          },
+          {
             "id": 2702908623,
             "name": "Last Stand",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
             "slot": 4,
-            "level": 6
+            "level": 7
           },
           {
             "id": 2656490109,
             "name": "Alchemical Flask",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_crowd_control.webp",
             "slot": 1,
-            "level": 7
-          },
-          {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
             "level": 8
           },
           {
@@ -809,12 +802,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 3450,
-        "losses": 1507,
-        "matches": 4957,
-        "players": 2727,
-        "wr": 69.6,
-        "adjWr": 69.4,
+        "wins": 832,
+        "losses": 335,
+        "matches": 1167,
+        "players": 1099,
+        "wr": 71.3,
+        "adjWr": 70.4,
         "confidence": "alta",
         "sequence": [
           {
@@ -825,17 +818,17 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
-            "id": 2656490109,
-            "name": "Alchemical Flask",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_crowd_control.webp",
-            "slot": 1,
-            "level": 2
-          },
-          {
             "id": 2751689917,
             "name": "Willpower",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
             "slot": 2,
+            "level": 2
+          },
+          {
+            "id": 2656490109,
+            "name": "Alchemical Flask",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_crowd_control.webp",
+            "slot": 1,
             "level": 3
           },
           {
@@ -860,52 +853,52 @@ window.DL_HERO_DETAIL = {
             "level": 6
           },
           {
-            "id": 2702908623,
-            "name": "Last Stand",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 2702908623,
-            "name": "Last Stand",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
-            "slot": 4,
-            "level": 8
-          },
-          {
             "id": 2656490109,
             "name": "Alchemical Flask",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_crowd_control.webp",
             "slot": 1,
+            "level": 7
+          },
+          {
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
+            "level": 8
+          },
+          {
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
             "level": 9
-          },
-          {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
-            "level": 10
-          },
-          {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 2751689917,
-            "name": "Willpower",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
-            "slot": 2,
-            "level": 12
           },
           {
             "id": 2702908623,
             "name": "Last Stand",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
             "slot": 4,
+            "level": 10
+          },
+          {
+            "id": 2702908623,
+            "name": "Last Stand",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 2702908623,
+            "name": "Last Stand",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_riot_protocol.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 2751689917,
+            "name": "Willpower",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/warden/warden_high_alert.webp",
+            "slot": 2,
             "level": 13
           },
           {

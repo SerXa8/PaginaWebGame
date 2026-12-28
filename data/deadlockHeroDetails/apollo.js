@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-21T13:39:44.553Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 77,
@@ -14,61 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/fencer_bg.webp",
   "stats": {
     "d7": {
-      "matches": 353940,
-      "wins": 177966,
-      "losses": 175974,
-      "bans": 114488,
-      "decided": 353940,
-      "wr": 50.3,
-      "adjWr": 50.3,
-      "pickRate": 26.6,
-      "banRate": 10,
-      "presence": 36.6,
+      "matches": 360449,
+      "wins": 181871,
+      "losses": 178578,
+      "bans": 115129,
+      "decided": 360449,
+      "wr": 50.5,
+      "adjWr": 50.5,
+      "pickRate": 27.2,
+      "banRate": 9.7,
+      "presence": 36.9,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 1832476,
-      "wins": 905593,
-      "losses": 926883,
-      "bans": 692378,
-      "decided": 1832476,
-      "wr": 49.4,
-      "adjWr": 49.4,
-      "pickRate": 26.5,
-      "banRate": 11.4,
-      "presence": 37.9,
+      "matches": 1768930,
+      "wins": 879316,
+      "losses": 889614,
+      "bans": 675553,
+      "decided": 1768930,
+      "wr": 49.7,
+      "adjWr": 49.7,
+      "pickRate": 25.6,
+      "banRate": 10.5,
+      "presence": 36.1,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 5112379,
-      "wins": 2526598,
-      "losses": 2585781,
-      "bans": 1403074,
-      "decided": 5112379,
-      "wr": 49.4,
-      "adjWr": 49.4,
+      "matches": 5485340,
+      "wins": 2713836,
+      "losses": 2771504,
+      "bans": 1573588,
+      "decided": 5485340,
+      "wr": 49.5,
+      "adjWr": 49.5,
       "pickRate": 27.8,
-      "banRate": 11.4,
-      "presence": 39.2,
+      "banRate": 11.2,
+      "presence": 39,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-27",
-      "bucket": 1790467200,
-      "matches": 182518,
-      "wr": 50.2,
-      "adjWr": 50.2,
-      "pickRate": 29.3,
-      "banRate": 10,
-      "presence": 39.3,
-      "partial": false
-    },
-    {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 266315,
+      "matches": 268734,
       "wr": 49,
       "adjWr": 49,
       "pickRate": 28.5,
@@ -79,18 +68,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 349961,
+      "matches": 352820,
       "wr": 49.2,
       "adjWr": 49.2,
-      "pickRate": 28.1,
+      "pickRate": 28.2,
       "banRate": 10.7,
-      "presence": 38.8,
+      "presence": 38.9,
       "partial": false
     },
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 429980,
+      "matches": 432315,
       "wr": 49.2,
       "adjWr": 49.2,
       "pickRate": 27.6,
@@ -101,7 +90,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 511636,
+      "matches": 513997,
       "wr": 48.8,
       "adjWr": 48.8,
       "pickRate": 29.9,
@@ -112,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 469604,
+      "matches": 471391,
       "wr": 48.9,
       "adjWr": 48.9,
       "pickRate": 26.3,
@@ -123,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 530646,
+      "matches": 532764,
       "wr": 50.1,
       "adjWr": 50.1,
       "pickRate": 29.4,
@@ -134,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 518201,
+      "matches": 520677,
       "wr": 50,
       "adjWr": 50,
       "pickRate": 30.4,
@@ -145,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 511294,
+      "matches": 514170,
       "wr": 49.2,
       "adjWr": 49.2,
       "pickRate": 30.2,
@@ -156,7 +145,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 417383,
+      "matches": 421793,
       "wr": 48.9,
       "adjWr": 48.9,
       "pickRate": 24,
@@ -167,7 +156,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 410782,
+      "matches": 421573,
       "wr": 49.3,
       "adjWr": 49.3,
       "pickRate": 24.8,
@@ -178,33 +167,44 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-12-13",
       "bucket": 1797120000,
-      "matches": 388795,
+      "matches": 433590,
       "wr": 50.1,
       "adjWr": 50.1,
-      "pickRate": 26.3,
+      "pickRate": 26.4,
       "banRate": 10,
-      "presence": 36.3,
+      "presence": 36.4,
       "partial": false
     },
     {
       "week": "2026-12-20",
       "bucket": 1797724800,
-      "matches": 58695,
+      "matches": 397439,
+      "wr": 50.4,
+      "adjWr": 50.4,
+      "pickRate": 27.3,
+      "banRate": 9.6,
+      "presence": 36.9,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 60049,
       "wr": 50.7,
       "adjWr": 50.7,
       "pickRate": 26.9,
-      "banRate": 9.9,
-      "presence": 36.8,
+      "banRate": 10,
+      "presence": 36.9,
       "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": -3.2,
-    "wrDelta": 0.8,
-    "presence": 36.3,
-    "previousPresence": 39.5,
-    "wr": 50.1,
-    "matches": 388795,
+    "presenceDelta": -0.9,
+    "wrDelta": 1,
+    "presence": 36.9,
+    "previousPresence": 37.8,
+    "wr": 50.4,
+    "matches": 397439,
     "weeks": 12,
     "previousWeeks": 4
   },
@@ -216,16 +216,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
         "wr": 55.4,
         "delta": 5.4,
-        "matches": 105102,
+        "matches": 113516,
         "confidence": "alta"
       },
       {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 54.8,
-        "delta": 4.8,
-        "matches": 174216,
+        "wr": 55,
+        "delta": 5,
+        "matches": 185354,
         "confidence": "alta"
       },
       {
@@ -234,7 +234,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
         "wr": 54.4,
         "delta": 4.4,
-        "matches": 359531,
+        "matches": 382533,
         "confidence": "alta"
       },
       {
@@ -243,16 +243,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
         "wr": 53.7,
         "delta": 3.7,
-        "matches": 276920,
+        "matches": 295189,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 53.5,
-        "delta": 3.5,
-        "matches": 164747,
+        "wr": 53.6,
+        "delta": 3.6,
+        "matches": 178887,
         "confidence": "alta"
       },
       {
@@ -261,7 +261,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
         "wr": 53.4,
         "delta": 3.4,
-        "matches": 286815,
+        "matches": 310215,
         "confidence": "alta"
       },
       {
@@ -270,7 +270,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
         "wr": 53.4,
         "delta": 3.4,
-        "matches": 125733,
+        "matches": 133570,
         "confidence": "alta"
       },
       {
@@ -279,7 +279,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kali_card.webp",
         "wr": 53.3,
         "delta": 3.3,
-        "matches": 128878,
+        "matches": 138416,
         "confidence": "alta"
       }
     ],
@@ -288,18 +288,18 @@ window.DL_HERO_DETAIL = {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 41.3,
-        "delta": -8.7,
-        "matches": 395188,
+        "wr": 41.5,
+        "delta": -8.5,
+        "matches": 422479,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 42.5,
-        "delta": -7.5,
-        "matches": 246544,
+        "wr": 42.6,
+        "delta": -7.4,
+        "matches": 264140,
         "confidence": "alta"
       },
       {
@@ -308,16 +308,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
         "wr": 43.8,
         "delta": -6.2,
-        "matches": 297436,
+        "matches": 322295,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 43.8,
-        "delta": -6.2,
-        "matches": 122538,
+        "wr": 43.9,
+        "delta": -6.1,
+        "matches": 129641,
         "confidence": "alta"
       },
       {
@@ -326,25 +326,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 44,
         "delta": -6,
-        "matches": 420579,
+        "matches": 453244,
         "confidence": "alta"
       },
       {
         "name": "Lady Geist",
         "slug": "lady-geist",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
-        "wr": 45.1,
-        "delta": -4.9,
-        "matches": 237627,
-        "confidence": "alta"
-      },
-      {
-        "name": "Victor",
-        "slug": "victor",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 45.5,
-        "delta": -4.5,
-        "matches": 238331,
+        "wr": 45.2,
+        "delta": -4.8,
+        "matches": 251333,
         "confidence": "alta"
       },
       {
@@ -353,7 +344,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
         "wr": 45.7,
         "delta": -4.3,
-        "matches": 363268,
+        "matches": 388929,
+        "confidence": "alta"
+      },
+      {
+        "name": "Victor",
+        "slug": "victor",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
+        "wr": 45.7,
+        "delta": -4.3,
+        "matches": 254337,
         "confidence": "alta"
       }
     ]
@@ -361,94 +361,210 @@ window.DL_HERO_DETAIL = {
   "synergies": [
     {
       "wr": 57.4,
-      "delta": 4.1,
-      "expected": 53.3,
-      "matches": 194901,
+      "delta": 4,
+      "expected": 53.4,
+      "matches": 208533,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 56.6,
-      "delta": 3.7,
-      "expected": 52.9,
-      "matches": 168026,
+      "wr": 56.7,
+      "delta": 3.8,
+      "expected": 53,
+      "matches": 178977,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 56.1,
+      "wr": 56.2,
       "delta": 3.5,
       "expected": 52.7,
-      "matches": 175816,
+      "matches": 188631,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 54.9,
+      "wr": 55,
       "delta": 2.4,
-      "expected": 52.5,
-      "matches": 177375,
+      "expected": 52.6,
+      "matches": 192393,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 53.9,
-      "delta": 2.3,
-      "expected": 51.6,
-      "matches": 64110,
-      "confidence": "alta",
-      "name": "Kelvin",
-      "slug": "kelvin",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
-    },
-    {
       "wr": 53.7,
       "delta": 2.2,
       "expected": 51.5,
-      "matches": 138411,
+      "matches": 146959,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     },
     {
-      "wr": 53.7,
+      "wr": 53.6,
+      "delta": 2.1,
+      "expected": 51.6,
+      "matches": 66252,
+      "confidence": "alta",
+      "name": "Kelvin",
+      "slug": "kelvin",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
+    },
+    {
+      "wr": 53.8,
       "delta": 2,
-      "expected": 51.7,
-      "matches": 220065,
+      "expected": 51.8,
+      "matches": 235085,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     },
     {
-      "wr": 53.3,
-      "delta": 1.7,
-      "expected": 51.6,
-      "matches": 64693,
+      "wr": 53.4,
+      "delta": 1.8,
+      "expected": 51.7,
+      "matches": 68950,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     }
   ],
-  "updatedAt": "2026-12-21T13:39:44.553Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 29428,
-        "losses": 26310,
-        "matches": 55738,
-        "players": 28396,
+        "wins": 31655,
+        "losses": 27427,
+        "matches": 59082,
+        "players": 27781,
+        "wr": 53.6,
+        "adjWr": 53.6,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 1
+          },
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 3
+          },
+          {
+            "id": 2006773718,
+            "name": "Riposte",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
+            "slot": 2,
+            "level": 4
+          },
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 5
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
+            "level": 6
+          },
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 7
+          },
+          {
+            "id": 2006773718,
+            "name": "Riposte",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
+            "slot": 2,
+            "level": 8
+          },
+          {
+            "id": 2006773718,
+            "name": "Riposte",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
+            "slot": 2,
+            "level": 9
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 10
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 11
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 12
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
+            "level": 13
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
+            "level": 14
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
+            "level": 15
+          }
+        ]
+      },
+      {
+        "wins": 29824,
+        "losses": 26708,
+        "matches": 56532,
+        "players": 28654,
         "wr": 52.8,
         "adjWr": 52.8,
         "confidence": "alta",
@@ -559,253 +675,14 @@ window.DL_HERO_DETAIL = {
             "level": 15
           }
         ]
-      },
-      {
-        "wins": 27989,
-        "losses": 23787,
-        "matches": 51776,
-        "players": 23483,
-        "wr": 54.1,
-        "adjWr": 54.1,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 1
-          },
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 2
-          },
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 4
-          },
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 5
-          },
-          {
-            "id": 494112189,
-            "name": "Itani Lo Sahn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
-            "slot": 4,
-            "level": 6
-          },
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 7
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 8
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 9
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 10
-          },
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 11
-          },
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 12
-          },
-          {
-            "id": 494112189,
-            "name": "Itani Lo Sahn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 14
-          },
-          {
-            "id": 494112189,
-            "name": "Itani Lo Sahn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
-            "slot": 4,
-            "level": 15
-          }
-        ]
       }
     ],
     "best": [
       {
-        "wins": 127,
-        "losses": 38,
-        "matches": 165,
-        "players": 149,
-        "wr": 77,
-        "adjWr": 70.7,
-        "confidence": "media",
-        "sequence": [
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 1
-          },
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 2
-          },
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 3
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 4
-          },
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 5
-          },
-          {
-            "id": 494112189,
-            "name": "Itani Lo Sahn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
-            "slot": 4,
-            "level": 6
-          },
-          {
-            "id": 147493976,
-            "name": "Flawless Advance",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
-            "slot": 3,
-            "level": 7
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 8
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 9
-          },
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 10
-          },
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 11
-          },
-          {
-            "id": 2006773718,
-            "name": "Riposte",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
-            "slot": 2,
-            "level": 12
-          },
-          {
-            "id": 725153709,
-            "name": "Disengaging Sigil",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
-            "slot": 1,
-            "level": 13
-          },
-          {
-            "id": 494112189,
-            "name": "Itani Lo Sahn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
-            "slot": 4,
-            "level": 14
-          },
-          {
-            "id": 494112189,
-            "name": "Itani Lo Sahn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
-            "slot": 4,
-            "level": 15
-          },
-          {
-            "id": 494112189,
-            "name": "Itani Lo Sahn",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
-            "slot": 4,
-            "level": 16
-          }
-        ]
-      },
-      {
-        "wins": 243,
-        "losses": 90,
-        "matches": 333,
-        "players": 185,
+        "wins": 246,
+        "losses": 91,
+        "matches": 337,
+        "players": 187,
         "wr": 73,
         "adjWr": 70,
         "confidence": "alta",
@@ -906,6 +783,129 @@ window.DL_HERO_DETAIL = {
             "name": "Flawless Advance",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
             "slot": 3,
+            "level": 14
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
+            "level": 15
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
+            "level": 16
+          }
+        ]
+      },
+      {
+        "wins": 184,
+        "losses": 67,
+        "matches": 251,
+        "players": 192,
+        "wr": 73.3,
+        "adjWr": 69.4,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 1
+          },
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 2006773718,
+            "name": "Riposte",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
+            "slot": 2,
+            "level": 3
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 4
+          },
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 5
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
+            "level": 6
+          },
+          {
+            "id": 147493976,
+            "name": "Flawless Advance",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_lungingstab.webp",
+            "slot": 3,
+            "level": 7
+          },
+          {
+            "id": 2006773718,
+            "name": "Riposte",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
+            "slot": 2,
+            "level": 8
+          },
+          {
+            "id": 2006773718,
+            "name": "Riposte",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
+            "slot": 2,
+            "level": 9
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 10
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 11
+          },
+          {
+            "id": 725153709,
+            "name": "Disengaging Sigil",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_sigil.webp",
+            "slot": 1,
+            "level": 12
+          },
+          {
+            "id": 2006773718,
+            "name": "Riposte",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_riposte.webp",
+            "slot": 2,
+            "level": 13
+          },
+          {
+            "id": 494112189,
+            "name": "Itani Lo Sahn",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/fencer/fencer_ult.webp",
+            "slot": 4,
             "level": 14
           },
           {

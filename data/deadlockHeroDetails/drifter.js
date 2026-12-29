@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 64,
@@ -14,83 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/drifter_bg.webp",
   "stats": {
     "d7": {
-      "matches": 666068,
-      "wins": 345615,
-      "losses": 320453,
-      "bans": 74276,
-      "decided": 666068,
-      "wr": 51.9,
-      "adjWr": 51.9,
-      "pickRate": 48.2,
-      "banRate": 7.4,
-      "presence": 55.6,
+      "matches": 647649,
+      "wins": 337991,
+      "losses": 309658,
+      "bans": 98171,
+      "decided": 647649,
+      "wr": 52.2,
+      "adjWr": 52.2,
+      "pickRate": 48.9,
+      "banRate": 8.2,
+      "presence": 57.1,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 3069471,
-      "wins": 1563002,
-      "losses": 1506469,
-      "bans": 333313,
-      "decided": 3069471,
-      "wr": 50.9,
-      "adjWr": 50.9,
-      "pickRate": 44.3,
-      "banRate": 6.5,
-      "presence": 50.8,
+      "matches": 3292005,
+      "wins": 1709266,
+      "losses": 1582739,
+      "bans": 487494,
+      "decided": 3292005,
+      "wr": 51.9,
+      "adjWr": 51.9,
+      "pickRate": 47.7,
+      "banRate": 7.6,
+      "presence": 55.3,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 6970569,
-      "wins": 3530412,
-      "losses": 3440157,
-      "bans": 620725,
-      "decided": 6970569,
-      "wr": 50.6,
-      "adjWr": 50.6,
-      "pickRate": 41.8,
-      "banRate": 6.4,
-      "presence": 48.2,
+      "matches": 8464952,
+      "wins": 4309925,
+      "losses": 4155027,
+      "bans": 956255,
+      "decided": 8464952,
+      "wr": 50.9,
+      "adjWr": 50.9,
+      "pickRate": 42.9,
+      "banRate": 6.8,
+      "presence": 49.7,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-13",
-      "bucket": 1789257600,
-      "matches": 167137,
-      "wr": 50.9,
-      "adjWr": 50.9,
-      "pickRate": 45.7,
-      "banRate": 5.8,
-      "presence": 51.5,
-      "partial": false
-    },
-    {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 172341,
-      "wr": 51.1,
-      "adjWr": 51.1,
-      "pickRate": 45.5,
-      "banRate": 4.6,
-      "presence": 50.1,
-      "partial": false
-    },
-    {
-      "week": "2026-09-27",
-      "bucket": 1790467200,
-      "matches": 282857,
-      "wr": 50,
-      "adjWr": 50,
-      "pickRate": 46,
-      "banRate": 4.9,
-      "presence": 50.9,
-      "partial": false
-    },
-    {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 348559,
+      "matches": 355739,
       "wr": 49.1,
       "adjWr": 49.1,
       "pickRate": 37.8,
@@ -101,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 435122,
+      "matches": 443486,
       "wr": 50.6,
       "adjWr": 50.6,
       "pickRate": 35.4,
@@ -112,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 536550,
+      "matches": 543622,
       "wr": 50.5,
       "adjWr": 50.5,
       "pickRate": 34.7,
@@ -123,7 +90,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 650341,
+      "matches": 657591,
       "wr": 50.4,
       "adjWr": 50.4,
       "pickRate": 38.2,
@@ -134,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 782810,
+      "matches": 790309,
       "wr": 51,
       "adjWr": 51,
       "pickRate": 44.2,
@@ -145,18 +112,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 764648,
+      "matches": 772982,
       "wr": 50.1,
       "adjWr": 50.1,
-      "pickRate": 42.7,
+      "pickRate": 42.6,
       "banRate": 6.5,
-      "presence": 49.2,
+      "presence": 49.1,
       "partial": false
     },
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 709524,
+      "matches": 719827,
       "wr": 49.9,
       "adjWr": 49.9,
       "pickRate": 42.1,
@@ -167,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 713918,
+      "matches": 727885,
       "wr": 50.4,
       "adjWr": 50.4,
       "pickRate": 42.7,
@@ -178,34 +145,67 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 767641,
+      "matches": 800683,
       "wr": 51.8,
       "adjWr": 51.8,
-      "pickRate": 45.7,
-      "banRate": 6.6,
+      "pickRate": 45.6,
+      "banRate": 6.7,
       "presence": 52.3,
       "partial": false
     },
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 666068,
+      "matches": 817067,
       "wr": 51.9,
       "adjWr": 51.9,
-      "pickRate": 48.2,
-      "banRate": 7.4,
+      "pickRate": 48.1,
+      "banRate": 7.5,
       "presence": 55.6,
       "partial": false
+    },
+    {
+      "week": "2026-12-13",
+      "bucket": 1797120000,
+      "matches": 798903,
+      "wr": 51.9,
+      "adjWr": 51.9,
+      "pickRate": 48.7,
+      "banRate": 8,
+      "presence": 56.7,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 704270,
+      "wr": 52.1,
+      "adjWr": 52.1,
+      "pickRate": 48.4,
+      "banRate": 8.2,
+      "presence": 56.6,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 110730,
+      "wr": 52.3,
+      "adjWr": 52.3,
+      "pickRate": 49.7,
+      "banRate": 8.3,
+      "presence": 58,
+      "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 6,
-    "wrDelta": 1.4,
-    "presence": 55.6,
-    "previousPresence": 49.6,
-    "wr": 51.9,
-    "matches": 666068,
-    "weeks": 13,
+    "presenceDelta": 3.3,
+    "wrDelta": 0.6,
+    "presence": 56.6,
+    "previousPresence": 53.3,
+    "wr": 52.1,
+    "matches": 704270,
+    "weeks": 12,
     "previousWeeks": 4
   },
   "counters": {
@@ -214,9 +214,9 @@ window.DL_HERO_DETAIL = {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 57,
-        "delta": 7,
-        "matches": 160346,
+        "wr": 57.2,
+        "delta": 7.2,
+        "matches": 197082,
         "confidence": "alta"
       },
       {
@@ -225,61 +225,61 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
         "wr": 56.4,
         "delta": 6.4,
-        "matches": 151744,
+        "matches": 181678,
         "confidence": "alta"
       },
       {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 55.9,
-        "delta": 5.9,
-        "matches": 191467,
+        "wr": 56.3,
+        "delta": 6.3,
+        "matches": 228464,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 55.9,
-        "delta": 5.9,
-        "matches": 479294,
+        "wr": 56.2,
+        "delta": 6.2,
+        "matches": 572026,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 55.1,
-        "delta": 5.1,
-        "matches": 195128,
+        "wr": 55.5,
+        "delta": 5.5,
+        "matches": 244377,
         "confidence": "alta"
       },
       {
-        "name": "Shiv",
-        "slug": "shiv",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+        "name": "Venator",
+        "slug": "venator",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
         "wr": 54.8,
         "delta": 4.8,
-        "matches": 455097,
+        "matches": 650136,
         "confidence": "alta"
       },
       {
         "name": "Rem",
         "slug": "rem",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
-        "wr": 54.6,
-        "delta": 4.6,
-        "matches": 408636,
+        "wr": 54.7,
+        "delta": 4.7,
+        "matches": 504562,
         "confidence": "alta"
       },
       {
-        "name": "Paradox",
-        "slug": "paradox",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
-        "wr": 54.3,
-        "delta": 4.3,
-        "matches": 267734,
+        "name": "Shiv",
+        "slug": "shiv",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+        "wr": 54.7,
+        "delta": 4.7,
+        "matches": 634809,
         "confidence": "alta"
       }
     ],
@@ -288,18 +288,18 @@ window.DL_HERO_DETAIL = {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 43.5,
-        "delta": -6.5,
-        "matches": 510320,
+        "wr": 43.8,
+        "delta": -6.2,
+        "matches": 615139,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 44.4,
-        "delta": -5.6,
-        "matches": 378811,
+        "wr": 44.7,
+        "delta": -5.3,
+        "matches": 457569,
         "confidence": "alta"
       },
       {
@@ -308,149 +308,149 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
         "wr": 45.4,
         "delta": -4.6,
-        "matches": 467236,
+        "matches": 584408,
         "confidence": "alta"
       },
       {
         "name": "Rat King",
         "slug": "rat-king",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-        "wr": 45.5,
-        "delta": -4.5,
-        "matches": 594399,
+        "wr": 45.7,
+        "delta": -4.3,
+        "matches": 727583,
         "confidence": "alta"
       },
       {
         "name": "Kelvin",
         "slug": "kelvin",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 45.6,
-        "delta": -4.4,
-        "matches": 160663,
+        "wr": 46.4,
+        "delta": -3.6,
+        "matches": 174114,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 46.3,
-        "delta": -3.7,
-        "matches": 171701,
+        "wr": 46.5,
+        "delta": -3.5,
+        "matches": 199835,
         "confidence": "alta"
       },
       {
         "name": "Lady Geist",
         "slug": "lady-geist",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
-        "wr": 47.3,
-        "delta": -2.7,
-        "matches": 424869,
+        "wr": 47.5,
+        "delta": -2.5,
+        "matches": 498698,
         "confidence": "alta"
       },
       {
-        "name": "Victor",
-        "slug": "victor",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 47.3,
-        "delta": -2.7,
-        "matches": 403449,
+        "name": "Haze",
+        "slug": "haze",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
+        "wr": 47.6,
+        "delta": -2.4,
+        "matches": 654813,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 57.7,
-      "delta": 4.7,
-      "expected": 53,
-      "matches": 228606,
+      "wr": 58.3,
+      "delta": 5,
+      "expected": 53.3,
+      "matches": 284567,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 57.9,
-      "delta": 4.6,
-      "expected": 53.3,
-      "matches": 208751,
+      "wr": 58.1,
+      "delta": 4.7,
+      "expected": 53.4,
+      "matches": 255523,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 57.8,
-      "delta": 4.3,
-      "expected": 53.5,
-      "matches": 233268,
+      "wr": 58,
+      "delta": 4.4,
+      "expected": 53.7,
+      "matches": 280064,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 56,
-      "delta": 3.9,
-      "expected": 52.1,
-      "matches": 132034,
+      "wr": 56.2,
+      "delta": 4,
+      "expected": 52.2,
+      "matches": 155206,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     },
     {
-      "wr": 57.5,
-      "delta": 3.5,
-      "expected": 54,
-      "matches": 264469,
+      "wr": 57.6,
+      "delta": 3.6,
+      "expected": 54.1,
+      "matches": 321191,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 55.3,
+      "wr": 55.4,
       "delta": 3.1,
-      "expected": 52.2,
-      "matches": 157334,
+      "expected": 52.3,
+      "matches": 185379,
       "confidence": "alta",
       "name": "Victor",
       "slug": "victor",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
     },
     {
-      "wr": 54.6,
+      "wr": 54.7,
       "delta": 2.2,
-      "expected": 52.4,
-      "matches": 100652,
-      "confidence": "alta",
-      "name": "Kelvin",
-      "slug": "kelvin",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
-    },
-    {
-      "wr": 54.3,
-      "delta": 2,
-      "expected": 52.3,
-      "matches": 272269,
+      "expected": 52.5,
+      "matches": 325219,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
+    },
+    {
+      "wr": 53.3,
+      "delta": 1.9,
+      "expected": 51.4,
+      "matches": 190939,
+      "confidence": "alta",
+      "name": "Dynamo",
+      "slug": "dynamo",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
     }
   ],
-  "updatedAt": "2026-12-13T00:43:38.404Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 87979,
-        "losses": 73907,
-        "matches": 161886,
-        "players": 67857,
-        "wr": 54.3,
-        "adjWr": 54.3,
+        "wins": 101851,
+        "losses": 84870,
+        "matches": 186721,
+        "players": 74771,
+        "wr": 54.5,
+        "adjWr": 54.5,
         "confidence": "alta",
         "sequence": [
           {
@@ -561,12 +561,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 72217,
-        "losses": 54334,
-        "matches": 126551,
-        "players": 55513,
-        "wr": 57.1,
-        "adjWr": 57.1,
+        "wins": 82033,
+        "losses": 69213,
+        "matches": 151246,
+        "players": 53100,
+        "wr": 54.2,
+        "adjWr": 54.2,
         "confidence": "alta",
         "sequence": [
           {
@@ -591,17 +591,17 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
-            "id": 1264175662,
-            "name": "Stalker's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
-            "slot": 2,
-            "level": 4
-          },
-          {
             "id": 1033019133,
             "name": "Bloodscent",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
             "slot": 3,
+            "level": 4
+          },
+          {
+            "id": 3120550633,
+            "name": "Rend",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
+            "slot": 1,
             "level": 5
           },
           {
@@ -619,10 +619,10 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 3120550633,
-            "name": "Rend",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
-            "slot": 1,
+            "id": 1033019133,
+            "name": "Bloodscent",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
+            "slot": 3,
             "level": 8
           },
           {
@@ -633,31 +633,31 @@ window.DL_HERO_DETAIL = {
             "level": 9
           },
           {
-            "id": 1033019133,
-            "name": "Bloodscent",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
-            "slot": 3,
-            "level": 10
-          },
-          {
             "id": 1264175662,
             "name": "Stalker's Mark",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
             "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 1033019133,
-            "name": "Bloodscent",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
-            "slot": 3,
-            "level": 12
+            "level": 10
           },
           {
             "id": 1168182161,
             "name": "Eternal Night",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
             "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 1264175662,
+            "name": "Stalker's Mark",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
+            "slot": 2,
+            "level": 12
+          },
+          {
+            "id": 1033019133,
+            "name": "Bloodscent",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
+            "slot": 3,
             "level": 13
           },
           {
@@ -679,11 +679,134 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 301,
-        "losses": 94,
-        "matches": 395,
-        "players": 323,
-        "wr": 76.2,
+        "wins": 955,
+        "losses": 324,
+        "matches": 1279,
+        "players": 1170,
+        "wr": 74.7,
+        "adjWr": 73.7,
+        "confidence": "alta",
+        "sequence": [
+          {
+            "id": 3120550633,
+            "name": "Rend",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
+            "slot": 1,
+            "level": 1
+          },
+          {
+            "id": 1033019133,
+            "name": "Bloodscent",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 3120550633,
+            "name": "Rend",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
+            "slot": 1,
+            "level": 3
+          },
+          {
+            "id": 1264175662,
+            "name": "Stalker's Mark",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
+            "slot": 2,
+            "level": 4
+          },
+          {
+            "id": 1264175662,
+            "name": "Stalker's Mark",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
+            "slot": 2,
+            "level": 5
+          },
+          {
+            "id": 1264175662,
+            "name": "Stalker's Mark",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
+            "slot": 2,
+            "level": 6
+          },
+          {
+            "id": 1168182161,
+            "name": "Eternal Night",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
+            "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 1033019133,
+            "name": "Bloodscent",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
+            "slot": 3,
+            "level": 8
+          },
+          {
+            "id": 1264175662,
+            "name": "Stalker's Mark",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
+            "slot": 2,
+            "level": 9
+          },
+          {
+            "id": 1033019133,
+            "name": "Bloodscent",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
+            "slot": 3,
+            "level": 10
+          },
+          {
+            "id": 1168182161,
+            "name": "Eternal Night",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 1168182161,
+            "name": "Eternal Night",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 1168182161,
+            "name": "Eternal Night",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
+            "slot": 4,
+            "level": 13
+          },
+          {
+            "id": 1033019133,
+            "name": "Bloodscent",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
+            "slot": 3,
+            "level": 14
+          },
+          {
+            "id": 3120550633,
+            "name": "Rend",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
+            "slot": 1,
+            "level": 15
+          },
+          {
+            "id": 3120550633,
+            "name": "Rend",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
+            "slot": 1,
+            "level": 16
+          }
+        ]
+      },
+      {
+        "wins": 517,
+        "losses": 172,
+        "matches": 689,
+        "players": 524,
+        "wr": 75,
         "adjWr": 73.3,
         "confidence": "alta",
         "sequence": [
@@ -797,129 +920,6 @@ window.DL_HERO_DETAIL = {
             "name": "Rend",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
             "slot": 1,
-            "level": 16
-          }
-        ]
-      },
-      {
-        "wins": 131,
-        "losses": 36,
-        "matches": 167,
-        "players": 149,
-        "wr": 78.4,
-        "adjWr": 71.9,
-        "confidence": "media",
-        "sequence": [
-          {
-            "id": 3120550633,
-            "name": "Rend",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
-            "slot": 1,
-            "level": 1
-          },
-          {
-            "id": 3120550633,
-            "name": "Rend",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
-            "slot": 1,
-            "level": 2
-          },
-          {
-            "id": 1264175662,
-            "name": "Stalker's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
-            "slot": 2,
-            "level": 3
-          },
-          {
-            "id": 1033019133,
-            "name": "Bloodscent",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
-            "slot": 3,
-            "level": 4
-          },
-          {
-            "id": 3120550633,
-            "name": "Rend",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
-            "slot": 1,
-            "level": 5
-          },
-          {
-            "id": 1033019133,
-            "name": "Bloodscent",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
-            "slot": 3,
-            "level": 6
-          },
-          {
-            "id": 1168182161,
-            "name": "Eternal Night",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 1264175662,
-            "name": "Stalker's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
-            "slot": 2,
-            "level": 8
-          },
-          {
-            "id": 1264175662,
-            "name": "Stalker's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
-            "slot": 2,
-            "level": 9
-          },
-          {
-            "id": 3120550633,
-            "name": "Rend",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_claw.webp",
-            "slot": 1,
-            "level": 10
-          },
-          {
-            "id": 1264175662,
-            "name": "Stalker's Mark",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_stalkersmark.webp",
-            "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 1033019133,
-            "name": "Bloodscent",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
-            "slot": 3,
-            "level": 12
-          },
-          {
-            "id": 1168182161,
-            "name": "Eternal Night",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 1168182161,
-            "name": "Eternal Night",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
-            "slot": 4,
-            "level": 14
-          },
-          {
-            "id": 1168182161,
-            "name": "Eternal Night",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/darkness.webp",
-            "slot": 4,
-            "level": 15
-          },
-          {
-            "id": 1033019133,
-            "name": "Bloodscent",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/drifter/drifter_thehunger.webp",
-            "slot": 3,
             "level": 16
           }
         ]

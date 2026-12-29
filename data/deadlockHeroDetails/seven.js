@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 2,
@@ -14,94 +14,61 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/seven_bg.webp",
   "stats": {
     "d7": {
-      "matches": 542201,
-      "wins": 305078,
-      "losses": 237123,
-      "bans": 20278,
-      "decided": 542201,
-      "wr": 56.3,
-      "adjWr": 56.3,
-      "pickRate": 39.2,
-      "banRate": 2,
-      "presence": 41.2,
+      "matches": 522468,
+      "wins": 292618,
+      "losses": 229850,
+      "bans": 28063,
+      "decided": 522468,
+      "wr": 56,
+      "adjWr": 56,
+      "pickRate": 39.5,
+      "banRate": 2.4,
+      "presence": 41.9,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 2550375,
-      "wins": 1424522,
-      "losses": 1125853,
-      "bans": 84269,
-      "decided": 2550375,
-      "wr": 55.9,
-      "adjWr": 55.9,
-      "pickRate": 36.8,
-      "banRate": 1.6,
-      "presence": 38.4,
+      "matches": 2705667,
+      "wins": 1525781,
+      "losses": 1179886,
+      "bans": 133967,
+      "decided": 2705667,
+      "wr": 56.4,
+      "adjWr": 56.4,
+      "pickRate": 39.2,
+      "banRate": 2.1,
+      "presence": 41.3,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 5928857,
-      "wins": 3287362,
-      "losses": 2641495,
-      "bans": 179116,
-      "decided": 5928857,
-      "wr": 55.4,
-      "adjWr": 55.4,
-      "pickRate": 35.5,
-      "banRate": 1.8,
-      "presence": 37.3,
+      "matches": 7185078,
+      "wins": 4000177,
+      "losses": 3184901,
+      "bans": 273376,
+      "decided": 7185078,
+      "wr": 55.7,
+      "adjWr": 55.7,
+      "pickRate": 36.4,
+      "banRate": 1.9,
+      "presence": 38.3,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-13",
-      "bucket": 1789257600,
-      "matches": 129353,
-      "wr": 54.8,
-      "adjWr": 54.8,
-      "pickRate": 35.3,
-      "banRate": 1.8,
-      "presence": 37.1,
-      "partial": false
-    },
-    {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 134412,
-      "wr": 55,
-      "adjWr": 55,
-      "pickRate": 35.5,
-      "banRate": 1.4,
-      "presence": 36.9,
-      "partial": false
-    },
-    {
-      "week": "2026-09-27",
-      "bucket": 1790467200,
-      "matches": 222365,
-      "wr": 55.2,
-      "adjWr": 55.2,
-      "pickRate": 36.2,
-      "banRate": 1.7,
-      "presence": 37.9,
-      "partial": false
-    },
-    {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 334942,
+      "matches": 342691,
       "wr": 56,
       "adjWr": 56,
-      "pickRate": 36.3,
+      "pickRate": 36.4,
       "banRate": 2,
-      "presence": 38.3,
+      "presence": 38.4,
       "partial": false
     },
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 421367,
+      "matches": 430396,
       "wr": 55.3,
       "adjWr": 55.3,
       "pickRate": 34.3,
@@ -112,18 +79,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 534188,
+      "matches": 542260,
       "wr": 54.3,
       "adjWr": 54.3,
-      "pickRate": 34.5,
+      "pickRate": 34.6,
       "banRate": 2.5,
-      "presence": 37,
+      "presence": 37.1,
       "partial": false
     },
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 555673,
+      "matches": 562723,
       "wr": 54.6,
       "adjWr": 54.6,
       "pickRate": 32.7,
@@ -134,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 607684,
+      "matches": 614388,
       "wr": 55.7,
       "adjWr": 55.7,
       "pickRate": 34.3,
@@ -145,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 641721,
+      "matches": 649612,
       "wr": 55.4,
       "adjWr": 55.4,
       "pickRate": 35.8,
@@ -156,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 601030,
+      "matches": 610688,
       "wr": 55.3,
       "adjWr": 55.3,
       "pickRate": 35.7,
@@ -167,7 +134,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 588104,
+      "matches": 600549,
       "wr": 55.6,
       "adjWr": 55.6,
       "pickRate": 35.2,
@@ -178,34 +145,67 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 637597,
+      "matches": 667126,
       "wr": 56.4,
       "adjWr": 56.4,
-      "pickRate": 37.9,
+      "pickRate": 38,
       "banRate": 1.7,
-      "presence": 39.6,
+      "presence": 39.7,
       "partial": false
     },
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 542201,
+      "matches": 668829,
+      "wr": 56.4,
+      "adjWr": 56.4,
+      "pickRate": 39.4,
+      "banRate": 2.1,
+      "presence": 41.5,
+      "partial": false
+    },
+    {
+      "week": "2026-12-13",
+      "bucket": 1797120000,
+      "matches": 655973,
+      "wr": 56.6,
+      "adjWr": 56.6,
+      "pickRate": 39.9,
+      "banRate": 2.2,
+      "presence": 42.1,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 575783,
+      "wr": 56.1,
+      "adjWr": 56.1,
+      "pickRate": 39.6,
+      "banRate": 2.3,
+      "presence": 41.9,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 88235,
       "wr": 56.3,
       "adjWr": 56.3,
-      "pickRate": 39.2,
-      "banRate": 2,
-      "presence": 41.2,
-      "partial": false
+      "pickRate": 39.6,
+      "banRate": 2.6,
+      "presence": 42.2,
+      "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 3.5,
-    "wrDelta": 0.6,
-    "presence": 41.2,
-    "previousPresence": 37.7,
-    "wr": 56.3,
-    "matches": 542201,
-    "weeks": 13,
+    "presenceDelta": 1.9,
+    "wrDelta": -0.1,
+    "presence": 41.9,
+    "previousPresence": 40,
+    "wr": 56.1,
+    "matches": 575783,
+    "weeks": 12,
     "previousWeeks": 4
   },
   "counters": {
@@ -214,18 +214,18 @@ window.DL_HERO_DETAIL = {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 61.1,
-        "delta": 11.1,
-        "matches": 173200,
+        "wr": 61.4,
+        "delta": 11.4,
+        "matches": 207278,
         "confidence": "alta"
       },
       {
         "name": "Rem",
         "slug": "rem",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/familiar_card.webp",
-        "wr": 60.3,
-        "delta": 10.3,
-        "matches": 333002,
+        "wr": 60.5,
+        "delta": 10.5,
+        "matches": 406793,
         "confidence": "alta"
       },
       {
@@ -234,7 +234,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
         "wr": 60.3,
         "delta": 10.3,
-        "matches": 290359,
+        "matches": 397301,
         "confidence": "alta"
       },
       {
@@ -243,7 +243,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
         "wr": 60.3,
         "delta": 10.3,
-        "matches": 132397,
+        "matches": 164211,
+        "confidence": "alta"
+      },
+      {
+        "name": "Mina",
+        "slug": "mina",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
+        "wr": 60,
+        "delta": 10,
+        "matches": 464951,
         "confidence": "alta"
       },
       {
@@ -252,34 +261,25 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
         "wr": 59.7,
         "delta": 9.7,
-        "matches": 319014,
-        "confidence": "alta"
-      },
-      {
-        "name": "Mina",
-        "slug": "mina",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 59.7,
-        "delta": 9.7,
-        "matches": 390287,
+        "matches": 392436,
         "confidence": "alta"
       },
       {
         "name": "Viscous",
         "slug": "viscous",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
-        "wr": 59.5,
-        "delta": 9.5,
-        "matches": 132744,
+        "wr": 59.6,
+        "delta": 9.6,
+        "matches": 158846,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 59.2,
-        "delta": 9.2,
-        "matches": 178272,
+        "wr": 59.5,
+        "delta": 9.5,
+        "matches": 221598,
         "confidence": "alta"
       }
     ],
@@ -288,124 +288,115 @@ window.DL_HERO_DETAIL = {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 48.9,
-        "delta": -1.1,
-        "matches": 367325,
+        "wr": 49,
+        "delta": -1,
+        "matches": 439569,
         "confidence": "alta"
       },
       {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 49.4,
-        "delta": -0.6,
-        "matches": 446873,
-        "confidence": "alta"
-      },
-      {
-        "name": "Rat King",
-        "slug": "rat-king",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-        "wr": 49.9,
-        "delta": -0.1,
-        "matches": 407671,
+        "wr": 49.7,
+        "delta": -0.3,
+        "matches": 535717,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 62.7,
-      "delta": 6.4,
-      "expected": 56.4,
-      "matches": 242790,
+      "wr": 62.8,
+      "delta": 6.3,
+      "expected": 56.5,
+      "matches": 292521,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 60.7,
-      "delta": 6,
-      "expected": 54.7,
-      "matches": 141125,
+      "wr": 61.1,
+      "delta": 6.2,
+      "expected": 54.9,
+      "matches": 167035,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     },
     {
-      "wr": 60,
+      "wr": 61.4,
       "delta": 5.4,
-      "expected": 54.6,
-      "matches": 138905,
-      "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
-    },
-    {
-      "wr": 61.1,
-      "delta": 5.3,
-      "expected": 55.9,
-      "matches": 152451,
+      "expected": 56.1,
+      "matches": 184412,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 58.4,
-      "delta": 4.8,
-      "expected": 53.6,
-      "matches": 120985,
+      "wr": 59.9,
+      "delta": 5.2,
+      "expected": 54.7,
+      "matches": 162323,
       "confidence": "alta",
-      "name": "Dynamo",
-      "slug": "dynamo",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
+      "name": "Victor",
+      "slug": "victor",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
     },
     {
-      "wr": 57.7,
-      "delta": 4.7,
-      "expected": 53,
-      "matches": 228606,
+      "wr": 58.3,
+      "delta": 5,
+      "expected": 53.3,
+      "matches": 284567,
       "confidence": "alta",
       "name": "Drifter",
       "slug": "drifter",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/drifter_card.webp"
     },
     {
-      "wr": 60.3,
-      "delta": 4.6,
-      "expected": 55.7,
-      "matches": 300844,
+      "wr": 58.7,
+      "delta": 4.9,
+      "expected": 53.8,
+      "matches": 149410,
       "confidence": "alta",
-      "name": "Rat King",
-      "slug": "rat-king",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
+      "name": "Dynamo",
+      "slug": "dynamo",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
     },
     {
-      "wr": 57.4,
-      "delta": 4.5,
-      "expected": 52.9,
-      "matches": 72540,
+      "wr": 57.8,
+      "delta": 4.6,
+      "expected": 53.2,
+      "matches": 90667,
       "confidence": "alta",
       "name": "Warden",
       "slug": "warden",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/warden_card.webp"
+    },
+    {
+      "wr": 60.4,
+      "delta": 4.6,
+      "expected": 55.8,
+      "matches": 368424,
+      "confidence": "alta",
+      "name": "Rat King",
+      "slug": "rat-king",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     }
   ],
-  "updatedAt": "2026-12-13T00:43:38.404Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 101143,
-        "losses": 81970,
-        "matches": 183113,
-        "players": 83408,
-        "wr": 55.2,
-        "adjWr": 55.2,
+        "wins": 131824,
+        "losses": 97464,
+        "matches": 229288,
+        "players": 95789,
+        "wr": 57.5,
+        "adjWr": 57.5,
         "confidence": "alta",
         "sequence": [
           {
@@ -423,17 +414,17 @@ window.DL_HERO_DETAIL = {
             "level": 2
           },
           {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
             "id": 1074714947,
             "name": "Static Charge",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
             "slot": 2,
+            "level": 3
+          },
+          {
+            "id": 1065103387,
+            "name": "Lightning Ball",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
+            "slot": 1,
             "level": 4
           },
           {
@@ -444,17 +435,17 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
+            "id": 1074714947,
+            "name": "Static Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
+            "slot": 2,
+            "level": 6
+          },
+          {
             "id": 2061574352,
             "name": "Storm Cloud",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
             "slot": 4,
-            "level": 6
-          },
-          {
-            "id": 539192269,
-            "name": "Power Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
-            "slot": 3,
             "level": 7
           },
           {
@@ -472,17 +463,17 @@ window.DL_HERO_DETAIL = {
             "level": 9
           },
           {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
+            "id": 539192269,
+            "name": "Power Surge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
+            "slot": 3,
             "level": 10
           },
           {
-            "id": 2061574352,
-            "name": "Storm Cloud",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
-            "slot": 4,
+            "id": 1065103387,
+            "name": "Lightning Ball",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
+            "slot": 1,
             "level": 11
           },
           {
@@ -500,10 +491,10 @@ window.DL_HERO_DETAIL = {
             "level": 13
           },
           {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
+            "id": 2061574352,
+            "name": "Storm Cloud",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
+            "slot": 4,
             "level": 14
           },
           {
@@ -516,12 +507,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 95603,
-        "losses": 70214,
-        "matches": 165817,
-        "players": 75193,
-        "wr": 57.7,
-        "adjWr": 57.7,
+        "wins": 114196,
+        "losses": 91861,
+        "matches": 206057,
+        "players": 87397,
+        "wr": 55.4,
+        "adjWr": 55.4,
         "confidence": "alta",
         "sequence": [
           {
@@ -539,17 +530,17 @@ window.DL_HERO_DETAIL = {
             "level": 2
           },
           {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
-            "level": 3
-          },
-          {
             "id": 1065103387,
             "name": "Lightning Ball",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
             "slot": 1,
+            "level": 3
+          },
+          {
+            "id": 1074714947,
+            "name": "Static Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
+            "slot": 2,
             "level": 4
           },
           {
@@ -560,17 +551,17 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
-            "level": 6
-          },
-          {
             "id": 2061574352,
             "name": "Storm Cloud",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
             "slot": 4,
+            "level": 6
+          },
+          {
+            "id": 539192269,
+            "name": "Power Surge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
+            "slot": 3,
             "level": 7
           },
           {
@@ -588,17 +579,17 @@ window.DL_HERO_DETAIL = {
             "level": 9
           },
           {
-            "id": 539192269,
-            "name": "Power Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
-            "slot": 3,
+            "id": 1074714947,
+            "name": "Static Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
+            "slot": 2,
             "level": 10
           },
           {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
+            "id": 2061574352,
+            "name": "Storm Cloud",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
+            "slot": 4,
             "level": 11
           },
           {
@@ -616,10 +607,10 @@ window.DL_HERO_DETAIL = {
             "level": 13
           },
           {
-            "id": 2061574352,
-            "name": "Storm Cloud",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
-            "slot": 4,
+            "id": 1065103387,
+            "name": "Lightning Ball",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
+            "slot": 1,
             "level": 14
           },
           {
@@ -634,12 +625,65 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 104,
-        "losses": 26,
-        "matches": 130,
-        "players": 119,
-        "wr": 80,
-        "adjWr": 71.7,
+        "wins": 102,
+        "losses": 1,
+        "matches": 103,
+        "players": 60,
+        "wr": 99,
+        "adjWr": 83,
+        "confidence": "media",
+        "sequence": [
+          {
+            "id": 1074714947,
+            "name": "Static Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
+            "slot": 2,
+            "level": 1
+          },
+          {
+            "id": 539192269,
+            "name": "Power Surge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
+            "slot": 3,
+            "level": 2
+          },
+          {
+            "id": 1065103387,
+            "name": "Lightning Ball",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
+            "slot": 1,
+            "level": 3
+          },
+          {
+            "id": 1065103387,
+            "name": "Lightning Ball",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
+            "slot": 1,
+            "level": 4
+          },
+          {
+            "id": 1065103387,
+            "name": "Lightning Ball",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
+            "slot": 1,
+            "level": 5
+          },
+          {
+            "id": 2061574352,
+            "name": "Storm Cloud",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
+            "slot": 4,
+            "level": 6
+          }
+        ]
+      },
+      {
+        "wins": 100,
+        "losses": 23,
+        "matches": 123,
+        "players": 57,
+        "wr": 81.3,
+        "adjWr": 72.3,
         "confidence": "media",
         "sequence": [
           {
@@ -657,10 +701,10 @@ window.DL_HERO_DETAIL = {
             "level": 2
           },
           {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
+            "id": 1065103387,
+            "name": "Lightning Ball",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
+            "slot": 1,
             "level": 3
           },
           {
@@ -671,17 +715,17 @@ window.DL_HERO_DETAIL = {
             "level": 4
           },
           {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
+            "id": 1074714947,
+            "name": "Static Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
+            "slot": 2,
             "level": 5
           },
           {
-            "id": 539192269,
-            "name": "Power Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
-            "slot": 3,
+            "id": 1074714947,
+            "name": "Static Charge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
+            "slot": 2,
             "level": 6
           },
           {
@@ -692,17 +736,17 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
+            "id": 2061574352,
+            "name": "Storm Cloud",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
+            "slot": 4,
+            "level": 8
+          },
+          {
             "id": 1065103387,
             "name": "Lightning Ball",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
             "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 539192269,
-            "name": "Power Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
-            "slot": 3,
             "level": 9
           },
           {
@@ -727,140 +771,17 @@ window.DL_HERO_DETAIL = {
             "level": 12
           },
           {
-            "id": 2061574352,
-            "name": "Storm Cloud",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
-            "slot": 4,
+            "id": 539192269,
+            "name": "Power Surge",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
+            "slot": 3,
             "level": 13
           },
           {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
-            "level": 14
-          },
-          {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
-            "level": 15
-          },
-          {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
-            "level": 16
-          }
-        ]
-      },
-      {
-        "wins": 4213,
-        "losses": 1686,
-        "matches": 5899,
-        "players": 2530,
-        "wr": 71.4,
-        "adjWr": 71.2,
-        "confidence": "alta",
-        "sequence": [
-          {
             "id": 539192269,
             "name": "Power Surge",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
             "slot": 3,
-            "level": 1
-          },
-          {
-            "id": 539192269,
-            "name": "Power Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
-            "slot": 3,
-            "level": 2
-          },
-          {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
-            "level": 3
-          },
-          {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
-            "level": 4
-          },
-          {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
-            "level": 5
-          },
-          {
-            "id": 539192269,
-            "name": "Power Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
-            "slot": 3,
-            "level": 6
-          },
-          {
-            "id": 2061574352,
-            "name": "Storm Cloud",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
-            "level": 8
-          },
-          {
-            "id": 539192269,
-            "name": "Power Surge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_chain.webp",
-            "slot": 3,
-            "level": 9
-          },
-          {
-            "id": 1065103387,
-            "name": "Lightning Ball",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_ball.webp",
-            "slot": 1,
-            "level": 10
-          },
-          {
-            "id": 2061574352,
-            "name": "Storm Cloud",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
-            "slot": 4,
-            "level": 11
-          },
-          {
-            "id": 2061574352,
-            "name": "Storm Cloud",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
-            "slot": 4,
-            "level": 12
-          },
-          {
-            "id": 2061574352,
-            "name": "Storm Cloud",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_storm.webp",
-            "slot": 4,
-            "level": 13
-          },
-          {
-            "id": 1074714947,
-            "name": "Static Charge",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/giga_static.webp",
-            "slot": 2,
             "level": 14
           },
           {

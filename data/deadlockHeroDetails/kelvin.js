@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 12,
@@ -14,83 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/kelvin_bg.webp",
   "stats": {
     "d7": {
-      "matches": 137237,
-      "wins": 67486,
-      "losses": 69751,
-      "bans": 62242,
-      "decided": 137237,
-      "wr": 49.2,
-      "adjWr": 49.2,
-      "pickRate": 9.9,
-      "banRate": 6.2,
-      "presence": 16.1,
+      "matches": 108630,
+      "wins": 54026,
+      "losses": 54604,
+      "bans": 52218,
+      "decided": 108630,
+      "wr": 49.7,
+      "adjWr": 49.7,
+      "pickRate": 8.2,
+      "banRate": 4.4,
+      "presence": 12.6,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 1057550,
-      "wins": 569022,
-      "losses": 488528,
-      "bans": 342019,
-      "decided": 1057550,
-      "wr": 53.8,
-      "adjWr": 53.8,
-      "pickRate": 15.3,
-      "banRate": 6.7,
-      "presence": 22,
+      "matches": 699304,
+      "wins": 347654,
+      "losses": 351650,
+      "bans": 385942,
+      "decided": 699304,
+      "wr": 49.7,
+      "adjWr": 49.7,
+      "pickRate": 10.1,
+      "banRate": 6,
+      "presence": 16.1,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 2481475,
-      "wins": 1344343,
-      "losses": 1137132,
-      "bans": 557360,
-      "decided": 2481475,
-      "wr": 54.2,
-      "adjWr": 54.2,
-      "pickRate": 14.9,
+      "matches": 2673186,
+      "wins": 1433130,
+      "losses": 1240056,
+      "bans": 794296,
+      "decided": 2673186,
+      "wr": 53.6,
+      "adjWr": 53.6,
+      "pickRate": 13.5,
       "banRate": 5.7,
-      "presence": 20.6,
+      "presence": 19.2,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-13",
-      "bucket": 1789257600,
-      "matches": 70454,
-      "wr": 53.7,
-      "adjWr": 53.7,
-      "pickRate": 19.2,
-      "banRate": 4.8,
-      "presence": 24,
-      "partial": false
-    },
-    {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 72580,
-      "wr": 54.4,
-      "adjWr": 54.4,
-      "pickRate": 19.2,
-      "banRate": 5.1,
-      "presence": 24.3,
-      "partial": false
-    },
-    {
-      "week": "2026-09-27",
-      "bucket": 1790467200,
-      "matches": 107990,
-      "wr": 53.9,
-      "adjWr": 53.9,
-      "pickRate": 17.6,
-      "banRate": 5,
-      "presence": 22.6,
-      "partial": false
-    },
-    {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 132636,
+      "matches": 135237,
       "wr": 53.5,
       "adjWr": 53.5,
       "pickRate": 14.4,
@@ -101,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 163214,
+      "matches": 166125,
       "wr": 54.2,
       "adjWr": 54.2,
       "pickRate": 13.3,
@@ -112,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 193668,
+      "matches": 195986,
       "wr": 54,
       "adjWr": 54,
       "pickRate": 12.5,
@@ -123,18 +90,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 220315,
-      "wr": 53.8,
-      "adjWr": 53.8,
-      "pickRate": 13,
+      "matches": 222679,
+      "wr": 53.9,
+      "adjWr": 53.9,
+      "pickRate": 12.9,
       "banRate": 4.7,
-      "presence": 17.7,
+      "presence": 17.6,
       "partial": false
     },
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 265320,
+      "matches": 267736,
       "wr": 55.4,
       "adjWr": 55.4,
       "pickRate": 15,
@@ -145,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 298448,
+      "matches": 301485,
       "wr": 55.7,
       "adjWr": 55.7,
       "pickRate": 16.6,
@@ -156,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 305675,
+      "matches": 309765,
       "wr": 56,
       "adjWr": 56,
       "pickRate": 18.1,
@@ -167,45 +134,78 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 309546,
+      "matches": 314996,
       "wr": 55.7,
       "adjWr": 55.7,
       "pickRate": 18.5,
-      "banRate": 7.5,
-      "presence": 26,
+      "banRate": 7.6,
+      "presence": 26.1,
       "partial": false
     },
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 215638,
+      "matches": 224391,
       "wr": 50.1,
       "adjWr": 50.1,
       "pickRate": 12.8,
-      "banRate": 7.5,
-      "presence": 20.3,
+      "banRate": 7.7,
+      "presence": 20.5,
       "partial": false
     },
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 137237,
+      "matches": 167688,
       "wr": 49.2,
       "adjWr": 49.2,
       "pickRate": 9.9,
       "banRate": 6.2,
       "presence": 16.1,
       "partial": false
+    },
+    {
+      "week": "2026-12-13",
+      "bucket": 1797120000,
+      "matches": 146271,
+      "wr": 49.2,
+      "adjWr": 49.2,
+      "pickRate": 8.9,
+      "banRate": 5.2,
+      "presence": 14.1,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 120356,
+      "wr": 49.6,
+      "adjWr": 49.6,
+      "pickRate": 8.3,
+      "banRate": 4.5,
+      "presence": 12.8,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 18332,
+      "wr": 49.6,
+      "adjWr": 49.6,
+      "pickRate": 8.2,
+      "banRate": 4.2,
+      "presence": 12.4,
+      "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": -6.8,
-    "wrDelta": -5.2,
-    "presence": 16.1,
-    "previousPresence": 23,
-    "wr": 49.2,
-    "matches": 137237,
-    "weeks": 13,
+    "presenceDelta": -6.4,
+    "wrDelta": -1.4,
+    "presence": 12.8,
+    "previousPresence": 19.2,
+    "wr": 49.6,
+    "matches": 120356,
+    "weeks": 12,
     "previousWeeks": 4
   },
   "counters": {
@@ -214,72 +214,72 @@ window.DL_HERO_DETAIL = {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 60.2,
-        "delta": 10.2,
-        "matches": 93299,
+        "wr": 59.7,
+        "delta": 9.7,
+        "matches": 98345,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 60,
-        "delta": 10,
-        "matches": 147221,
+        "wr": 59.5,
+        "delta": 9.5,
+        "matches": 157704,
         "confidence": "alta"
       },
       {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 59.7,
-        "delta": 9.7,
-        "matches": 53774,
+        "wr": 58.9,
+        "delta": 8.9,
+        "matches": 57531,
         "confidence": "alta"
       },
       {
         "name": "Sinclair",
         "slug": "sinclair",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-        "wr": 59.2,
-        "delta": 9.2,
-        "matches": 54900,
+        "wr": 58.6,
+        "delta": 8.6,
+        "matches": 57686,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
-        "wr": 58.6,
-        "delta": 8.6,
-        "matches": 80502,
+        "wr": 58.2,
+        "delta": 8.2,
+        "matches": 88015,
         "confidence": "alta"
       },
       {
         "name": "Paradox",
         "slug": "paradox",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
-        "wr": 58.2,
-        "delta": 8.2,
-        "matches": 120172,
+        "wr": 57.6,
+        "delta": 7.6,
+        "matches": 126771,
+        "confidence": "alta"
+      },
+      {
+        "name": "Venator",
+        "slug": "venator",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
+        "wr": 57.2,
+        "delta": 7.2,
+        "matches": 188511,
         "confidence": "alta"
       },
       {
         "name": "Grey Talon",
         "slug": "grey-talon",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/archer_card.webp",
-        "wr": 57.8,
-        "delta": 7.8,
-        "matches": 76824,
-        "confidence": "alta"
-      },
-      {
-        "name": "Shiv",
-        "slug": "shiv",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-        "wr": 57.7,
-        "delta": 7.7,
-        "matches": 133261,
+        "wr": 57.2,
+        "delta": 7.2,
+        "matches": 83198,
         "confidence": "alta"
       }
     ],
@@ -288,151 +288,151 @@ window.DL_HERO_DETAIL = {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 46.9,
-        "delta": -3.1,
-        "matches": 168927,
+        "wr": 46.4,
+        "delta": -3.6,
+        "matches": 182071,
         "confidence": "alta"
       },
       {
         "name": "Seven",
         "slug": "seven",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 48,
-        "delta": -2,
-        "matches": 142918,
+        "wr": 47.2,
+        "delta": -2.8,
+        "matches": 156988,
         "confidence": "alta"
       },
       {
         "name": "Paige",
         "slug": "paige",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 48,
-        "delta": -2,
-        "matches": 139423,
+        "wr": 47.4,
+        "delta": -2.6,
+        "matches": 147263,
         "confidence": "alta"
       },
       {
         "name": "Rat King",
         "slug": "rat-king",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-        "wr": 48.4,
-        "delta": -1.6,
-        "matches": 182925,
+        "wr": 47.9,
+        "delta": -2.1,
+        "matches": 205525,
         "confidence": "alta"
       },
       {
         "name": "Haze",
         "slug": "haze",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
-        "wr": 48.9,
-        "delta": -1.1,
-        "matches": 186504,
+        "wr": 48.2,
+        "delta": -1.8,
+        "matches": 199157,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 49.8,
-        "delta": -0.2,
-        "matches": 64412,
+        "wr": 49.6,
+        "delta": -0.4,
+        "matches": 69718,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 61.8,
-      "delta": 6,
-      "expected": 55.8,
-      "matches": 103458,
+      "wr": 61.1,
+      "delta": 5.7,
+      "expected": 55.4,
+      "matches": 112415,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 61,
-      "delta": 5.8,
-      "expected": 55.3,
-      "matches": 22656,
-      "confidence": "alta",
-      "name": "Paige",
-      "slug": "paige",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
-    },
-    {
-      "wr": 59.7,
-      "delta": 5.7,
-      "expected": 54,
-      "matches": 24225,
+      "wr": 59.2,
+      "delta": 5.5,
+      "expected": 53.7,
+      "matches": 26413,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     },
     {
-      "wr": 60.2,
-      "delta": 5.2,
-      "expected": 55.1,
-      "matches": 87459,
+      "wr": 60.4,
+      "delta": 5.4,
+      "expected": 55,
+      "matches": 23328,
+      "confidence": "alta",
+      "name": "Paige",
+      "slug": "paige",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
+    },
+    {
+      "wr": 59.9,
+      "delta": 5.1,
+      "expected": 54.8,
+      "matches": 97530,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 58,
-      "delta": 4.8,
-      "expected": 53.2,
-      "matches": 20996,
+      "wr": 57.5,
+      "delta": 4.7,
+      "expected": 52.8,
+      "matches": 21484,
       "confidence": "alta",
       "name": "Ivy",
       "slug": "ivy",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp"
     },
     {
-      "wr": 57.3,
-      "delta": 4.3,
-      "expected": 53,
-      "matches": 19772,
-      "confidence": "alta",
-      "name": "Dynamo",
-      "slug": "dynamo",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
-    },
-    {
-      "wr": 58,
+      "wr": 57.6,
       "delta": 4.1,
-      "expected": 53.9,
-      "matches": 79642,
+      "expected": 53.6,
+      "matches": 83997,
       "confidence": "alta",
       "name": "Lady Geist",
       "slug": "lady-geist",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
     },
     {
-      "wr": 58,
+      "wr": 56.6,
       "delta": 3.9,
-      "expected": 54.1,
-      "matches": 134056,
+      "expected": 52.8,
+      "matches": 20582,
+      "confidence": "alta",
+      "name": "Dynamo",
+      "slug": "dynamo",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
+    },
+    {
+      "wr": 57.7,
+      "delta": 3.9,
+      "expected": 53.9,
+      "matches": 142290,
       "confidence": "alta",
       "name": "Haze",
       "slug": "haze",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     }
   ],
-  "updatedAt": "2026-12-13T00:43:38.404Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 65318,
-        "losses": 46095,
-        "matches": 111413,
-        "players": 43151,
-        "wr": 58.6,
-        "adjWr": 58.6,
+        "wins": 68434,
+        "losses": 49485,
+        "matches": 117919,
+        "players": 44520,
+        "wr": 58,
+        "adjWr": 58,
         "confidence": "alta",
         "sequence": [
           {
@@ -543,12 +543,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 55081,
-        "losses": 22699,
-        "matches": 77780,
-        "players": 31667,
-        "wr": 70.8,
-        "adjWr": 70.8,
+        "wins": 57285,
+        "losses": 23933,
+        "matches": 81218,
+        "players": 32332,
+        "wr": 70.5,
+        "adjWr": 70.5,
         "confidence": "alta",
         "sequence": [
           {
@@ -668,133 +668,10 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 2198,
-        "losses": 694,
-        "matches": 2892,
-        "players": 1257,
-        "wr": 76,
-        "adjWr": 75.6,
-        "confidence": "alta",
-        "sequence": [
-          {
-            "id": 18921423,
-            "name": "Frost Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
-            "slot": 1,
-            "level": 1
-          },
-          {
-            "id": 18921423,
-            "name": "Frost Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
-            "slot": 1,
-            "level": 2
-          },
-          {
-            "id": 2351041382,
-            "name": "Arctic Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
-            "slot": 3,
-            "level": 3
-          },
-          {
-            "id": 1963397252,
-            "name": "Ice Path",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
-            "slot": 2,
-            "level": 4
-          },
-          {
-            "id": 18921423,
-            "name": "Frost Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
-            "slot": 1,
-            "level": 5
-          },
-          {
-            "id": 2351041382,
-            "name": "Arctic Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
-            "slot": 3,
-            "level": 6
-          },
-          {
-            "id": 3826390464,
-            "name": "Frozen Shelter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
-            "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 2351041382,
-            "name": "Arctic Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
-            "slot": 3,
-            "level": 8
-          },
-          {
-            "id": 1963397252,
-            "name": "Ice Path",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
-            "slot": 2,
-            "level": 9
-          },
-          {
-            "id": 2351041382,
-            "name": "Arctic Beam",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
-            "slot": 3,
-            "level": 10
-          },
-          {
-            "id": 1963397252,
-            "name": "Ice Path",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
-            "slot": 2,
-            "level": 11
-          },
-          {
-            "id": 1963397252,
-            "name": "Ice Path",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
-            "slot": 2,
-            "level": 12
-          },
-          {
-            "id": 18921423,
-            "name": "Frost Grenade",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
-            "slot": 1,
-            "level": 13
-          },
-          {
-            "id": 3826390464,
-            "name": "Frozen Shelter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
-            "slot": 4,
-            "level": 14
-          },
-          {
-            "id": 3826390464,
-            "name": "Frozen Shelter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
-            "slot": 4,
-            "level": 15
-          },
-          {
-            "id": 3826390464,
-            "name": "Frozen Shelter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
-            "slot": 4,
-            "level": 16
-          }
-        ]
-      },
-      {
-        "wins": 1769,
-        "losses": 570,
-        "matches": 2339,
-        "players": 858,
+        "wins": 1870,
+        "losses": 602,
+        "matches": 2472,
+        "players": 920,
         "wr": 75.6,
         "adjWr": 75.1,
         "confidence": "alta",
@@ -902,6 +779,129 @@ window.DL_HERO_DETAIL = {
             "name": "Ice Path",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
             "slot": 2,
+            "level": 15
+          },
+          {
+            "id": 3826390464,
+            "name": "Frozen Shelter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
+            "slot": 4,
+            "level": 16
+          }
+        ]
+      },
+      {
+        "wins": 126,
+        "losses": 26,
+        "matches": 152,
+        "players": 79,
+        "wr": 82.9,
+        "adjWr": 74.8,
+        "confidence": "media",
+        "sequence": [
+          {
+            "id": 18921423,
+            "name": "Frost Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
+            "slot": 1,
+            "level": 1
+          },
+          {
+            "id": 18921423,
+            "name": "Frost Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
+            "slot": 1,
+            "level": 2
+          },
+          {
+            "id": 2351041382,
+            "name": "Arctic Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
+            "slot": 3,
+            "level": 3
+          },
+          {
+            "id": 2351041382,
+            "name": "Arctic Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
+            "slot": 3,
+            "level": 4
+          },
+          {
+            "id": 1963397252,
+            "name": "Ice Path",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
+            "slot": 2,
+            "level": 5
+          },
+          {
+            "id": 2351041382,
+            "name": "Arctic Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
+            "slot": 3,
+            "level": 6
+          },
+          {
+            "id": 3826390464,
+            "name": "Frozen Shelter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
+            "slot": 4,
+            "level": 7
+          },
+          {
+            "id": 1963397252,
+            "name": "Ice Path",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
+            "slot": 2,
+            "level": 8
+          },
+          {
+            "id": 2351041382,
+            "name": "Arctic Beam",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_beam.webp",
+            "slot": 3,
+            "level": 9
+          },
+          {
+            "id": 1963397252,
+            "name": "Ice Path",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
+            "slot": 2,
+            "level": 10
+          },
+          {
+            "id": 18921423,
+            "name": "Frost Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
+            "slot": 1,
+            "level": 11
+          },
+          {
+            "id": 18921423,
+            "name": "Frost Grenade",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/freezing_grenade.webp",
+            "slot": 1,
+            "level": 12
+          },
+          {
+            "id": 1963397252,
+            "name": "Ice Path",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/ice_path.webp",
+            "slot": 2,
+            "level": 13
+          },
+          {
+            "id": 3826390464,
+            "name": "Frozen Shelter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
+            "slot": 4,
+            "level": 14
+          },
+          {
+            "id": 3826390464,
+            "name": "Frozen Shelter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/kelvin/frozen_shelter.webp",
+            "slot": 4,
             "level": 15
           },
           {

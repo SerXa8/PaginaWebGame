@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 8,
@@ -14,83 +14,50 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/mcginnis_bg.webp",
   "stats": {
     "d7": {
-      "matches": 227296,
-      "wins": 115709,
-      "losses": 111587,
-      "bans": 81492,
-      "decided": 227296,
-      "wr": 50.9,
-      "adjWr": 50.9,
+      "matches": 216426,
+      "wins": 110796,
+      "losses": 105630,
+      "bans": 112182,
+      "decided": 216426,
+      "wr": 51.2,
+      "adjWr": 51.2,
       "pickRate": 16.4,
-      "banRate": 8.1,
-      "presence": 24.5,
+      "banRate": 9.4,
+      "presence": 25.8,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 1108480,
-      "wins": 561587,
-      "losses": 546893,
-      "bans": 342525,
-      "decided": 1108480,
-      "wr": 50.7,
-      "adjWr": 50.7,
-      "pickRate": 16,
-      "banRate": 6.7,
-      "presence": 22.7,
+      "matches": 1124583,
+      "wins": 573957,
+      "losses": 550626,
+      "bans": 537287,
+      "decided": 1124583,
+      "wr": 51,
+      "adjWr": 51,
+      "pickRate": 16.3,
+      "banRate": 8.3,
+      "presence": 24.6,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 2444502,
-      "wins": 1218302,
-      "losses": 1226200,
-      "bans": 633914,
-      "decided": 2444502,
-      "wr": 49.8,
-      "adjWr": 49.8,
-      "pickRate": 14.7,
-      "banRate": 6.5,
-      "presence": 21.2,
+      "matches": 2935839,
+      "wins": 1471260,
+      "losses": 1464579,
+      "bans": 1006878,
+      "decided": 2935839,
+      "wr": 50.1,
+      "adjWr": 50.1,
+      "pickRate": 14.9,
+      "banRate": 7.2,
+      "presence": 22.1,
       "confidence": "alta"
     }
   },
   "weekly": [
     {
-      "week": "2026-09-13",
-      "bucket": 1789257600,
-      "matches": 61910,
-      "wr": 49.4,
-      "adjWr": 49.4,
-      "pickRate": 16.9,
-      "banRate": 9,
-      "presence": 25.9,
-      "partial": false
-    },
-    {
-      "week": "2026-09-20",
-      "bucket": 1789862400,
-      "matches": 62573,
-      "wr": 49,
-      "adjWr": 49,
-      "pickRate": 16.5,
-      "banRate": 9.2,
-      "presence": 25.7,
-      "partial": false
-    },
-    {
-      "week": "2026-09-27",
-      "bucket": 1790467200,
-      "matches": 95382,
-      "wr": 48,
-      "adjWr": 48,
-      "pickRate": 15.5,
-      "banRate": 8.8,
-      "presence": 24.3,
-      "partial": false
-    },
-    {
       "week": "2026-10-04",
       "bucket": 1791072000,
-      "matches": 116959,
+      "matches": 119662,
       "wr": 46.7,
       "adjWr": 46.7,
       "pickRate": 12.7,
@@ -101,7 +68,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-11",
       "bucket": 1791676800,
-      "matches": 154389,
+      "matches": 157664,
       "wr": 48.3,
       "adjWr": 48.3,
       "pickRate": 12.6,
@@ -112,7 +79,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 184330,
+      "matches": 187101,
       "wr": 48.4,
       "adjWr": 48.4,
       "pickRate": 11.9,
@@ -123,18 +90,18 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 209748,
+      "matches": 212457,
       "wr": 48.6,
       "adjWr": 48.6,
-      "pickRate": 12.3,
+      "pickRate": 12.4,
       "banRate": 6.3,
-      "presence": 18.6,
+      "presence": 18.7,
       "partial": false
     },
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 266325,
+      "matches": 269078,
       "wr": 50.7,
       "adjWr": 50.7,
       "pickRate": 15,
@@ -145,7 +112,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 275497,
+      "matches": 278773,
       "wr": 50.9,
       "adjWr": 50.9,
       "pickRate": 15.4,
@@ -156,7 +123,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 260687,
+      "matches": 264726,
       "wr": 50.4,
       "adjWr": 50.4,
       "pickRate": 15.5,
@@ -167,45 +134,78 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 264325,
+      "matches": 270083,
       "wr": 50.2,
       "adjWr": 50.2,
-      "pickRate": 15.8,
-      "banRate": 6.1,
-      "presence": 21.9,
+      "pickRate": 15.9,
+      "banRate": 6.2,
+      "presence": 22.1,
       "partial": false
     },
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 275766,
+      "matches": 288666,
       "wr": 51.1,
       "adjWr": 51.1,
-      "pickRate": 16.4,
-      "banRate": 7,
-      "presence": 23.4,
+      "pickRate": 16.5,
+      "banRate": 7.1,
+      "presence": 23.6,
       "partial": false
     },
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 227296,
+      "matches": 280092,
       "wr": 50.9,
       "adjWr": 50.9,
-      "pickRate": 16.4,
-      "banRate": 8.1,
-      "presence": 24.5,
+      "pickRate": 16.5,
+      "banRate": 8.2,
+      "presence": 24.7,
       "partial": false
+    },
+    {
+      "week": "2026-12-13",
+      "bucket": 1797120000,
+      "matches": 260953,
+      "wr": 51,
+      "adjWr": 51,
+      "pickRate": 15.9,
+      "banRate": 8.9,
+      "presence": 24.8,
+      "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 236536,
+      "wr": 51.2,
+      "adjWr": 51.2,
+      "pickRate": 16.3,
+      "banRate": 9.3,
+      "presence": 25.6,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 36470,
+      "wr": 51.3,
+      "adjWr": 51.3,
+      "pickRate": 16.4,
+      "banRate": 9.9,
+      "presence": 26.3,
+      "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": 2.5,
-    "wrDelta": 0.3,
-    "presence": 24.5,
-    "previousPresence": 22,
-    "wr": 50.9,
-    "matches": 227296,
-    "weeks": 13,
+    "presenceDelta": 1.8,
+    "wrDelta": 0.4,
+    "presence": 25.6,
+    "previousPresence": 23.8,
+    "wr": 51.2,
+    "matches": 236536,
+    "weeks": 12,
     "previousWeeks": 4
   },
   "counters": {
@@ -214,36 +214,36 @@ window.DL_HERO_DETAIL = {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 56.6,
-        "delta": 6.6,
-        "matches": 57812,
+        "wr": 57,
+        "delta": 7,
+        "matches": 70994,
         "confidence": "alta"
       },
       {
         "name": "Pocket",
         "slug": "pocket",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
-        "wr": 56.3,
-        "delta": 6.3,
-        "matches": 56431,
-        "confidence": "alta"
-      },
-      {
-        "name": "Sinclair",
-        "slug": "sinclair",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
-        "wr": 56,
-        "delta": 6,
-        "matches": 46599,
+        "wr": 56.8,
+        "delta": 6.8,
+        "matches": 66783,
         "confidence": "alta"
       },
       {
         "name": "Mina",
         "slug": "mina",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
-        "wr": 55.6,
-        "delta": 5.6,
-        "matches": 121359,
+        "wr": 56,
+        "delta": 6,
+        "matches": 142669,
+        "confidence": "alta"
+      },
+      {
+        "name": "Sinclair",
+        "slug": "sinclair",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/magician_card.webp",
+        "wr": 55.7,
+        "delta": 5.7,
+        "matches": 54951,
         "confidence": "alta"
       },
       {
@@ -252,54 +252,54 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
         "wr": 55.3,
         "delta": 5.3,
-        "matches": 142675,
+        "matches": 197302,
         "confidence": "alta"
       },
       {
         "name": "The Doorman",
         "slug": "the-doorman",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
+        "wr": 54.6,
+        "delta": 4.6,
+        "matches": 71443,
+        "confidence": "alta"
+      },
+      {
+        "name": "Venator",
+        "slug": "venator",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
+        "wr": 54.4,
+        "delta": 4.4,
+        "matches": 198507,
+        "confidence": "alta"
+      },
+      {
+        "name": "Viscous",
+        "slug": "viscous",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
         "wr": 54.3,
         "delta": 4.3,
-        "matches": 58346,
-        "confidence": "alta"
-      },
-      {
-        "name": "Silver",
-        "slug": "silver",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/werewolf_card.webp",
-        "wr": 54.1,
-        "delta": 4.1,
-        "matches": 139982,
-        "confidence": "alta"
-      },
-      {
-        "name": "Paradox",
-        "slug": "paradox",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
-        "wr": 54.1,
-        "delta": 4.1,
-        "matches": 80389,
+        "matches": 63761,
         "confidence": "alta"
       }
     ],
     "weak": [
-      {
-        "name": "Paige",
-        "slug": "paige",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
-        "wr": 42.7,
-        "delta": -7.3,
-        "matches": 175735,
-        "confidence": "alta"
-      },
       {
         "name": "Rat King",
         "slug": "rat-king",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
         "wr": 42.9,
         "delta": -7.1,
-        "matches": 196592,
+        "matches": 240038,
+        "confidence": "alta"
+      },
+      {
+        "name": "Paige",
+        "slug": "paige",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
+        "wr": 42.9,
+        "delta": -7.1,
+        "matches": 209347,
         "confidence": "alta"
       },
       {
@@ -308,163 +308,163 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
         "wr": 43,
         "delta": -7,
-        "matches": 166666,
+        "matches": 204913,
         "confidence": "alta"
       },
       {
         "name": "Graves",
         "slug": "graves",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
-        "wr": 45.3,
-        "delta": -4.7,
-        "matches": 284464,
-        "confidence": "alta"
-      },
-      {
-        "name": "Victor",
-        "slug": "victor",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
         "wr": 45.6,
         "delta": -4.4,
-        "matches": 146374,
+        "matches": 336716,
         "confidence": "alta"
       },
       {
         "name": "Lady Geist",
         "slug": "lady-geist",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
-        "wr": 45.6,
-        "delta": -4.4,
-        "matches": 143543,
+        "wr": 45.8,
+        "delta": -4.2,
+        "matches": 166649,
+        "confidence": "alta"
+      },
+      {
+        "name": "Victor",
+        "slug": "victor",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
+        "wr": 46,
+        "delta": -4,
+        "matches": 171882,
         "confidence": "alta"
       },
       {
         "name": "Haze",
         "slug": "haze",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
-        "wr": 46.5,
-        "delta": -3.5,
-        "matches": 163326,
+        "wr": 46.6,
+        "delta": -3.4,
+        "matches": 194752,
         "confidence": "alta"
       },
       {
         "name": "Baba",
         "slug": "baba",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
-        "wr": 46.5,
-        "delta": -3.5,
-        "matches": 59035,
+        "wr": 46.7,
+        "delta": -3.3,
+        "matches": 68584,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 59.1,
-      "delta": 5.6,
-      "expected": 53.6,
-      "matches": 7670,
+      "wr": 59.2,
+      "delta": 5.5,
+      "expected": 53.7,
+      "matches": 8687,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp"
     },
     {
-      "wr": 57.1,
-      "delta": 4.1,
-      "expected": 53.1,
-      "matches": 40611,
+      "wr": 57.5,
+      "delta": 4.3,
+      "expected": 53.3,
+      "matches": 47038,
       "confidence": "alta",
       "name": "Paige",
       "slug": "paige",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
     },
     {
-      "wr": 54.3,
-      "delta": 3.5,
-      "expected": 50.8,
-      "matches": 31401,
+      "wr": 54.7,
+      "delta": 3.7,
+      "expected": 51,
+      "matches": 37481,
       "confidence": "alta",
       "name": "Dynamo",
       "slug": "dynamo",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
     },
     {
-      "wr": 55.9,
-      "delta": 3.1,
-      "expected": 52.9,
-      "matches": 84057,
+      "wr": 56.2,
+      "delta": 3.2,
+      "expected": 53,
+      "matches": 102417,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 55.3,
-      "delta": 2.7,
-      "expected": 52.6,
-      "matches": 84507,
+      "wr": 55.9,
+      "delta": 3,
+      "expected": 52.9,
+      "matches": 103267,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 53.6,
-      "delta": 2.6,
-      "expected": 51,
-      "matches": 30877,
+      "wr": 53.5,
+      "delta": 2.5,
+      "expected": 51.1,
+      "matches": 35322,
       "confidence": "alta",
       "name": "Ivy",
       "slug": "ivy",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/tengu_card.webp"
     },
     {
-      "wr": 54.4,
-      "delta": 2.6,
-      "expected": 51.8,
-      "matches": 26116,
+      "wr": 54.5,
+      "delta": 2.5,
+      "expected": 52,
+      "matches": 30506,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     },
     {
-      "wr": 53.7,
+      "wr": 54,
       "delta": 1.9,
-      "expected": 51.8,
-      "matches": 57535,
+      "expected": 52.1,
+      "matches": 130291,
       "confidence": "alta",
-      "name": "Victor",
-      "slug": "victor",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp"
+      "name": "Haze",
+      "slug": "haze",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     }
   ],
-  "updatedAt": "2026-12-13T00:43:38.404Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 17041,
-        "losses": 12786,
-        "matches": 29827,
-        "players": 12465,
-        "wr": 57.1,
-        "adjWr": 57.1,
+        "wins": 21939,
+        "losses": 17510,
+        "matches": 39449,
+        "players": 20734,
+        "wr": 55.6,
+        "adjWr": 55.6,
         "confidence": "alta",
         "sequence": [
           {
-            "id": 1725685134,
-            "name": "Spectral Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
-            "slot": 3,
+            "id": 3133377790,
+            "name": "Mini Turret",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
+            "slot": 1,
             "level": 1
           },
           {
-            "id": 2142734020,
-            "name": "Medicinal Specter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
-            "slot": 2,
+            "id": 3133377790,
+            "name": "Mini Turret",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
+            "slot": 1,
             "level": 2
           },
           {
@@ -475,10 +475,10 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
-            "id": 3133377790,
-            "name": "Mini Turret",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
-            "slot": 1,
+            "id": 1725685134,
+            "name": "Spectral Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
+            "slot": 3,
             "level": 4
           },
           {
@@ -489,38 +489,38 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
+            "id": 3503044146,
+            "name": "Heavy Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
+            "slot": 4,
+            "level": 6
+          },
+          {
             "id": 3133377790,
             "name": "Mini Turret",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
             "slot": 1,
-            "level": 6
-          },
-          {
-            "id": 3503044146,
-            "name": "Heavy Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
-            "slot": 4,
             "level": 7
           },
           {
-            "id": 3503044146,
-            "name": "Heavy Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
-            "slot": 4,
+            "id": 2142734020,
+            "name": "Medicinal Specter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
+            "slot": 2,
             "level": 8
           },
           {
-            "id": 3503044146,
-            "name": "Heavy Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
-            "slot": 4,
+            "id": 2142734020,
+            "name": "Medicinal Specter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
+            "slot": 2,
             "level": 9
           },
           {
-            "id": 3503044146,
-            "name": "Heavy Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
-            "slot": 4,
+            "id": 1725685134,
+            "name": "Spectral Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
+            "slot": 3,
             "level": 10
           },
           {
@@ -531,41 +531,41 @@ window.DL_HERO_DETAIL = {
             "level": 11
           },
           {
-            "id": 3133377790,
-            "name": "Mini Turret",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
-            "slot": 1,
+            "id": 1725685134,
+            "name": "Spectral Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
+            "slot": 3,
             "level": 12
-          },
-          {
-            "id": 1725685134,
-            "name": "Spectral Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
-            "slot": 3,
-            "level": 13
-          },
-          {
-            "id": 1725685134,
-            "name": "Spectral Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
-            "slot": 3,
-            "level": 14
           },
           {
             "id": 2142734020,
             "name": "Medicinal Specter",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
             "slot": 2,
+            "level": 13
+          },
+          {
+            "id": 3503044146,
+            "name": "Heavy Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
+            "slot": 4,
+            "level": 14
+          },
+          {
+            "id": 3503044146,
+            "name": "Heavy Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
+            "slot": 4,
             "level": 15
           }
         ]
       },
       {
-        "wins": 16982,
-        "losses": 12797,
-        "matches": 29779,
-        "players": 16358,
-        "wr": 57,
+        "wins": 17800,
+        "losses": 13398,
+        "matches": 31198,
+        "players": 16821,
+        "wr": 57.1,
         "adjWr": 57,
         "confidence": "alta",
         "sequence": [
@@ -679,47 +679,47 @@ window.DL_HERO_DETAIL = {
     ],
     "best": [
       {
-        "wins": 124,
-        "losses": 39,
-        "matches": 163,
-        "players": 157,
-        "wr": 76.1,
-        "adjWr": 70,
-        "confidence": "media",
+        "wins": 192,
+        "losses": 69,
+        "matches": 261,
+        "players": 219,
+        "wr": 73.6,
+        "adjWr": 69.8,
+        "confidence": "alta",
         "sequence": [
+          {
+            "id": 3133377790,
+            "name": "Mini Turret",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
+            "slot": 1,
+            "level": 1
+          },
+          {
+            "id": 3133377790,
+            "name": "Mini Turret",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
+            "slot": 1,
+            "level": 2
+          },
           {
             "id": 1725685134,
             "name": "Spectral Wall",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
             "slot": 3,
-            "level": 1
-          },
-          {
-            "id": 2142734020,
-            "name": "Medicinal Specter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
-            "slot": 2,
-            "level": 2
-          },
-          {
-            "id": 2142734020,
-            "name": "Medicinal Specter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
-            "slot": 2,
             "level": 3
           },
           {
-            "id": 3133377790,
-            "name": "Mini Turret",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
-            "slot": 1,
+            "id": 2142734020,
+            "name": "Medicinal Specter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
+            "slot": 2,
             "level": 4
           },
           {
-            "id": 3133377790,
-            "name": "Mini Turret",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
-            "slot": 1,
+            "id": 1725685134,
+            "name": "Spectral Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
+            "slot": 3,
             "level": 5
           },
           {
@@ -737,45 +737,45 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 3503044146,
-            "name": "Heavy Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
-            "slot": 4,
-            "level": 8
-          },
-          {
-            "id": 3503044146,
-            "name": "Heavy Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
-            "slot": 4,
-            "level": 9
-          },
-          {
-            "id": 3503044146,
-            "name": "Heavy Barrage",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
-            "slot": 4,
-            "level": 10
-          },
-          {
-            "id": 1725685134,
-            "name": "Spectral Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
-            "slot": 3,
-            "level": 11
-          },
-          {
             "id": 3133377790,
             "name": "Mini Turret",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
             "slot": 1,
-            "level": 12
+            "level": 8
           },
           {
             "id": 1725685134,
             "name": "Spectral Wall",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
             "slot": 3,
+            "level": 9
+          },
+          {
+            "id": 1725685134,
+            "name": "Spectral Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
+            "slot": 3,
+            "level": 10
+          },
+          {
+            "id": 3503044146,
+            "name": "Heavy Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
+            "slot": 4,
+            "level": 11
+          },
+          {
+            "id": 3503044146,
+            "name": "Heavy Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
+            "slot": 4,
+            "level": 12
+          },
+          {
+            "id": 3503044146,
+            "name": "Heavy Barrage",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_rockets.webp",
+            "slot": 4,
             "level": 13
           },
           {
@@ -786,10 +786,10 @@ window.DL_HERO_DETAIL = {
             "level": 14
           },
           {
-            "id": 1725685134,
-            "name": "Spectral Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
-            "slot": 3,
+            "id": 2142734020,
+            "name": "Medicinal Specter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
+            "slot": 2,
             "level": 15
           },
           {
@@ -802,13 +802,13 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 1157,
-        "losses": 518,
-        "matches": 1675,
-        "players": 865,
-        "wr": 69.1,
-        "adjWr": 68.5,
-        "confidence": "alta",
+        "wins": 117,
+        "losses": 37,
+        "matches": 154,
+        "players": 122,
+        "wr": 76,
+        "adjWr": 69.6,
+        "confidence": "media",
         "sequence": [
           {
             "id": 1725685134,
@@ -818,10 +818,10 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
-            "id": 3133377790,
-            "name": "Mini Turret",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
-            "slot": 1,
+            "id": 1725685134,
+            "name": "Spectral Wall",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
+            "slot": 3,
             "level": 2
           },
           {
@@ -832,17 +832,17 @@ window.DL_HERO_DETAIL = {
             "level": 3
           },
           {
-            "id": 2142734020,
-            "name": "Medicinal Specter",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
-            "slot": 2,
-            "level": 4
-          },
-          {
             "id": 3133377790,
             "name": "Mini Turret",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
             "slot": 1,
+            "level": 4
+          },
+          {
+            "id": 2142734020,
+            "name": "Medicinal Specter",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_resupply.webp",
+            "slot": 2,
             "level": 5
           },
           {
@@ -860,10 +860,10 @@ window.DL_HERO_DETAIL = {
             "level": 7
           },
           {
-            "id": 1725685134,
-            "name": "Spectral Wall",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_fissure_2.webp",
-            "slot": 3,
+            "id": 3133377790,
+            "name": "Mini Turret",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/engineer_turret.webp",
+            "slot": 1,
             "level": 8
           },
           {

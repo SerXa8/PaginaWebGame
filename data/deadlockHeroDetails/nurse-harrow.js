@@ -1,4 +1,4 @@
-// Generado automáticamente por updateDeadlock.js el 2026-12-13T00:43:38.404Z
+// Generado automáticamente por updateDeadlock.js el 2026-12-28T14:58:29.796Z
 // Fuente: https://deadlock-api.com (proyecto no oficial)
 window.DL_HERO_DETAIL = {
   "id": 87,
@@ -14,42 +14,42 @@ window.DL_HERO_DETAIL = {
   "background": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/backgrounds/nurse_bg.webp",
   "stats": {
     "d7": {
-      "matches": 298634,
-      "wins": 152681,
-      "losses": 145953,
-      "bans": 71560,
-      "decided": 298634,
+      "matches": 287328,
+      "wins": 146825,
+      "losses": 140503,
+      "bans": 91355,
+      "decided": 287328,
       "wr": 51.1,
       "adjWr": 51.1,
-      "pickRate": 21.6,
-      "banRate": 7.2,
-      "presence": 28.8,
+      "pickRate": 21.7,
+      "banRate": 7.7,
+      "presence": 29.4,
       "confidence": "alta"
     },
     "d30": {
-      "matches": 1578588,
-      "wins": 809455,
-      "losses": 769133,
-      "bans": 354007,
-      "decided": 1578588,
-      "wr": 51.3,
-      "adjWr": 51.3,
-      "pickRate": 22.8,
-      "banRate": 6.9,
-      "presence": 29.7,
+      "matches": 1493286,
+      "wins": 763470,
+      "losses": 729816,
+      "bans": 473906,
+      "decided": 1493286,
+      "wr": 51.1,
+      "adjWr": 51.1,
+      "pickRate": 21.6,
+      "banRate": 7.3,
+      "presence": 28.9,
       "confidence": "alta"
     },
     "d90": {
-      "matches": 3866072,
-      "wins": 1979346,
-      "losses": 1886726,
-      "bans": 526852,
-      "decided": 3866072,
+      "matches": 4694460,
+      "wins": 2403223,
+      "losses": 2291237,
+      "bans": 850770,
+      "decided": 4694460,
       "wr": 51.2,
       "adjWr": 51.2,
-      "pickRate": 23.2,
-      "banRate": 5.4,
-      "presence": 28.6,
+      "pickRate": 23.8,
+      "banRate": 6.1,
+      "presence": 29.9,
       "confidence": "alta"
     }
   },
@@ -57,29 +57,29 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-10-18",
       "bucket": 1792281600,
-      "matches": 689994,
+      "matches": 697363,
       "wr": 51.3,
       "adjWr": 51.3,
-      "pickRate": 44.6,
+      "pickRate": 44.5,
       "banRate": 0,
-      "presence": 44.6,
+      "presence": 44.5,
       "partial": false
     },
     {
       "week": "2026-10-25",
       "bucket": 1792886400,
-      "matches": 778379,
+      "matches": 785712,
       "wr": 52,
       "adjWr": 52,
-      "pickRate": 45.8,
+      "pickRate": 45.7,
       "banRate": 1.2,
-      "presence": 47,
+      "presence": 46.9,
       "partial": false
     },
     {
       "week": "2026-11-01",
       "bucket": 1793491200,
-      "matches": 501632,
+      "matches": 506250,
       "wr": 49.9,
       "adjWr": 49.9,
       "pickRate": 28.3,
@@ -90,7 +90,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-08",
       "bucket": 1794096000,
-      "matches": 441703,
+      "matches": 446380,
       "wr": 50.7,
       "adjWr": 50.7,
       "pickRate": 24.6,
@@ -101,7 +101,7 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-15",
       "bucket": 1794700800,
-      "matches": 399863,
+      "matches": 405422,
       "wr": 51.6,
       "adjWr": 51.6,
       "pickRate": 23.7,
@@ -112,45 +112,78 @@ window.DL_HERO_DETAIL = {
     {
       "week": "2026-11-22",
       "bucket": 1795305600,
-      "matches": 383018,
+      "matches": 390140,
       "wr": 51.4,
       "adjWr": 51.4,
       "pickRate": 22.9,
-      "banRate": 6.6,
-      "presence": 29.5,
+      "banRate": 6.7,
+      "presence": 29.6,
       "partial": false
     },
     {
       "week": "2026-11-29",
       "bucket": 1795910400,
-      "matches": 372849,
+      "matches": 388192,
       "wr": 51,
       "adjWr": 51,
-      "pickRate": 22.2,
-      "banRate": 6.9,
-      "presence": 29.1,
+      "pickRate": 22.1,
+      "banRate": 7.1,
+      "presence": 29.2,
       "partial": false
     },
     {
       "week": "2026-12-06",
       "bucket": 1796515200,
-      "matches": 298634,
+      "matches": 363443,
       "wr": 51.1,
       "adjWr": 51.1,
-      "pickRate": 21.6,
-      "banRate": 7.1,
+      "pickRate": 21.4,
+      "banRate": 7.2,
+      "presence": 28.6,
+      "partial": false
+    },
+    {
+      "week": "2026-12-13",
+      "bucket": 1797120000,
+      "matches": 349176,
+      "wr": 51.3,
+      "adjWr": 51.3,
+      "pickRate": 21.3,
+      "banRate": 7.4,
       "presence": 28.7,
       "partial": false
+    },
+    {
+      "week": "2026-12-20",
+      "bucket": 1797724800,
+      "matches": 313909,
+      "wr": 51,
+      "adjWr": 51,
+      "pickRate": 21.6,
+      "banRate": 7.5,
+      "presence": 29.1,
+      "partial": false
+    },
+    {
+      "week": "2026-12-27",
+      "bucket": 1798329600,
+      "matches": 48473,
+      "wr": 51.6,
+      "adjWr": 51.6,
+      "pickRate": 21.8,
+      "banRate": 8.6,
+      "presence": 30.4,
+      "partial": true
     }
   ],
   "movement": {
-    "presenceDelta": -1.6,
-    "wrDelta": -0.1,
-    "presence": 28.7,
-    "previousPresence": 30.3,
-    "wr": 51.1,
-    "matches": 298634,
-    "weeks": 8,
+    "presenceDelta": 0.1,
+    "wrDelta": -0.2,
+    "presence": 29.1,
+    "previousPresence": 29,
+    "wr": 51,
+    "matches": 313909,
+    "weeks": 10,
     "previousWeeks": 4
   },
   "counters": {
@@ -161,16 +194,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/vampirebat_card.webp",
         "wr": 57.3,
         "delta": 7.3,
-        "matches": 219619,
+        "matches": 265036,
         "confidence": "alta"
       },
       {
         "name": "Mirage",
         "slug": "mirage",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/mirage_card.webp",
-        "wr": 57.2,
-        "delta": 7.2,
-        "matches": 73888,
+        "wr": 57.1,
+        "delta": 7.1,
+        "matches": 92837,
         "confidence": "alta"
       },
       {
@@ -179,16 +212,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/synth_card.webp",
         "wr": 56.2,
         "delta": 6.2,
-        "matches": 128346,
+        "matches": 156086,
         "confidence": "alta"
       },
       {
         "name": "Venator",
         "slug": "venator",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/priest_card.webp",
-        "wr": 55.8,
-        "delta": 5.8,
-        "matches": 234530,
+        "wr": 56,
+        "delta": 6,
+        "matches": 289737,
         "confidence": "alta"
       },
       {
@@ -197,25 +230,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/doorman_card.webp",
         "wr": 55.3,
         "delta": 5.3,
-        "matches": 125452,
-        "confidence": "alta"
-      },
-      {
-        "name": "Shiv",
-        "slug": "shiv",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
-        "wr": 55.3,
-        "delta": 5.3,
-        "matches": 217913,
+        "matches": 156186,
         "confidence": "alta"
       },
       {
         "name": "Viscous",
         "slug": "viscous",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/viscous_card.webp",
-        "wr": 55.3,
-        "delta": 5.3,
-        "matches": 97156,
+        "wr": 55.2,
+        "delta": 5.2,
+        "matches": 118694,
         "confidence": "alta"
       },
       {
@@ -224,7 +248,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/chrono_card.webp",
         "wr": 55.1,
         "delta": 5.1,
-        "matches": 202273,
+        "matches": 242976,
+        "confidence": "alta"
+      },
+      {
+        "name": "Shiv",
+        "slug": "shiv",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/shiv_card.webp",
+        "wr": 55,
+        "delta": 5,
+        "matches": 296112,
         "confidence": "alta"
       }
     ],
@@ -235,7 +268,16 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/necro_card.webp",
         "wr": 44.7,
         "delta": -5.3,
-        "matches": 281811,
+        "matches": 340047,
+        "confidence": "alta"
+      },
+      {
+        "name": "Seven",
+        "slug": "seven",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
+        "wr": 45.4,
+        "delta": -4.6,
+        "matches": 259250,
         "confidence": "alta"
       },
       {
@@ -244,16 +286,7 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp",
         "wr": 45.5,
         "delta": -4.5,
-        "matches": 228348,
-        "confidence": "alta"
-      },
-      {
-        "name": "Seven",
-        "slug": "seven",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp",
-        "wr": 45.7,
-        "delta": -4.3,
-        "matches": 206097,
+        "matches": 278230,
         "confidence": "alta"
       },
       {
@@ -262,73 +295,63 @@ window.DL_HERO_DETAIL = {
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp",
         "wr": 45.8,
         "delta": -4.2,
-        "matches": 86765,
+        "matches": 98955,
         "confidence": "alta"
       },
       {
         "name": "Rat King",
         "slug": "rat-king",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp",
-        "wr": 46.8,
-        "delta": -3.2,
-        "matches": 359379,
+        "wr": 46.7,
+        "delta": -3.3,
+        "matches": 416422,
         "confidence": "alta"
       },
       {
         "name": "Haze",
         "slug": "haze",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp",
-        "wr": 47.5,
-        "delta": -2.5,
-        "matches": 266426,
+        "wr": 47.3,
+        "delta": -2.7,
+        "matches": 325517,
         "confidence": "alta"
       },
       {
         "name": "Victor",
         "slug": "victor",
         "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/frank_card.webp",
-        "wr": 47.5,
-        "delta": -2.5,
-        "matches": 186431,
+        "wr": 47.7,
+        "delta": -2.3,
+        "matches": 222904,
         "confidence": "alta"
       },
       {
-        "name": "Kelvin",
-        "slug": "kelvin",
-        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp",
-        "wr": 47.7,
-        "delta": -2.3,
-        "matches": 107115,
+        "name": "Lady Geist",
+        "slug": "lady-geist",
+        "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp",
+        "wr": 47.8,
+        "delta": -2.2,
+        "matches": 234123,
         "confidence": "alta"
       }
     ]
   },
   "synergies": [
     {
-      "wr": 56.8,
-      "delta": 4.3,
+      "wr": 56.7,
+      "delta": 4.2,
       "expected": 52.5,
-      "matches": 52887,
+      "matches": 60278,
       "confidence": "alta",
       "name": "Baba",
       "slug": "baba",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/baba_card.webp"
     },
     {
-      "wr": 56.3,
+      "wr": 57.8,
       "delta": 3.6,
-      "expected": 52.7,
-      "matches": 17197,
-      "confidence": "alta",
-      "name": "Kelvin",
-      "slug": "kelvin",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
-    },
-    {
-      "wr": 57.9,
-      "delta": 3.6,
-      "expected": 54.3,
-      "matches": 143448,
+      "expected": 54.2,
+      "matches": 173887,
       "confidence": "alta",
       "name": "Graves",
       "slug": "graves",
@@ -338,64 +361,74 @@ window.DL_HERO_DETAIL = {
       "wr": 56.9,
       "delta": 3.4,
       "expected": 53.6,
-      "matches": 168984,
+      "matches": 196734,
       "confidence": "alta",
       "name": "Rat King",
       "slug": "rat-king",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/ratking_card.webp"
     },
     {
-      "wr": 56.9,
-      "delta": 3.1,
-      "expected": 53.8,
-      "matches": 23238,
+      "wr": 55.7,
+      "delta": 3.3,
+      "expected": 52.4,
+      "matches": 19163,
       "confidence": "alta",
-      "name": "Paige",
-      "slug": "paige",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
+      "name": "Kelvin",
+      "slug": "kelvin",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/kelvin_card.webp"
     },
     {
-      "wr": 56.2,
+      "wr": 56.4,
       "delta": 2.9,
-      "expected": 53.3,
-      "matches": 136101,
+      "expected": 53.5,
+      "matches": 170221,
       "confidence": "alta",
       "name": "Seven",
       "slug": "seven",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/gigawatt_card.webp"
     },
     {
-      "wr": 54.1,
-      "delta": 2.6,
-      "expected": 51.5,
-      "matches": 35072,
+      "wr": 54.3,
+      "delta": 2.8,
+      "expected": 51.6,
+      "matches": 42734,
       "confidence": "alta",
       "name": "Dynamo",
       "slug": "dynamo",
       "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/sumo_card.webp"
     },
     {
-      "wr": 54.6,
-      "delta": 2.2,
-      "expected": 52.4,
-      "matches": 105315,
+      "wr": 56.6,
+      "delta": 2.8,
+      "expected": 53.8,
+      "matches": 27777,
       "confidence": "alta",
-      "name": "Lady Geist",
-      "slug": "lady-geist",
-      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/spectre_card.webp"
+      "name": "Paige",
+      "slug": "paige",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/bookworm_card.webp"
+    },
+    {
+      "wr": 55,
+      "delta": 2.3,
+      "expected": 52.7,
+      "matches": 212681,
+      "confidence": "alta",
+      "name": "Haze",
+      "slug": "haze",
+      "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/haze_card.webp"
     }
   ],
-  "updatedAt": "2026-12-13T00:43:38.404Z",
+  "updatedAt": "2026-12-28T14:58:29.796Z",
   "source": "https://api.deadlock-api.com",
   "abilityOrder": {
     "popular": [
       {
-        "wins": 87907,
-        "losses": 62040,
-        "matches": 149947,
-        "players": 72799,
-        "wr": 58.6,
-        "adjWr": 58.6,
+        "wins": 92618,
+        "losses": 65697,
+        "matches": 158315,
+        "players": 75314,
+        "wr": 58.5,
+        "adjWr": 58.5,
         "confidence": "alta",
         "sequence": [
           {
@@ -506,12 +539,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 33061,
-        "losses": 19768,
-        "matches": 52829,
-        "players": 33874,
-        "wr": 62.6,
-        "adjWr": 62.6,
+        "wins": 38700,
+        "losses": 25942,
+        "matches": 64642,
+        "players": 24305,
+        "wr": 59.9,
+        "adjWr": 59.9,
         "confidence": "alta",
         "sequence": [
           {
@@ -550,24 +583,24 @@ window.DL_HERO_DETAIL = {
             "level": 5
           },
           {
-            "id": 683490631,
-            "name": "Healing Needles",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
-            "slot": 3,
+            "id": 3427093887,
+            "name": "Lurking Terrors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
+            "slot": 4,
             "level": 6
+          },
+          {
+            "id": 267712790,
+            "name": "Leech Therapy",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
+            "slot": 1,
+            "level": 7
           },
           {
             "id": 3427093887,
             "name": "Lurking Terrors",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
             "slot": 4,
-            "level": 7
-          },
-          {
-            "id": 683490631,
-            "name": "Healing Needles",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
-            "slot": 3,
             "level": 8
           },
           {
@@ -578,31 +611,31 @@ window.DL_HERO_DETAIL = {
             "level": 9
           },
           {
+            "id": 3427093887,
+            "name": "Lurking Terrors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
+            "slot": 4,
+            "level": 10
+          },
+          {
             "id": 3621314027,
             "name": "Wretched Vapors",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
             "slot": 2,
-            "level": 10
-          },
-          {
-            "id": 3427093887,
-            "name": "Lurking Terrors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
-            "slot": 4,
             "level": 11
           },
           {
-            "id": 3427093887,
-            "name": "Lurking Terrors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
-            "slot": 4,
+            "id": 3621314027,
+            "name": "Wretched Vapors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
+            "slot": 2,
             "level": 12
           },
           {
-            "id": 267712790,
-            "name": "Leech Therapy",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
-            "slot": 1,
+            "id": 3621314027,
+            "name": "Wretched Vapors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
+            "slot": 2,
             "level": 13
           },
           {
@@ -613,18 +646,11 @@ window.DL_HERO_DETAIL = {
             "level": 14
           },
           {
-            "id": 3621314027,
-            "name": "Wretched Vapors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
-            "slot": 2,
+            "id": 683490631,
+            "name": "Healing Needles",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
+            "slot": 3,
             "level": 15
-          },
-          {
-            "id": 3621314027,
-            "name": "Wretched Vapors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
-            "slot": 2,
-            "level": 16
           }
         ]
       }
@@ -632,11 +658,11 @@ window.DL_HERO_DETAIL = {
     "best": [
       {
         "wins": 103,
-        "losses": 24,
-        "matches": 127,
-        "players": 66,
-        "wr": 81.1,
-        "adjWr": 72.3,
+        "losses": 27,
+        "matches": 130,
+        "players": 73,
+        "wr": 79.2,
+        "adjWr": 71.1,
         "confidence": "media",
         "sequence": [
           {
@@ -647,10 +673,10 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
-            "id": 267712790,
-            "name": "Leech Therapy",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
-            "slot": 1,
+            "id": 683490631,
+            "name": "Healing Needles",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
+            "slot": 3,
             "level": 2
           },
           {
@@ -668,17 +694,17 @@ window.DL_HERO_DETAIL = {
             "level": 4
           },
           {
-            "id": 267712790,
-            "name": "Leech Therapy",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
-            "slot": 1,
-            "level": 5
-          },
-          {
             "id": 683490631,
             "name": "Healing Needles",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
             "slot": 3,
+            "level": 5
+          },
+          {
+            "id": 3427093887,
+            "name": "Lurking Terrors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
+            "slot": 4,
             "level": 6
           },
           {
@@ -696,24 +722,24 @@ window.DL_HERO_DETAIL = {
             "level": 8
           },
           {
-            "id": 3621314027,
-            "name": "Wretched Vapors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
-            "slot": 2,
+            "id": 3427093887,
+            "name": "Lurking Terrors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
+            "slot": 4,
             "level": 9
           },
           {
-            "id": 3427093887,
-            "name": "Lurking Terrors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
-            "slot": 4,
+            "id": 267712790,
+            "name": "Leech Therapy",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
+            "slot": 1,
             "level": 10
           },
           {
-            "id": 3427093887,
-            "name": "Lurking Terrors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
-            "slot": 4,
+            "id": 267712790,
+            "name": "Leech Therapy",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
+            "slot": 1,
             "level": 11
           },
           {
@@ -738,10 +764,10 @@ window.DL_HERO_DETAIL = {
             "level": 14
           },
           {
-            "id": 683490631,
-            "name": "Healing Needles",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
-            "slot": 3,
+            "id": 3621314027,
+            "name": "Wretched Vapors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
+            "slot": 2,
             "level": 15
           },
           {
@@ -754,12 +780,12 @@ window.DL_HERO_DETAIL = {
         ]
       },
       {
-        "wins": 84,
-        "losses": 20,
-        "matches": 104,
-        "players": 62,
-        "wr": 80.8,
-        "adjWr": 70.8,
+        "wins": 107,
+        "losses": 31,
+        "matches": 138,
+        "players": 68,
+        "wr": 77.5,
+        "adjWr": 70.2,
         "confidence": "media",
         "sequence": [
           {
@@ -770,10 +796,10 @@ window.DL_HERO_DETAIL = {
             "level": 1
           },
           {
-            "id": 683490631,
-            "name": "Healing Needles",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
-            "slot": 3,
+            "id": 267712790,
+            "name": "Leech Therapy",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
+            "slot": 1,
             "level": 2
           },
           {
@@ -791,17 +817,17 @@ window.DL_HERO_DETAIL = {
             "level": 4
           },
           {
+            "id": 267712790,
+            "name": "Leech Therapy",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
+            "slot": 1,
+            "level": 5
+          },
+          {
             "id": 683490631,
             "name": "Healing Needles",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
             "slot": 3,
-            "level": 5
-          },
-          {
-            "id": 3427093887,
-            "name": "Lurking Terrors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
-            "slot": 4,
             "level": 6
           },
           {
@@ -819,24 +845,24 @@ window.DL_HERO_DETAIL = {
             "level": 8
           },
           {
+            "id": 3621314027,
+            "name": "Wretched Vapors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
+            "slot": 2,
+            "level": 9
+          },
+          {
             "id": 3427093887,
             "name": "Lurking Terrors",
             "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
             "slot": 4,
-            "level": 9
-          },
-          {
-            "id": 267712790,
-            "name": "Leech Therapy",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
-            "slot": 1,
             "level": 10
           },
           {
-            "id": 267712790,
-            "name": "Leech Therapy",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/leech.webp",
-            "slot": 1,
+            "id": 3427093887,
+            "name": "Lurking Terrors",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/medicine_bag.webp",
+            "slot": 4,
             "level": 11
           },
           {
@@ -861,10 +887,10 @@ window.DL_HERO_DETAIL = {
             "level": 14
           },
           {
-            "id": 3621314027,
-            "name": "Wretched Vapors",
-            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/nurse_vapors.webp",
-            "slot": 2,
+            "id": 683490631,
+            "name": "Healing Needles",
+            "image": "https://assets-bucket.deadlock-api.com/assets-api-res/images/abilities/nurse/needle.webp",
+            "slot": 3,
             "level": 15
           },
           {

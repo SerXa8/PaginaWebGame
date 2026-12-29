@@ -26,10 +26,11 @@
     .bg-card { background-color: #121620; }
     .bg-card-hover:hover { background-color: #1a202c; }
     .border-custom { border-color: #1e2638; }
-    .role-btn.active { background-color: #ef4444; color: #fff; font-weight: 800; }
+    /* Día 18: #dc2626 (en vez de #ef4444) para que el texto blanco supere 4,5:1 */
+    .role-btn.active { background-color: #dc2626; color: #fff; font-weight: 800; }
     .elo-btn.active { background-color: #fff; color: #000; }
-    .status-btn.active { background-color: #ef4444; color: #fff; border-color: #ef4444; }
-    .modal-tab-btn.active { background-color: #ef4444; color: #fff; border-color: #ef4444; font-weight: 800; }
+    .status-btn.active { background-color: #dc2626; color: #fff; border-color: #dc2626; }
+    .modal-tab-btn.active { background-color: #dc2626; color: #fff; border-color: #dc2626; font-weight: 800; }
 
     /* Día 13: tablas y controles usables en móvil */
     @media (max-width: 1023px) {
@@ -150,7 +151,7 @@
           <span class="text-purple-400">Twitch</span>
         </h4>
         <div class="space-y-2 overflow-y-auto max-h-[380px] pr-1" id="streamers-list">
-          <p class="text-xs text-slate-500 text-center py-4">Cargando emisiones...</p>
+          <p class="text-xs text-slate-400 text-center py-4">Cargando emisiones...</p>
         </div>
       </div>
 
@@ -177,42 +178,42 @@
         <!-- Filtros principales y Acceso a Lineups -->
         <div class="flex flex-wrap items-center gap-2">
           <!-- BOTÓN A VALORANT LINEUPS -->
-          <a href="valorantLineups.html" class="flex items-center gap-2 px-3 py-1.5 font-extrabold rounded-lg bg-red-500 hover:bg-red-600 text-white transition shadow-lg shadow-red-500/20 mr-2">
-            <i data-lucide="map-pin" class="w-4 h-4"></i>
+          <a href="valorantLineups.html" class="flex items-center gap-2 px-3 py-1.5 font-extrabold rounded-lg bg-red-600 hover:bg-red-700 text-white transition shadow-lg shadow-red-500/20 mr-2">
+            <i data-lucide="map-pin" class="w-4 h-4" aria-hidden="true"></i>
             <span>GUÍA DE LINEUPS</span>
           </a>
 
-          <span class="h-4 w-[1px] bg-slate-700 mx-1"></span>
+          <span class="h-4 w-[1px] bg-slate-700 mx-1" aria-hidden="true"></span>
 
-          <button onclick="setEloFilter('all')" id="elo-btn-all" class="elo-btn active px-3 py-1.5 font-bold rounded-lg bg-white text-black">TODOS</button>
-          <button onclick="setEloFilter('high')" id="elo-btn-high" class="elo-btn px-3 py-1.5 font-bold rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">HIGH ELO</button>
-          <button onclick="setEloFilter('low')" id="elo-btn-low" class="elo-btn px-3 py-1.5 font-bold rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">LOW ELO</button>
+          <button type="button" onclick="setEloFilter('all')" id="elo-btn-all" aria-pressed="true" class="elo-btn active px-3 py-1.5 font-bold rounded-lg bg-white text-black">TODOS</button>
+          <button type="button" onclick="setEloFilter('high')" id="elo-btn-high" aria-pressed="false" class="elo-btn px-3 py-1.5 font-bold rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">HIGH ELO</button>
+          <button type="button" onclick="setEloFilter('low')" id="elo-btn-low" aria-pressed="false" class="elo-btn px-3 py-1.5 font-bold rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition">LOW ELO</button>
           
           <!-- Buscador -->
           <div class="relative ml-2">
-            <i data-lucide="search" class="w-3.5 h-3.5 absolute left-3 top-2.5 text-slate-500"></i>
-            <input type="text" id="search-input" oninput="applyFilters()" placeholder="Buscar jugador" class="bg-slate-950 border border-custom rounded-lg pl-8 pr-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-red-500">
+            <i data-lucide="search" class="w-3.5 h-3.5 absolute left-3 top-2.5 text-slate-400" aria-hidden="true"></i>
+            <input type="text" id="search-input" oninput="applyFilters()" placeholder="Buscar jugador" aria-label="Buscar jugador" class="bg-slate-950 border border-custom rounded-lg pl-8 pr-3 py-1.5 text-xs text-white placeholder-slate-400 focus:border-red-500">
           </div>
 
           <span id="player-count" class="text-slate-400 text-xs font-semibold"></span>
 
           <!-- Badges de estado -->
-          <button onclick="setStatusFilter('live')" id="status-btn-live" class="status-btn flex items-center gap-1.5 px-2.5 py-1.5 bg-slate-900 border border-custom rounded-lg text-slate-300 font-bold hover:border-slate-600 transition">
-            <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span> LIVE
+          <button type="button" onclick="setStatusFilter('live')" id="status-btn-live" aria-pressed="false" class="status-btn flex items-center gap-1.5 px-2.5 py-1.5 bg-slate-900 border border-custom rounded-lg text-slate-300 font-bold hover:border-slate-600 transition">
+            <span class="w-1.5 h-1.5 rounded-full bg-slate-400" aria-hidden="true"></span> LIVE
           </button>
-          <button onclick="setStatusFilter('ingame')" id="status-btn-ingame" class="status-btn flex items-center gap-1.5 px-2.5 py-1.5 bg-slate-900 border border-custom rounded-lg text-slate-300 font-bold hover:border-slate-600 transition">
-            <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span> EN PARTIDA
+          <button type="button" onclick="setStatusFilter('ingame')" id="status-btn-ingame" aria-pressed="false" class="status-btn flex items-center gap-1.5 px-2.5 py-1.5 bg-slate-900 border border-custom rounded-lg text-slate-300 font-bold hover:border-slate-600 transition">
+            <span class="w-1.5 h-1.5 rounded-full bg-slate-400" aria-hidden="true"></span> EN PARTIDA
           </button>
         </div>
 
         <!-- Filtros por Roles -->
         <div class="flex flex-wrap items-center gap-2">
-          <button onclick="setRoleFilter('all')" id="role-btn-all" class="role-btn active px-3 py-1.5 font-bold rounded-lg bg-red-500 text-white">TODOS</button>
-          <div class="flex gap-1 bg-slate-950 p-1 rounded-lg border border-custom text-slate-400">
-            <button onclick="setRoleFilter('duelista')" id="role-btn-duelista" class="role-btn p-1 hover:text-white" title="Duelista"><i data-lucide="flame" class="w-4 h-4"></i></button>
-            <button onclick="setRoleFilter('iniciador')" id="role-btn-iniciador" class="role-btn p-1 hover:text-white" title="Iniciador"><i data-lucide="eye" class="w-4 h-4"></i></button>
-            <button onclick="setRoleFilter('controlador')" id="role-btn-controlador" class="role-btn p-1 hover:text-white" title="Controlador"><i data-lucide="cloud" class="w-4 h-4"></i></button>
-            <button onclick="setRoleFilter('centinela')" id="role-btn-centinela" class="role-btn p-1 hover:text-white" title="Centinela"><i data-lucide="shield" class="w-4 h-4"></i></button>
+          <button type="button" onclick="setRoleFilter('all')" id="role-btn-all" aria-pressed="true" class="role-btn active px-3 py-1.5 font-bold rounded-lg bg-red-600 text-white">TODOS</button>
+          <div class="flex gap-1 bg-slate-950 p-1 rounded-lg border border-custom text-slate-400" role="group" aria-label="Filtrar por rol">
+            <button type="button" onclick="setRoleFilter('duelista')" id="role-btn-duelista" aria-pressed="false" aria-label="Filtrar por rol: Duelista" class="role-btn p-1 hover:text-white" title="Duelista"><i data-lucide="flame" class="w-4 h-4" aria-hidden="true"></i></button>
+            <button type="button" onclick="setRoleFilter('iniciador')" id="role-btn-iniciador" aria-pressed="false" aria-label="Filtrar por rol: Iniciador" class="role-btn p-1 hover:text-white" title="Iniciador"><i data-lucide="eye" class="w-4 h-4" aria-hidden="true"></i></button>
+            <button type="button" onclick="setRoleFilter('controlador')" id="role-btn-controlador" aria-pressed="false" aria-label="Filtrar por rol: Controlador" class="role-btn p-1 hover:text-white" title="Controlador"><i data-lucide="cloud" class="w-4 h-4" aria-hidden="true"></i></button>
+            <button type="button" onclick="setRoleFilter('centinela')" id="role-btn-centinela" aria-pressed="false" aria-label="Filtrar por rol: Centinela" class="role-btn p-1 hover:text-white" title="Centinela"><i data-lucide="shield" class="w-4 h-4" aria-hidden="true"></i></button>
           </div>
         </div>
 
@@ -225,15 +226,15 @@
         <table class="lb-table w-full text-left border-collapse text-xs">
           <thead>
             <tr class="border-b border-custom bg-slate-950/80 text-slate-400 font-bold uppercase text-[11px] tracking-wider">
-              <th class="py-3 px-3 text-center">#</th>
-              <th class="py-3 px-4">Streamer</th>
-              <th class="py-3 px-3 text-center">Rol</th>
-              <th class="py-3 px-4">Rango / RR</th>
-              <th class="py-3 px-4 text-center">V / D</th>
-              <th class="py-3 px-4 text-center">Racha</th>
-              <th class="py-3 px-4 text-center">±RR</th>
-              <th class="py-3 px-3 text-center">K/D</th>
-              <th class="py-3 px-4 text-center">Stats</th>
+              <th scope="col" class="py-3 px-3 text-center">#</th>
+              <th scope="col" class="py-3 px-4">Streamer</th>
+              <th scope="col" class="py-3 px-3 text-center">Rol</th>
+              <th scope="col" class="py-3 px-4">Rango / RR</th>
+              <th scope="col" class="py-3 px-4 text-center">V / D</th>
+              <th scope="col" class="py-3 px-4 text-center">Racha</th>
+              <th scope="col" class="py-3 px-4 text-center">±RR</th>
+              <th scope="col" class="py-3 px-3 text-center">K/D</th>
+              <th scope="col" class="py-3 px-4 text-center">Stats</th>
             </tr>
           </thead>
           <tbody id="leaderboard-body" class="divide-y divide-custom/40"></tbody>
@@ -245,9 +246,9 @@
   </main>
 
   <!-- MODAL INTERACTIVO CON ESTADÍSTICAS Y DIAGNÓSTICO -->
-  <div id="playerModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+  <div id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalPlayerName" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
     <div class="bg-[#121620] border border-custom rounded-2xl max-w-5xl w-full min-w-0 p-6 text-white relative max-h-[92vh] overflow-y-auto shadow-2xl">
-      <button onclick="closeModal()" class="absolute top-4 right-4 w-11 h-11 flex items-center justify-center rounded-lg text-slate-400 hover:text-white text-2xl font-bold transition">&times;</button>
+      <button type="button" onclick="closeModal()" aria-label="Cerrar ficha del jugador" class="absolute top-4 right-4 w-11 h-11 flex items-center justify-center rounded-lg text-slate-400 hover:text-white text-2xl font-bold transition">&times;</button>
 
       <!-- Cabecera del Jugador -->
       <div class="flex items-center gap-4 mb-4 border-b border-custom pb-4">
@@ -255,7 +256,7 @@
         <div class="flex-1">
           <h2 class="text-2xl font-black text-white">
             <span id="modalPlayerName">Nombre</span>
-            <span class="text-slate-500 text-sm font-normal" id="modalPlayerTag">#TAG</span>
+            <span class="text-slate-400 text-sm font-normal" id="modalPlayerTag">#TAG</span>
           </h2>
           <p class="text-xs font-semibold text-red-400 mt-0.5" id="modalTier">GOLD I - 50 RR</p>
         </div>
@@ -263,11 +264,11 @@
 
       <!-- Selector de Pestañas -->
       <div class="flex gap-2 mb-6 bg-slate-950 p-1 rounded-xl border border-custom">
-        <button onclick="switchModalTab('tab-basic')" id="btn-tab-basic" class="modal-tab-btn active flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
-          <span>📊</span> Stats & Historial
+        <button type="button" onclick="switchModalTab('tab-basic')" id="btn-tab-basic" aria-pressed="true" class="modal-tab-btn active flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
+          <span aria-hidden="true">📊</span> Stats & Historial
         </button>
-        <button onclick="switchModalTab('tab-pro')" id="btn-tab-pro" class="modal-tab-btn flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
-          <span>🎯</span> Diagnóstico de Errores (Ficha Pro)
+        <button type="button" onclick="switchModalTab('tab-pro')" id="btn-tab-pro" aria-pressed="false" class="modal-tab-btn flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
+          <span aria-hidden="true">🎯</span> Diagnóstico de Errores (Ficha Pro)
         </button>
       </div>
 
@@ -310,27 +311,27 @@
           <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1 flex items-center gap-1.5">
             <span>⚡</span> Métricas Clave de Rendimiento
           </h3>
-          <p id="pro-sample" class="text-[10px] text-slate-500 mb-3">Análisis de las últimas partidas competitivas</p>
+          <p id="pro-sample" class="text-[10px] text-slate-400 mb-3">Análisis de las últimas partidas competitivas</p>
           <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">K/D Promedio</span>
               <span class="text-xl font-black text-white" id="pro-csd10">0.00</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Ratio de eliminaciones</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Ratio de eliminaciones</span>
             </div>
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">ACS Promedio</span>
               <span class="text-xl font-black text-white" id="pro-gd10">0</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Impacto por ronda</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Impacto por ronda</span>
             </div>
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">Precisión de Cabeza</span>
               <span class="text-xl font-black text-white" id="pro-dmg-efficiency">0%</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Headshot %</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Headshot %</span>
             </div>
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">Daño por Ronda</span>
               <span class="text-xl font-black text-white" id="pro-vision-pm">0 ADR</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Average Damage per Round</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Average Damage per Round</span>
             </div>
           </div>
         </div>
@@ -343,13 +344,13 @@
             <table class="w-full text-left text-xs">
               <thead class="bg-slate-900/90 text-slate-400 uppercase text-[10px]">
                 <tr>
-                  <th class="p-3">Agente</th>
-                  <th class="p-3 text-center">K/D/A</th>
-                  <th class="p-3 text-center">ACS</th>
-                  <th class="p-3 text-center">Mapa</th>
-                  <th class="p-3 text-center">HS%</th>
-                  <th class="p-3 text-center">ADR</th>
-                  <th class="p-3 text-center">FB</th>
+                  <th scope="col" class="p-3">Agente</th>
+                  <th scope="col" class="p-3 text-center">K/D/A</th>
+                  <th scope="col" class="p-3 text-center">ACS</th>
+                  <th scope="col" class="p-3 text-center">Mapa</th>
+                  <th scope="col" class="p-3 text-center">HS%</th>
+                  <th scope="col" class="p-3 text-center">ADR</th>
+                  <th scope="col" class="p-3 text-center">FB</th>
                 </tr>
               </thead>
               <tbody id="pro-matches-body" class="divide-y divide-custom/40"></tbody>
@@ -368,6 +369,7 @@
   let currentRoleFilter = 'all';
   let currentEloFilter = 'all';
   let currentStatusFilter = 'all';
+  let lastModalTrigger = null;
 
   const roleIcons = {
     duelista: 'flame',
@@ -440,6 +442,7 @@
     embedContainer.innerHTML = `
       <iframe
         src="https://player.twitch.tv/?channel=${cleanUsername}&parent=${host}&autoplay=true&muted=true"
+        title="Directo de Twitch de ${(displayName || username).replace(/"/g, '')}"
         height="100%"
         width="100%"
         allowfullscreen="true"
@@ -505,7 +508,7 @@
         const embedContainer = document.getElementById("twitch-embed");
         if (embedContainer) {
           embedContainer.innerHTML = `
-            <div class="flex items-center justify-center h-full text-slate-500 font-bold">
+            <div class="flex items-center justify-center h-full text-slate-400 font-bold">
               Ningún streamer en directo jugando a Valorant ahora.
             </div>
           `;
@@ -532,7 +535,7 @@
     if (!listContainer) return;
 
     if (!liveData || liveData.length === 0) {
-      listContainer.innerHTML = `<p class="text-xs text-slate-500 text-center py-4">Ningún streamer en directo ahora</p>`;
+      listContainer.innerHTML = `<p class="text-xs text-slate-400 text-center py-4">Ningún streamer en directo ahora</p>`;
       return;
     }
 
@@ -562,13 +565,13 @@
         : '—';
 
       return `
-        <div onclick="openPlayerModal('${p.name}')" class="bg-card border ${borderColor} p-4 rounded-2xl flex items-center justify-between shadow-lg cursor-pointer hover:bg-[#1a202c] transition">
+        <button type="button" onclick="openPlayerModal('${p.name}')" class="bg-card border ${borderColor} p-4 rounded-2xl flex items-center justify-between shadow-lg cursor-pointer hover:bg-[#1a202c] transition w-full text-left">
           <div class="flex items-center gap-3">
-            <div class="text-2xl">${medal}</div>
+            <div class="text-2xl" aria-hidden="true">${medal}</div>
             <div>
               <div class="font-extrabold text-white text-base flex items-center gap-1.5">
                 ${p.name}
-                <span class="text-slate-500 text-xs font-normal">${p.tag}</span>
+                <span class="text-slate-400 text-xs font-normal">${p.tag}</span>
               </div>
               <div class="text-xs text-red-400 font-bold mt-0.5">${p.tierName} ${p.rankTier || ''} - ${p.elo} RR</div>
             </div>
@@ -577,7 +580,7 @@
             <div class="text-xs font-black text-green-400">${wrLabel} WR</div>
             <div class="text-[10px] text-slate-400">${recordLabel}</div>
           </div>
-        </div>
+        </button>
       `;
     }).join('');
   }
@@ -593,7 +596,7 @@
     if (viewersElem) viewersElem.textContent = totalViewers.toLocaleString();
 
     if (activeStreamers.length === 0) {
-      listContainer.innerHTML = `<p class="text-xs text-slate-500 text-center py-4">Ningún streamer en directo ahora</p>`;
+      listContainer.innerHTML = `<p class="text-xs text-slate-400 text-center py-4">Ningún streamer en directo ahora</p>`;
       return;
     }
 
@@ -615,7 +618,7 @@
     if (!players || players.length === 0) {
       tableBody.innerHTML = `
         <tr>
-          <td colspan="9" class="py-8 text-center text-slate-500 font-bold">
+          <td colspan="9" class="py-8 text-center text-slate-400 font-bold">
             No se encontraron jugadores.
           </td>
         </tr>
@@ -634,7 +637,7 @@
         ? `<span class="inline-flex items-center gap-1 bg-red-500/10 text-red-400 text-[9px] px-1.5 py-0.5 rounded border border-red-500/30 font-bold uppercase">
             <span class="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span> EN DIRECTO
            </span>`
-        : `<span class="text-[9px] text-slate-500 font-medium uppercase">DESCONECTADO</span>`;
+        : `<span class="text-[9px] text-slate-400 font-medium uppercase">DESCONECTADO</span>`;
 
       const trackerUrl = p.trackerUrl || `https://tracker.gg/valorant/profile/riot/${encodeURIComponent(p.name)}%23${encodeURIComponent((p.tag || '').replace('#', ''))}/overview`;
 
@@ -658,8 +661,8 @@
               </div>
               <div>
                 <div class="flex items-center gap-1.5">
-                  <span class="text-slate-200 group-hover:text-red-400 transition">${p.name}</span>
-                  <span class="text-slate-500 text-[10px] font-normal">${p.tag || ''}</span>
+                  <button type="button" onclick="event.stopPropagation(); openPlayerModal('${p.name}')" class="text-slate-200 group-hover:text-red-400 transition font-bold text-left rounded" aria-label="Ver estadísticas de ${p.name}">${p.name}</button>
+                  <span class="text-slate-400 text-[10px] font-normal">${p.tag || ''}</span>
                 </div>
                 <div class="mt-0.5">${statusBadge}</div>
               </div>
@@ -674,7 +677,7 @@
             <div class="flex items-center gap-1.5">
               <span class="text-red-500 text-sm">🎯</span>
               <span>${p.elo} RR</span>
-              <span class="text-[10px] text-slate-500 font-normal">(${p.tierName} ${p.rankTier || ''})</span>
+              <span class="text-[10px] text-slate-400 font-normal">(${p.tierName} ${p.rankTier || ''})</span>
             </div>
           </td>
           <td class="py-3 px-4 text-center">
@@ -694,10 +697,10 @@
           <td class="py-3 px-4 text-center font-bold">
             ${isNumber(p.gain)
               ? `<span class="text-green-400">▲ +${p.gain}</span>`
-              : `<span class="text-slate-500">▲ ${DASH}</span>`}
+              : `<span class="text-slate-400">▲ ${DASH}</span>`}
             ${isNumber(p.lossLp)
               ? `<span class="text-red-400 ml-1">▼ -${p.lossLp}</span>`
-              : `<span class="text-slate-500 ml-1">▼ ${DASH}</span>`}
+              : `<span class="text-slate-400 ml-1">▼ ${DASH}</span>`}
           </td>
           <td class="py-3 px-3 text-center font-bold text-slate-300">
             <div class="inline-flex items-center gap-1 bg-slate-900/80 px-2 py-0.5 rounded-md border border-custom">
@@ -705,7 +708,7 @@
             </div>
           </td>
           <td class="py-3 px-4 text-center" onclick="event.stopPropagation()">
-            <a href="${trackerUrl}" target="_blank" class="inline-flex items-center gap-1 px-2.5 py-1 bg-red-600 hover:bg-red-500 text-white font-extrabold rounded-md text-[10px] uppercase transition shadow">
+            <a href="${trackerUrl}" target="_blank" rel="noopener" aria-label="Abrir Tracker de ${p.name} (nueva pestaña)" class="inline-flex items-center gap-1 px-2.5 py-1 bg-red-600 hover:bg-red-700 text-white font-extrabold rounded-md text-[10px] uppercase transition shadow">
               TRACKER
             </a>
           </td>
@@ -725,6 +728,8 @@
 
     document.getElementById(`modal-${tabId}`)?.classList.remove('hidden');
     document.getElementById(`btn-${tabId}`)?.classList.add('active');
+    document.getElementById('btn-tab-basic')?.setAttribute('aria-pressed', String(tabId === 'tab-basic'));
+    document.getElementById('btn-tab-pro')?.setAttribute('aria-pressed', String(tabId === 'tab-pro'));
   }
 
   function closeModal() {
@@ -733,7 +738,39 @@
       modal.classList.remove('flex');
       modal.classList.add('hidden');
     }
+    // Día 18: devolver el foco al control que abrió la ficha.
+    if (lastModalTrigger && document.contains(lastModalTrigger)) {
+      lastModalTrigger.focus();
+    }
+    lastModalTrigger = null;
   }
+
+  // Día 18: Escape cierra la ficha y Tab no se escapa del diálogo abierto.
+  document.addEventListener('keydown', (event) => {
+    const modal = document.getElementById('playerModal');
+    if (!modal || modal.classList.contains('hidden')) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeModal();
+      return;
+    }
+    if (event.key !== 'Tab') return;
+    const focusables = Array.from(modal.querySelectorAll('button, a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+      .filter((el) => !el.disabled && el.getClientRects().length > 0);
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (!modal.contains(document.activeElement)) {
+      event.preventDefault();
+      first.focus();
+    } else if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
 
   function openPlayerModal(playerName) {
     if (typeof gameData === 'undefined' || !gameData.players) return;
@@ -768,7 +805,7 @@
           </div>
         `).join('');
       } else {
-        masteriesContainer.innerHTML = '<p class="text-xs text-slate-500 col-span-3 text-center py-2">Sin datos de agentes.</p>';
+        masteriesContainer.innerHTML = '<p class="text-xs text-slate-400 col-span-3 text-center py-2">Sin datos de agentes.</p>';
       }
     }
 
@@ -797,7 +834,7 @@
           `;
         }).join('');
       } else {
-        matchesContainer.innerHTML = '<p class="text-xs text-slate-500 text-center py-2">Sin partidas registradas.</p>';
+        matchesContainer.innerHTML = '<p class="text-xs text-slate-400 text-center py-2">Sin partidas registradas.</p>';
       }
     }
 
@@ -840,8 +877,8 @@
 
     if (sampleSize < 3) {
       const message = `Muestra insuficiente (${sampleSize} ${sampleSize === 1 ? 'partida' : 'partidas'}). Juega más competitivo para generar un diagnóstico.`;
-      if (strengthsList) strengthsList.innerHTML = `<p class="text-slate-500 text-xs">${message}</p>`;
-      if (weaknessesList) weaknessesList.innerHTML = `<p class="text-slate-500 text-xs">${message}</p>`;
+      if (strengthsList) strengthsList.innerHTML = `<p class="text-slate-400 text-xs">${message}</p>`;
+      if (weaknessesList) weaknessesList.innerHTML = `<p class="text-slate-400 text-xs">${message}</p>`;
     } else {
       const strengths = [];
       const weaknesses = [];
@@ -889,7 +926,7 @@
                 <span>${s}</span>
               </div>
             `).join('')
-          : '<p class="text-slate-500 text-xs">Sin puntos destacados.</p>';
+          : '<p class="text-slate-400 text-xs">Sin puntos destacados.</p>';
       }
 
       if (weaknessesList) {
@@ -900,7 +937,7 @@
                 <span>${w}</span>
               </div>
             `).join('')
-          : '<p class="text-slate-500 text-xs">Sin fallos críticos detectados.</p>';
+          : '<p class="text-slate-400 text-xs">Sin fallos críticos detectados.</p>';
       }
     }
 
@@ -931,14 +968,19 @@
           `;
         }).join('');
       } else {
-        proTableBody.innerHTML = '<tr><td colspan="7" class="p-4 text-center text-slate-500">Sin datos de telemetría disponibles.</td></tr>';
+        proTableBody.innerHTML = '<tr><td colspan="7" class="p-4 text-center text-slate-400">Sin datos de telemetría disponibles.</td></tr>';
       }
     }
 
     const modal = document.getElementById('playerModal');
     if (modal) {
+      const trigger = document.activeElement;
+      lastModalTrigger = trigger && trigger !== document.body ? trigger : null;
       modal.classList.remove('hidden');
       modal.classList.add('flex');
+      // Día 18: el foco entra en el diálogo (botón de cerrar) al abrirlo.
+      const closeBtn = modal.querySelector('button[onclick="closeModal()"]');
+      if (closeBtn) closeBtn.focus();
     }
   }
 
@@ -971,25 +1013,43 @@
 
   function setRoleFilter(role) {
     currentRoleFilter = role;
-    document.querySelectorAll('.role-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.role-btn').forEach(btn => {
+      btn.classList.remove('active');
+      btn.setAttribute('aria-pressed', 'false');
+    });
     const activeBtn = document.getElementById(`role-btn-${role}`);
-    if (activeBtn) activeBtn.classList.add('active');
+    if (activeBtn) {
+      activeBtn.classList.add('active');
+      activeBtn.setAttribute('aria-pressed', 'true');
+    }
     applyFilters();
   }
 
   function setEloFilter(filter) {
     currentEloFilter = filter;
-    document.querySelectorAll('.elo-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.elo-btn').forEach(btn => {
+      btn.classList.remove('active');
+      btn.setAttribute('aria-pressed', 'false');
+    });
     const activeBtn = document.getElementById(`elo-btn-${filter}`);
-    if (activeBtn) activeBtn.classList.add('active');
+    if (activeBtn) {
+      activeBtn.classList.add('active');
+      activeBtn.setAttribute('aria-pressed', 'true');
+    }
     applyFilters();
   }
 
   function setStatusFilter(filter) {
     currentStatusFilter = currentStatusFilter === filter ? 'all' : filter;
-    document.querySelectorAll('.status-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.status-btn').forEach(btn => {
+      btn.classList.remove('active');
+      btn.setAttribute('aria-pressed', 'false');
+    });
     const activeBtn = document.getElementById(`status-btn-${currentStatusFilter}`);
-    if (activeBtn) activeBtn.classList.add('active');
+    if (activeBtn) {
+      activeBtn.classList.add('active');
+      activeBtn.setAttribute('aria-pressed', 'true');
+    }
     applyFilters();
   }
 
@@ -1002,7 +1062,7 @@
     await loadLiveStatus();
   });
 </script>
-  <footer class="border-t border-custom py-6 text-center text-xs text-slate-500 mt-10">
+  <footer class="border-t border-custom py-6 text-center text-xs text-slate-400 mt-10">
     <p>SoloQ Challenge Multijuego &copy; 2026 — Proyecto de entretenimiento</p>
     <!-- legal-links: inicio -->
     <nav aria-label="Enlaces legales" class="mt-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">

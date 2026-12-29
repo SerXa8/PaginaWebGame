@@ -59,17 +59,17 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 | 10 | jue 10 | `404.html` + `sitemap.xml` con las 5 URLs publicables | 50 | ☑ |
 | 11 | vie 11 | Search Console: propiedad, sitemap y las 6 URLs | 45 | ☑ |
 | 12 | sáb 12 | Textos: faltas, `TODO`, fechas de actualización | 55 | ☑ |
-| 13 | dom 13 | Móvil real 375/768/1440 en las 5, sin scroll horizontal | 60 | ☐ |
+| 13 | dom 13 | Móvil real 375/768/1440 en las 5, sin scroll horizontal | 60 | ☑ |
 | 14 | lun 14 | *Colchón* | — | ☐ |
 
 ### Semana 3 · rendimiento y accesibilidad
 
 | Día | Fecha | Entregable | Min | ✓ |
 |---|---|---|---|---|
-| 15 | mar 15 | Tailwind 1/3: build compilado + capturas "antes" | 60 | ☐ |
-| 16 | mié 16 | Tailwind 2/3: `index` y `lol` migradas + Lighthouse | 60 | ☐ |
-| 17 | jue 17 | Tailwind 3/3: las 3 restantes + `lucide` fijado | 60 | ☐ |
-| 18 | vie 18 | Accesibilidad mínima: contraste, foco, `alt`, `th scope` | 50 | ☐ |
+| 15 | mar 15 | Tailwind 1/3: build compilado + capturas "antes" | 60 | ☑ |
+| 16 | mié 16 | Tailwind 2/3: `index` y `lol` migradas + Lighthouse | 60 | ☑ |
+| 17 | jue 17 | Tailwind 3/3: las 3 restantes + `lucide` fijado | 60 | ☑ |
+| 18 | vie 18 | Accesibilidad mínima: contraste, foco, `alt`, `th scope` | 50 | ☑ |
 | 19 | sáb 19 | Analítica sin cookies + `cookies.html` corregido | 55 | ☐ |
 | 20 | dom 20 | *Colchón* | — | ☐ |
 | 21 | lun 21 | *Colchón* | — | ☐ |

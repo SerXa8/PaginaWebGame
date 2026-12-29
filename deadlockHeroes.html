@@ -42,11 +42,13 @@
     @media (max-width: 1023px) {
       .tab-btn { min-height: 44px; }
     }
-    .tier-S { background-color: rgba(212, 162, 76, 0.16); color: #f0c674; border-color: rgba(212, 162, 76, 0.45); }
-    .tier-A { background-color: rgba(34, 197, 94, 0.12); color: #4ade80; border-color: rgba(34, 197, 94, 0.38); }
-    .tier-B { background-color: rgba(59, 130, 246, 0.12); color: #60a5fa; border-color: rgba(59, 130, 246, 0.38); }
-    .tier-C { background-color: rgba(249, 115, 22, 0.12); color: #fb923c; border-color: rgba(249, 115, 22, 0.38); }
-    .tier-D { background-color: rgba(239, 68, 68, 0.12); color: #f87171; border-color: rgba(239, 68, 68, 0.38); }
+    /* Día 18: fondos opacos (tinte original mezclado sobre #121620) para que el
+       contraste del tier no dependa de la imagen que quede detrás. */
+    .tier-S { background-color: #312c27; color: #f0c674; border-color: rgba(212, 162, 76, 0.45); }
+    .tier-A { background-color: #142b27; color: #4ade80; border-color: rgba(34, 197, 94, 0.38); }
+    .tier-B { background-color: #17233a; color: #60a5fa; border-color: rgba(59, 130, 246, 0.38); }
+    .tier-C { background-color: #2e211f; color: #fb923c; border-color: rgba(249, 115, 22, 0.38); }
+    .tier-D { background-color: #2c1c24; color: #f87171; border-color: rgba(239, 68, 68, 0.38); }
     .custom-scrollbar::-webkit-scrollbar { height: 4px; width: 6px; }
     .custom-scrollbar::-webkit-scrollbar-track { background: #0b0d12; }
     .custom-scrollbar::-webkit-scrollbar-thumb { background: #1e2638; border-radius: 4px; }
@@ -107,7 +109,7 @@
       <div>
         <div class="flex items-center gap-2 mb-1 flex-wrap">
           <span class="bg-accent-soft text-accent text-xs font-bold px-2.5 py-0.5 rounded-full border border-accent uppercase tracking-wider">Base de datos</span>
-          <span class="text-xs text-slate-500">• Deadlock Compendium</span>
+          <span class="text-xs text-slate-400">• Deadlock Compendium</span>
         </div>
         <h1 class="text-2xl md:text-3xl font-black text-white uppercase tracking-tight flex items-center gap-2">
           Héroes y <span class="text-accent">Builds</span>
@@ -118,32 +120,32 @@
       <div class="flex items-center gap-3">
         <div class="bg-slate-950 border border-custom px-3 py-2 rounded-xl text-center min-w-[80px]">
           <span class="block text-sm font-black text-accent" id="hero-total">0</span>
-          <span class="text-[10px] text-slate-500 uppercase font-bold">Héroes</span>
+          <span class="text-[10px] text-slate-400 uppercase font-bold">Héroes</span>
         </div>
         <div class="bg-slate-950 border border-custom px-3 py-2 rounded-xl text-center min-w-[80px]">
           <span class="block text-sm font-black text-accent" id="item-total">0</span>
-          <span class="text-[10px] text-slate-500 uppercase font-bold">Objetos</span>
+          <span class="text-[10px] text-slate-400 uppercase font-bold">Objetos</span>
         </div>
         <div class="bg-slate-950 border border-custom px-3 py-2 rounded-xl text-center min-w-[80px]">
           <span class="block text-sm font-black text-accent" id="guide-total">0</span>
-          <span class="text-[10px] text-slate-500 uppercase font-bold">Guías</span>
+          <span class="text-[10px] text-slate-400 uppercase font-bold">Guías</span>
         </div>
       </div>
     </section>
 
     <!-- Tabs -->
     <nav class="flex gap-1 bg-slate-950 border border-custom p-1 rounded-2xl overflow-x-auto custom-scrollbar" aria-label="Secciones de la guía">
-      <button data-tab="heroes" class="tab-btn active px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 whitespace-nowrap">
-        <i data-lucide="users" class="w-4 h-4"></i> Héroes
+      <button type="button" data-tab="heroes" aria-pressed="true" aria-controls="panel-heroes" class="tab-btn active px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 whitespace-nowrap">
+        <i data-lucide="users" class="w-4 h-4" aria-hidden="true"></i> Héroes
       </button>
-      <button data-tab="tierlist" class="tab-btn px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
-        <i data-lucide="bar-chart-3" class="w-4 h-4"></i> Tierlist
+      <button type="button" data-tab="tierlist" aria-pressed="false" aria-controls="panel-tierlist" class="tab-btn px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
+        <i data-lucide="bar-chart-3" class="w-4 h-4" aria-hidden="true"></i> Tierlist
       </button>
-      <button data-tab="items" class="tab-btn px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
-        <i data-lucide="package" class="w-4 h-4"></i> Objetos
+      <button type="button" data-tab="items" aria-pressed="false" aria-controls="panel-items" class="tab-btn px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
+        <i data-lucide="package" class="w-4 h-4" aria-hidden="true"></i> Objetos
       </button>
-      <button data-tab="guides" class="tab-btn px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
-        <i data-lucide="book-open" class="w-4 h-4"></i> Guías
+      <button type="button" data-tab="guides" aria-pressed="false" aria-controls="panel-guides" class="tab-btn px-4 py-2 rounded-xl text-xs font-black uppercase tracking-wide transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap">
+        <i data-lucide="book-open" class="w-4 h-4" aria-hidden="true"></i> Guías
       </button>
     </nav>
 
@@ -152,12 +154,12 @@
       <div class="bg-card border border-custom p-4 rounded-2xl space-y-3">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div class="relative w-full lg:w-80">
-            <i data-lucide="search" class="w-4 h-4 absolute left-3 top-2.5 text-slate-500"></i>
-            <input type="text" id="hero-search" placeholder="Buscar héroe, rol o etiqueta..." class="w-full bg-slate-950 border border-custom rounded-xl pl-9 pr-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#d4a24c] transition">
+            <i data-lucide="search" class="w-4 h-4 absolute left-3 top-2.5 text-slate-400"></i>
+            <input type="text" id="hero-search" placeholder="Buscar héroe, rol o etiqueta..." aria-label="Buscar héroe, rol o etiqueta" class="w-full bg-slate-950 border border-custom rounded-xl pl-9 pr-3 py-2 text-xs text-white placeholder-slate-400 focus:border-[#d4a24c] transition">
           </div>
 
           <div class="flex flex-wrap items-center gap-2">
-            <select id="hero-role" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:outline-none focus:border-[#d4a24c]">
+            <select id="hero-role" aria-label="Filtrar héroes por rol" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:border-[#d4a24c]">
               <option value="all">Todos los roles</option>
               <option value="brawler">Tanque / Bruiser</option>
               <option value="mystic">Místico</option>
@@ -165,14 +167,14 @@
               <option value="assassin">Asesino</option>
               <option value="unknown">Versátil</option>
             </select>
-            <select id="hero-complexity" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:outline-none focus:border-[#d4a24c]">
+            <select id="hero-complexity" aria-label="Filtrar héroes por complejidad" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:border-[#d4a24c]">
               <option value="all">Cualquier complejidad</option>
               <option value="1">Baja</option>
               <option value="2">Media</option>
               <option value="3">Alta</option>
               <option value="4">Muy alta</option>
             </select>
-            <select id="hero-tier" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:outline-none focus:border-[#d4a24c]">
+            <select id="hero-tier" aria-label="Filtrar héroes por tier" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:border-[#d4a24c]">
               <option value="all">Todos los tiers</option>
               <option value="S">Tier S</option>
               <option value="A">Tier A</option>
@@ -183,7 +185,7 @@
           </div>
         </div>
 
-        <div class="flex items-center justify-between text-[11px] text-slate-500 font-semibold">
+        <div class="flex items-center justify-between text-[11px] text-slate-400 font-semibold">
           <span><span id="hero-count">0</span> héroes encontrados</span>
           <span>Datos: deadlock-api.com · <span id="hero-updated">—</span></span>
         </div>
@@ -191,8 +193,8 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4" id="heroes-grid"></div>
       <div id="heroes-empty" class="hidden bg-card border border-custom rounded-2xl p-12 text-center">
-        <i data-lucide="search-x" class="w-12 h-12 text-slate-600 mx-auto mb-3"></i>
-        <h3 class="text-base font-bold text-white">No se encontraron héroes</h3>
+        <i data-lucide="search-x" class="w-12 h-12 text-slate-400 mx-auto mb-3"></i>
+        <h2 class="text-base font-bold text-white">No se encontraron héroes</h2>
         <p class="text-xs text-slate-400 mt-1">Prueba a cambiar los filtros o el término de búsqueda.</p>
       </div>
     </section>
@@ -207,7 +209,7 @@
             </h2>
             <p class="text-xs text-slate-400 mt-1" id="tierlist-patch">—</p>
           </div>
-          <select id="tier-role" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:outline-none focus:border-[#d4a24c]">
+          <select id="tier-role" aria-label="Filtrar tierlist por rol" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:border-[#d4a24c]">
             <option value="all">Todos los roles</option>
             <option value="brawler">Tanque / Bruiser</option>
             <option value="mystic">Místico</option>
@@ -216,7 +218,7 @@
             <option value="unknown">Versátil</option>
           </select>
         </div>
-        <p class="text-[11px] text-slate-500 mt-3 leading-relaxed" id="tierlist-methodology"></p>
+        <p class="text-[11px] text-slate-400 mt-3 leading-relaxed" id="tierlist-methodology"></p>
       </div>
 
       <div class="space-y-3" id="tierlist-rows"></div>
@@ -227,18 +229,18 @@
       <div class="bg-card border border-custom p-4 rounded-2xl">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
           <div class="relative w-full lg:w-80">
-            <i data-lucide="search" class="w-4 h-4 absolute left-3 top-2.5 text-slate-500"></i>
-            <input type="text" id="item-search" placeholder="Buscar objeto o estadística..." class="w-full bg-slate-950 border border-custom rounded-xl pl-9 pr-3 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-[#d4a24c] transition">
+            <i data-lucide="search" class="w-4 h-4 absolute left-3 top-2.5 text-slate-400"></i>
+            <input type="text" id="item-search" placeholder="Buscar objeto o estadística..." aria-label="Buscar objeto o estadística" class="w-full bg-slate-950 border border-custom rounded-xl pl-9 pr-3 py-2 text-xs text-white placeholder-slate-400 focus:border-[#d4a24c] transition">
           </div>
 
           <div class="flex flex-wrap items-center gap-2">
-            <select id="item-slot" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:outline-none focus:border-[#d4a24c]">
+            <select id="item-slot" aria-label="Filtrar objetos por categoría" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:border-[#d4a24c]">
               <option value="all">Todas las categorías</option>
               <option value="weapon">Arma</option>
               <option value="vitality">Vitalidad</option>
               <option value="spirit">Espíritu</option>
             </select>
-            <select id="item-tier" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:outline-none focus:border-[#d4a24c]">
+            <select id="item-tier" aria-label="Filtrar objetos por tier" class="bg-slate-950 border border-custom rounded-xl px-3 py-2 text-xs text-slate-200 font-bold focus:border-[#d4a24c]">
               <option value="all">Todos los tiers</option>
               <option value="1">Tier 1 · 800</option>
               <option value="2">Tier 2 · 1.600</option>
@@ -247,7 +249,7 @@
             </select>
           </div>
         </div>
-        <div class="flex items-center justify-between text-[11px] text-slate-500 font-semibold mt-3">
+        <div class="flex items-center justify-between text-[11px] text-slate-400 font-semibold mt-3">
           <span><span id="item-count">0</span> objetos encontrados</span>
           <span>Nombres en inglés · descripciones oficiales en español</span>
         </div>
@@ -255,8 +257,8 @@
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" id="items-grid"></div>
       <div id="items-empty" class="hidden bg-card border border-custom rounded-2xl p-12 text-center">
-        <i data-lucide="search-x" class="w-12 h-12 text-slate-600 mx-auto mb-3"></i>
-        <h3 class="text-base font-bold text-white">No se encontraron objetos</h3>
+        <i data-lucide="search-x" class="w-12 h-12 text-slate-400 mx-auto mb-3"></i>
+        <h2 class="text-base font-bold text-white">No se encontraron objetos</h2>
         <p class="text-xs text-slate-400 mt-1">Prueba con otra categoría, tier o término de búsqueda.</p>
       </div>
     </section>
@@ -275,9 +277,9 @@
 
   </main>
 
-  <footer class="border-t border-custom py-6 text-center text-xs text-slate-500 mt-10">
+  <footer class="border-t border-custom py-6 text-center text-xs text-slate-400 mt-10">
     <p>SoloQ Challenge · Deadlock &copy; 2026 — Proyecto de entretenimiento no oficial. Deadlock es una marca de Valve.</p>
-    <p class="mt-1 text-[10px] text-slate-600">Datos de héroes, objetos y estadísticas: deadlock-api.com. Última actualización: <span id="footer-updated">—</span>.</p>
+    <p class="mt-1 text-[10px] text-slate-400">Datos de héroes, objetos y estadísticas: deadlock-api.com. Última actualización: <span id="footer-updated">—</span>.</p>
     <!-- legal-links: inicio -->
     <nav aria-label="Enlaces legales" class="mt-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
       <a href="aviso-legal.html" class="hover:text-yellow-400 transition-colors">Aviso legal</a>
@@ -288,7 +290,7 @@
   </footer>
 
   <!-- Modal de héroe -->
-  <div id="hero-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
+  <div id="hero-modal" role="dialog" aria-modal="true" aria-labelledby="hero-modal-name" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
     <div class="bg-card border border-custom rounded-2xl max-w-4xl w-full min-w-0 max-h-[92vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
       <button data-close="hero-modal" class="absolute top-3 right-3 z-20 w-11 h-11 flex items-center justify-center bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar ficha">
         <i data-lucide="x" class="w-5 h-5"></i>
@@ -303,7 +305,7 @@
             <div class="flex items-center gap-2 flex-wrap mb-1">
               <span id="hero-modal-tier" class="text-[11px] font-black px-2 py-0.5 rounded border">—</span>
               <span id="hero-modal-role" class="text-[11px] font-bold text-slate-300 uppercase tracking-wide">—</span>
-              <span id="hero-modal-complexity" class="text-[10px] font-bold text-slate-500">—</span>
+              <span id="hero-modal-complexity" class="text-[10px] font-bold text-slate-400">—</span>
             </div>
             <h2 id="hero-modal-name" class="text-2xl md:text-4xl font-black text-white uppercase tracking-tight leading-none">—</h2>
           </div>
@@ -314,7 +316,7 @@
   </div>
 
   <!-- Modal de objeto -->
-  <div id="item-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
+  <div id="item-modal" role="dialog" aria-modal="true" aria-labelledby="item-modal-name" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
     <div class="bg-card border border-custom rounded-2xl max-w-2xl w-full min-w-0 max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
       <button data-close="item-modal" class="absolute top-3 right-3 z-10 w-11 h-11 flex items-center justify-center bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar objeto">
         <i data-lucide="x" class="w-5 h-5"></i>
@@ -324,7 +326,7 @@
   </div>
 
   <!-- Modal de guía -->
-  <div id="guide-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
+  <div id="guide-modal" role="dialog" aria-modal="true" aria-labelledby="guide-modal-name" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-3 md:p-6">
     <div class="bg-card border border-custom rounded-2xl max-w-3xl w-full min-w-0 max-h-[90vh] overflow-y-auto custom-scrollbar shadow-2xl relative">
       <button data-close="guide-modal" class="absolute top-3 right-3 z-10 w-11 h-11 flex items-center justify-center bg-slate-900/80 hover:bg-accent hover:text-black text-white p-1.5 rounded-lg border border-custom transition" aria-label="Cerrar guía">
         <i data-lucide="x" class="w-5 h-5"></i>
@@ -449,9 +451,9 @@
               <div class="absolute inset-0 bg-gradient-to-t from-[#121620] via-transparent to-transparent"></div>
               <div class="absolute top-2 left-2 flex gap-1">
                 ${tierBadge(hero.name)}
-                <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-950/80 text-slate-400 border border-custom uppercase">${esc(hero.typeLabel)}</span>
+                <span class="text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-950 text-slate-400 border border-custom uppercase">${esc(hero.typeLabel)}</span>
               </div>
-              <div class="absolute bottom-2 right-2 text-[10px] font-black px-2 py-0.5 rounded bg-slate-950/85 border border-custom ${wrClass(hero.winrate)}">
+              <div class="absolute bottom-2 right-2 text-[10px] font-black px-2 py-0.5 rounded bg-slate-950 border border-custom ${wrClass(hero.winrate)}">
                 ${hero.winrate !== null ? hero.winrate + '% WR' : '— WR'}
               </div>
             </div>
@@ -459,21 +461,21 @@
             <div class="p-4 flex-1 flex flex-col">
               <div class="flex items-start justify-between gap-2">
                 <div>
-                  <h3 class="font-black text-white text-base leading-tight group-hover:text-accent transition">${esc(hero.name)}</h3>
+                  <h2 class="font-black text-white text-base leading-tight group-hover:text-accent transition">${esc(hero.name)}</h2>
                   <p class="text-[11px] text-slate-400 font-semibold">${esc(heroRole(hero))}</p>
                 </div>
                 <div class="text-right shrink-0">
-                  <div class="text-[10px] text-slate-500 font-bold">${'●'.repeat(hero.complexity || 1)}${'○'.repeat(Math.max(0, 3 - (hero.complexity || 1)))}</div>
-                  <div class="text-[9px] text-slate-600">${esc(COMPLEXITY_LABEL[hero.complexity] || '')}</div>
+                  <div class="text-[10px] text-slate-400 font-bold">${'●'.repeat(hero.complexity || 1)}${'○'.repeat(Math.max(0, 3 - (hero.complexity || 1)))}</div>
+                  <div class="text-[9px] text-slate-400">${esc(COMPLEXITY_LABEL[hero.complexity] || '')}</div>
                 </div>
               </div>
 
               <p class="text-[11px] text-slate-400 mt-2 line-clamp-2 leading-relaxed">${esc(note.summary || hero.role || hero.playstyle || '')}</p>
 
               <div class="mt-3 pt-3 border-t border-custom/60 flex items-center justify-between gap-2">
-                <span class="text-[10px] font-bold text-slate-500">Pickrate ${hero.pickrate !== null ? hero.pickrate + '%' : '—'}</span>
+                <span class="text-[10px] font-bold text-slate-400">Pickrate ${hero.pickrate !== null ? hero.pickrate + '%' : '—'}</span>
                 <div class="flex items-center gap-2">
-                  <span class="text-[10px] font-bold text-slate-500 group-hover:text-slate-300 transition">Vista rápida</span>
+                  <button type="button" aria-label="Vista rápida de ${esc(hero.name)}" class="text-[10px] font-bold text-slate-400 group-hover:text-slate-300 transition rounded">Vista rápida</button>
                   <a href="${DL.heroHref(hero.slug)}" data-hero-link class="text-[10px] font-black text-accent hover:text-white transition flex items-center gap-1">
                     Ficha completa <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
                   </a>
@@ -509,15 +511,15 @@
                   <span class="tier-${tier.key} w-10 h-10 rounded-xl border flex items-center justify-center text-lg font-black">${esc(tier.key)}</span>
                   <div>
                     <div class="text-xs font-black text-white uppercase">Tier ${esc(tier.key)}</div>
-                    <div class="text-[10px] text-slate-500">${tierHeroes.length} héroes</div>
+                    <div class="text-[10px] text-slate-400">${tierHeroes.length} héroes</div>
                   </div>
                 </div>
-                <p class="text-[10px] text-slate-500 leading-snug max-w-[220px] md:mt-2">${esc(tier.description)}</p>
+                <p class="text-[10px] text-slate-400 leading-snug max-w-[220px] md:mt-2">${esc(tier.description)}</p>
               </div>
 
               <div class="p-3 md:p-4 flex flex-wrap gap-2">
                 ${tierHeroes.length === 0
-                  ? '<p class="text-xs text-slate-500 py-2">Sin héroes con este filtro.</p>'
+                  ? '<p class="text-xs text-slate-400 py-2">Sin héroes con este filtro.</p>'
                   : tierHeroes.map((hero) => `
                     <button data-hero="${esc(hero.name)}" class="flex items-center gap-2 bg-slate-950 hover:bg-[#1a202c] border border-custom hover:border-accent rounded-xl p-1.5 pr-3 transition group text-left">
                       <div class="w-9 h-9 rounded-lg overflow-hidden bg-slate-900 shrink-0">
@@ -564,7 +566,7 @@
           </div>
           <div class="min-w-0 flex-1">
             <div class="flex items-start justify-between gap-2">
-              <h3 class="text-xs font-black text-white group-hover:text-accent transition leading-tight">${esc(item.name)}</h3>
+              <span class="block text-xs font-black text-white group-hover:text-accent transition leading-tight">${esc(item.name)}</span>
               <span class="text-[9px] font-black px-1.5 py-0.5 rounded bg-slate-950 border border-custom text-slate-400 shrink-0">T${item.tier}</span>
             </div>
             <div class="flex items-center gap-1.5 mt-1 flex-wrap">
@@ -595,7 +597,7 @@
             <h3 class="text-base font-black text-white mt-3 group-hover:text-accent transition leading-snug">${esc(guide.title)}</h3>
             <p class="text-xs text-slate-400 mt-2 leading-relaxed">${esc(guide.summary)}</p>
           </div>
-          <div class="mt-4 pt-3 border-t border-custom/60 flex items-center justify-between text-[11px] font-bold text-slate-500">
+          <div class="mt-4 pt-3 border-t border-custom/60 flex items-center justify-between text-[11px] font-bold text-slate-400">
             <span>${guide.tips.length} consejos</span>
             <span class="text-accent group-hover:text-white transition flex items-center gap-1">Leer guía <i data-lucide="arrow-right" class="w-3 h-3"></i></span>
           </div>
@@ -606,6 +608,29 @@
         el.addEventListener('click', () => openGuide(el.getAttribute('data-guide')));
       });
       if (window.lucide) lucide.createIcons();
+    }
+
+    // Día 18: foco gestionado en los modales (entrar, atrapar Tab, cerrar con Escape y volver al origen).
+    let lastFocusBeforeModal = null;
+
+    function openModals() {
+      return ['hero-modal', 'item-modal', 'guide-modal']
+        .map((id) => document.getElementById(id))
+        .filter((modal) => modal && !modal.classList.contains('hidden'));
+    }
+
+    function showModal(modal) {
+      const active = document.activeElement;
+      // Si ya hay un modal abierto (objeto -> héroe), conservamos el origen original.
+      if (!openModals().length && active && active !== document.body && document.contains(active)) {
+        lastFocusBeforeModal = active;
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      if (modal.firstElementChild) modal.firstElementChild.scrollTop = 0;
+      document.body.classList.add('overflow-hidden');
+      const closeBtn = modal.querySelector('[data-close]');
+      if (closeBtn) closeBtn.focus();
     }
 
     function openHero(name) {
@@ -635,14 +660,14 @@
       const build = note.build || null;
       const phaseBlock = (label, list) => list && list.length ? `
         <div>
-          <div class="text-[10px] font-black text-slate-500 uppercase tracking-wider mb-1.5">${label}</div>
+          <div class="text-[10px] font-black text-slate-400 uppercase tracking-wider mb-1.5">${label}</div>
           <div class="flex flex-wrap gap-1.5">${list.map(itemChip).join('')}</div>
         </div>
       ` : '';
 
       content.innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <p class="text-[10px] font-bold text-slate-500 uppercase tracking-widest">Vista rápida</p>
+          <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Vista rápida</p>
           <a href="${DL.heroHref(hero.slug)}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-accent-soft border border-accent text-accent hover:bg-accent hover:text-[#161006] text-[10px] font-black uppercase tracking-wide transition">
             <i data-lucide="arrow-up-right" class="w-3 h-3"></i> Abrir ficha completa
           </a>
@@ -658,7 +683,7 @@
                 </div>
               </div>
               <p class="text-sm text-slate-300 leading-relaxed mt-1">${esc(note.summary || hero.role || hero.playstyle || '')}</p>
-              ${hero.playstyle ? `<p class="text-[11px] text-slate-500 mt-2 leading-relaxed">${esc(hero.playstyle)}</p>` : ''}
+              ${hero.playstyle ? `<p class="text-[11px] text-slate-400 mt-2 leading-relaxed">${esc(hero.playstyle)}</p>` : ''}
             </div>
 
             <div>
@@ -670,11 +695,11 @@
                       <div class="w-8 h-8 rounded-lg bg-slate-900 border border-custom overflow-hidden shrink-0 flex items-center justify-center text-[10px] font-black text-accent">${ability.slot}</div>
                       <div class="min-w-0">
                         <div class="text-[11px] font-black text-white truncate">${esc(ability.name)}</div>
-                        <div class="text-[9px] text-slate-500 font-bold">${ability.cooldown ? ability.cooldown + 's CD' : 'Pasiva'}</div>
+                        <div class="text-[9px] text-slate-400 font-bold">${ability.cooldown ? ability.cooldown + 's CD' : 'Pasiva'}</div>
                       </div>
                     </div>
                     <p class="text-[10px] text-slate-400 leading-relaxed">${esc(ability.description || 'Descripción no disponible.')}</p>
-                    ${ability.upgrades && ability.upgrades.length ? `<div class="mt-1.5 space-y-1">${ability.upgrades.map((up) => `<div class="text-[9px] text-slate-500"><span class="text-accent font-black">T${up.tier}</span> ${esc(up.text)}</div>`).join('')}</div>` : ''}
+                    ${ability.upgrades && ability.upgrades.length ? `<div class="mt-1.5 space-y-1">${ability.upgrades.map((up) => `<div class="text-[9px] text-slate-400"><span class="text-accent font-black">T${up.tier}</span> ${esc(up.text)}</div>`).join('')}</div>` : ''}
                   </div>
                 `).join('')}
               </div>
@@ -694,7 +719,7 @@
                   ${phaseBlock('Late game', build.late)}
                   ${phaseBlock('Situacional', build.situational)}
                 </div>
-              ` : `<p class="text-xs text-slate-500">Build detallada en preparación.</p>`}
+              ` : `<p class="text-xs text-slate-400">Build detallada en preparación.</p>`}
               ${build && note.skillOrder ? `<p class="text-[11px] text-slate-400 mt-3"><span class="text-accent font-black">Orden de habilidades:</span> ${esc(note.skillOrder)}</p>` : ''}
             </div>
           </div>
@@ -720,17 +745,17 @@
 
             <div class="bg-slate-950 border border-custom rounded-xl p-4">
               <h3 class="text-xs font-black text-accent uppercase tracking-wider mb-2">Tendencia real</h3>
-              <p class="text-[9px] text-slate-500 mb-2">Ítems más comprados en el parche actual.</p>
+              <p class="text-[9px] text-slate-400 mb-2">Ítems más comprados en el parche actual.</p>
               <div class="space-y-2">
                 ${['early', 'mid', 'late'].map((phase) => {
                   const list = (hero.popularItems && hero.popularItems[phase]) || [];
                   if (!list.length) return '';
                   return `<div>
-                    <div class="text-[9px] font-black text-slate-500 uppercase mb-1">${phase === 'early' ? 'Early' : phase === 'mid' ? 'Mid' : 'Late'}</div>
+                    <div class="text-[9px] font-black text-slate-400 uppercase mb-1">${phase === 'early' ? 'Early' : phase === 'mid' ? 'Mid' : 'Late'}</div>
                     <div class="space-y-1">${list.slice(0, 3).map((item) => `
                       <div class="flex items-center justify-between gap-2 text-[10px]">
                         <span class="text-slate-300 truncate">${esc(item.name)}</span>
-                        <span class="text-slate-500 font-bold shrink-0">${item.pickPct}%</span>
+                        <span class="text-slate-400 font-bold shrink-0">${item.pickPct}%</span>
                       </div>
                     `).join('')}</div>
                   </div>`;
@@ -764,11 +789,8 @@
         </div>
       `;
 
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      if (modal.firstElementChild) modal.firstElementChild.scrollTop = 0;
-      document.body.classList.add('overflow-hidden');
       if (window.lucide) lucide.createIcons();
+      showModal(modal);
 
       const copyBtn = content.querySelector('[data-copy-build]');
       if (copyBtn) {
@@ -805,7 +827,7 @@
               <span class="text-[10px] font-black text-accent">${item.cost.toLocaleString('es-ES')} almas</span>
               ${item.active ? '<span class="text-[10px] font-bold text-violet-300">ACTIVO</span>' : ''}
             </div>
-            <h2 class="text-xl md:text-2xl font-black text-white">${esc(item.name)}</h2>
+            <h2 id="item-modal-name" class="text-xl md:text-2xl font-black text-white">${esc(item.name)}</h2>
             <p class="text-xs text-slate-400 mt-1">${esc(item.description || 'Sin descripción oficial. Revisa sus estadísticas.')}</p>
           </div>
         </div>
@@ -816,7 +838,7 @@
               <span class="text-[11px] text-slate-400">${esc(stat.label)}</span>
               <span class="text-xs font-black text-slate-100">${esc(stat.value)}</span>
             </div>
-          `).join('') || '<p class="text-xs text-slate-500">Sin estadísticas destacadas.</p>'}
+          `).join('') || '<p class="text-xs text-slate-400">Sin estadísticas destacadas.</p>'}
         </div>
 
         <div class="mt-5 pt-4 border-t border-custom">
@@ -826,23 +848,21 @@
               <img src="${esc(hero.smallImage || hero.image)}" alt="" class="w-4 h-4 rounded object-cover" loading="lazy" onerror="this.style.display='none'">
               <span class="text-[10px] font-bold text-slate-300">${esc(hero.name)}</span>
             </button>
-          `).join('')}</div>` : '<p class="text-xs text-slate-500">Todavía no hay builds con este objeto.</p>'}
+          `).join('')}</div>` : '<p class="text-xs text-slate-400">Todavía no hay builds con este objeto.</p>'}
         </div>
       `;
 
       content.querySelectorAll('[data-hero]').forEach((el) => {
         el.addEventListener('click', () => {
-          closeModal('item-modal');
+          // Abrimos la ficha antes de cerrar el objeto para conservar el foco original al volver.
           openHero(el.getAttribute('data-hero'));
+          closeModal('item-modal');
         });
       });
 
       const modal = document.getElementById('item-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      if (modal.firstElementChild) modal.firstElementChild.scrollTop = 0;
-      document.body.classList.add('overflow-hidden');
       if (window.lucide) lucide.createIcons();
+      showModal(modal);
     }
 
     function openGuide(id) {
@@ -853,7 +873,7 @@
       content.innerHTML = `
         <div class="pr-8">
           <span class="text-[10px] font-black px-2 py-0.5 rounded bg-accent-soft text-accent border border-accent uppercase tracking-wider">${esc(guide.category)}</span>
-          <h2 class="text-xl md:text-2xl font-black text-white mt-2">${esc(guide.title)}</h2>
+          <h2 id="guide-modal-name" class="text-xl md:text-2xl font-black text-white mt-2">${esc(guide.title)}</h2>
           <p class="text-xs text-slate-400 mt-1">${esc(guide.summary)}</p>
         </div>
 
@@ -870,11 +890,8 @@
       `;
 
       const modal = document.getElementById('guide-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      if (modal.firstElementChild) modal.firstElementChild.scrollTop = 0;
-      document.body.classList.add('overflow-hidden');
       if (window.lucide) lucide.createIcons();
+      showModal(modal);
     }
 
     function closeModal(id) {
@@ -882,12 +899,12 @@
       if (!modal) return;
       modal.classList.add('hidden');
       modal.classList.remove('flex');
-      const anyOpen = ['hero-modal', 'item-modal', 'guide-modal'].some((modalId) => {
-        const other = document.getElementById(modalId);
-        return other && !other.classList.contains('hidden');
-      });
-      if (!anyOpen) {
+      if (!openModals().length) {
         document.body.classList.remove('overflow-hidden');
+        if (lastFocusBeforeModal && document.contains(lastFocusBeforeModal) && lastFocusBeforeModal.getClientRects().length) {
+          lastFocusBeforeModal.focus();
+        }
+        lastFocusBeforeModal = null;
       }
     }
 
@@ -932,6 +949,7 @@
         btn.classList.toggle('active', active);
         btn.classList.toggle('text-slate-400', !active);
         btn.classList.toggle('hover:text-white', !active);
+        btn.setAttribute('aria-pressed', String(active));
       });
       document.querySelectorAll('.tab-panel').forEach((panel) => {
         panel.classList.toggle('hidden', panel.id !== `panel-${tab}`);
@@ -1003,8 +1021,30 @@
         });
       });
       document.addEventListener('keydown', (event) => {
+        const open = openModals();
+        if (!open.length) return;
         if (event.key === 'Escape') {
-          ['hero-modal', 'item-modal', 'guide-modal'].forEach(closeModal);
+          event.preventDefault();
+          open.forEach((modal) => closeModal(modal.id));
+          return;
+        }
+        if (event.key === 'Tab') {
+          const top = open[open.length - 1];
+          const focusables = Array.from(top.querySelectorAll('button, a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+            .filter((el) => !el.disabled && el.getClientRects().length > 0);
+          if (!focusables.length) return;
+          const first = focusables[0];
+          const last = focusables[focusables.length - 1];
+          if (!top.contains(document.activeElement)) {
+            event.preventDefault();
+            first.focus();
+          } else if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+          } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+          }
         }
       });
 

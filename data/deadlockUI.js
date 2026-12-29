@@ -303,8 +303,10 @@
       const isUnder = Number(point.x) < xLine && Number(point.y) >= yLine;
       const color = isTrap ? '#ef4444' : isUnder ? '#22c55e' : 'var(--accent, #d4a24c)';
       const title = `<title>${DL.esc(point.label || '')}: presencia ${DL.fmtPct(point.x)}, winrate ${DL.fmtPct(point.y)}</title>`;
+      // El nombre accesible del enlace sale del <title> del punto (incluye presencia y winrate),
+      // así no se pisa el texto visible con un aria-label más corto.
       const wrap = (content) => point.href
-        ? `<a href="${DL.esc(point.href)}" aria-label="${DL.esc(point.label || '')}">${content}</a>`
+        ? `<a href="${DL.esc(point.href)}">${content}</a>`
         : content;
 
       if (point.image) {
@@ -319,7 +321,8 @@
       return wrap(`<g>${title}<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${color}"></circle></g>`);
     }).join('');
 
-    return `<svg class="dl-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="${DL.esc(cfg.ariaLabel || 'Mapa de dispersión')}">
+    // role="group" (no "img"): los puntos con enlace son interactivos y deben seguir siendo enfocables.
+    return `<svg class="dl-chart" viewBox="0 0 ${width} ${height}" role="group" aria-label="${DL.esc(cfg.ariaLabel || 'Mapa de dispersión')}">
       <defs>${defs.join('')}</defs>
       ${grid}${quadLines}${marks}
       <text class="axis" x="${pad.left}" y="${height - 1}" text-anchor="start">${DL.esc(cfg.xLabel || 'Presencia')}</text>

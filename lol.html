@@ -137,7 +137,7 @@
         </div>
         
         <div class="w-full aspect-video bg-slate-950 rounded-xl border border-custom overflow-hidden" id="twitch-embed">
-          <div class="w-full h-full flex items-center justify-center text-xs text-slate-500">Sin transmisión seleccionada</div>
+          <div class="w-full h-full flex items-center justify-center text-xs text-slate-400">Sin transmisión seleccionada</div>
         </div>
       </div>
 
@@ -147,7 +147,7 @@
           <span class="text-purple-400">Twitch</span>
         </h4>
         <div class="space-y-2 overflow-y-auto max-h-[380px] pr-1" id="streamers-list">
-          <p class="text-xs text-slate-500 text-center py-4">Buscando emisiones...</p>
+          <p class="text-xs text-slate-400 text-center py-4">Buscando emisiones...</p>
         </div>
       </div>
     </section>
@@ -169,13 +169,14 @@
       <div class="flex flex-wrap items-center justify-between gap-4 mb-4 bg-card border border-custom p-3 rounded-2xl text-xs lg:min-w-[700px]">
         <div class="flex flex-wrap items-center gap-3">
           <div class="relative">
-            <i data-lucide="search" class="w-3.5 h-3.5 absolute left-3 top-2.5 text-slate-500"></i>
+            <i data-lucide="search" class="w-3.5 h-3.5 absolute left-3 top-2.5 text-slate-400"></i>
             <input 
               type="text" 
               id="search-input" 
               oninput="applyFilters()" 
               placeholder="Buscar jugador o tag..." 
-              class="bg-slate-950 border border-custom rounded-lg pl-8 pr-3 py-1.5 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-yellow-500 w-48 sm:w-64"
+              aria-label="Buscar jugador o tag"
+              class="bg-slate-950 border border-custom rounded-lg pl-8 pr-3 py-1.5 text-xs text-white placeholder-slate-400 focus:border-yellow-500 w-48 sm:w-64"
             >
           </div>
           <span id="player-count" class="text-slate-400 text-xs font-semibold"></span>
@@ -183,13 +184,13 @@
 
         <div class="flex flex-wrap items-center gap-2">
           <span class="hidden sm:inline text-slate-400 text-xs font-bold uppercase mr-1">Rol:</span>
-          <div class="flex gap-1 bg-slate-950 p-1 rounded-lg border border-custom text-slate-400">
-            <button onclick="setRoleFilter('all')" id="role-btn-all" class="role-btn active px-2.5 py-1 rounded text-xs transition">TODOS</button>
-            <button onclick="setRoleFilter('top')" id="role-btn-top" class="role-btn p-1.5 rounded hover:text-white transition" title="Top"><i data-lucide="shield" class="w-4 h-4"></i></button>
-            <button onclick="setRoleFilter('jungle')" id="role-btn-jungle" class="role-btn p-1.5 rounded hover:text-white transition" title="Jungle"><i data-lucide="trees" class="w-4 h-4"></i></button>
-            <button onclick="setRoleFilter('mid')" id="role-btn-mid" class="role-btn p-1.5 rounded hover:text-white transition" title="Mid"><i data-lucide="zap" class="w-4 h-4"></i></button>
-            <button onclick="setRoleFilter('adc')" id="role-btn-adc" class="role-btn p-1.5 rounded hover:text-white transition" title="ADC"><i data-lucide="target" class="w-4 h-4"></i></button>
-            <button onclick="setRoleFilter('support')" id="role-btn-support" class="role-btn p-1.5 rounded hover:text-white transition" title="Support"><i data-lucide="heart" class="w-4 h-4"></i></button>
+          <div class="flex gap-1 bg-slate-950 p-1 rounded-lg border border-custom text-slate-400" role="group" aria-label="Filtrar por rol">
+            <button type="button" onclick="setRoleFilter('all')" id="role-btn-all" aria-pressed="true" class="role-btn active px-2.5 py-1 rounded text-xs transition">TODOS</button>
+            <button type="button" onclick="setRoleFilter('top')" id="role-btn-top" aria-pressed="false" aria-label="Filtrar por rol: Top" class="role-btn p-1.5 rounded hover:text-white transition" title="Top"><i data-lucide="shield" class="w-4 h-4" aria-hidden="true"></i></button>
+            <button type="button" onclick="setRoleFilter('jungle')" id="role-btn-jungle" aria-pressed="false" aria-label="Filtrar por rol: Jungle" class="role-btn p-1.5 rounded hover:text-white transition" title="Jungle"><i data-lucide="trees" class="w-4 h-4" aria-hidden="true"></i></button>
+            <button type="button" onclick="setRoleFilter('mid')" id="role-btn-mid" aria-pressed="false" aria-label="Filtrar por rol: Mid" class="role-btn p-1.5 rounded hover:text-white transition" title="Mid"><i data-lucide="zap" class="w-4 h-4" aria-hidden="true"></i></button>
+            <button type="button" onclick="setRoleFilter('adc')" id="role-btn-adc" aria-pressed="false" aria-label="Filtrar por rol: ADC" class="role-btn p-1.5 rounded hover:text-white transition" title="ADC"><i data-lucide="target" class="w-4 h-4" aria-hidden="true"></i></button>
+            <button type="button" onclick="setRoleFilter('support')" id="role-btn-support" aria-pressed="false" aria-label="Filtrar por rol: Support" class="role-btn p-1.5 rounded hover:text-white transition" title="Support"><i data-lucide="heart" class="w-4 h-4" aria-hidden="true"></i></button>
           </div>
         </div>
       </div>
@@ -200,14 +201,14 @@
         <table class="lb-table w-full text-left border-collapse text-xs">
           <thead>
             <tr class="border-b border-custom bg-slate-950/80 text-slate-400 font-bold uppercase text-[11px] tracking-wider">
-              <th class="py-3 px-3 text-center">#</th>
-              <th class="py-3 px-4">Streamer</th>
-              <th class="py-3 px-3 text-center">Rol</th>
-              <th class="py-3 px-4">Elo</th>
-              <th class="py-3 px-4 text-center">V / D</th>
-              <th class="py-3 px-4 text-center">Racha</th>
-              <th class="py-3 px-4 text-center">±LP (Media)</th>
-              <th class="py-3 px-4 text-center">Stats</th>
+              <th scope="col" class="py-3 px-3 text-center">#</th>
+              <th scope="col" class="py-3 px-4">Streamer</th>
+              <th scope="col" class="py-3 px-3 text-center">Rol</th>
+              <th scope="col" class="py-3 px-4">Elo</th>
+              <th scope="col" class="py-3 px-4 text-center">V / D</th>
+              <th scope="col" class="py-3 px-4 text-center">Racha</th>
+              <th scope="col" class="py-3 px-4 text-center">±LP (Media)</th>
+              <th scope="col" class="py-3 px-4 text-center">Stats</th>
             </tr>
           </thead>
           <tbody id="leaderboard-body" class="divide-y divide-custom/40"></tbody>
@@ -219,9 +220,9 @@
   </main>
 
   <!-- MODAL INTERACTIVO AMPLIO CON PUNTOS FUERTES Y DÉBILES -->
-  <div id="playerModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+  <div id="playerModal" role="dialog" aria-modal="true" aria-labelledby="modalPlayerName" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
     <div class="bg-[#121620] border border-custom rounded-2xl max-w-5xl w-full min-w-0 p-6 text-white relative max-h-[92vh] overflow-y-auto shadow-2xl">
-      <button onclick="closeModal()" class="absolute top-4 right-4 w-11 h-11 flex items-center justify-center rounded-lg text-slate-400 hover:text-white text-2xl font-bold transition">&times;</button>
+      <button type="button" onclick="closeModal()" aria-label="Cerrar ficha del jugador" class="absolute top-4 right-4 w-11 h-11 flex items-center justify-center rounded-lg text-slate-400 hover:text-white text-2xl font-bold transition">&times;</button>
 
       <!-- Cabecera del Jugador -->
       <div class="flex items-center gap-4 mb-4 border-b border-custom pb-4">
@@ -229,7 +230,7 @@
         <div class="flex-1">
           <h2 class="text-2xl font-black text-white">
             <span id="modalPlayerName">Nombre</span>
-            <span class="text-slate-500 text-sm font-normal" id="modalPlayerTag">#TAG</span>
+            <span class="text-slate-400 text-sm font-normal" id="modalPlayerTag">#TAG</span>
           </h2>
           <p class="text-xs font-semibold text-yellow-400 mt-0.5" id="modalTier">GOLD I - 50 LP</p>
         </div>
@@ -237,11 +238,11 @@
 
       <!-- Selector de Pestañas -->
       <div class="flex gap-2 mb-6 bg-slate-950 p-1 rounded-xl border border-custom">
-        <button onclick="switchModalTab('tab-basic')" id="btn-tab-basic" class="modal-tab-btn active flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
-          <span>📊</span> Stats & Historial
+        <button type="button" onclick="switchModalTab('tab-basic')" id="btn-tab-basic" aria-pressed="true" class="modal-tab-btn active flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
+          <span aria-hidden="true">📊</span> Stats & Historial
         </button>
-        <button onclick="switchModalTab('tab-pro')" id="btn-tab-pro" class="modal-tab-btn flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
-          <span>🎯</span> Diagnóstico de Errores (Ficha Pro)
+        <button type="button" onclick="switchModalTab('tab-pro')" id="btn-tab-pro" aria-pressed="false" class="modal-tab-btn flex-1 py-2 text-xs font-extrabold rounded-lg transition text-slate-400 border border-transparent flex items-center justify-center gap-2">
+          <span aria-hidden="true">🎯</span> Diagnóstico de Errores (Ficha Pro)
         </button>
       </div>
 
@@ -289,30 +290,30 @@
           <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1 flex items-center gap-1.5">
             <span>⚡</span> Métricas Clave de Rendimiento
           </h3>
-          <p id="pro-sample" class="text-[10px] text-slate-500 mb-3">Análisis automático de las últimas partidas de SoloQ</p>
+          <p id="pro-sample" class="text-[10px] text-slate-400 mb-3">Análisis automático de las últimas partidas de SoloQ</p>
           <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">Fase de Líneas (CSD@10)</span>
               <span class="text-xl font-black text-white" id="pro-csd10">—</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Diferencia CS min 10 vs rival</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Diferencia CS min 10 vs rival</span>
             </div>
 
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">Ventaja Oro (GD@10)</span>
               <span class="text-xl font-black text-white" id="pro-gd10">—</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Diferencia oro min 10 vs rival</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Diferencia oro min 10 vs rival</span>
             </div>
 
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">Participación en Kills (KP)</span>
               <span class="text-xl font-black text-white" id="pro-kp">—</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Kills + asistencias del equipo</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Kills + asistencias del equipo</span>
             </div>
 
             <div class="bg-slate-900/80 p-3.5 rounded-xl border border-custom">
               <span class="text-[10px] text-slate-400 uppercase font-bold block">Control de Visión</span>
               <span class="text-xl font-black text-white" id="pro-vision-pm">—</span>
-              <span class="text-[9px] block mt-0.5 text-slate-500">Puntuación visión/min</span>
+              <span class="text-[9px] block mt-0.5 text-slate-400">Puntuación visión/min</span>
             </div>
           </div>
         </div>
@@ -326,14 +327,14 @@
             <table class="w-full text-left text-xs">
               <thead class="bg-slate-900/90 text-slate-400 uppercase text-[10px]">
                 <tr>
-                  <th class="p-3">Champ</th>
-                  <th class="p-3">Rival</th>
-                  <th class="p-3 text-center">KDA</th>
-                  <th class="p-3 text-center">CS/m</th>
-                  <th class="p-3 text-center">CSD@10</th>
-                  <th class="p-3 text-center">KP %</th>
-                  <th class="p-3 text-center">Daño %</th>
-                  <th class="p-3 text-center">Visión/m</th>
+                  <th scope="col" class="p-3">Champ</th>
+                  <th scope="col" class="p-3">Rival</th>
+                  <th scope="col" class="p-3 text-center">KDA</th>
+                  <th scope="col" class="p-3 text-center">CS/m</th>
+                  <th scope="col" class="p-3 text-center">CSD@10</th>
+                  <th scope="col" class="p-3 text-center">KP %</th>
+                  <th scope="col" class="p-3 text-center">Daño %</th>
+                  <th scope="col" class="p-3 text-center">Visión/m</th>
                 </tr>
               </thead>
               <tbody id="pro-matches-body" class="divide-y divide-custom/40"></tbody>
@@ -352,6 +353,7 @@
 
 <script>
   let currentRoleFilter = 'all';
+  let lastModalTrigger = null;
 
   const roleIcons = {
     top: 'shield',
@@ -402,6 +404,7 @@
     embedContainer.innerHTML = `
       <iframe
         src="https://player.twitch.tv/?channel=${cleanUsername}&parent=${host}&autoplay=true&muted=true"
+        title="Directo de Twitch de ${(displayName || username).replace(/"/g, '')}"
         height="100%"
         width="100%"
         allowfullscreen="true"
@@ -469,7 +472,7 @@
         const embedContainer = document.getElementById("twitch-embed");
         if (embedContainer) {
           embedContainer.innerHTML = `
-            <div class="flex items-center justify-center h-full text-slate-500 font-bold">
+            <div class="flex items-center justify-center h-full text-slate-400 font-bold">
               Ningún canal está en directo jugando a League of Legends.
             </div>
           `;
@@ -500,7 +503,7 @@
     if (!listContainer) return;
 
     if (streams.length === 0) {
-      listContainer.innerHTML = `<p class="text-xs text-slate-500 text-center py-4">Ningún streamer en directo jugando a League of Legends ahora</p>`;
+      listContainer.innerHTML = `<p class="text-xs text-slate-400 text-center py-4">Ningún streamer en directo jugando a League of Legends ahora</p>`;
       return;
     }
 
@@ -524,13 +527,13 @@
       const borderColor = index === 0 ? 'border-yellow-500/50' : index === 1 ? 'border-slate-400/50' : 'border-amber-600/50';
 
       return `
-        <div onclick="openPlayerModal('${p.name}')" class="bg-card border ${borderColor} p-4 rounded-2xl flex items-center justify-between shadow-lg cursor-pointer hover:bg-[#1a202c] transition">
+        <button type="button" onclick="openPlayerModal('${p.name}')" class="bg-card border ${borderColor} p-4 rounded-2xl flex items-center justify-between shadow-lg cursor-pointer hover:bg-[#1a202c] transition w-full text-left">
           <div class="flex items-center gap-3">
-            <div class="text-2xl">${medal}</div>
+            <div class="text-2xl" aria-hidden="true">${medal}</div>
             <div>
               <div class="font-extrabold text-white text-base flex items-center gap-1.5">
                 ${p.name}
-                <span class="text-slate-500 text-xs font-normal">${p.tag}</span>
+                <span class="text-slate-400 text-xs font-normal">${p.tag}</span>
               </div>
               <div class="text-xs text-yellow-400 font-bold mt-0.5">${p.tierName} ${p.rankTier} - ${p.elo} LP</div>
             </div>
@@ -539,7 +542,7 @@
             <div class="text-xs font-black text-green-400">${p.wr} WR</div>
             <div class="text-[10px] text-slate-400">${p.win}V / ${p.loss}D</div>
           </div>
-        </div>
+        </button>
       `;
     }).join('');
   }
@@ -555,7 +558,7 @@
     if (viewersElem) viewersElem.textContent = totalViewers.toLocaleString();
 
     if (activeStreamers.length === 0) {
-      listContainer.innerHTML = `<p class="text-xs text-slate-500 text-center py-4">Ningún streamer en directo ahora</p>`;
+      listContainer.innerHTML = `<p class="text-xs text-slate-400 text-center py-4">Ningún streamer en directo ahora</p>`;
       return;
     }
 
@@ -577,7 +580,7 @@
     if (!players || players.length === 0) {
       tableBody.innerHTML = `
         <tr>
-          <td colspan="8" class="py-8 text-center text-slate-500 font-bold">
+          <td colspan="8" class="py-8 text-center text-slate-400 font-bold">
             No se encontraron jugadores.
           </td>
         </tr>
@@ -595,7 +598,7 @@
         ? `<span class="inline-flex items-center gap-1 bg-red-500/10 text-red-400 text-[9px] px-1.5 py-0.5 rounded border border-red-500/30 font-bold uppercase">
             <span class="w-1.5 h-1.5 rounded-full bg-red-500 animate-pulse"></span> EN DIRECTO
            </span>`
-        : `<span class="text-[9px] text-slate-500 font-medium uppercase">DESCONECTADO</span>`;
+        : `<span class="text-[9px] text-slate-400 font-medium uppercase">DESCONECTADO</span>`;
 
       return `
         <tr onclick="openPlayerModal('${p.name}')" class="bg-[#121620]/60 hover:bg-[#1a202c] transition cursor-pointer group border-l-4 ${p.rank <= 3 ? 'border-l-yellow-400' : 'border-l-transparent'}">
@@ -617,7 +620,7 @@
               </div>
               <div>
                 <div class="flex items-center gap-1.5">
-                  <span class="text-slate-200 group-hover:text-yellow-400 transition">${p.name}</span>
+                  <button type="button" onclick="event.stopPropagation(); openPlayerModal('${p.name}')" class="text-slate-200 group-hover:text-yellow-400 transition font-bold text-left rounded" aria-label="Ver estadísticas de ${p.name}">${p.name}</button>
                 </div>
                 <div class="mt-0.5">${statusBadge}</div>
               </div>
@@ -632,7 +635,7 @@
             <div class="flex items-center gap-1.5">
               <span class="text-yellow-500 text-sm">🏆</span>
               <span>${p.elo} LP</span>
-              <span class="text-[10px] text-slate-500 font-normal">(${p.tierName} ${p.rankTier})</span>
+              <span class="text-[10px] text-slate-400 font-normal">(${p.tierName} ${p.rankTier})</span>
             </div>
           </td>
           <td class="py-3 px-4 text-center">
@@ -654,7 +657,7 @@
             <span class="text-red-400 ml-1">▼ -${p.lossLp || 19}</span>
           </td>
           <td class="py-3 px-4 text-center" onclick="event.stopPropagation()">
-            <a href="https://www.op.gg/summoners/euw/${encodeURIComponent(p.riotName || p.name)}-${encodeURIComponent((p.tag || '').replace('#', ''))}" target="_blank" class="inline-flex items-center gap-1 px-2.5 py-1 bg-yellow-400 hover:bg-yellow-300 text-black font-extrabold rounded-md text-[10px] uppercase transition shadow">
+            <a href="https://www.op.gg/summoners/euw/${encodeURIComponent(p.riotName || p.name)}-${encodeURIComponent((p.tag || '').replace('#', ''))}" target="_blank" rel="noopener" aria-label="Abrir OP.GG de ${p.name} (nueva pestaña)" class="inline-flex items-center gap-1 px-2.5 py-1 bg-yellow-400 hover:bg-yellow-300 text-black font-extrabold rounded-md text-[10px] uppercase transition shadow">
               OP.GG
             </a>
           </td>
@@ -674,6 +677,8 @@
 
     document.getElementById(`modal-${tabId}`)?.classList.remove('hidden');
     document.getElementById(`btn-${tabId}`)?.classList.add('active');
+    document.getElementById('btn-tab-basic')?.setAttribute('aria-pressed', String(tabId === 'tab-basic'));
+    document.getElementById('btn-tab-pro')?.setAttribute('aria-pressed', String(tabId === 'tab-pro'));
   }
 
   function closeModal() {
@@ -682,7 +687,39 @@
       modal.classList.remove('flex');
       modal.classList.add('hidden');
     }
+    // Día 18: devolver el foco al control que abrió la ficha.
+    if (lastModalTrigger && document.contains(lastModalTrigger)) {
+      lastModalTrigger.focus();
+    }
+    lastModalTrigger = null;
   }
+
+  // Día 18: Escape cierra la ficha y Tab no se escapa del diálogo abierto.
+  document.addEventListener('keydown', (event) => {
+    const modal = document.getElementById('playerModal');
+    if (!modal || modal.classList.contains('hidden')) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      closeModal();
+      return;
+    }
+    if (event.key !== 'Tab') return;
+    const focusables = Array.from(modal.querySelectorAll('button, a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])'))
+      .filter((el) => !el.disabled && el.getClientRects().length > 0);
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (!modal.contains(document.activeElement)) {
+      event.preventDefault();
+      first.focus();
+    } else if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
 
   function openPlayerModal(playerName) {
     if (typeof gameData === 'undefined' || !gameData.players) return;
@@ -717,7 +754,7 @@
           </div>
         `).join('');
       } else {
-        masteriesContainer.innerHTML = '<p class="text-xs text-slate-500 col-span-3 text-center py-2">Sin datos disponibles.</p>';
+        masteriesContainer.innerHTML = '<p class="text-xs text-slate-400 col-span-3 text-center py-2">Sin datos disponibles.</p>';
       }
     }
 
@@ -735,7 +772,7 @@
           </div>
         `).join('');
       } else {
-        matchesContainer.innerHTML = '<p class="text-xs text-slate-500 text-center py-2">Sin partidas registradas.</p>';
+        matchesContainer.innerHTML = '<p class="text-xs text-slate-400 text-center py-2">Sin partidas registradas.</p>';
       }
     }
 
@@ -803,7 +840,7 @@
         ? ` · CSD@10/GD@10 en ${csdSample}`
         : ' · sin timeline disponible';
       sampleElem.innerText = `Análisis automático de ${totalGames} partida${totalGames === 1 ? '' : 's'} de SoloQ${csdText}`;
-      sampleElem.className = `text-[10px] mb-3 ${totalGames < 3 ? 'text-amber-400' : 'text-slate-500'}`;
+      sampleElem.className = `text-[10px] mb-3 ${totalGames < 3 ? 'text-amber-400' : 'text-slate-400'}`;
     }
 
     const strengths = [];
@@ -904,14 +941,14 @@
                 <span>${s}</span>
               </div>
             `).join('')
-          : '<p class="text-slate-500 text-xs">Sin puntos destacados.</p>';
+          : '<p class="text-slate-400 text-xs">Sin puntos destacados.</p>';
       }
     }
 
     const weaknessesList = document.getElementById('pro-weaknesses-list');
     if (weaknessesList) {
       if (totalGames < 3) {
-        weaknessesList.innerHTML = '<p class="text-slate-500 text-xs">Sin datos suficientes para evaluar debilidades.</p>';
+        weaknessesList.innerHTML = '<p class="text-slate-400 text-xs">Sin datos suficientes para evaluar debilidades.</p>';
       } else {
         weaknessesList.innerHTML = weaknesses.length > 0
           ? weaknesses.map(w => `
@@ -920,7 +957,7 @@
                 <span>${w}</span>
               </div>
             `).join('')
-          : '<p class="text-slate-500 text-xs">Sin fallos críticos detectados.</p>';
+          : '<p class="text-slate-400 text-xs">Sin fallos críticos detectados.</p>';
       }
     }
 
@@ -941,7 +978,7 @@
             <td class="p-3 text-slate-400">${m.laneOpponent || '—'}</td>
             <td class="p-3 text-center font-mono font-bold text-slate-300">${m.kills}/${m.deaths}/${m.assists}</td>
             <td class="p-3 text-center text-slate-300 font-semibold">${cspm}</td>
-            <td class="p-3 text-center font-bold ${csd === null ? 'text-slate-500' : (csd >= 0 ? 'text-green-400' : 'text-red-400')}">${csd === null ? '—' : `${csd >= 0 ? '+' : ''}${csd}`}</td>
+            <td class="p-3 text-center font-bold ${csd === null ? 'text-slate-400' : (csd >= 0 ? 'text-green-400' : 'text-red-400')}">${csd === null ? '—' : `${csd >= 0 ? '+' : ''}${csd}`}</td>
             <td class="p-3 text-center text-slate-300">${m.killParticipation || '—'}</td>
             <td class="p-3 text-center text-slate-300">${m.damageShare || '—'}</td>
             <td class="p-3 text-center text-slate-300">${vision === null ? '—' : vision.toFixed(2)}</td>
@@ -949,14 +986,19 @@
         `;
         }).join('');
       } else {
-        proTableBody.innerHTML = '<tr><td colspan="8" class="p-4 text-center text-slate-500">Sin datos de telemetría disponibles.</td></tr>';
+        proTableBody.innerHTML = '<tr><td colspan="8" class="p-4 text-center text-slate-400">Sin datos de telemetría disponibles.</td></tr>';
       }
     }
 
     const modal = document.getElementById('playerModal');
     if (modal) {
+      const trigger = document.activeElement;
+      lastModalTrigger = trigger && trigger !== document.body ? trigger : null;
       modal.classList.remove('hidden');
       modal.classList.add('flex');
+      // Día 18: el foco entra en el diálogo (botón de cerrar) al abrirlo.
+      const closeBtn = modal.querySelector('button[onclick="closeModal()"]');
+      if (closeBtn) closeBtn.focus();
     }
   }
 
@@ -982,9 +1024,15 @@
 
   function setRoleFilter(role) {
     currentRoleFilter = role;
-    document.querySelectorAll('.role-btn').forEach(btn => btn.classList.remove('active'));
+    document.querySelectorAll('.role-btn').forEach(btn => {
+      btn.classList.remove('active');
+      btn.setAttribute('aria-pressed', 'false');
+    });
     const activeBtn = document.getElementById(`role-btn-${role}`);
-    if (activeBtn) activeBtn.classList.add('active');
+    if (activeBtn) {
+      activeBtn.classList.add('active');
+      activeBtn.setAttribute('aria-pressed', 'true');
+    }
     applyFilters();
   }
 
@@ -997,7 +1045,7 @@
     await loadLiveStatus();
   });
 </script>
-  <footer class="border-t border-custom py-6 text-center text-xs text-slate-500 mt-10">
+  <footer class="border-t border-custom py-6 text-center text-xs text-slate-400 mt-10">
     <p>SoloQ Challenge Multijuego &copy; 2026 — Proyecto de entretenimiento</p>
     <!-- legal-links: inicio -->
     <nav aria-label="Enlaces legales" class="mt-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1">

@@ -4,3 +4,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Día 18 · Accesibilidad mínima: foco de teclado visible en toda la web.
+   Las 5 páginas publicables son oscuras, así que un contorno amarillo claro
+   destaca tanto sobre el fondo como sobre las tarjetas. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid #fde047;
+    outline-offset: 2px;
+  }
+}

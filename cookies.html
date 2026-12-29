@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de cookies · SoloQ Challenge</title>
-  <meta name="description" content="Qué cookies y almacenamiento usa SoloQ Challenge: ninguna propia, solo las de los reproductores de Twitch, TikTok y YouTube.">
+  <meta name="description" content="Qué cookies y almacenamiento usa SoloQ Challenge: analítica sin cookies (GoatCounter) y cookies solo de los reproductores de Twitch, TikTok y YouTube.">
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
@@ -82,7 +82,7 @@
   <main class="flex-1 w-full max-w-3xl mx-auto px-6 py-12">
     <p class="text-[11px] font-black uppercase tracking-[0.2em] text-yellow-500 mb-3">Legal</p>
     <h1 class="text-3xl md:text-4xl font-black text-white uppercase tracking-tight mb-3">Política de cookies</h1>
-    <p class="text-xs text-slate-500 mb-10">Última actualización: 4 de diciembre de 2026</p>
+    <p class="text-xs text-slate-500 mb-10">Última actualización: 29 de diciembre de 2026</p>
 
     <div class="legal space-y-8">
 
@@ -101,12 +101,14 @@
       <section>
         <h2>2 · Esta web no instala cookies propias</h2>
         <p>
-          El sitio no crea cookies propias ni usa almacenamiento local. No hay cuentas, carrito, formularios,
-          newsletter, publicidad ni píxeles de seguimiento.
+          El sitio no crea cookies propias ni usa almacenamiento local del navegador. No hay cuentas, carrito,
+          formularios, newsletter, publicidad ni píxeles de seguimiento publicitario. La analítica (GoatCounter)
+          tampoco instala cookies ni almacenamiento: se explica en el apartado 5.
         </p>
         <p>
-          Por eso <strong>no se muestra un banner de cookies</strong>: no hay nada propio que consentir. La información
-          que sí puede generarse procede de los reproductores y recursos de terceros que se describen abajo.
+          Por eso <strong>no se muestra un banner de cookies</strong>: no hay cookies propias ni analítica con cookies
+          que consentir. La información que sí puede generarse procede de los reproductores y recursos de terceros
+          que se describen abajo.
         </p>
       </section>
 
@@ -182,14 +184,31 @@
       <section>
         <h2>5 · Analítica</h2>
         <p>
-          A día de hoy la web <strong>no usa ninguna herramienta de analítica</strong>: no hay Google Analytics,
-          Plausible, Umami ni ninguna otra solución de medición, con cookies o sin ellas.
+          La web usa <strong>GoatCounter</strong> (cuenta <code>serxa8.goatcounter.com</code>), una analítica de
+          visitas agregada y <strong>sin cookies</strong>. El script se carga desde <code>gc.zgo.at/count.js</code> en
+          las 11 páginas de juego y envía cada visita al servidor de GoatCounter.
         </p>
         <p>
-          Si en el futuro se añade una analítica respetuosa con la privacidad, se detallará aquí qué proveedor se usa,
-          qué mide y con qué base legal. Hasta entonces, este apartado no cambia.
+          <strong>No instala cookies, ni localStorage, ni ningún otro almacenamiento en tu navegador</strong>, y no
+          crea un identificador de visitante. No se muestra banner de cookies porque no hay nada que consentir.
         </p>
-        <!-- Pendiente (Día 19): reescribir este apartado cuando se elija el proveedor de analítica (sin cookies). -->
+        <p>
+          <strong>Qué mide:</strong> la página vista (ruta y título), el referente, el ancho de pantalla, el idioma y
+          una marca de bot; el servidor deduce además navegador, sistema operativo y país a partir de las cabeceras y
+          de la IP, que <strong>no se guarda</strong>. Cuando haces clic en un enlace saliente (OP.GG, Tracker,
+          csstats, Statlocker, Twitch, etc.) se registra un evento con el dominio de destino
+          (<code>ext-&lt;dominio&gt;</code>). Todo se almacena como recuentos agregados por hora o día, sin poder
+          enlazar unos datos con otros.
+        </p>
+        <p class="meta">
+          <strong>Proveedor:</strong> GoatCounter.com, operado por Martin Tournoij (Irlanda), con servidores en
+          Hetzner (Finlandia y Alemania). <strong>Base legal:</strong> interés legítimo en medir visitas de forma
+          agregada (art. 6.1.f RGPD). <strong>Más información:</strong>
+          <a href="https://www.goatcounter.com/help/privacy" target="_blank" rel="noopener noreferrer">política de
+          privacidad de GoatCounter</a>. Puedes bloquear <code>gc.zgo.at</code> o
+          <code>serxa8.goatcounter.com</code> en tu bloqueador o en tu navegador y la web seguirá funcionando igual.
+        </p>
+        <!-- Analítica: GoatCounter instalado con addAnalytics.js (Día 19). -->
       </section>
 
       <section>

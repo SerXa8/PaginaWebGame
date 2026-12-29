@@ -565,5 +565,25 @@
     });
   </script>
 
+  <!-- analytics: inicio -->
+  <script data-goatcounter="https://serxa8.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
+  <script>
+    // Clics salientes (GoatCounter Events): los enlaces externos se pintan por JS,
+    // así que se usa un listener delegado en vez de data-goatcounter-click.
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href^="http"]') : null;
+      if (!a || !window.goatcounter || typeof window.goatcounter.count !== 'function') return;
+      var url;
+      try { url = new URL(a.href, location.href); } catch (err) { return; }
+      if (url.hostname === location.hostname) return;
+      window.goatcounter.count({
+        event: true,
+        path: 'ext-' + url.hostname.replace(/^www\./, ''),
+        title: (a.getAttribute('aria-label') || a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 80)
+      });
+    }, true);
+  </script>
+  <!-- analytics: fin -->
 </body>
 </html>

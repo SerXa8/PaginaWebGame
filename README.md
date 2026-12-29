@@ -91,3 +91,15 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 * **Automatización:** `.github/workflows/update-deadlock.yml` ejecuta el script cada lunes y hace commit de los snapshots.
 * **Ranking:** `data/deadlockData.js` usa 6 jugadores de ejemplo (`demo: true`) para no atribuir estadísticas falsas a personas reales. El banner de demo se oculta automáticamente cuando `demo` pasa a `false`.
 * **Directos:** `data/deadlock.js` filtra `data/live.json` por `game_id` de Twitch `2132205352` o por `game_name === 'deadlock'`.
+
+---
+
+## 📊 Analítica sin cookies
+
+* **Proveedor:** GoatCounter (`https://serxa8.goatcounter.com`), sin cookies ni banner. El snippet se instala en las 11 páginas de juego con `node addAnalytics.js` (idempotente; no toca las 3 legales ni la 404).
+* **Clics salientes:** `addAnalytics.js` añade un listener delegado que envía eventos `ext-<dominio>` a GoatCounter al pulsar un enlace externo (los rankings se pintan por JS y no llevan `data-goatcounter-click`).
+* **Las 3 métricas del mes** (revisión del 31 de diciembre, en el panel de GoatCounter):
+  1. **Visitas:** páginas vistas y visitantes únicos por día/semana.
+  2. **Páginas top:** rutas más vistas, para decidir qué contenido reforzar.
+  3. **Clics salientes:** eventos `ext-<dominio>` (OP.GG, Tracker, csstats, Statlocker, Twitch, etc.).
+* Sin «sensaciones»: el día 31 se decide con esos tres números del panel.

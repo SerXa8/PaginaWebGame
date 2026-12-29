@@ -22,7 +22,7 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 - [ ] Las 6 restantes llevan `noindex` y no están en el sitemap.
 - [ ] Aviso legal, privacidad y cookies enlazados desde las 11.
 - [ ] `sitemap.xml` aceptado en Search Console.
-- [ ] Analítica sin cookies registrando visitas.
+- [x] Analítica sin cookies registrando visitas.
 - [ ] Rollback probado en menos de 15 minutos.
 
 ## Reglas del mes
@@ -70,7 +70,7 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 | 16 | mié 16 | Tailwind 2/3: `index` y `lol` migradas + Lighthouse | 60 | ☑ |
 | 17 | jue 17 | Tailwind 3/3: las 3 restantes + `lucide` fijado | 60 | ☑ |
 | 18 | vie 18 | Accesibilidad mínima: contraste, foco, `alt`, `th scope` | 50 | ☑ |
-| 19 | sáb 19 | Analítica sin cookies + `cookies.html` corregido | 55 | ☐ |
+| 19 | sáb 19 | Analítica sin cookies + `cookies.html` corregido | 55 | ☑ |
 | 20 | dom 20 | *Colchón* | — | ☐ |
 | 21 | lun 21 | *Colchón* | — | ☐ |
 

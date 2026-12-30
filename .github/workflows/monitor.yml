@@ -1,0 +1,87 @@
+name: Monitor de disponibilidad
+
+# Comprueba la home cada 5 minutos y avisa por dos vías:
+#   1) la ejecución termina en rojo (GitHub notifica el fallo por email según los ajustes de notificaciones)
+#   2) abre un issue con la etiqueta "monitor" asignado a @SerXa8
+# Cuando la home vuelve a estar verde, el issue se cierra solo.
+
+on:
+  schedule:
+    - cron: '*/5 * * * *' # cada 5 minutos (GitHub puede retrasar ejecuciones programadas bajo carga)
+  workflow_dispatch:
+    inputs:
+      url:
+        description: 'URL alternativa para probar la alerta (vacío = home de producción)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: monitor-disponibilidad
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Comprobar la home
+        id: check
+        env:
+          MONITOR_URL: ${{ inputs.url }}
+        run: node monitor.js
+
+      - name: Abrir alerta
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          CHECKED_URL: ${{ inputs.url || 'https://serxa8.github.io/PaginaWebGame/' }}
+        run: |
+          gh label create monitor --color d73a4a --description "Alertas del monitor de disponibilidad" --force
+          ISSUE=$(gh issue list --label monitor --state open --limit 1 --json number --jq '.[0].number')
+          if [ -n "$ISSUE" ]; then
+            echo "Alerta ya abierta: #$ISSUE (no se duplica)"
+            exit 0
+          fi
+          BODY=$(printf '%s\n' \
+            "El monitor de disponibilidad ha fallado en la comprobación de la home." \
+            "" \
+            "- **URL comprobada:** $CHECKED_URL" \
+            "- **Ejecución:** $RUN_URL" \
+            "- **Fecha (UTC):** $(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+            "" \
+            "El log de la ejecución indica qué comprobación falló. Cuando la home vuelva a estar en verde, el monitor cerrará este issue automáticamente." \
+            "" \
+            "@SerXa8")
+          gh issue create \
+            --title "🔴 [Monitor] La home no responde como se espera" \
+            --body "$BODY" \
+            --label monitor \
+            --assignee SerXa8
+
+      - name: Cerrar alerta al recuperarse
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create monitor --color d73a4a --description "Alertas del monitor de disponibilidad" --force
+          ISSUE=$(gh issue list --label monitor --state open --limit 1 --json number --jq '.[0].number')
+          if [ -z "$ISSUE" ]; then
+            echo "Sin alertas abiertas"
+            exit 0
+          fi
+          gh issue comment "$ISSUE" --body "✅ **Recuperado.** La home vuelve a responder como se espera. Ejecución verde: $RUN_URL"
+          gh issue close "$ISSUE"

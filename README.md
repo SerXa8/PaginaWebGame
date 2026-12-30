@@ -6,6 +6,74 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 
 ---
 
+## 🚀 URL pública, despliegue y rollback
+
+- **Web:** <https://serxa8.github.io/PaginaWebGame/>
+- **Repositorio:** <https://github.com/SerXa8/PaginaWebGame>
+- **Versión estable:** tag [`v1.0`](https://github.com/SerXa8/PaginaWebGame/releases/tag/v1.0)
+- **Monitor:** `.github/workflows/monitor.yml` comprueba la home cada 5 min; si falla, el workflow termina en rojo (GitHub notifica el fallo por email según los ajustes de notificaciones) y se abre un issue con etiqueta `monitor`.
+- **Guía completa:** [`docs/despliegue.md`](docs/despliegue.md) (deploy, rollback, monitor, qué hacer si el push es rechazado).
+
+### Publicar (deploy)
+
+GitHub Pages sirve la raíz de la rama `main` tal cual, sin build ni framework. Para publicar hace falta tener `git` y permiso de escritura en el repo (para publicar en tu propia cuenta, haz fork y ver el punto 5 de `docs/despliegue.md`):
+
+```bash
+git checkout main
+git pull --ff-only origin main
+
+# 1. Edita lo que quieras y comprueba en local:
+node audit.js
+node audit.js --seo
+
+# 2. Publica:
+git add -A
+git commit -m "descripción del cambio"
+git push origin main
+```
+
+A los ~40–60 s GitHub Actions reconstruye y publica (`pages build and deployment`). Verifica así:
+
+```bash
+curl -sI https://serxa8.github.io/PaginaWebGame/ | head -n 1   # HTTP/2 200
+node monitor.js                                                # Resultado: VERDE
+```
+
+- **Configuración de Pages (una vez, o al crear un fork):** Settings → Pages → Build and deployment → Source: *Deploy from a branch* → Branch `main` / carpeta `/ (root)` → Save. El HTTPS se activa solo.
+- **Si trabajas en `preview` (convención del proyecto):** confirma en `preview`, integra `main` y publica con merge fast-forward:
+  ```bash
+  git checkout preview
+  git fetch origin
+  git merge --no-edit origin/main
+  # probar: node audit.js && node audit.js --seo
+  git checkout main
+  git merge --ff-only preview
+  git push origin main
+  git checkout preview
+  git merge --ff-only main
+  ```
+- **Si `git push origin main` se rechaza** porque un workflow automático acaba de escribir datos en `main`, pon tu commit encima y vuelve a empujar:
+  ```bash
+  git pull --rebase origin main
+  git push origin main
+  ```
+- **En un fork** la URL cambia a `https://<tu-usuario>.github.io/<repo>/` y hay que actualizar las URLs absolutas (`audit.js`, canonical de las 5 publicables, `sitemap.xml`, `og:url`/`og:image`). En este repo ya están puestas para `serxa8.github.io/PaginaWebGame/`.
+
+### Rollback
+
+Para deshacer un commit malo en producción (sustituye `<commit>` por el hash que da `git log --oneline`; por ejemplo `git revert --no-edit 1a2b3c4`):
+
+```bash
+git checkout main
+git pull --ff-only origin main
+git revert --no-edit <commit>
+git push origin main
+```
+
+Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin main && git push origin main`. El redeploy tarda ~1 minuto; comprueba con `node monitor.js` y abre la URL. En `docs/despliegue.md` están también el revert de varios commits, el de un merge, la vuelta al estado exacto de `v1.0` (`git revert --no-edit v1.0..HEAD`) y la verificación posterior.
+
+---
+
 ## 🌟 Características Principales
 
 * **🎮 Multijuego Dinámico:** Páginas dedicadas e independientes para **League of Legends**, **Valorant**, **Counter-Strike 2** y **Deadlock** (CS2 y Deadlock en modo demo/próximamente, con datos de ejemplo en el ranking).
@@ -42,6 +110,7 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 ├── updateLol.js            # Generador de datos de LoL
 ├── updateValorant.js       # Generador de datos de Valorant
 ├── updateDeadlock.js       # Genera snapshots de Deadlock desde deadlock-api.com
+├── monitor.js              # Monitor de disponibilidad de la home (lo usa el workflow monitor.yml)
 ├── data/
 │   ├── live.json           # JSON generado automáticamente con los directos activos de Twitch
 │   ├── lolData.js          # Datos estáticos y jugadores de LoL
@@ -64,9 +133,10 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 │   └── ValorantLineups/    # JSON de lineups por mapa/agente
 ├── docs/
 │   ├── architecture.md    # Normas de estructura y capa compartida
-│   └── design-system.md   # Tokens, componentes y mapa de páginas
+│   ├── design-system.md   # Tokens, componentes y mapa de páginas
+│   └── despliegue.md      # Deploy, monitor y rollback paso a paso
 └── .github/
-    └── workflows/          # GitHub Actions para actualización automatizada
+    └── workflows/          # GitHub Actions: datos automáticos + monitor cada 5 min
 ```
 
 ---

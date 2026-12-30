@@ -1,6 +1,10 @@
 /* Componentes compartidos del Deadlock Lab.
    Se apoyan en los tokens que ya definen las páginas de Deadlock. */
 
+/* Día 22: reserva la altura de la barra (45,4 px) antes de que DL.renderSubnav la pinte;
+   sin esto el subnav insertado por JS empuja <main> y provoca CLS 0,89 en móvil. */
+#dl-lab-nav { min-height: 45.4px; }
+
 .dl-lab-nav {
   position: sticky;
   top: 4rem;

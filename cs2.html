@@ -27,34 +27,34 @@
 <body class="min-h-screen pb-12">
 
   <header class="border-b border-custom bg-[#080a0e] sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-6">
-        <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 xl:gap-6 min-w-0">
+        <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition shrink-0">
           <div class="w-8 h-8 rounded-lg bg-orange-500/20 border border-orange-500/50 flex items-center justify-center font-black text-orange-400">SQ</div>
-          <span class="font-extrabold text-xl tracking-wider text-white uppercase">SoloQ<span class="text-orange-500">Challenge</span></span>
+          <span class="hidden sm:inline font-extrabold text-xl tracking-wider text-white uppercase">SoloQ<span class="text-orange-500">Challenge</span></span>
         </a>
 
         <nav class="flex gap-1 bg-slate-900/80 p-1 rounded-lg border border-custom overflow-x-auto custom-scrollbar max-w-[62vw] lg:max-w-none" aria-label="Juegos">
-          <a href="lol.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
+          <a href="lol.html" aria-label="League of Legends" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
             <i data-lucide="swords" class="w-4 h-4"></i><span class="hidden xl:inline">League of Legends</span>
           </a>
-          <a href="valorant.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
+          <a href="valorant.html" aria-label="Valorant" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
             <i data-lucide="crosshair" class="w-4 h-4"></i><span class="hidden xl:inline">Valorant</span>
           </a>
-          <a href="cs2.html" aria-current="page" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 bg-orange-500/10 text-orange-400 border border-orange-500/30 whitespace-nowrap shrink-0">
+          <a href="cs2.html" aria-current="page" aria-label="CS2 (demo)" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 bg-orange-500/10 text-orange-400 border border-orange-500/30 whitespace-nowrap shrink-0">
             <i data-lucide="target" class="w-4 h-4"></i><span class="hidden xl:inline">CS2</span>
             <span class="text-[9px] font-black px-1 py-0.5 rounded bg-orange-500/15 text-orange-400 border border-orange-500/30 tracking-wider">DEMO</span>
           </a>
-          <a href="deadlock.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
+          <a href="deadlock.html" aria-label="Deadlock (demo)" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
             <i data-lucide="flame" class="w-4 h-4"></i><span class="hidden xl:inline">Deadlock</span>
             <span class="text-[9px] font-black px-1 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 tracking-wider">DEMO</span>
           </a>
         </nav>
       </div>
 
-      <div class="flex items-center gap-3 text-xs text-slate-400">
+      <div class="flex items-center gap-3 text-xs text-slate-400 shrink-0">
         <span class="flex items-center gap-1.5 bg-red-500/10 text-red-400 px-3 py-1 rounded-full border border-red-500/20 font-bold">
-          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> EN DIRECTO
+          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> <span class="hidden sm:inline">EN DIRECTO</span>
         </span>
       </div>
     </div>

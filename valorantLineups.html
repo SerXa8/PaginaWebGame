@@ -33,34 +33,34 @@
 
   <!-- Navegación Superior Principal -->
   <header class="border-b border-custom bg-[#080a0e] sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-6">
-        <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 xl:gap-6 min-w-0">
+        <a href="index.html" class="flex items-center gap-2 hover:opacity-80 transition shrink-0">
           <div class="w-8 h-8 rounded-lg bg-red-500/20 border border-red-500/50 flex items-center justify-center font-black text-red-400">SQ</div>
-          <span class="font-extrabold text-xl tracking-wider text-white uppercase">SoloQ<span class="text-red-500">Challenge</span></span>
+          <span class="hidden sm:inline font-extrabold text-xl tracking-wider text-white uppercase">SoloQ<span class="text-red-500">Challenge</span></span>
         </a>
 
         <nav class="flex gap-1 bg-slate-900/80 p-1 rounded-lg border border-custom overflow-x-auto custom-scrollbar max-w-[62vw] lg:max-w-none" aria-label="Juegos">
-          <a href="lol.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
+          <a href="lol.html" aria-label="League of Legends" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
             <i data-lucide="swords" class="w-4 h-4"></i><span class="hidden xl:inline">League of Legends</span>
           </a>
-          <a href="valorant.html" aria-current="page" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 bg-red-500/10 text-red-400 border border-red-500/30 whitespace-nowrap shrink-0">
+          <a href="valorant.html" aria-current="page" aria-label="Valorant" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 bg-red-500/10 text-red-400 border border-red-500/30 whitespace-nowrap shrink-0">
             <i data-lucide="crosshair" class="w-4 h-4"></i><span class="hidden xl:inline">Valorant</span>
           </a>
-          <a href="cs2.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
+          <a href="cs2.html" aria-label="CS2 (demo)" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
             <i data-lucide="target" class="w-4 h-4"></i><span class="hidden xl:inline">CS2</span>
             <span class="text-[9px] font-black px-1 py-0.5 rounded bg-orange-500/15 text-orange-400 border border-orange-500/30 tracking-wider">DEMO</span>
           </a>
-          <a href="deadlock.html" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
+          <a href="deadlock.html" aria-label="Deadlock (demo)" class="px-3 py-1.5 rounded-md text-sm font-bold transition flex items-center gap-2 text-slate-400 hover:text-white whitespace-nowrap shrink-0">
             <i data-lucide="flame" class="w-4 h-4"></i><span class="hidden xl:inline">Deadlock</span>
             <span class="text-[9px] font-black px-1 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 tracking-wider">DEMO</span>
           </a>
         </nav>
       </div>
 
-      <div class="flex items-center gap-3 text-xs text-slate-400">
-        <a href="valorant.html" class="flex items-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-slate-300 px-3 py-1.5 rounded-lg border border-custom font-bold transition">
-          <i data-lucide="trophy" class="w-3.5 h-3.5 text-red-400"></i> VER RANKING
+      <div class="flex items-center gap-3 text-xs text-slate-400 shrink-0">
+        <a href="valorant.html" aria-label="Ver ranking de Valorant" class="flex items-center gap-1.5 bg-slate-900 hover:bg-slate-800 text-slate-300 px-3 py-1.5 rounded-lg border border-custom font-bold transition">
+          <i data-lucide="trophy" class="w-3.5 h-3.5 text-red-400"></i> <span class="hidden sm:inline">VER RANKING</span>
         </a>
       </div>
     </div>
@@ -208,33 +208,35 @@
     const fallbackSvg = `<svg xmlns='http://www.w3.org/2000/svg' width='800' height='450'><rect width='800' height='450' fill='#0b0d12'/><text x='400' y='225' fill='#64748b' font-family='sans-serif' font-size='24' text-anchor='middle'>Sin vista previa</text></svg>`;
     const fallbackImg = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(fallbackSvg).replace(/'/g, '%27');
 
+    // Iconos oficiales de valorant-api.com (UUID vigentes; antes había UUID caducados
+    // que devolvían 404 y dejaban el icono del agente en blanco).
     const agentIcons = {
-      breach: "https://media.valorant-api.com/agents/5f8d3a7f-467b-97f3-062c-13acf203c006/displayicon.png",
-      fade: "https://media.valorant-api.com/agents/ade6964f-4273-a013-171a-09c446d758d6/displayicon.png",
-      gekko: "https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/displayicon.png",
-      kayo: "https://media.valorant-api.com/agents/601d3b66-4b26-4d77-84a5-4d6d81965a8e/displayicon.png",
-      skye: "https://media.valorant-api.com/agents/6f2a04ca-43e0-be17-7f36-b0908d750b22/displayicon.png",
-      sova: "https://media.valorant-api.com/agents/ded3520f-4264-bf56-8132-b50e2b584e7b/displayicon.png",
-      tejo: "https://media.valorant-api.com/agents/8437f13d-424a-1316-0925-bf89eb0e0237/displayicon.png",
       astra: "https://media.valorant-api.com/agents/41fb69c1-4189-7b37-f117-bcaf1e96f1bf/displayicon.png",
-      brimstone: "https://media.valorant-api.com/agents/9f0e8ba1-4881-bf96-0741-ac0b20159f0e/displayicon.png",
-      clove: "https://media.valorant-api.com/agents/1dbf2ea7-4fea-abe8-8680-88913d4e9e4b/displayicon.png",
-      harbor: "https://media.valorant-api.com/agents/ea611105-4158-09e6-3f0f-9095ae75d4e1/displayicon.png",
-      omen: "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/displayicon.png",
-      viper: "https://media.valorant-api.com/agents/70773516-4080-97b2-a722-10b5ee0e35d0/displayicon.png",
-      iso: "https://media.valorant-api.com/agents/0e38b542-4471-9eef-4c2e-d0a09e023395/displayicon.png",
-      jett: "https://media.valorant-api.com/agents/20a73709-47f3-9a70-85d8-23d2b81024d5/displayicon.png",
-      neon: "https://media.valorant-api.com/agents/bb2a4828-46eb-8a68-f7da-66928b5b4227/displayicon.png",
-      phoenix: "https://media.valorant-api.com/agents/eb93336a-449d-9c1b-0a54-a891f7921d69/displayicon.png",
-      raze: "https://media.valorant-api.com/agents/f949b57d-4884-057b-1904-7b0a8f8ff4f5/displayicon.png",
-      reyna: "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-7d22e9a36380/displayicon.png",
-      yoru: "https://media.valorant-api.com/agents/7f23dc29-479e-3e21-014e-3e866a010839/displayicon.png",
+      breach: "https://media.valorant-api.com/agents/5f8d3a7f-467b-97f3-062c-13acf203c006/displayicon.png",
+      brimstone: "https://media.valorant-api.com/agents/9f0d8ba9-4140-b941-57d3-a7ad57c6b417/displayicon.png",
       chamber: "https://media.valorant-api.com/agents/22697a3d-45bf-8dd7-4fec-84a9e28c69d7/displayicon.png",
-      cypher: "https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cca8e36e778/displayicon.png",
-      deadlock: "https://media.valorant-api.com/agents/cc8b042f-4676-a9a7-3db0-04897e23539f/displayicon.png",
-      killjoy: "https://media.valorant-api.com/agents/1e58d037-43a9-95e0-9c12-f0898750711b/displayicon.png",
-      sage: "https://media.valorant-api.com/agents/56407e14-4b7b-556b-0b90-2741714478d1/displayicon.png",
-      vyse: "https://media.valorant-api.com/agents/601e8631-4796-03f3-9f44-8098c47143e9/displayicon.png"
+      clove: "https://media.valorant-api.com/agents/1dbf2edd-4729-0984-3115-daa5eed44993/displayicon.png",
+      cypher: "https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cada7e3823b/displayicon.png",
+      deadlock: "https://media.valorant-api.com/agents/cc8b64c8-4b25-4ff9-6e7f-37b4da43d235/displayicon.png",
+      fade: "https://media.valorant-api.com/agents/dade69b4-4f5a-8528-247b-219e5a1facd6/displayicon.png",
+      gekko: "https://media.valorant-api.com/agents/e370fa57-4757-3604-3648-499e1f642d3f/displayicon.png",
+      harbor: "https://media.valorant-api.com/agents/95b78ed7-4637-86d9-7e41-71ba8c293152/displayicon.png",
+      iso: "https://media.valorant-api.com/agents/0e38b510-41a8-5780-5e8f-568b2a4f2d6c/displayicon.png",
+      jett: "https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/displayicon.png",
+      kayo: "https://media.valorant-api.com/agents/601dbbe7-43ce-be57-2a40-4abd24953621/displayicon.png",
+      killjoy: "https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/displayicon.png",
+      neon: "https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/displayicon.png",
+      omen: "https://media.valorant-api.com/agents/8e253930-4c05-31dd-1b6c-968525494517/displayicon.png",
+      phoenix: "https://media.valorant-api.com/agents/eb93336a-449b-9c1b-0a54-a891f7921d69/displayicon.png",
+      raze: "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/displayicon.png",
+      reyna: "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-ad90e9e46bcc/displayicon.png",
+      sage: "https://media.valorant-api.com/agents/569fdd95-4d10-43ab-ca70-79becc718b46/displayicon.png",
+      skye: "https://media.valorant-api.com/agents/6f2a04ca-43e0-be17-7f36-b3908627744d/displayicon.png",
+      sova: "https://media.valorant-api.com/agents/320b2a48-4d9b-a075-30f1-1f93a9b638fa/displayicon.png",
+      tejo: "https://media.valorant-api.com/agents/b444168c-4e35-8076-db47-ef9bf368f384/displayicon.png",
+      viper: "https://media.valorant-api.com/agents/707eab51-4836-f488-046a-cda6bf494859/displayicon.png",
+      vyse: "https://media.valorant-api.com/agents/efba5359-4016-a1e5-7626-b1ae76895940/displayicon.png",
+      yoru: "https://media.valorant-api.com/agents/7f94d92c-4234-0a36-9646-3a87eb8b5c89/displayicon.png"
     };
 
     let filters = {
@@ -245,36 +247,49 @@
       search: ''
     };
 
-    const availableAgents = ['astra','breach','brimstone','chamber','clove','cypher','deadlock','fade','gekko','harbor','iso','jett','kayo','killjoy','neon','omen','phoenix','raze','reyna','sage','skye','sova','tejo','viper','vyse','yoru'];
-    const availableMaps = ['ascent', 'bind', 'haven', 'lotus', 'sunset', 'icebox', 'breeze', 'abyss'];
+    // Índice generado por updateLineupsIndex.js (node updateLineupsIndex.js).
+    // Antes se pedían 8 mapas x 26 agentes = 208 JSON (207 no existían y daban 404).
+    const LINEUPS_INDEX = 'Valorant/ValorantLineups/index.json';
+
+    function parseLineupPath(path) {
+      const match = String(path).match(/Mapas\/([^/]+)\/([^/]+)\.json(?:\?.*)?$/i);
+      if (!match) return { map: '', agent: '' };
+      const map = match[1].toLowerCase();
+      const file = match[2].toLowerCase();
+      const agent = file.indexOf(map) === 0 ? file.slice(map.length) : '';
+      return { map: map, agent: agent };
+    }
 
     async function fetchAllJSONs() {
-      const fetchPromises = [];
-
-      for (const map of availableMaps) {
-        for (const agent of availableAgents) {
-          const mapCap = map.charAt(0).toUpperCase() + map.slice(1);
-          const agentCap = agent.charAt(0).toUpperCase() + agent.slice(1);
-          const path = `Valorant/ValorantLineups/Mapas/${mapCap}/${map}${agentCap}.json`;
-
-          const promise = fetch(path)
-            .then(res => res.ok ? res.json() : [])
-            .then(data => {
-              if(!Array.isArray(data)) return [];
-              return data.map((item, idx) => ({
-                ...item,
-                id: item.id || `${map}-${agent}-${idx}`,
-                mapa: item.mapa || item.map || map,
-                agente: item.agente || item.agent || agent
-              }));
-            })
-            .catch(() => []);
-
-          fetchPromises.push(promise);
+      let files = [];
+      try {
+        const indexRes = await fetch(LINEUPS_INDEX);
+        if (indexRes.ok) {
+          const index = await indexRes.json();
+          if (index && Array.isArray(index.files)) files = index.files;
         }
+      } catch (e) {
+        files = [];
       }
 
-      const results = await Promise.all(fetchPromises);
+      const results = await Promise.all(files.map(async (file) => {
+        try {
+          const res = await fetch(file);
+          if (!res.ok) return [];
+          const data = await res.json();
+          if (!Array.isArray(data)) return [];
+          const fallback = parseLineupPath(file);
+          return data.map((item, idx) => ({
+            ...item,
+            id: item.id || `${fallback.map}-${fallback.agent}-${idx}`,
+            mapa: item.mapa || item.map || fallback.map,
+            agente: item.agente || item.agent || fallback.agent
+          }));
+        } catch (e) {
+          return [];
+        }
+      }));
+
       rawLineups = results.flat();
       renderLineups();
     }

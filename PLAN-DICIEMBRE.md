@@ -79,7 +79,7 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 | Día | Fecha | Entregable | Min | ✓ |
 |---|---|---|---|---|
 | 22 | mar 22 | Recorrido en incógnito + 0 P0 abiertos | 55 | ☑ |
-| 23 | mié 23 | Rollback probado + monitor + README con la URL | 50 | ☐ |
+| 23 | mié 23 | Rollback probado + monitor + README con la URL | 50 | ☑ |
 | 24 | jue 24 | **Prueba de humo: 12 puntos y decisión go/no-go** | 55 | ☐ |
 | 25 | vie 25 | *Colchón* | — | ☐ |
 | 26 | sáb 26 | **Anuncio** en X/Discord + enviar a participantes | 50 | ☐ |

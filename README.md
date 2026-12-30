@@ -16,7 +16,7 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 
 ### Publicar (deploy)
 
-GitHub Pages sirve la raíz de la rama `main` tal cual, sin build ni framework. Para publicar hace falta tener `git` y permiso de escritura en el repo (para publicar en tu propia cuenta, haz fork y ver el punto 5 de `docs/despliegue.md`):
+GitHub Pages sirve la raíz de la rama `main` tal cual, sin build ni framework. Para publicar hace falta tener `git` y permiso de escritura en el repo (para publicar en tu propia cuenta, haz fork y ver `docs/despliegue.md` §2.5):
 
 ```bash
 git checkout main
@@ -71,6 +71,8 @@ git push origin main
 ```
 
 Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin main && git push origin main`. El redeploy tarda ~1 minuto; comprueba con `node monitor.js` y abre la URL. En `docs/despliegue.md` están también el revert de varios commits, el de un merge, la vuelta al estado exacto de `v1.0` (`git revert --no-edit v1.0..HEAD`) y la verificación posterior.
+
+**Probado en producción el 30/12/2026:** se rompió el H1 de la home a propósito (commit `1b0cd18`), el monitor lo detectó y abrió el issue `#4`, y `git revert --no-edit 1b0cd18` + push (`8b3588b`) devolvió la home a verde en **112 s** (1 min 52 s), con el árbol idéntico al tag `v1.0`; la siguiente comprobación en verde cerró el issue sola.
 
 ---
 

@@ -240,7 +240,7 @@ Esto revierte **todos** los commits posteriores a `v1.0`, incluidos los automát
   Para probar la alerta completa sin romper producción: Actions → **Monitor de disponibilidad** → *Run workflow* → en `url` escribe una URL rota (o la de un archivo que no exista). El run falla, se abre el issue y llega la notificación; después lanza otra vez el workflow con `url` vacío y el issue se cierra solo.
 
 - **Ver los runs:** <https://github.com/SerXa8/PaginaWebGame/actions/workflows/monitor.yml>. Cada uno incluye un resumen en la pestaña *Summary* con la tabla de comprobaciones.
-- **Límite conocido:** los `schedule` de GitHub Actions no son un cron exacto; GitHub avisa de que pueden retrasarse bajo carga. El workflow está programado cada 5 min y el disparo manual es inmediato, pero si se necesitara una garantía estricta de 5 min con alerta por email habría que añadir un monitor externo (UptimeRobot, Healthchecks.io) con una cuenta propia. No hay credenciales de esos servicios en el repositorio.
+- **Límite conocido (observado el 30/12/2026):** los `schedule` de GitHub Actions no son un cron exacto y en este repositorio se retrasan mucho: los workflows de datos programados cada 15/30 min corren cada varias horas, y el monitor no tuvo ninguna ejecución `schedule` en sus primeros 12+ min desde el alta (las pruebas se lanzaron con `workflow_dispatch`). El cron está configurado cada 5 min y el disparo manual es inmediato, pero si se necesita una garantía estricta de 5 min con alerta por email habría que añadir un monitor externo (UptimeRobot, Healthchecks.io) con una cuenta propia. No hay credenciales de esos servicios en el repositorio.
 
 ---
 
@@ -262,3 +262,35 @@ git pull --ff-only origin main
 git tag -a v1.1 -m "v1.1 · descripción del hito"
 git push origin v1.1
 ```
+
+---
+
+## 6. Prueba de rollback del Día 23 (30/12/2026)
+
+Prueba real sobre producción, con cronómetro, ejecutada por `C:\AI-GameStudio\qa\dia23\scripts\prueba-rollback.js` y registrada en `C:\AI-GameStudio\qa\dia23\rollback-test.json`.
+
+**Punto de partida:** tag anotado `v1.0` en `804a2a2` (Pages en verde, `node monitor.js` 8/8 VERDE).
+
+**Qué se rompió:** el H1 de `index.html` se sustituyó por `ROTO A PROPÓSITO · rollback Día 23` (commit `1b0cd18`, empujado a `main`). La página seguía respondiendo HTTP 200 y con el título correcto; solo el H1 estaba roto. El monitor lo detectó porque valida el H1, no solo el código HTTP.
+
+**Secuencia real (horas UTC):**
+
+| Hito | Hora UTC | Tiempo desde el inicio |
+|---|---|---|
+| Inicio del cronómetro: commit roto creado en local | 15:54:38.583 | 0,0 s |
+| Commit roto empujado a `origin/main` | 15:54:41.944 | 3,4 s |
+| Home roja visible en vivo (HTTP 200, H1 «ROTO A PROPÓSITO…») | 15:55:24.665 | 46,1 s |
+| Monitor lanzado con `workflow_dispatch`: run `52785780956` en ROJO | 15:55:45 | — |
+| Issue de alerta `#4` confirmado (etiqueta `monitor`, asignado a `@SerXa8`) | 15:55:47.571 | 69,0 s |
+| Commit de revert creado: `git revert --no-edit 1b0cd18` → `8b3588b` | 15:55:47.708 | 69,1 s |
+| Revert empujado a `origin/main` | 15:55:50.363 | 71,8 s |
+| Home verde de nuevo en vivo (H1 «Selecciona un Juego») y `node monitor.js` 8/8 | 15:56:30.580 | **112,0 s (1 min 52 s)** |
+| Run verde `52785973817` tras el rollback e issue `#4` cerrado solo (confirmado) | 15:56:50.181 | 131,6 s |
+
+- **Tiempo total rotura → verde (cronómetro): 112,0 s** (muy por debajo de los 15 minutos).
+- **Rollback desde la alerta confirmada hasta verde + monitor OK: 43,0 s** (el redeploy de Pages del revert tardó ~40 s).
+- `git diff --stat v1.0` tras el revert: **vacío** (el árbol queda idéntico al tag `v1.0`).
+- Antes de esta prueba se ensayó la alerta con una URL rota lanzada a mano (run `52784502398` en rojo → issue `#2`; run `52784614571` en verde → issue cerrado). Hay una ejecución previa de ensayo del rollback (commits `3a7fc4a` → `6b599b3`) con el mismo resultado; los tiempos oficiales son los de la ejecución final.
+- **Nota sobre el disparo del monitor:** durante la prueba el monitor se lanzó con `workflow_dispatch` para no hacer depender el cronómetro de los retrasos de los `schedule` de GitHub (ver el límite conocido en el punto 4). La alerta por sí misma (run fallido + issue asignado + notificación de GitHub) es la misma que genera el cron.
+
+Evidencia completa: `C:\AI-GameStudio\qa\dia23\rollback-test.json`, `monitor-local-verde.txt`, `monitor-local-rojo.txt`, `monitor-local-tras-rollback.txt`, `runs-monitor.json`, `issue-alerta.json`, `notificaciones-alerta.json`, `notificaciones-despues-recuperacion.json` y los scripts en `C:\AI-GameStudio\qa\dia23\scripts\`.

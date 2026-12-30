@@ -277,7 +277,7 @@
 
   </main>
 
-  <footer class="border-t border-custom py-6 text-center text-xs text-slate-400 mt-10">
+  <footer id="site-footer" class="hidden border-t border-custom py-6 text-center text-xs text-slate-400 mt-10">
     <p>SoloQ Challenge · Deadlock &copy; 2026 — Proyecto de entretenimiento no oficial. Deadlock es una marca de Valve.</p>
     <p class="mt-1 text-[10px] text-slate-400">Datos de héroes, objetos y estadísticas: deadlock-api.com. Última actualización: <span id="footer-updated">—</span>.</p>
     <!-- legal-links: inicio -->
@@ -1053,6 +1053,8 @@
       renderItems();
       renderGuides();
       if (window.lucide) lucide.createIcons();
+      // Día 22: el pie se muestra cuando el contenido ya está pintado (si no, salta al llenarse las rejillas: CLS 0,16).
+      document.getElementById('site-footer').classList.remove('hidden');
     });
   </script>
 

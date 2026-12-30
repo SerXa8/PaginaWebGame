@@ -132,7 +132,8 @@
       </a>
     </div>
 
-    <div id="meta-content" class="space-y-6">
+    <!-- Día 22: oculto hasta que el JS pinte todo (si no, el HTML vacío se pinta antes y salta al llenarse: CLS 0,21). -->
+    <div id="meta-content" class="space-y-6 hidden">
 
       <!-- Héroe de la semana + KPIs -->
       <section class="grid grid-cols-1 lg:grid-cols-12 gap-4" aria-label="Resumen del meta">
@@ -245,7 +246,7 @@
 
   </main>
 
-  <footer class="border-t border-custom py-6 text-center text-xs text-slate-400 mt-10">
+  <footer id="site-footer" class="hidden border-t border-custom py-6 text-center text-xs text-slate-400 mt-10">
     <p>SoloQ Challenge · Deadlock &copy; 2026 — Proyecto de entretenimiento no oficial. Deadlock es una marca de Valve.</p>
     <p class="mt-1 text-[10px] text-slate-400">Estadísticas generadas desde deadlock-api.com. No se atribuyen datos pro ni MMR reales.</p>
     <!-- legal-links: inicio -->
@@ -285,6 +286,7 @@
       if (!meta || !Array.isArray(meta.heroes)) {
         document.getElementById('meta-empty').classList.remove('hidden');
         document.getElementById('meta-content').classList.add('hidden');
+        document.getElementById('site-footer').classList.remove('hidden');
         if (window.DL) DL.renderSubnav('meta');
         if (window.lucide) lucide.createIcons();
         return;
@@ -626,6 +628,8 @@
         updateSortHeaders();
         bindEvents();
         if (window.lucide) lucide.createIcons();
+        document.getElementById('meta-content').classList.remove('hidden');
+        document.getElementById('site-footer').classList.remove('hidden');
       });
     })();
   </script>

@@ -11,7 +11,7 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 - **Web:** <https://serxa8.github.io/PaginaWebGame/>
 - **Repositorio:** <https://github.com/SerXa8/PaginaWebGame>
 - **Versión estable:** tag [`v1.0`](https://github.com/SerXa8/PaginaWebGame/releases/tag/v1.0)
-- **Monitor:** `.github/workflows/monitor.yml` comprueba la home cada 5 min; si falla, el workflow termina en rojo (GitHub notifica el fallo por email según los ajustes de notificaciones) y se abre un issue con etiqueta `monitor`.
+- **Monitor:** `.github/workflows/monitor.yml` está programado cada 5 min (`cron '*/5 * * * *'`; GitHub puede retrasar las ejecuciones `schedule`, ver límite en la guía) y también se lanza a mano (`workflow_dispatch`). Si falla, el workflow termina en rojo (GitHub notifica el fallo por email según los ajustes de notificaciones) y se abre un issue con etiqueta `monitor`.
 - **Guía completa:** [`docs/despliegue.md`](docs/despliegue.md) (deploy, rollback, monitor, qué hacer si el push es rechazado).
 
 ### Publicar (deploy)

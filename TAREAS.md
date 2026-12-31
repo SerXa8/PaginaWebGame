@@ -415,6 +415,8 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 
 **Notas:**
 
+- 2026-12-31 · Día 27 (dom 27) hecho por el **mínimo** (plantilla publicada) + registro sembrado con feedback interno/heredado; **sin feedback externo todavía** porque el Día 26 sigue pendiente de publicar (☐). Plantilla de issue publicada en `.github/ISSUE_TEMPLATE/feedback.yml` (+ `config.yml`): dispositivo, navegador, página, pasos, esperado, obtenido, frecuencia, captura (opcional), impacto y comprobaciones (13 bloques; 9 obligatorios); YAML validado con PyYAML (`qa/dia27/scripts/validar-plantilla.py`) y archivo comprobado en `main` por raw y API de GitHub. Registro en `docs/feedback-dia27.md`: **0 P0 · 1 P1 abierto** (FB-01 `[PON AQUÍ TU CORREO]` en `aviso-legal.html` y `privacidad.html`, bloqueado por el correo real del titular) · **7 P2** (FB-02 OP.GG de `mamielizabeth#fdm` 404; FB-03 «1 jugadores» al filtrar 1 jugador en `lol`, mismo código en `valorant`/`deadlock`/`cs2`; FB-04 README y design-system dicen 156 objetos y hay 225; FB-05 Tailwind CDN en 10 páginas noindex/legales/404; FB-06 `robots.txt` 404; FB-07 Twitch con directo offline en `live.json`; FB-08 avisos de OpenGraph.xyz). Reproducción en vivo con Chrome 143 headless (`C:\\AI-GameStudio\\qa\\dia27`, `verificar-dia27.js`): FB-01–FB-06 reproducidos con pasos, capturas `fb01`–`fb03` y evidencia JSON; FB-07 y FB-08 con evidencia de los Días 24 y 26. **Al llegar feedback externo (tras publicar el Día 26):** añadir como FB-09+, pedir pasos si faltan y dejarlo sin clasificar hasta tenerlos. Plan ☑ por el mínimo; el P1 sigue abierto para el Día 28.
+
 ---
 
 ## Día 28 · lun 28 — Arreglar P0 y P1

@@ -83,7 +83,7 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 | 24 | jue 24 | **Prueba de humo: 12 puntos y decisión go/no-go** | 55 | ☑ |
 | 25 | vie 25 | *Colchón* | — | ☐ |
 | 26 | sáb 26 | **Anuncio** en X/Discord + enviar a participantes | 50 | ☐ |
-| 27 | dom 27 | Feedback recogido y clasificado P0/P1/P2 | 45 | ☐ |
+| 27 | dom 27 | Feedback recogido y clasificado P0/P1/P2 | 45 | ☑ |
 | 28 | lun 28 | P0 y P1 del feedback arreglados | 60 | ☐ |
 | 29 | mar 29 | P1 restantes + revisión de analítica y Search Console | 50 | ☐ |
 | 30 | mié 30 | *Colchón* | — | ☐ |

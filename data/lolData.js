@@ -258,7 +258,7 @@ const gameData = {
         }
       ],
       "rank": 1,
-      "timestamp": 1798633978070
+      "timestamp": 1798660918980
     },
     {
       "puuid": "mkjHAzFTqyG4gTig_ZezdKF_7Fsb2Nydc8jPbnBAat6a8PAsCuj32RWX5p-GTEhy6f8_GfsTkmuFJg",
@@ -518,7 +518,7 @@ const gameData = {
         }
       ],
       "rank": 2,
-      "timestamp": 1798633978070
+      "timestamp": 1798660918980
     },
     {
       "puuid": "cPwPZP2PsxQBVqD-xjGpxT3MhcjZlg5orc76dG1XnX6VVenfCMTfYD4mO58emlhfSaP7R0hUjeCaLA",
@@ -778,7 +778,7 @@ const gameData = {
         }
       ],
       "rank": 3,
-      "timestamp": 1798633978070
+      "timestamp": 1798660918980
     },
     {
       "puuid": "QQvt4VG3fPkdt3d-wAWepGRyopVDG2FyqpLKQFuWwpVCOt0lSgYi1r3UK6xO_AX69f2thGOEFtvj6g",
@@ -1038,8 +1038,8 @@ const gameData = {
         }
       ],
       "rank": 4,
-      "timestamp": 1798633978070
+      "timestamp": 1798660918980
     }
   ],
-  "lastUpdated": "2026-12-30T20:01:58.980Z"
+  "lastUpdated": "2026-12-31T01:12:58.923Z"
 };

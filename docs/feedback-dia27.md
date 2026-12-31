@@ -1,6 +1,6 @@
-# Feedback · Día 27 (domingo 27) — SoloQ Challenge
+# Feedback · registro (Días 27–28) — SoloQ Challenge
 
-**Estado:** plantilla de reporte publicada y verificada. Registro **sembrado** con los hallazgos internos y heredados de los Días 22–26, ya clasificados en P0/P1/P2.
+**Estado (31/12/2026, tras el Día 28):** plantilla de reporte publicada y verificada. Registro **sembrado** con los hallazgos internos y heredados de los Días 22–26, clasificados en P0/P1/P2. En el Día 28 se cerraron FB-02, FB-03 y FB-04; FB-01 sigue abierto porque el titular decidió dejarlo pendiente.
 
 > **No hay feedback externo todavía.** El anuncio del Día 26 sigue pendiente de publicación (ver `docs/lanzamiento-dia26.md`), así que nadie ha recibido aún el enlace por los canales oficiales. Cuando lleguen reportes de personas, se añaden a este registro con la misma plantilla y se numeran a partir de `FB-09`.
 
@@ -38,21 +38,21 @@ Si hay duda entre dos niveles, se clasifica como **P1**. La clasificación final
 
 | ID | Severidad | Estado | Página | Resumen | Destino |
 |---|---|---|---|---|---|
-| [FB-01](#fb-01--p1--placeholder-del-correo-en-las-legales) | **P1** | Abierto | `aviso-legal.html`, `privacidad.html` | `[PON AQUÍ TU CORREO]` en el contacto legal | Día 28, en cuanto el titular pase el correo real |
-| [FB-02](#fb-02--p2--enlace-opgg-de-mamielizabethfdm-da-404) | P2 | Abierto | `lol.html` | El botón OP.GG de `mamielizabeth#fdm` da 404 | Día 28 si sobra; si no, después |
-| [FB-03](#fb-03--p2--1-jugadores-en-el-contador) | P2 | Abierto | `lol.html` (mismo código en `valorant`, `deadlock`, `cs2`) | El contador dice «1 jugadores» al filtrar un solo jugador | Día 28 si sobra; si no, después |
-| [FB-04](#fb-04--p2--156-objetos-en-la-documentación-frente-a-225-reales) | P2 | Abierto | `README.md`, `docs/design-system.md` | La documentación dice 156 objetos; los datos tienen 225 | Día 31 (README); `design-system.md` después |
+| [FB-01](#fb-01--p1--placeholder-del-correo-en-las-legales) | **P1** | Abierto (titular decide dejarlo pendiente) | `aviso-legal.html`, `privacidad.html` | `[PON AQUÍ TU CORREO]` en el contacto legal | Cuando el titular pase un correo real |
+| [FB-02](#fb-02--p2--enlace-opgg-de-mamielizabethfdm-da-404) | P2 | **Cerrado (Día 28)** | `lol.html` | El botón OP.GG de `mamielizabeth#fdm` daba 404; ahora muestra «Sin OP.GG» | Hecho el 31/12/2026 |
+| [FB-03](#fb-03--p2--1-jugadores-en-el-contador) | P2 | **Cerrado (Día 28)** | `lol.html` (mismo código en `valorant`, `deadlock`, `cs2`) | El contador decía «1 jugadores»; ahora dice «1 jugador» | Hecho el 31/12/2026 |
+| [FB-04](#fb-04--p2--156-objetos-en-la-documentación-frente-a-225-reales) | P2 | **Cerrado (Día 28)** | `README.md`, `docs/design-system.md` | La documentación decía 156 objetos; ahora dice 225 | Hecho el 31/12/2026 |
 | [FB-05](#fb-05--p2--tailwind-cdn-en-10-páginas-noindexlegales404) | P2 | Aceptado en v1 | 6 `noindex`, 3 legales y `404.html` | Tailwind CDN en 10 páginas fuera de las 5 publicables | Sin acción en diciembre (asunción v1) |
 | [FB-06](#fb-06--p2--robots-404) | P2 | Aceptado / no es bug | `robots.txt` | `robots.txt` da 404 | Sin acción: decisión documentada en `BACKLOG.md` |
 | [FB-07](#fb-07--p2--twitch-con-un-directo-offline-en-livejson) | P2 | Abierto (operativo) | `lol.html`, `valorant.html` | Si `live.json` deja un directo offline, el iframe de Twitch da error de consola | Mitigación manual (`workflow_dispatch`); resiliencia en enero |
 | [FB-08](#fb-08--p2--avisos-de-opengraphxyz-en-la-preview) | P2 | Aceptado en v1 | 5 páginas publicables | Descripción > 125 caracteres e imagen OG sin texto CTA en la preview | Sin acción en diciembre; OG por juego en enero |
 
-**Recuento:** 0 P0 · **1 P1 abierto** (FB-01, bloqueado por el correo real) · **7 P2** (4 abiertos, 3 aceptados o sin acción en diciembre).
+**Recuento (tras el Día 28):** 0 P0 · **1 P1 abierto** (FB-01; el titular decidió dejarlo pendiente) · **7 P2: 3 cerrados** (FB-02, FB-03, FB-04) **· 1 abierto operativo** (FB-07) **· 3 aceptados o sin acción en diciembre** (FB-05, FB-06, FB-08).
 
 - **Ventana de 24 h (P0):** nada abierto.
-- **Día 28 (P0 y P1):** FB-01 es el único P1; se cierra en cuanto exista el correo real del titular (no se inventa). Los P2 abiertos (FB-02, FB-03) solo se tocan si sobra tiempo después de los P0/P1.
-- **Día 29:** si el feedback externo aporta P1 nuevos, se revisan aquí. La captura de Search Console sigue pendiente de proceso (no es un reporte de feedback).
-- **Día 31:** FB-04 (README) y priorización del resto en `BACKLOG.md`.
+- **Día 28 (P0 y P1):** FB-01 es el único P1. El 31/12/2026 se preguntó al titular por el correo de contacto y eligió **dejarlo pendiente**; no se publica ningún correo sin su confirmación. No se cierra. Los P2 abiertos (FB-02, FB-03) y la documentación (FB-04) se arreglaron el mismo día y se probaron en escritorio y móvil (ver `docs/feedback-dia28.md` y `C:\AI-GameStudio\qa\dia28`).
+- **Día 29:** si el feedback externo aporta P1 nuevos, se revisan aquí; FB-01 sigue pendiente del correo. La captura de Search Console sigue pendiente de proceso (no es un reporte de feedback).
+- **Día 31:** README actualizado (el conteo de objetos ya se corrigió el Día 28) y priorización del resto en `BACKLOG.md`.
 
 ## Reportes
 
@@ -71,7 +71,7 @@ Cada reporte tiene dispositivo/navegador de la reproducción, página, pasos rep
 - **Obtenido:** `[PON AQUÍ TU CORREO]` en las dos páginas (un texto visible en cada una; el `<!-- TODO ... -->` del HTML no se ve). En vivo: 2 apariciones visibles en total.
 - **Captura / evidencia:** `qa\dia27\capturas\fb01-aviso-legal.png`, `fb01-privacidad.png`; `evidencia-dia27.json`.
 - **Clasificación:** P1 (legal incompleta y de confianza; no impide usar la web). El Día 22 ya la marcó P1.
-- **Estado / destino:** abierto. Bloqueado por el correo real del titular (no se inventa). Se sustituye en las dos páginas en cuanto lo pase.
+- **Estado / destino:** abierto. **Decisión del titular (31/12/2026, Día 28):** dejarlo pendiente; no se publica el correo de git ni ningún otro sin confirmación. Se sustituye en las dos páginas en cuanto el titular pase un correo real (no se inventa).
 
 ### FB-02 · P2 · Enlace OP.GG de `mamielizabeth#fdm` da 404
 
@@ -86,7 +86,7 @@ Cada reporte tiene dispositivo/navegador de la reproducción, página, pasos rep
 - **Obtenido:** HTTP 404 en `https://www.op.gg/summoners/euw/mamielizabeth-fdm` (redirige a `https://op.gg/lol/summoners/euw/mamielizabeth-fdm`, también 404). Los otros 3 enlaces OP.GG de la tabla dan 200.
 - **Captura / evidencia:** `qa\dia27\capturas\fb02-opgg-mamielizabeth.png`; `evidencia-dia27.json` (estados de los 4 enlaces).
 - **Clasificación:** P2 (un enlace externo roto de 4; la tabla y el resto de la ficha funcionan). Ya estaba clasificado P2 en el Día 22.
-- **Estado / destino:** abierto, sin tocar en el Día 27 (no es bloqueante). Si sobra tiempo el Día 28, se corrige la URL o se desactiva el botón para ese jugador; si no, al backlog.
+- **Estado / destino:** **cerrado el 31/12/2026 (Día 28).** `lol.html` mantiene una lista `OPGG_SIN_FICHA` con `mamielizabeth#fdm`: su fila muestra «Sin OP.GG» (sin enlace roto) y los otros 3 botones siguen siendo enlaces vivos (3/3 HTTP 200). Probado en escritorio (Chrome 143, 1440×900) y móvil (390×844), sin errores de consola ni desborde. Evidencia: `qa\dia28\evidencia-dia28.json` (`fb02OpggSinFicha: true`), capturas `fb02-lol-escritorio-tabla.png`, `fb02-lol-movil-tabla.png` y `fb02-lol-movil-opgg.png`. Si OP.GG llega a publicar la ficha, quitar la entrada de la lista.
 
 ### FB-03 · P2 · «1 jugadores» en el contador
 
@@ -101,7 +101,7 @@ Cada reporte tiene dispositivo/navegador de la reproducción, página, pasos rep
 - **Obtenido:** «1 jugadores» (se ve en el contador; el resto de la tabla y el filtro funcionan).
 - **Captura / evidencia:** `qa\dia27\capturas\fb03-contador-1-jugadores.png`; `evidencia-dia27.json`.
 - **Clasificación:** P2 (detalle de texto; no impide buscar ni usar la tabla).
-- **Estado / destino:** abierto, sin tocar en el Día 27. Si sobra tiempo el Día 28, se corrige el plural en las 4 páginas; si no, al backlog.
+- **Estado / destino:** **cerrado el 31/12/2026 (Día 28).** El contador usa singular/plural en `lol.html`, `valorant.html`, `deadlock.html` y `cs2.html`: `${filtered.length} ${filtered.length === 1 ? 'jugador' : 'jugadores'}`. Probado en escritorio y móvil: en `lol` «4 jugadores» → «1 jugador» al buscar `mamielizabeth`; en `valorant` 6 → 1 («SerXa08»); en `deadlock` 6 → 1 («Nyx»); en `cs2` 3 → 1 («Nitro»); 0 errores de consola. Evidencia: `qa\dia28\evidencia-dia28.json` (`fb03ContadorSingular: true`), capturas `fb03-*`.
 
 ### FB-04 · P2 · «156 objetos» en la documentación frente a 225 reales
 
@@ -116,7 +116,7 @@ Cada reporte tiene dispositivo/navegador de la reproducción, página, pasos rep
 - **Obtenido:** 156 en 2 líneas del README y 2 del design-system. El dato de 156 era el del snapshot de diciembre del Día 12; los datos crecieron a 225.
 - **Captura / evidencia:** `qa\dia27\evidencia-dia27.json` (bloque `FB-04`).
 - **Clasificación:** P2 (documentación interna; no afecta a la web publicada). No se usa «156» en ningún mensaje del Día 26.
-- **Estado / destino:** abierto. El README se actualiza el Día 31 (cierre); `docs/design-system.md` se corrige después, sin prisa.
+- **Estado / destino:** **cerrado el 31/12/2026 (Día 28).** `README.md` (2 líneas) y `docs/design-system.md` (2 líneas) actualizados de 156 a 225 objetos. Comprobado en local y en `main` (raw de GitHub): 2 menciones de 225 en cada uno y 0 de «156 objetos»/«(156)»; `itemCount` y array siguen en 225. Evidencia: `qa\dia28\evidencia-dia28.json` (`fb04Docs225: true`). El Día 31 sigue con el resto de la actualización del README.
 
 ### FB-05 · P2 · Tailwind CDN en 10 páginas (noindex/legales/404)
 

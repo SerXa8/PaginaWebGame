@@ -314,7 +314,7 @@ Cuatro pestañas en una sola página:
 |---|---|
 | Héroes | Grid de 44 héroes con tier, rol, winrate, pickrate y complejidad. Filtros por texto, rol, complejidad y tier. |
 | Tierlist | Filas S/A/B/C/D con la descripción editorial y filtro por rol. |
-| Objetos | Grid de 156 objetos tiers 1–4 con filtros por texto, categoría (Arma/Vitalidad/Espíritu) y tier. |
+| Objetos | Grid de 225 objetos tiers 1–4 con filtros por texto, categoría (Arma/Vitalidad/Espíritu) y tier. |
 | Guías | 6 guías generales en cards con modal de lectura. |
 
 - **Modal de héroe:** fondo, retrato, tier, rol, resumen, estadísticas base, habilidades con cooldown y mejoras T1–T3, build por fases (early/mid/late/situacional), orden de habilidades, ítems populares reales, consejos, counters y sinergias. Incluye botón `COPIAR BUILD` y enlace `ABRIR FICHA COMPLETA` a `deadlockHero.html?hero=<slug>`.
@@ -363,7 +363,7 @@ Diseño compartido con el panel de meta mediante `data/deadlockUI.css` y `data/d
 
 - Script: `node updateDeadlock.js`.
 - Fuente: `https://api.deadlock-api.com` (`/v1/assets/heroes`, `/v1/assets/items`, `/v1/analytics/hero-stats`, `/v1/analytics/hero-ban-stats`, `/v1/analytics/hero-counter-stats`, `/v1/analytics/hero-synergy-stats`, `/v1/analytics/ability-order-stats`) con `?language=english` y `?language=spanish`.
-- Solo se incluyen héroes `player_selectable && !disabled && development_state === 'release'` (44) y objetos `type === 'upgrade' && shopable && item_tier` 1–4 (156). Los tier 5 (coste 9999) se excluyen.
+- Solo se incluyen héroes `player_selectable && !disabled && development_state === 'release'` (44) y objetos `type === 'upgrade' && shopable && item_tier` 1–4 (225). Los tier 5 (coste 9999) se excluyen.
 - La web nunca consulta la API al visitarse: solo lee los snapshots.
 - Salidas: `data/deadlockHeroesData.js`, `data/deadlockItemsData.js`, `data/deadlockMetaData.js` y `data/deadlockHeroDetails/<slug>.js`.
 - **Partidas totales:** suma de apariciones de héroes / 12 (cada partida tiene 12 héroes). En buckets semanales, `matches_per_bucket` es el total de apariciones del bucket.

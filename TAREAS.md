@@ -431,6 +431,8 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 
 **Notas:**
 
+- 2026-12-31 · Día 28 (lun 28) hecho por el **mínimo** (0 P0) y publicado en `main`; el entregable completo no se cumple porque **FB-01 (P1) sigue abierto**: al preguntar por el correo de contacto, el titular eligió **dejarlo pendiente**, así que `aviso-legal.html` y `privacidad.html` mantienen `[PON AQUÍ TU CORREO]` (1 texto visible en cada una) y no se publica el correo de git ni otro sin confirmación. Sí se cerraron los 3 P2 abiertos que esperaban a hoy: **FB-02** (`lol.html`: `OPGG_SIN_FICHA` con `mamielizabeth#fdm`; su fila muestra «Sin OP.GG» sin enlace y los otros 3 botones OP.GG dan 200); **FB-03** (contador singular/plural en `lol.html`, `valorant.html`, `deadlock.html` y `cs2.html`: «1 jugador» al filtrar 1 fila; probado 4→1, 6→1, 6→1 y 3→1); **FB-04** (`README.md` y `docs/design-system.md`: 156 → 225 objetos, 0 restos de 156). Verificación en Chrome 143 headless en escritorio (1440×900) y móvil (390×844, UA Android) con contexto incógnito: 8/8 pruebas funcionales, 0 errores de consola/peticiones fallidas; `audit.js` 15 páginas/181 enlaces/0 rotos; `--seo` 5/5; `monitor.js` VERDE 8/8. Evidencia en `C:\\AI-GameStudio\\qa\\dia28` (`verificar-dia28.js`, `evidencia-dia28.json`, `capturas/`); resumen en `docs/feedback-dia28.md` y registro actualizado en `docs/feedback-dia27.md`. Plan ☑ por el mínimo; quedan para el Día 29 el correo de FB-01, el feedback externo (Día 26 aún sin publicar) y la analítica/Search Console.
+
 ---
 
 ## Día 29 · mar 29 — Cierre técnico

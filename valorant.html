@@ -1008,7 +1008,7 @@
     renderSidebar(gameData.players);
 
     const countElem = document.getElementById('player-count');
-    if (countElem) countElem.textContent = `${filtered.length} jugadores`;
+    if (countElem) countElem.textContent = `${filtered.length} ${filtered.length === 1 ? 'jugador' : 'jugadores'}`;
   }
 
   function setRoleFilter(role) {

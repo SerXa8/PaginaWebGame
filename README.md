@@ -88,7 +88,7 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
   * Indicadores de estado visuales, rachas, Winrate, K/D y sparklines de tendencia.
 * **🔍 Filtros & Buscador:** Búsqueda en tiempo real por nombre/tag y filtrado por roles (Top, Jg, Mid, Adc, Supp / Duelista, Iniciador, etc.).
 * **👤 Modal con Telemetría Avanzada:** Análisis de rendimiento por jugador con métricas avanzadas (CSD@10, ACS, Headshot %, Visión, fortalezas/debilidades y partidas recientes).
-* **🧙 Compendio de Deadlock:** 44 héroes con habilidades, estadísticas, objetos recomendados y builds; tierlist híbrida (editorial + winrate/pickrate reales), base de datos de 156 objetos y guías en español.
+* **🧙 Compendio de Deadlock:** 44 héroes con habilidades, estadísticas, objetos recomendados y builds; tierlist híbrida (editorial + winrate/pickrate reales), base de datos de 225 objetos y guías en español.
 * **📈 Panel de meta de Deadlock:** winrate ajustado, pick rate, ban rate, presencia, evolución semanal, cuadrante presencia/winrate, subidas y bajadas y tabla ordenable con datos reales de deadlock-api.com.
 * **🃏 Fichas de héroe:** página propia por héroe con histórico de hasta 13 semanas, counters y sinergias de mismo carril, órdenes de habilidades, items populares reales y lectura editorial separada de los datos.
 * **🔄 Automatización Backend con GitHub Actions:** Tareas programadas para refrescar `data/live.json` (cada 15 min) y los snapshots de datos de LoL, Valorant y Deadlock.
@@ -154,7 +154,7 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
 
   El script descarga héroes, objetos y estadísticas en inglés y en español, y escribe:
   * `data/deadlockHeroesData.js`: 44 héroes jugables con habilidades, stats base, ítems populares, winrate y pickrate.
-  * `data/deadlockItemsData.js`: 156 objetos de tienda (tiers 1–4) con estadísticas y descripciones en español.
+  * `data/deadlockItemsData.js`: 225 objetos de tienda (tiers 1–4) con estadísticas y descripciones en español.
   * `data/deadlockMetaData.js`: panel de meta con periodos de 7/30/90 días, hasta 13 semanas de histórico, bans, counters, sinergias, confianza y highlights.
   * `data/deadlockHeroDetails/<slug>.js`: una ficha por héroe con todo lo anterior, orden de habilidades y datos de itemización. La página de héroe la carga solo cuando se abre.
 * **Páginas nuevas:** `deadlockMeta.html` es el panel de meta; `deadlockHero.html?hero=<slug>` es la ficha individual. Ambas comparten `data/deadlockUI.css` y `data/deadlockUI.js` (formato, gráficos SVG, subnavegación y ordenación).

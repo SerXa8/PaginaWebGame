@@ -398,6 +398,8 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 
 **Notas:**
 
+- 2026-12-31 · Día 26 (sáb 26) **preparado, pendiente de publicar** (☐ sin marcar). `docs/lanzamiento-dia26.md` con 3 mensajes en versión X y Discord (corto/medio/con dato) + mensaje para participantes, reglas de autopromoción (X: perfil propio y publicación manual, porque sus reglas de automatización prohíben scripting de la web; Discord: leer `#reglas` y usar solo el canal de autopromoción, sin self-bots) y tabla para anotar enlaces y hora. Verificado en vivo (`C:\AI-GameStudio\qa\dia26`, `verificar-dia26.js`, 2026-12-31T12:37Z): OG/Twitter 5/5 OK e imagen 1200×630 (97.805 B); Microlink 5/5; OpenGraph.xyz 5/5 (0 errores, 2 avisos, 11 OK) con capturas de X y Discord; 13/13 cifras contra datos vivos (Shiv 62,8 % / +15,5 pts / 4 semanas; Graves 56,8 % / 2.861.630 partidas; Lady Geist −7,7; 44 héroes; 225 objetos; 6 guías; 4+6 participantes); largos X 146/274/227/250 ≤280 y Discord ≤2000; URLs de los mensajes 200; `monitor.js` VERDE 8/8; `audit.js` 0 rotos (181); `--seo` 5/5. **Falta (manual):** DM propio de prueba, publicar en X y Discord, enviar a participantes, anotar hora/enlaces y marcar ☑. Sigue pendiente el correo real en `aviso-legal.html` y `privacidad.html` (2+2 `[PON AQUÍ TU CORREO]` en vivo), P1 heredado del Día 22.
+
 ---
 
 ## Día 27 · dom 27 — Feedback

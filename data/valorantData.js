@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2027-01-01T16:11:56.854Z",
+  "updatedAt": "2027-01-01T22:23:28.655Z",
   "players": [
     {
       "name": "SerXa08",
@@ -9,30 +9,44 @@ const gameData = {
       "twitch": "s3rxa8",
       "isLive": false,
       "rank": 1,
-      "elo": 68,
+      "elo": 71,
       "tierName": "Diamond",
       "rankTier": "2",
-      "absoluteRR": 1668,
+      "absoluteRR": 1671,
       "win": 1,
-      "loss": 5,
-      "draws": 0,
-      "wr": "17%",
-      "gain": 18,
+      "loss": 4,
+      "draws": 1,
+      "wr": "20%",
+      "gain": 3,
       "lossLp": null,
-      "kd": "1.11",
-      "spark": "M0.0,2.0 L15.0,7.8 L30.0,13.4 L45.0,19.8 L60.0,28.0 L75.0,22.7",
+      "kd": "1.24",
+      "spark": "M0.0,2.0 L15.0,9.2 L30.0,17.4 L45.0,28.0 L60.0,21.2 L75.0,20.1",
       "performanceMetrics": {
-        "kd": 1.11,
-        "headshotPct": "24.9%",
-        "acs": 235,
-        "adr": 155.2,
-        "firstBloods": 9,
+        "kd": 1.24,
+        "headshotPct": "27.2%",
+        "acs": 261,
+        "adr": 170.3,
+        "firstBloods": 10,
         "sampleSize": 6,
         "wins": 1,
-        "losses": 5,
-        "draws": 0
+        "losses": 4,
+        "draws": 1
       },
       "recentMatches": [
+        {
+          "win": false,
+          "draw": true,
+          "agentName": "Chamber",
+          "map": "Sunset",
+          "kills": 34,
+          "deaths": 19,
+          "assists": 2,
+          "acs": 356,
+          "hsPct": "28.7%",
+          "adr": 226.6,
+          "firstBloods": 2,
+          "gameDurationMinutes": 46
+        },
         {
           "win": true,
           "draw": false,
@@ -102,20 +116,6 @@ const gameData = {
           "adr": 212.2,
           "firstBloods": 2,
           "gameDurationMinutes": 31
-        },
-        {
-          "win": false,
-          "draw": false,
-          "agentName": "Omen",
-          "map": "Sunset",
-          "kills": 20,
-          "deaths": 17,
-          "assists": 7,
-          "acs": 244,
-          "hsPct": "19.7%",
-          "adr": 160.9,
-          "firstBloods": 1,
-          "gameDurationMinutes": 36
         }
       ],
       "topAgents": [
@@ -132,9 +132,9 @@ const gameData = {
           "winrate": "100%"
         },
         {
-          "agentName": "Sova",
+          "agentName": "Chamber",
           "games": 1,
-          "kd": "1.07",
+          "kd": "1.79",
           "winrate": "0%"
         }
       ]
@@ -737,7 +737,7 @@ const gameData = {
       "loss": 4,
       "draws": 0,
       "wr": "60%",
-      "gain": 12,
+      "gain": 23,
       "lossLp": null,
       "kd": "0.71",
       "spark": "M0.0,18.4 L8.3,28.0 L16.7,20.1 L25.0,13.9 L33.3,7.1 L41.7,24.0 L50.0,12.2 L58.3,2.0 L66.7,15.0 L75.0,25.2",

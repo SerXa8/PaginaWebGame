@@ -1,5 +1,5 @@
 const gameData = {
-  "updatedAt": "2027-01-01T00:51:33.446Z",
+  "updatedAt": "2027-01-01T07:45:57.522Z",
   "players": [
     {
       "name": "SerXa08",
@@ -9,30 +9,44 @@ const gameData = {
       "twitch": "s3rxa8",
       "isLive": false,
       "rank": 1,
-      "elo": 50,
+      "elo": 68,
       "tierName": "Diamond",
       "rankTier": "2",
-      "absoluteRR": 1650,
-      "win": 0,
+      "absoluteRR": 1668,
+      "win": 1,
       "loss": 5,
       "draws": 0,
-      "wr": "0%",
-      "gain": -28,
+      "wr": "17%",
+      "gain": 18,
       "lossLp": null,
-      "kd": "1.12",
-      "spark": "M0.0,2.0 L18.8,7.8 L37.5,13.4 L56.3,19.8 L75.0,28.0",
+      "kd": "1.11",
+      "spark": "M0.0,2.0 L15.0,7.8 L30.0,13.4 L45.0,19.8 L60.0,28.0 L75.0,22.7",
       "performanceMetrics": {
-        "kd": 1.12,
-        "headshotPct": "25.7%",
-        "acs": 239,
-        "adr": 157,
-        "firstBloods": 7,
-        "sampleSize": 5,
-        "wins": 0,
+        "kd": 1.11,
+        "headshotPct": "24.9%",
+        "acs": 235,
+        "adr": 155.2,
+        "firstBloods": 9,
+        "sampleSize": 6,
+        "wins": 1,
         "losses": 5,
         "draws": 0
       },
       "recentMatches": [
+        {
+          "win": true,
+          "draw": false,
+          "agentName": "Phoenix",
+          "map": "Summit",
+          "kills": 14,
+          "deaths": 13,
+          "assists": 8,
+          "acs": 214,
+          "hsPct": "20.9%",
+          "adr": 145.5,
+          "firstBloods": 2,
+          "gameDurationMinutes": 30
+        },
         {
           "win": false,
           "draw": false,
@@ -112,15 +126,15 @@ const gameData = {
           "winrate": "0%"
         },
         {
+          "agentName": "Phoenix",
+          "games": 1,
+          "kd": "1.08",
+          "winrate": "100%"
+        },
+        {
           "agentName": "Sova",
           "games": 1,
           "kd": "1.07",
-          "winrate": "0%"
-        },
-        {
-          "agentName": "Raze",
-          "games": 1,
-          "kd": "1.56",
           "winrate": "0%"
         }
       ]
@@ -715,15 +729,15 @@ const gameData = {
       "twitch": "",
       "isLive": false,
       "rank": 5,
-      "elo": 27,
+      "elo": 46,
       "tierName": "Silver",
       "rankTier": "3",
-      "absoluteRR": 827,
+      "absoluteRR": 846,
       "win": 6,
       "loss": 4,
       "draws": 0,
       "wr": "60%",
-      "gain": -18,
+      "gain": 19,
       "lossLp": null,
       "kd": "0.71",
       "spark": "M0.0,18.4 L8.3,28.0 L16.7,20.1 L25.0,13.9 L33.3,7.1 L41.7,24.0 L50.0,12.2 L58.3,2.0 L66.7,15.0 L75.0,25.2",

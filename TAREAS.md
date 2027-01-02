@@ -78,6 +78,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 
 **Notas:**
 - 2026-12-03 · `aviso-legal.html` y `privacidad.html` creadas con el diseño del hub; `audit.js` 0 rotos en 13 páginas (86 enlaces). Declarados solo los tratamientos reales: logs de GitHub Pages, recursos CDN, embeds de Twitch/TikTok/YouTube y correo. Sin cookies propias ni analítica. **Pendiente antes del Día 4:** sustituir `[PON AQUÍ TU CORREO]` (2 sitios) y lectura completa en voz alta; el ☑ del plan queda sin marcar hasta entonces.
+- 2027-01-02 · El titular decide **no poner todavía** el correo de contacto: se pospone el ☑ (y FB-01 sigue abierto, P1) hasta que la web esté lista para el público. No se publica ningún correo sin su confirmación.
 
 ---
 
@@ -400,6 +401,7 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 **Notas:**
 
 - 2026-12-31 · Día 26 (sáb 26) **preparado, pendiente de publicar** (☐ sin marcar). `docs/lanzamiento-dia26.md` con 3 mensajes en versión X y Discord (corto/medio/con dato) + mensaje para participantes, reglas de autopromoción (X: perfil propio y publicación manual, porque sus reglas de automatización prohíben scripting de la web; Discord: leer `#reglas` y usar solo el canal de autopromoción, sin self-bots) y tabla para anotar enlaces y hora. Verificado en vivo (`C:\AI-GameStudio\qa\dia26`, `verificar-dia26.js`, 2026-12-31T12:37Z): OG/Twitter 5/5 OK e imagen 1200×630 (97.805 B); Microlink 5/5; OpenGraph.xyz 5/5 (0 errores, 2 avisos, 11 OK) con capturas de X y Discord; 13/13 cifras contra datos vivos (Shiv 62,8 % / +15,5 pts / 4 semanas; Graves 56,8 % / 2.861.630 partidas; Lady Geist −7,7; 44 héroes; 225 objetos; 6 guías; 4+6 participantes); largos X 146/274/227/250 ≤280 y Discord ≤2000; URLs de los mensajes 200; `monitor.js` VERDE 8/8; `audit.js` 0 rotos (181); `--seo` 5/5. **Falta (manual):** DM propio de prueba, publicar en X y Discord, enviar a participantes, anotar hora/enlaces y marcar ☑. Sigue pendiente el correo real en `aviso-legal.html` y `privacidad.html` (2+2 `[PON AQUÍ TU CORREO]` en vivo), P1 heredado del Día 22.
+- 2027-01-02 · **En pausa por decisión del titular:** la web aún no está acabada para el público, así que no se publica el anuncio ni se envía a participantes todavía; el ☐ se mantiene. Sin anuncio no puede llegar feedback externo (el registro sigue sembrado con hallazgos internos y la plantilla lista). Se retoma cuando la web esté lista para el público.
 
 ---
 
@@ -449,6 +451,7 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 **Notas:**
 
 - 2027-01-02 · Día 29 (mar 29) hecho por el **mínimo** (métricas miradas y anotadas) con evidencia del 31/12/2026; el entregable completo no se cumple. **FB-01 (P1) sigue abierto:** el titular decidió dejarlo pendiente; `aviso-legal.html` y `privacidad.html` mantienen 1 `[PON AQUÍ TU CORREO]` visible cada una. **Sin feedback externo:** el Día 26 sigue sin publicar. **GoatCounter (semana 24–31 dic; capturas en `qa\dia29\capturas\`):** **51 visitas** (incluyen visitas propias de verificación con `?dia28=...`); páginas top: `valorant.html` 5, `lol.html` 4, home 4, `deadlockMeta.html` 3, `deadlockHeroes.html` 3, `deadlock.html` 3, `cs2.html` 2 (la lista visible suma 27 de 51); **clics salientes: 0 reales** (1 evento de prueba, `ext-test-local-dia19`). **Verificación técnica en vivo (`qa\dia29\evidencia-tecnica.json`, `verificacion-tecnica.log`, `scripts\verificar-tecnico.js`):** archivo de verificación de Google 200 con contenido exacto; `sitemap.xml` 200, XML con 5 URLs; 5/5 publicables 200 con canonical correcto y sin `noindex`; 6/6 `noindex` fuera del sitemap; GoatCounter con 1 bloque y 1 tag en 11/11 páginas de juego y ausente en 3 legales + 404; `count.js` 200; issues de GitHub: 0 abiertos. **Search Console (manual, pendiente):** el titular reporta que el sitemap sigue en «Couldn't fetch» (01–02/01/2027) y la cobertura muestra «Processing data»; no hay capturas `gsc-cobertura.png` ni `gsc-sitemap.png`. El sitemap servido en vivo es correcto (HTTP 200, `application/xml`, 5 URLs). Plan ☑ por el mínimo.
+- 2027-01-02 · **Search Console en espera:** la fila `/sitemap.xml` enviada el 1-ene seguía en «Couldn't fetch» (tipo Unknown, 0 páginas descubiertas); la ruta de la raíz `https://serxa8.github.io/sitemap.xml` da 404, mientras que `https://serxa8.github.io/PaginaWebGame/sitemap.xml` da 200, `application/xml`, 5 URLs. Si aún está esa fila, eliminarla y enviar una sola vez la URL completa del proyecto; después esperar 24–48 h sin reenviar. Capturas `gsc-sitemap.png` y `gsc-cobertura.png` pendientes. El Día 29 sigue ☑ por el mínimo.
 
 ---
 
@@ -485,7 +488,8 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 
 ## Cierre del plan · 2027-01-02
 
-- **Días con tarea:** 23 de 25 marcados en `PLAN-DICIEMBRE.md` (varios por el *mínimo*, indicado en sus Notas). Quedan abiertos el **Día 3** (correo real en las legales, FB-01) y el **Día 26** (publicar el anuncio), ambos manuales y fuera del repositorio.
+- **Días con tarea:** 23 de 25 marcados en `PLAN-DICIEMBRE.md` (varios por el *mínimo*, indicado en sus Notas). Quedan abiertos el **Día 3** (correo real en las legales, FB-01) y el **Día 26** (publicar el anuncio), ambos manuales, fuera del repositorio y **en pausa por decisión del titular (02/01/2027)**: la web aún no está acabada para el público, así que no se publican correo ni anuncio todavía.
+- **En espera:** el feedback externo no puede llegar sin anuncio (el registro sigue sembrado con hallazgos internos) y las capturas de Search Console (sitemap y cobertura) esperan el procesamiento del envío; el `sitemap.xml` servido es válido (HTTP 200, `application/xml`, 5 URLs).
 - **Colchones:** el 30 se usó para cerrar el registro del 29 y adelantar el cierre del 31; los demás no tienen tarea propia.
 - **Lo que sigue:** `docs/retrospectiva-diciembre.md` (estado y números), `BACKLOG.md` (enero en orden) y `docs/feedback-dia27.md` (FB-01 y feedback externo).
 - **Regla para enero:** lo que no esté en «Enero · comprometido» de `BACKLOG.md` no se empieza sin quitar antes otra cosa.

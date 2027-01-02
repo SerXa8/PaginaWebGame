@@ -21,9 +21,16 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 - [x] Las 5 páginas cargan por HTTPS sin errores de consola. (Día 24)
 - [x] Las 6 restantes llevan `noindex` y no están en el sitemap. (Días 2, 10 y 24)
 - [x] Aviso legal, privacidad y cookies enlazados desde las 11. (Días 4 y 24)
-- [ ] `sitemap.xml` aceptado en Search Console. (Pendiente: «Couldn't fetch» reportado por el titular; el archivo servido es válido)
+- [ ] `sitemap.xml` aceptado en Search Console. (Pendiente: fila `/sitemap.xml` en «Couldn't fetch»; enviar una sola vez la URL completa `https://serxa8.github.io/PaginaWebGame/sitemap.xml` y esperar 24–48 h; el archivo servido es válido)
 - [x] Analítica sin cookies registrando visitas. (Días 19, 24 y 29)
 - [x] Rollback probado en menos de 15 minutos. (Día 23: 112 s)
+
+## Estado al 2 de enero de 2027
+
+- **Cerrado en lo técnico y documental:** 23 de 25 días con tarea marcados (varios por el *mínimo*, indicado en `TAREAS.md`). El colchón del día 30 se usó para cerrar el registro del 29 y adelantar el cierre del 31. El Día 29 queda ☑ por el mínimo.
+- **En pausa por decisión del titular:** el Día 3 (correo real en las legales; FB-01, P1) y el Día 26 (anuncio en X/Discord + envío a participantes) siguen ☐ porque la web aún no está acabada para el público. No se publica correo ni anuncio hasta que lo esté.
+- **A la espera:** feedback externo (sin anuncio no hay reportes; el registro tiene hallazgos internos y la plantilla lista) y capturas de Search Console. El `sitemap.xml` servido es válido; el envío en Search Console está pendiente de procesarse (URL completa y espera de 24–48 h).
+- **Definición de «publicado»:** 5 de 6 puntos; falta `sitemap.xml` aceptado en Search Console.
 
 ## Reglas del mes
 

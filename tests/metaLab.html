@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Prueba interna · MetaLab UI (Día 5)</title>
+  <link rel="stylesheet" href="../data/deadlockUI.css">
+  <link rel="stylesheet" href="../data/metaLabUI.css">
+  <style>
+    :root {
+      --accent: #ff4655;
+      --accent-strong: #ff8f98;
+      --accent-soft: rgba(255, 70, 85, 0.12);
+      --accent-border: rgba(255, 70, 85, 0.4);
+      --ml-nav-bg: rgba(15, 25, 35, 0.96);
+      --ml-border: #24323d;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding-bottom: 3rem; background: #0b0d12; color: #e2e8f0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; line-height: 1.5; }
+    .demo-cabecera { padding: 1.25rem 1rem; border-bottom: 1px solid #1e2638; background: #080a0e; }
+    .demo-cabecera > div, .demo-main { max-width: 72rem; margin: 0 auto; }
+    .demo-cabecera h1 { margin: 0; font-size: 1.35rem; font-weight: 900; color: #fff; }
+    .demo-cabecera p { margin: 0.35rem 0 0; font-size: 0.8rem; color: #94a3b8; }
+    .demo-main { padding: 1.25rem 1rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+    .demo-bloque { min-width: 0; padding: 1.1rem; border: 1px solid #1e2638; border-radius: 1rem; background: #121620; }
+    .demo-panel .dl-scroll-x { min-width: 0; max-width: 100%; }
+    .demo-bloque h2 { margin: 0 0 0.25rem; font-size: 1rem; font-weight: 900; color: #fff; }
+    .demo-bloque > p { margin: 0 0 0.85rem; font-size: 0.76rem; color: #94a3b8; }
+    .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); gap: 1rem; }
+    .demo-panel { min-width: 0; padding: 0.9rem; border: 1px solid #1e2638; border-radius: 0.75rem; background: #0b0d12; display: grid; gap: 0.6rem; align-content: start; }
+    .demo-panel--ancho { grid-column: 1 / -1; }
+    .demo-panel h3 { margin: 0; font-size: 0.72rem; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; color: #8fa0b5; }
+    .demo-fila { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; font-size: 0.8rem; }
+    .demo-nota { margin: 0; font-size: 0.72rem; color: #94a3b8; }
+    .demo-tabla { width: 100%; min-width: 26rem; border-collapse: collapse; font-size: 0.78rem; }
+    .demo-tabla th, .demo-tabla td { padding: 0.35rem 0.45rem; border-bottom: 1px solid #1e2638; text-align: left; }
+    .demo-tabla th { color: #8fa0b5; font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; }
+    .demo-tabla td.num { font-variant-numeric: tabular-nums; }
+    .demo-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.72rem; color: #cbd5e1; overflow-wrap: anywhere; }
+    .tema-lol {
+      --accent: #c89b3c;
+      --accent-strong: #f0d58a;
+      --accent-soft: rgba(200, 155, 60, 0.12);
+      --accent-border: rgba(200, 155, 60, 0.4);
+    }
+    .demo-subnav-lol { margin-top: 0.5rem; position: relative; border: 1px solid #1e2638; border-radius: 0.75rem; overflow: hidden; }
+    .demo-subnav-lol .dl-lab-nav { position: static; }
+    .demo-pruebas { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.35rem; font-size: 0.78rem; }
+    .demo-pruebas li { padding: 0.4rem 0.6rem; border: 1px solid #1e2638; border-radius: 0.5rem; background: #0b0d12; }
+    .demo-pruebas li.ok { border-color: #2f7a5c; color: #86efac; }
+    .demo-pruebas li.fallo { border-color: #b91c1c; color: #fca5a5; }
+    .demo-resumen { margin: 0 0 0.6rem; font-weight: 900; font-size: 0.9rem; }
+    .demo-resumen.ok { color: #86efac; }
+    .demo-resumen.fallo { color: #fca5a5; }
+  </style>
+</head>
+<body>
+  <header class="demo-cabecera">
+    <div>
+      <h1>Prueba interna · MetaLab UI (Día 5)</h1>
+      <p>Página de prueba no indexada, fuera del sitio y de la subnav. Todos los datos del fixture son ficticios: no se muestran cifras reales. Sirve para comprobar la capa compartida del laboratorio de meta (<code>data/metaLabUI.js</code> y <code>data/metaLabUI.css</code>).</p>
+    </div>
+  </header>
+
+  <!-- Subnav real montada por ML.renderSubnav (Valorant, activa Meta) -->
+  <div id="ml-lab-nav"></div>
+
+  <main class="demo-main">
+    <section class="demo-bloque" id="demo-subnav">
+      <h2>1. Subnav</h2>
+      <p>Arriba: <code>ML.renderSubnav('valorant', 'meta', '../')</code> — 4 enlaces, Meta activa. Debajo: LoL con Randomizer activa.</p>
+      <div class="tema-lol">
+        <div class="demo-subnav-lol" id="demo-subnav-lol"></div>
+      </div>
+    </section>
+
+    <section class="demo-bloque" id="demo-estados">
+      <h2>2. Estados del snapshot</h2>
+      <p>Las cuatro situaciones que debe pintar el helper con un snapshot falso mínimo: normal, sin snapshot, muestra insuficiente y snapshot con más de 14 días.</p>
+      <div class="demo-grid" id="demo-estados-grid"></div>
+    </section>
+
+    <section class="demo-bloque" id="demo-confianza">
+      <h2>3. Confianza por muestra y etiquetas</h2>
+      <p>Umbrales provisionales del contrato (Día 5): Valorant 20 / 100; LoL 10 / 50. n = 0 o sin dato → <code>—</code> y sin badge.</p>
+      <div class="demo-grid" id="demo-confianza-grid"></div>
+    </section>
+
+    <section class="demo-bloque" id="demo-comprobaciones">
+      <h2>4. Comprobaciones automáticas</h2>
+      <p>Se ejecutan al cargar la página; si alguna falla se marca en rojo.</p>
+      <p class="demo-resumen" id="demo-resumen" role="status">Ejecutando…</p>
+      <ul class="demo-pruebas" id="demo-pruebas"></ul>
+    </section>
+  </main>
+
+  <script src="../assets/lucide.min.js"></script>
+  <script src="../data/deadlockUI.js"></script>
+  <script src="../data/metaLabUI.js"></script>
+  <script src="metaLabPrueba.js"></script>
+</body>
+</html>

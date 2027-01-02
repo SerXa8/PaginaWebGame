@@ -4,26 +4,30 @@ Todo lo que se quedó fuera de la v1 de diciembre. **En diciembre no se toca**: 
 
 Cada entrada tiene su **condición de vuelta**. Si no se cumple, no se hace, por mucho que apetezca.
 
-Priorizado el **2027-01-02 (Día 31)**. Los pendientes manuales de diciembre que no son backlog (correo legal FB-01, publicar el Día 26, Search Console) siguen en `TAREAS.md`, `docs/feedback-dia27.md` y `docs/lanzamiento-dia26.md`, y resumidos en `docs/retrospectiva-diciembre.md`.
+Priorizado el **2027-01-02 (Día 31)** y re-priorizado el **2027-01-02 (Día 4 adelantado)**: enero de 2027 se dedica al laboratorio de meta de Valorant y LoL (`PLAN-ENERO.md`), así que los cuatro compromisos que estaban en enero pasan a febrero. Los pendientes manuales de diciembre que no son backlog (correo legal FB-01, publicar el Día 26, Search Console) siguen en `TAREAS.md`, `docs/feedback-dia27.md` y `docs/lanzamiento-dia26.md`, y resumidos en `docs/retrospectiva-diciembre.md`.
 
 ---
 
-## Enero · comprometido (en este orden)
+## Enero 2027 · laboratorio de meta
+
+Enero no toca esta lista: se dedica a las cinco páginas nuevas del laboratorio (`valorantMeta`, `valorantMapas`, `valorantRandomizer`, `lolMeta`, `lolRandomizer`). Plan y calendario en `PLAN-ENERO.md` y `TAREAS-ENERO.md`; fuentes, términos y alcance en `docs/decisiones-enero-dia04.md`.
+
+## Febrero · comprometido (en este orden)
 
 | Orden | Qué | Por qué se recortó | Vuelve cuando |
 |---|---|---|---|
-| 1 | **Páginas estáticas por héroe** (`deadlockHero`: 44 HTML generados desde `data/deadlockHeroDetails/`) | Un solo HTML sirviendo todo por `?hero=` es el mayor agujero SEO del sitio, pero es un cambio de arquitectura, no una tarde | Primera semana de enero. Es lo que permite quitar el `noindex` a `deadlockHero.html` |
-| 2 | **`sobre.html` + metodología** en lenguaje de visitante (winrate ajustado, muestra, semana parcial) | Se recortó por tiempo, no por valor: es de las páginas que más confianza dan | Enero, con `docs/architecture.md` §5 delante |
-| 3 | **Workflow de calidad** (`.github/workflows/quality.yml`): `node --check`, JSON válido, escaneo de secretos | 90 min por sí solo y ya hay `audit.js` manual | Enero, reutilizando `audit.js` en vez de escribirlo otra vez |
-| 4 | **Resiliencia de dependencias**: bloquear CDNs en DevTools, `referrerpolicy`, placeholders si fallan | Requiere una hora tranquila y no hay visitas que perder todavía | Enero, antes de la primera campaña de difusión (incluye la mitigación de FB-07: `live.json` obsoleto) |
+| 1 | **Páginas estáticas por héroe** (`deadlockHero`: 44 HTML generados desde `data/deadlockHeroDetails/`) | Un solo HTML sirviendo todo por `?hero=` es el mayor agujero SEO del sitio, pero es un cambio de arquitectura, no una tarde | Febrero de 2027, primera semana. Es lo que permite quitar el `noindex` a `deadlockHero.html` |
+| 2 | **`sobre.html` + metodología** en lenguaje de visitante (winrate ajustado, muestra, semana parcial) | Se recortó por tiempo, no por valor: es de las páginas que más confianza dan | Febrero de 2027, con `docs/architecture.md` §5 delante |
+| 3 | **Workflow de calidad** (`.github/workflows/quality.yml`): `node --check`, JSON válido, escaneo de secretos | 90 min por sí solo y ya hay `audit.js` manual | Febrero de 2027, reutilizando `audit.js` en vez de escribirlo otra vez |
+| 4 | **Resiliencia de dependencias**: bloquear CDNs en DevTools, `referrerpolicy`, placeholders si fallan | Requiere una hora tranquila y no hay visitas que perder todavía | Febrero de 2027, antes de la primera campaña de difusión (incluye la mitigación de FB-07: `live.json` obsoleto) |
 
-## Febrero · si enero se cierra
+## Si febrero se cierra
 
 | Qué | Por qué se recortó | Vuelve cuando |
 |---|---|---|
 | **JSON-LD**: `WebSite` + `Organization` en el hub, `ItemList` en rankings, `VideoGame` en fichas | No bloquea indexar y el validador se lleva tiempo | Cuando las 5 publicables no cambien de estructura |
 | **Accesibilidad AA completa** con axe y recorrido de teclado de todas las tablas | El día 18 solo cubre lo que impide usar la web | Febrero, midiendo antes para no arreglar lo que ya está bien |
-| **OG por juego** (5 imágenes en vez de una genérica) | La genérica funciona y no se nota | Con contenido nuevo que compartir (si no llega antes, en febrero) |
+| **OG por juego** (5 imágenes en vez de una genérica) | La genérica funciona y no se nota | Con contenido nuevo que compartir (si no llega antes, con el compromiso de febrero cerrado) |
 
 ## Cuando haya tráfico
 

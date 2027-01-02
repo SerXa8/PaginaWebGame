@@ -24,6 +24,14 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 - **Analítica:** GoatCounter sin cookies en las 11 páginas de juego.
 - **Pendientes manuales al cerrar (detalle en [`docs/retrospectiva-diciembre.md`](docs/retrospectiva-diciembre.md)):** publicar el anuncio del Día 26, correo real en las legales (FB-01) y Search Console (sitemap y cobertura).
 
+### Enero 2027 · laboratorio de meta (en curso)
+
+- **Plan:** [`PLAN-ENERO.md`](PLAN-ENERO.md) · **bitácora:** [`TAREAS-ENERO.md`](TAREAS-ENERO.md) · **fuentes, términos y alcance (Día 4):** [`docs/decisiones-enero-dia04.md`](docs/decisiones-enero-dia04.md) · **contrato de datos del laboratorio (Día 5):** [`docs/architecture.md`](docs/architecture.md) §9.
+- **5 páginas nuevas previstas (aún no publicadas):** `valorantMeta`, `valorantMapas`, `valorantRandomizer`, `lolMeta`, `lolRandomizer`.
+- **Capa compartida (Día 5):** `data/metaLabUI.js` + `data/metaLabUI.css` (subnav Valorant/LoL, aviso de snapshot > 14 días, confianza por muestra, estados vacíos y badges) sobre `deadlockUI.*`; prueba interna `noindex` en `tests/metaLab.html` (fixture ficticio, 14 comprobaciones).
+- **Fuentes:** Valorant = muestra propia con la API de HenrikDev (EU, top 1000 del leaderboard, competitivo, parche 13.11) + activos locales de `valorant-api.com`; LoL = Leaguepedia (esports, CC BY-SA 3.0) + Data Dragon. Sin cifras copiadas de webs de terceros.
+- **Backlog:** los cuatro compromisos que estaban en enero pasan a febrero en [`BACKLOG.md`](BACKLOG.md).
+
 ### Publicar (deploy)
 
 GitHub Pages sirve la raíz de la rama `main` tal cual, sin build ni framework. Para publicar hace falta tener `git` y permiso de escritura en el repo (para publicar en tu propia cuenta, haz fork y ver `docs/despliegue.md` §2.5):
@@ -133,6 +141,8 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
 ├── updateDeadlock.js       # Genera snapshots de Deadlock desde deadlock-api.com
 ├── updateLineupsIndex.js   # Índice de JSON de lineups (Valorant/ValorantLineups/index.json)
 ├── sitemap.xml             # 5 URLs publicables
+├── PLAN-ENERO.md           # Plan de enero 2027: laboratorio de meta Valorant/LoL
+├── TAREAS-ENERO.md         # Bitácora diaria de enero 2027
 ├── assets/                 # app.css compilado, lucide.min.js, iconos, og-default.jpg y tarjetas
 ├── data/
 │   ├── live.json           # JSON generado automáticamente con los directos activos de Twitch
@@ -148,6 +158,8 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
 │   ├── deadlockHeroDetails/   # 44 fichas de héroe cargadas bajo demanda (generado)
 │   ├── deadlockUI.js          # Helpers compartidos: formato, gráficos SVG, subnav
 │   ├── deadlockUI.css         # Componentes compartidos del Deadlock Lab
+│   ├── metaLabUI.js           # Laboratorio de meta: subnav Valorant/LoL, estados, confianza (Día 5)
+│   ├── metaLabUI.css          # Estilos específicos del laboratorio de meta (Día 5)
 │   ├── deadlockGuidesData.js  # Tierlist, builds, consejos y guías (editorial)
 │   ├── lolEquiposData.js   # Equipos y LFT de LoL
 │   ├── valorantEquiposData.js # Equipos y LFT de Valorant
@@ -160,7 +172,10 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
 │   ├── despliegue.md       # Deploy, monitor y rollback paso a paso
 │   ├── lanzamiento-dia26.md    # Kit de anuncio (pendiente de publicar)
 │   ├── feedback-dia27.md · feedback-dia28.md  # Registro de feedback P0/P1/P2
+│   ├── decisiones-enero-dia04.md  # Fuentes, términos, rango/región/parche y pool (enero 2027)
 │   └── retrospectiva-diciembre.md  # Cierre del mes y pendientes manuales
+├── tests/
+│   └── metaLab.html · metaLabPrueba.js  # Prueba interna noindex del laboratorio de meta (Día 5)
 └── .github/
     ├── ISSUE_TEMPLATE/     # Formulario de feedback
     └── workflows/          # GitHub Actions: datos automáticos + monitor cada 5 min
@@ -209,5 +224,6 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
 - [`docs/retrospectiva-diciembre.md`](docs/retrospectiva-diciembre.md) — cierre de diciembre: retrospectiva, números y pendientes manuales.
 - [`docs/lanzamiento-dia26.md`](docs/lanzamiento-dia26.md) — mensajes y reglas para publicar el anuncio (pendiente).
 - [`docs/feedback-dia27.md`](docs/feedback-dia27.md) y [`docs/feedback-dia28.md`](docs/feedback-dia28.md) — registro de feedback P0/P1/P2 y arreglos.
-- [`docs/architecture.md`](docs/architecture.md) y [`docs/design-system.md`](docs/design-system.md) — normas de estructura y sistema de diseño.
-- [`TAREAS.md`](TAREAS.md) — bitácora diaria de diciembre; [`BACKLOG.md`](BACKLOG.md) — lo que queda para enero y después.
+- [`docs/architecture.md`](docs/architecture.md) — normas de estructura, capa compartida y contrato de datos del laboratorio de meta (§9); [`docs/design-system.md`](docs/design-system.md) — sistema de diseño.
+- [`TAREAS.md`](TAREAS.md) — bitácora diaria de diciembre; [`BACKLOG.md`](BACKLOG.md) — lo que queda para febrero y después.
+- [`PLAN-ENERO.md`](PLAN-ENERO.md) y [`TAREAS-ENERO.md`](TAREAS-ENERO.md) — plan y bitácora de enero de 2027 (laboratorio de meta Valorant/LoL); [`docs/decisiones-enero-dia04.md`](docs/decisiones-enero-dia04.md) — fuentes, términos, alcance y pool del Día 4.

@@ -493,8 +493,10 @@ data/deadlockHeroesData.js  Snapshot de héroes (generado)
 data/deadlockItemsData.js   Snapshot de objetos (generado)
 data/deadlockMetaData.js    Snapshot del meta (generado)
 data/deadlockHeroDetails/   Fichas de héroe bajo demanda (generado)
-data/deadlockUI.js          Helpers compartidos del Deadlock Lab
-data/deadlockUI.css         Componentes compartidos del Deadlock Lab
+data/deadlockUI.js          Helpers compartidos del Deadlock Lab (los reutiliza MetaLab)
+data/deadlockUI.css         Componentes compartidos del Deadlock Lab (los reutiliza MetaLab)
+data/metaLabUI.js           Laboratorio de meta: subnav Valorant/LoL, estados y confianza (Día 5)
+data/metaLabUI.css          Estilos específicos del laboratorio de meta (Día 5)
 data/deadlockGuidesData.js  Tierlist, builds y guías (editorial)
 data/twitch.js              Utilidades de Twitch
 data/lolEquiposData.js      Equipos/LFT LoL

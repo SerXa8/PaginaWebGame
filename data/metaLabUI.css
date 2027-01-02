@@ -1,0 +1,135 @@
+/* Capa visual del laboratorio de meta (Valorant / LoL).
+   Reutiliza los componentes .dl-* de data/deadlockUI.css y añade solo lo
+   específico del laboratorio: host de subnav, badges, aviso de snapshot
+   desactualizado, estados vacíos y resumen del snapshot.
+
+   Cada página del laboratorio define en :root sus tokens de acento
+   (--accent, --accent-strong, --accent-soft, --accent-border) y,
+   si quiere afinar, --ml-nav-bg y --ml-border. Las superficies base son
+   las de los componentes .dl-* (#0b0d12, #121620, #1e2638). */
+
+/* Reserva la altura de la barra (45,4 px) antes de que ML.renderSubnav la
+   pinte, igual que #dl-lab-nav en Deadlock, para no provocar CLS. */
+#ml-lab-nav { min-height: 45.4px; }
+
+.ml-lab-nav.dl-lab-nav {
+  background: var(--ml-nav-bg, rgba(8, 10, 14, 0.94));
+  border-bottom-color: var(--ml-border, #1e2638);
+}
+
+/* El icono se dimensiona desde CSS: el helper no depende de utilidades de Tailwind. */
+.ml-lab-link svg {
+  width: 0.875rem;
+  height: 0.875rem;
+  flex-shrink: 0;
+}
+
+/* ---------- Badges (confianza, muestra, editorial) ---------- */
+
+.ml-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.16rem 0.48rem;
+  border: 1px solid #334155;
+  border-radius: 0.35rem;
+  background: #1b2230;
+  color: #cbd5e1;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ml-badge--indicio { background: #2b2417; border-color: #8a6a24; color: #f3d08a; }
+.ml-badge--media { background: #16263a; border-color: #3b648f; color: #a9d1fb; }
+.ml-badge--solida { background: #142b27; border-color: #2f7a5c; color: #86efac; }
+.ml-badge--sin-datos { background: #1b2230; border-color: #334155; color: #a8b6c8; }
+
+.ml-badge--editorial {
+  background: #2a1f3d;
+  border-color: #7c5aa6;
+  color: #e3c8ff;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+/* ---------- Aviso de snapshot desactualizado o sin fecha válida ---------- */
+
+.ml-aviso {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.5rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid #8a6a24;
+  border-radius: 0.75rem;
+  background: #2b2313;
+  color: #f3e2bd;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.ml-aviso strong {
+  color: #ffd97a;
+  font-weight: 900;
+}
+
+/* ---------- Estado vacío (se usa junto a .dl-empty de deadlockUI.css) ---------- */
+
+.ml-empty-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #ffffff;
+}
+
+.ml-empty-text {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #a8b6c8;
+}
+
+/* ---------- Resumen del snapshot ---------- */
+
+.ml-meta-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  gap: 0.85rem 1rem;
+  margin: 0;
+}
+
+.ml-meta-list dt {
+  color: #8fa0b5;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.ml-meta-list dd {
+  margin: 0.15rem 0 0;
+  color: #e2e8f0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.ml-meta-list a {
+  color: var(--accent-strong, #f0c674);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ml-meta-list a:hover {
+  color: #ffffff;
+}
+
+.ml-meta-list a:focus-visible {
+  outline: 2px solid var(--accent-strong, #f0c674);
+  outline-offset: 2px;
+}

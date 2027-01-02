@@ -18,12 +18,12 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 
 ## Definición de "publicado"
 
-- [ ] Las 5 páginas cargan por HTTPS sin errores de consola.
-- [ ] Las 6 restantes llevan `noindex` y no están en el sitemap.
-- [ ] Aviso legal, privacidad y cookies enlazados desde las 11.
-- [ ] `sitemap.xml` aceptado en Search Console.
-- [x] Analítica sin cookies registrando visitas.
-- [ ] Rollback probado en menos de 15 minutos.
+- [x] Las 5 páginas cargan por HTTPS sin errores de consola. (Día 24)
+- [x] Las 6 restantes llevan `noindex` y no están en el sitemap. (Días 2, 10 y 24)
+- [x] Aviso legal, privacidad y cookies enlazados desde las 11. (Días 4 y 24)
+- [ ] `sitemap.xml` aceptado en Search Console. (Pendiente: «Couldn't fetch» reportado por el titular; el archivo servido es válido)
+- [x] Analítica sin cookies registrando visitas. (Días 19, 24 y 29)
+- [x] Rollback probado en menos de 15 minutos. (Día 23: 112 s)
 
 ## Reglas del mes
 
@@ -55,7 +55,7 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 | Día | Fecha | Entregable | Min | ✓ |
 |---|---|---|---|---|
 | 8 | mar 8 | `title`, `description`, canonical y un solo `h1` en las 5 | 60 | ☑ |
-| 9 | mié 9 | Open Graph + Twitter Card en las 5, validadas | 45 | ☐ |
+| 9 | mié 9 | Open Graph + Twitter Card en las 5, validadas | 45 | ☑ |
 | 10 | jue 10 | `404.html` + `sitemap.xml` con las 5 URLs publicables | 50 | ☑ |
 | 11 | vie 11 | Search Console: propiedad, sitemap y las 6 URLs | 45 | ☑ |
 | 12 | sáb 12 | Textos: faltas, `TODO`, fechas de actualización | 55 | ☑ |
@@ -85,6 +85,6 @@ Detalle de cada día en `TAREAS.md`. Lo recortado, en `BACKLOG.md`. Cómo usar l
 | 26 | sáb 26 | **Anuncio** en X/Discord + enviar a participantes | 50 | ☐ |
 | 27 | dom 27 | Feedback recogido y clasificado P0/P1/P2 | 45 | ☑ |
 | 28 | lun 28 | P0 y P1 del feedback arreglados | 60 | ☑ |
-| 29 | mar 29 | P1 restantes + revisión de analítica y Search Console | 50 | ☐ |
+| 29 | mar 29 | P1 restantes + revisión de analítica y Search Console | 50 | ☑ |
 | 30 | mié 30 | *Colchón* | — | ☐ |
-| 31 | jue 31 | Cierre: métricas, retrospectiva y `BACKLOG.md` priorizado | 45 | ☐ |
+| 31 | jue 31 | Cierre: métricas, retrospectiva y `BACKLOG.md` priorizado | 45 | ☑ |

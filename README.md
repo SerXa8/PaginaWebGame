@@ -13,6 +13,16 @@ Dashboard web en tiempo real que recopila las clasificaciones, estadísticas det
 - **Versión estable:** tag [`v1.0`](https://github.com/SerXa8/PaginaWebGame/releases/tag/v1.0)
 - **Monitor:** `.github/workflows/monitor.yml` está programado cada 5 min (`cron '*/5 * * * *'`; GitHub puede retrasar las ejecuciones `schedule`, ver límite en la guía) y también se lanza a mano (`workflow_dispatch`). Si falla, el workflow termina en rojo (GitHub notifica el fallo por email según los ajustes de notificaciones) y se abre un issue con etiqueta `monitor`.
 - **Guía completa:** [`docs/despliegue.md`](docs/despliegue.md) (deploy, rollback, monitor, qué hacer si el push es rechazado).
+- **Requisitos:** Node.js 18 o superior (probado con v26), `git` y, solo si vas a editar CSS, `npm ci` (Tailwind 3.4.19 fijado en `package-lock.json`).
+- **Ver en local:** `npx http-server -p 8080` y abrir <http://localhost:8080/>. No lo abras con `file://`: las rutas y los `fetch` de `data/` se comportan distinto.
+
+### Estado al cierre de diciembre de 2026
+
+- **Publicables (en `sitemap.xml`, indexables):** `index`, `lol`, `valorant`, `deadlockMeta`, `deadlockHeroes`.
+- **Online con `noindex, follow` (fuera del sitemap):** `cs2`, `deadlock`, `deadlockHero`, `equiposLol`, `equiposValorant`, `valorantLineups`.
+- **Legales y 404:** `aviso-legal`, `privacidad`, `cookies` y `404` (las 3 legales están enlazadas desde las 11 páginas de juego).
+- **Analítica:** GoatCounter sin cookies en las 11 páginas de juego.
+- **Pendientes manuales al cerrar (detalle en [`docs/retrospectiva-diciembre.md`](docs/retrospectiva-diciembre.md)):** publicar el anuncio del Día 26, correo real en las legales (FB-01) y Search Console (sitemap y cobertura).
 
 ### Publicar (deploy)
 
@@ -22,9 +32,14 @@ GitHub Pages sirve la raíz de la rama `main` tal cual, sin build ni framework. 
 git checkout main
 git pull --ff-only origin main
 
-# 1. Edita lo que quieras y comprueba en local:
+# 0. Solo si cambias clases de Tailwind en HTML o data/*.js:
+npm ci
+npm run build:css     # regenera assets/app.css (Tailwind 3.4.19 fijado)
+
+# 1. Comprueba en local:
 node audit.js
 node audit.js --seo
+node monitor.js       # solo tras desplegar: comprueba la URL pública
 
 # 2. Publica:
 git add -A
@@ -101,18 +116,24 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
 ├── index.html              # Portada de selección de juego
 ├── lol.html                # Dashboard de League of Legends
 ├── valorant.html           # Dashboard de Valorant
-├── cs2.html                # Dashboard de Counter-Strike 2 (demo/próximamente)
-├── deadlock.html           # Ranking demo de Deadlock + directos + radar del meta
+├── cs2.html                # Dashboard de Counter-Strike 2 (demo/próximamente, noindex)
+├── deadlock.html           # Ranking demo de Deadlock + directos + radar del meta (noindex)
 ├── deadlockMeta.html       # Panel de meta con datos reales (7/30/90 días)
-├── deadlockHero.html       # Ficha individual de héroe (?hero=slug)
+├── deadlockHero.html       # Ficha individual de héroe (?hero=slug, noindex)
 ├── deadlockHeroes.html     # Héroes, tierlist, objetos y guías de Deadlock
-├── equiposLol.html         # Equipos / Clash y jugadores LFT de LoL
-├── equiposValorant.html    # Equipos / Premier y jugadores LFT de Valorant
-├── valorantLineups.html    # Guía de lineups de Valorant
+├── equiposLol.html         # Equipos / Clash y jugadores LFT de LoL (noindex)
+├── equiposValorant.html    # Equipos / Premier y jugadores LFT de Valorant (noindex)
+├── valorantLineups.html    # Guía de lineups de Valorant (noindex)
+├── aviso-legal.html · privacidad.html · cookies.html · 404.html
+├── audit.js                # Auditoría local: enlaces, title/description/h1 y --seo
+├── monitor.js              # Monitor de disponibilidad de la home (lo usa monitor.yml)
+├── addAnalytics.js · addIcons.js · addLegalLinks.js   # Scripts idempotentes de inyección
 ├── updateLol.js            # Generador de datos de LoL
 ├── updateValorant.js       # Generador de datos de Valorant
 ├── updateDeadlock.js       # Genera snapshots de Deadlock desde deadlock-api.com
-├── monitor.js              # Monitor de disponibilidad de la home (lo usa el workflow monitor.yml)
+├── updateLineupsIndex.js   # Índice de JSON de lineups (Valorant/ValorantLineups/index.json)
+├── sitemap.xml             # 5 URLs publicables
+├── assets/                 # app.css compilado, lucide.min.js, iconos, og-default.jpg y tarjetas
 ├── data/
 │   ├── live.json           # JSON generado automáticamente con los directos activos de Twitch
 │   ├── lolData.js          # Datos estáticos y jugadores de LoL
@@ -132,12 +153,16 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
 │   ├── valorantEquiposData.js # Equipos y LFT de Valorant
 │   └── twitch.js           # Lógica global / aux de Twitch
 ├── Valorant/
-│   └── ValorantLineups/    # JSON de lineups por mapa/agente
+│   └── ValorantLineups/    # JSON de lineups por mapa/agente + index.json
 ├── docs/
-│   ├── architecture.md    # Normas de estructura y capa compartida
-│   ├── design-system.md   # Tokens, componentes y mapa de páginas
-│   └── despliegue.md      # Deploy, monitor y rollback paso a paso
+│   ├── architecture.md     # Normas de estructura y capa compartida
+│   ├── design-system.md    # Tokens, componentes y mapa de páginas
+│   ├── despliegue.md       # Deploy, monitor y rollback paso a paso
+│   ├── lanzamiento-dia26.md    # Kit de anuncio (pendiente de publicar)
+│   ├── feedback-dia27.md · feedback-dia28.md  # Registro de feedback P0/P1/P2
+│   └── retrospectiva-diciembre.md  # Cierre del mes y pendientes manuales
 └── .github/
+    ├── ISSUE_TEMPLATE/     # Formulario de feedback
     └── workflows/          # GitHub Actions: datos automáticos + monitor cada 5 min
 ```
 
@@ -175,3 +200,14 @@ Si el push se rechaza por un auto-commit de datos: `git pull --rebase origin mai
   2. **Páginas top:** rutas más vistas, para decidir qué contenido reforzar.
   3. **Clics salientes:** eventos `ext-<dominio>` (OP.GG, Tracker, csstats, Statlocker, Twitch, etc.).
 * Sin «sensaciones»: el día 31 se decide con esos tres números del panel.
+
+---
+
+## 📚 Documentación
+
+- [`docs/despliegue.md`](docs/despliegue.md) — runbook de deploy, rollback, monitor y límites de GitHub Actions.
+- [`docs/retrospectiva-diciembre.md`](docs/retrospectiva-diciembre.md) — cierre de diciembre: retrospectiva, números y pendientes manuales.
+- [`docs/lanzamiento-dia26.md`](docs/lanzamiento-dia26.md) — mensajes y reglas para publicar el anuncio (pendiente).
+- [`docs/feedback-dia27.md`](docs/feedback-dia27.md) y [`docs/feedback-dia28.md`](docs/feedback-dia28.md) — registro de feedback P0/P1/P2 y arreglos.
+- [`docs/architecture.md`](docs/architecture.md) y [`docs/design-system.md`](docs/design-system.md) — normas de estructura y sistema de diseño.
+- [`TAREAS.md`](TAREAS.md) — bitácora diaria de diciembre; [`BACKLOG.md`](BACKLOG.md) — lo que queda para enero y después.

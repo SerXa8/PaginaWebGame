@@ -1,6 +1,6 @@
 # Feedback · registro (Días 27–28) — SoloQ Challenge
 
-**Estado (31/12/2026, tras el Día 28):** plantilla de reporte publicada y verificada. Registro **sembrado** con los hallazgos internos y heredados de los Días 22–26, clasificados en P0/P1/P2. En el Día 28 se cerraron FB-02, FB-03 y FB-04; FB-01 sigue abierto porque el titular decidió dejarlo pendiente.
+**Estado (02/01/2027, cierre del plan):** plantilla de reporte publicada y verificada. Registro **sembrado** con los hallazgos internos y heredados de los Días 22–26, clasificados en P0/P1/P2. En el Día 28 se cerraron FB-02, FB-03 y FB-04; **FB-01 sigue abierto** porque el titular decidió dejarlo pendiente. Al cierre no hay feedback externo (el Día 26 sigue sin publicar).
 
 > **No hay feedback externo todavía.** El anuncio del Día 26 sigue pendiente de publicación (ver `docs/lanzamiento-dia26.md`), así que nadie ha recibido aún el enlace por los canales oficiales. Cuando lleguen reportes de personas, se añaden a este registro con la misma plantilla y se numeran a partir de `FB-09`.
 
@@ -53,6 +53,7 @@ Si hay duda entre dos niveles, se clasifica como **P1**. La clasificación final
 - **Día 28 (P0 y P1):** FB-01 es el único P1. El 31/12/2026 se preguntó al titular por el correo de contacto y eligió **dejarlo pendiente**; no se publica ningún correo sin su confirmación. No se cierra. Los P2 abiertos (FB-02, FB-03) y la documentación (FB-04) se arreglaron el mismo día y se probaron en escritorio y móvil (ver `docs/feedback-dia28.md` y `C:\AI-GameStudio\qa\dia28`).
 - **Día 29:** si el feedback externo aporta P1 nuevos, se revisan aquí; FB-01 sigue pendiente del correo. La captura de Search Console sigue pendiente de proceso (no es un reporte de feedback).
 - **Día 31:** README actualizado (el conteo de objetos ya se corrigió el Día 28) y priorización del resto en `BACKLOG.md`.
+- **Cierre (02/01/2027, Día 31):** mismo estado que tras el Día 28: **0 P0 · 1 P1 abierto (FB-01) · 7 P2 (3 cerrados, 1 operativo, 3 aceptados/sin acción en diciembre)** y **0 reportes externos**; el anuncio del Día 26 sigue pendiente de publicación. Ver `docs/retrospectiva-diciembre.md`.
 
 ## Reportes
 

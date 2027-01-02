@@ -165,6 +165,7 @@ Los días de colchón (7, 14, 20, 21, 25, 30) no aparecen aquí: no tienen tarea
 
 **Notas:**
 - 2026-12-10 · Día 9 implementado en las 5 publicables: `og:title`, `og:description`, `og:image`, `og:url`, `og:type` (`website`), `og:site_name` (`SoloQ Challenge`) y `twitter:card` (`summary_large_image`) + `twitter:title`/`description`/`image`. Textos reutilizados del Día 8; `og:url` idéntico al canonical de cada página; imagen absoluta a `assets/og-default.jpg` (200, 97 KB). Comprobación local: 0 etiquetas faltantes y 0 duplicadas en las 5; `node audit.js` 0 rotos (175 enlaces). Publicado en `8df08d0` y desplegado; validación externa de 4 páginas vía Microlink con `og:title`, `og:description` y `og:image` correctos (home, `lol`, `valorant` y `deadlockMeta`). **Pendiente para marcar el ☑:** abrir 3 enlaces en `opengraph.xyz` desde el navegador (aquí devolvió 429) y el DM propio, que es la verificación literal del día.
+- 2027-01-02 · Cierre del Día 9: la verificación externa se completó con la evidencia del Día 26 (`qa\dia26`, `opengraph-xyz.json`): OpenGraph.xyz **5/5** (0 errores, 2 avisos, 11 OK) y previews de X y Discord revisadas. El DM propio queda como paso manual dentro del Día 26 (publicación pendiente). Plan ☑.
 
 ---
 
@@ -447,6 +448,8 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 
 **Notas:**
 
+- 2027-01-02 · Día 29 (mar 29) hecho por el **mínimo** (métricas miradas y anotadas) con evidencia del 31/12/2026; el entregable completo no se cumple. **FB-01 (P1) sigue abierto:** el titular decidió dejarlo pendiente; `aviso-legal.html` y `privacidad.html` mantienen 1 `[PON AQUÍ TU CORREO]` visible cada una. **Sin feedback externo:** el Día 26 sigue sin publicar. **GoatCounter (semana 24–31 dic; capturas en `qa\dia29\capturas\`):** **51 visitas** (incluyen visitas propias de verificación con `?dia28=...`); páginas top: `valorant.html` 5, `lol.html` 4, home 4, `deadlockMeta.html` 3, `deadlockHeroes.html` 3, `deadlock.html` 3, `cs2.html` 2 (la lista visible suma 27 de 51); **clics salientes: 0 reales** (1 evento de prueba, `ext-test-local-dia19`). **Verificación técnica en vivo (`qa\dia29\evidencia-tecnica.json`, `verificacion-tecnica.log`, `scripts\verificar-tecnico.js`):** archivo de verificación de Google 200 con contenido exacto; `sitemap.xml` 200, XML con 5 URLs; 5/5 publicables 200 con canonical correcto y sin `noindex`; 6/6 `noindex` fuera del sitemap; GoatCounter con 1 bloque y 1 tag en 11/11 páginas de juego y ausente en 3 legales + 404; `count.js` 200; issues de GitHub: 0 abiertos. **Search Console (manual, pendiente):** el titular reporta que el sitemap sigue en «Couldn't fetch» (01–02/01/2027) y la cobertura muestra «Processing data»; no hay capturas `gsc-cobertura.png` ni `gsc-sitemap.png`. El sitemap servido en vivo es correcto (HTTP 200, `application/xml`, 5 URLs). Plan ☑ por el mínimo.
+
 ---
 
 ## Día 31 · jue 31 — Cierre y enero
@@ -463,6 +466,8 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 
 **Notas:**
 
+- 2027-01-02 · Día 31 (jue 31) hecho. El **Día 30 (colchón)** se usó para cerrar el registro del Día 29 y adelantar este cierre. **Retrospectiva:** `docs/retrospectiva-diciembre.md` (tres líneas: qué costó más, qué sobró, qué faltó; números del mes y pendientes manuales). **`BACKLOG.md` priorizado:** 4 compromisos para enero en orden (páginas estáticas por héroe, `sobre.html` + metodología, workflow de calidad, resiliencia de dependencias); 3 pasan a «Febrero · si enero se cierra» (JSON-LD, accesibilidad AA completa, OG por juego); «Cuando haya tráfico» y «Algún día» se mantienen y las decisiones cerradas no cambian. **`README.md`:** requisitos, servidor local, compilación de CSS (`npm ci` + `npm run build:css`), estado al cierre, árbol actualizado e índice de documentación. **Verificación:** `node audit.js` 15 páginas / 181 enlaces / 0 rotos; `node audit.js --seo` 5/5 OK; `node monitor.js` VERDE 8/8; prueba del README con un clon limpio (`git clone`, `npm ci`, `npm run build:css` sin cambios en `assets/app.css`, `node audit.js`, `node audit.js --seo`) en `qa\dia31`. **Pendientes manuales que quedan abiertos** (no bloquean el cierre): Día 26 (publicar el anuncio), FB-01 (correo real en las legales) y Search Console (sitemap en «Couldn't fetch» y captura de cobertura). Evidencia: `qa\dia31\verificacion.log`.
+
 ---
 
 ## Riesgos del mes
@@ -475,3 +480,12 @@ Si falla un punto 1–3 o el 12, es **no-go**: se arregla el 25 y se replantea e
 | Pegar secretos en la nube | Baja | Regla fija: nunca `.env`, tokens ni `live.json` en un chat |
 | Perder un día y abandonar | **Alta** | Los 6 colchones y el *Mínimo* de cada día |
 | Anunciar con un P0 abierto | Media | Día 24 es un go/no-go, no un trámite |
+
+---
+
+## Cierre del plan · 2027-01-02
+
+- **Días con tarea:** 23 de 25 marcados en `PLAN-DICIEMBRE.md` (varios por el *mínimo*, indicado en sus Notas). Quedan abiertos el **Día 3** (correo real en las legales, FB-01) y el **Día 26** (publicar el anuncio), ambos manuales y fuera del repositorio.
+- **Colchones:** el 30 se usó para cerrar el registro del 29 y adelantar el cierre del 31; los demás no tienen tarea propia.
+- **Lo que sigue:** `docs/retrospectiva-diciembre.md` (estado y números), `BACKLOG.md` (enero en orden) y `docs/feedback-dia27.md` (FB-01 y feedback externo).
+- **Regla para enero:** lo que no esté en «Enero · comprometido» de `BACKLOG.md` no se empieza sin quitar antes otra cosa.
